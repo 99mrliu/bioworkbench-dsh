@@ -1,0 +1,14 @@
+node_modules/
+lib/
+dist/
+*.tgz
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+artifacts/tmp/
+benchmark/results/raw-large/
+*.log

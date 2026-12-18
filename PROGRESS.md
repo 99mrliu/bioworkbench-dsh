@@ -24,6 +24,11 @@
 - DSH 插件分发 = npm 组合包：package.json 声明 dsh.bundle.patch → cordis.patch.yml；engines.dsh 声明宿主版本范围；`dsh plugin --profile <name> add` 安装；配置分层 bundles→profile patch→home patch→--patch，后层按行覆盖、config 整体替换。
 - bioos-dsh 的 engines.dsh 为 `0.2.2-rc.5 || >=0.3.0-rc.1 <0.3.1`，覆盖本机 0.3.0-rc.4，可作版本范围参考。
 - 插件三形态：函数 apply(ctx)/对象/Service 类；inject 声明依赖服务；ctx.effect 注册可逆副作用，卸载自动清理。
+- ToolUniverse 官方分发 = 本地 stdio MCP：`uvx tooluniverse`（v1.6.4，PyPI 包 tooluniverse，入口 tooluniverse-smcp-stdio）。Compact Mode 默认只暴露 5 个入口工具：list_tools / grep_tools / get_tool_info / execute_tool / find_tools；2700+ 工具全部经 execute_tool 可达。证据：ToolUniverse/server.json、aiscientist.tools/setup.md。
+- https://aiscientist.tools/mcp 是 SPA 介绍页，POST 返回 405；setup.md 未提供公共远程 HTTP MCP 端点。→ 官方远程 MCP 路径暂不可用，已验证路径为本地 stdio（uvx）。CLI `tu` 有 remote/connect/connections 子命令，待查是否提供远程能力。
+- 所有 ToolUniverse API Key 均可选（isRequired:false）；基础数据库查询无需 Key。code executor 默认禁用（安全）。ML/cheminformatics 需 extras。
+- 本机 uv 0.6.12 / uvx 已装（/opt/homebrew/bin）；tooluniverse 未装于系统 python；uv 缓存存在。
+- MCP SDK 1.30.0 可复用（~/.dsh/profiles/node_modules/@modelcontextprotocol/sdk），含 StdioClientTransport / StreamableHTTPClientTransport。
 
 ### 失败与解决
 - （暂无）
