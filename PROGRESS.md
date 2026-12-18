@@ -36,11 +36,20 @@
 ### 测试证据
 - （Phase A 实验证据将落盘 artifacts/）
 
+### 里程碑（2026-12-18 17:50）
+- Phase A 调研完成：两子代理报告 + 主代理核实。ADR-001/002/003 落盘。
+- Phase B/D 核心代码完成：src/adapter（MCP stdio）、src/registry（Catalog 搜索）、src/router（领域路由+发现）、src/runtime（ToolLoader 动态注册+ActivityLog）、src/host（入口工具+HTTP API+skill+systemPrompt）。
+- Phase C：data/catalog-index.json（3179 工具/12 领域/84.2% 覆盖/503 未分类/213 gated）+ catalog-schemas.json + domain-rules.json；artifacts/catalog-report.md。
+- Phase E：src/client/index.js 五功能区操作台（概览/领域浏览/工具箱/活动/设置），中英文+主题自适应。
+- Gate 1：typecheck/build/lint(0 警告)/20 测试全过。
+- Gate 2/A7 实证：独立 profile bioworkbench-test（web 模板+link 安装）真实启动 http://127.0.0.1:3099，HTTP API /overview 返回真实目录数据，Harness 无启动报错。
+- 动态注册机制（ADR-002）经 rc.4 源码 + bioos-dsh 实证 + 9 项 loader 单元测试（agent 级注册/幂等/预算/隔离/卸载/代理执行/离线 schema 回退/清理）。
+
 ### 下一步
-1. 等子代理 2（DSH 运行时）报告，主代理抽查动态注册源码核实（Gate 5 关键）。
-2. 后台 `uvx tu status` 装包完成后运行 scripts/probe-stdio.mjs（A3/A5/A6：stdio 连接 + get_tool_info + 真实查询 UniProt TP53 P04637）。
-3. A7–A8：独立 profile 最小插件 + 动态注册可见性实验（Gate 5 生死线）。
-4. A9：架构决策文档；Phase A 收尾 commit。
+1. 浏览器自动化测试 UI（Gate 6）+ ≥3 张真实截图。
+2. 装包完成后跑 probe-stdio.mjs（A3/A5/A6 真实执行）；UI 测试连接。
+3. 配置 bw-e2e headless profile + llm provider，真实模型 E2E（Gate 5 完整链路：find→load→call）。
+4. Phase F 科研案例 + 异常矩阵；Phase G benchmark（≥20 任务四模式）；Phase H 审查+打包+acceptance.json。
 
 ### 已核实的目录事实（主代理独立解析，2026-12-18）
 - scripts/snapshot_catalog.py 直接读 TU/data/*.json（经 default_config.default_tool_files 映射）：**3179 唯一工具，745 类，0 重复，213 需 required_api_keys，0 缺失文件**。
@@ -52,4 +61,5 @@
 - 基础安装约 586MB（faiss-cpu/mcp/fastmcp/pandas/pdfplumber），装入 uv 隔离缓存；REST 默认超时 30s；返回 >100k 字符截断。
 
 ### 阻塞
-- （暂无；真实模型实验若缺 API Key 将按 Target 记录原因并继续其他实验）
+- ToolUniverse uvx 装包网络极慢（~10MB/min，基础包约 586MB），多次超时；已后台续跑（缓存 502M+）。阻塞 A3/A5/A6 真实执行与 Gate 3。不阻塞代码/UI/机制测试。
+- 真实模型 E2E（Gate 5 完整链路）需配置测试 profile 的 llm provider；凭据已确认存在（~/.dsh/.credentials.yaml: DEEPSEEK/BOER/STEPFUN_API_KEY）。

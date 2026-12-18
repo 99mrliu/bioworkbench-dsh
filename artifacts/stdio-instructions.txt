@@ -1,0 +1,7 @@
+ToolUniverse exposes 2914 scientific and biomedical tools through this server.
+
+Entry points: find_tools, list_tools, grep_tools, get_tool_info, execute_tool.
+
+Call find_tools FIRST for any factual question whose answer lives in a scientific or biomedical resource rather than in your own knowledge: identifiers, nomenclature, reference sequences, catalogue codes, measured values, annotations, approvals, trials and literature.
+
+Subject areas loaded on this server: ChEMBL, EFO, Enrichr, EuropePMC, HumanBase, OpenAlex, ada_aha_nccn, addgene, admetai, adverse_event, aflow, afnd, agents, aging_cohort, airr_adc, allen_brain, allen_cell_types, alliance_genome, alphafill, alphafold, alphagenome, alphamissense, ampsphere, ampsphere_record, anaconda, antibody_registry, aopwiki, appris, archs4, arrayexpress, artic, arxiv, bacdive, bar, bgee, bgpt, bigg_models, bindingdb, bioconductor, biogrid, biogridorcs, bioimage_archive, biomodels_tools, bioportal, bioregistry, biorxiv, biorxiv_ext, biosamples, biostudies, biothings, biothings_gateway, biotools_registry, blast, bmrb, bold_systems, boltz_api, brca_exchange, brenda, bridgedb, bugsigdb, and 681 more.

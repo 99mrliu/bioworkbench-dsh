@@ -1,0 +1,12 @@
+{
+ "_truncated": true,
+ "_total_chars": 541698,
+ "_note": "Response truncated: 541,698 chars exceeded the 100,000 character limit, and its shape offered no list to trim. `_preview` holds the head of the JSON response as text.",
+ "_full_result_file": "/var/folders/7r/mnfbx0px1j14kpqsr2bp7nyc0000gn/T/tooluniverse_result_2fyglim6.json",
+ "_full_result_note": "Full response (541,698 chars) saved to: /var/folders/7r/mnfbx0px1j14kpqsr2bp7nyc0000gn/T/tooluniverse_result_2fyglim6.json",
+ "_preview": "[release-removed: third-party response payload omitted; sha256=914bffc8f0c9261d1c99f6194b7611419573c5bfd2b4bbcfe59673260e4e542d]",
+ "_releaseSanitization": {
+  "originalSHA256": "8de505b1726fcb87238f846bda0850b60c81ef26d16f472a803f15c913a47718",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}
