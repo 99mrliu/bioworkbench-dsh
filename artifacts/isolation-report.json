@@ -1,0 +1,23 @@
+{
+  "steps": [
+    "baseline live agents: 3",
+    "session A: session-12219570-992a-4259-971b-ba22de57f213",
+    "session B: session-ace6f703-05d9-4c19-9cc7-73abdbafe0db",
+    "load A: {\"loaded\":[\"UniProt_get_entry_by_accession\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"scope\":\"agent\"}",
+    "A.visible=true B.visible=false B.loaded=[]",
+    "bogus session load status: 409",
+    "after unload: A.visible=false B.visible=false",
+    "ISOLATION PASS: true"
+  ],
+  "errors": [],
+  "sessionA": "session-12219570-992a-4259-971b-ba22de57f213",
+  "sessionB": "session-ace6f703-05d9-4c19-9cc7-73abdbafe0db",
+  "loadStatus": 200,
+  "A_visible": true,
+  "B_visible": false,
+  "B_loaded": [],
+  "bogusSessionStatus": 409,
+  "afterUnload_A_visible": false,
+  "afterUnload_B_visible": false,
+  "isolationPass": true
+}
