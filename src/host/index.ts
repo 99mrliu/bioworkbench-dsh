@@ -45,13 +45,17 @@ export function apply(ctx: HostContext): void {
     autoConnect: false,
   }
   let adapter = new ToolUniverseAdapter(settings.backend)
-  let loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget })
+  let loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
 
   const rebuildAdapter = () => {
+    loader.cleanupAll()
     adapter.close().catch(() => {})
     adapter = new ToolUniverseAdapter(settings.backend)
-    loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget })
+    loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
   }
+
+  const ALLOWED_COMMANDS = new Set(['uvx', 'uv', 'tooluniverse', 'tooluniverse-smcp-stdio', 'tu', 'python', 'python3', 'node'])
+  const isAllowedCommand = (command: string) => ALLOWED_COMMANDS.has(command.split('/').pop() ?? '')
 
   const sessionIdOf = (exec: ToolRunContext) => exec.agent?.session?.id ?? 'global'
 
@@ -165,15 +169,18 @@ export function apply(ctx: HostContext): void {
         const url = new URL(request.url)
         return json(200, await handler(request, url))
       } catch (error) {
-        return json(500, { message: error instanceof Error ? error.message : String(error) })
+        const status = (error as any)?.status ?? 500
+        return json(status, { message: error instanceof Error ? error.message : String(error) })
       }
     },
   })
   const readBody = async (request: Request): Promise<any> => {
+    const declared = Number(request.headers.get('content-length') ?? 0)
+    if (declared > 8192) throw Object.assign(new Error('request body too large'), { status: 413 })
     const text = await request.text()
     if (!text) return {}
-    if (text.length > 8192) throw new Error('request body too large')
-    return JSON.parse(text)
+    if (text.length > 8192) throw Object.assign(new Error('request body too large'), { status: 413 })
+    try { return JSON.parse(text) } catch { throw Object.assign(new Error('invalid JSON body'), { status: 400 }) }
   }
   const sessionOf = (url: URL) => url.searchParams.get('session') ?? 'global'
   const fakeAgent = (sessionId: string) => ({ ctx, session: { id: sessionId } }) as any
@@ -225,8 +232,12 @@ export function apply(ctx: HostContext): void {
     route('backend', async (request) => {
       if (request.method === 'GET') return { state: adapter.getState(), serverVersion: adapter.getServerVersion(), lastError: adapter.getLastError() || undefined, config: settings.backend, instructions: adapter.getInstructions().slice(0, 4000) }
       const body = await readBody(request)
-      if (body.command) settings.backend.command = String(body.command)
-      if (Array.isArray(body.args)) settings.backend.args = body.args.map(String)
+      if (body.command) {
+        const cmd = String(body.command)
+        if (!isAllowedCommand(cmd)) throw Object.assign(new Error('backend command not in allowlist'), { status: 400 })
+        settings.backend.command = cmd
+      }
+      if (Array.isArray(body.args)) settings.backend.args = body.args.map(String).slice(0, 32)
       if (typeof body.autoConnect === 'boolean') settings.autoConnect = body.autoConnect
       rebuildAdapter()
       return { state: adapter.getState(), config: settings.backend }
@@ -247,6 +258,7 @@ export function apply(ctx: HostContext): void {
       if (typeof body.loadBudget === 'number') settings.loadBudget = Math.min(Math.max(body.loadBudget, 1), 200)
       if (typeof body.logging === 'boolean') settings.logging = body.logging
       if (typeof body.autoConnect === 'boolean') settings.autoConnect = body.autoConnect
+      loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
       return { candidateLimit: settings.candidateLimit, loadBudget: settings.loadBudget, logging: settings.logging, autoConnect: settings.autoConnect }
     }, ['GET', 'POST']),
     route('route', (_req, url) => ({ routed: routeTask(url.searchParams.get('task') ?? '') })),

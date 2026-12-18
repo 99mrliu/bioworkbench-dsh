@@ -41,9 +41,10 @@ export interface LoadOutcome {
 export interface LoaderConfig {
   maxLoadedPerSession: number
   maxResultChars: number
+  logging: boolean
 }
 
-export const defaultLoaderConfig: LoaderConfig = { maxLoadedPerSession: 40, maxResultChars: 40_000 }
+export const defaultLoaderConfig: LoaderConfig = { maxLoadedPerSession: 40, maxResultChars: 40_000, logging: true }
 
 const NAME_RE = /^[A-Za-z0-9_-]{1,64}$/
 
@@ -76,8 +77,12 @@ export class ToolLoader {
     private catalog: Catalog,
     private schemas: Record<string, SchemaRecord>,
     private activity: ActivityLog,
-    private config: LoaderConfig = defaultLoaderConfig,
-  ) {}
+    config: Partial<LoaderConfig> = {},
+  ) {
+    this.config = { ...defaultLoaderConfig, ...config }
+  }
+
+  private config: LoaderConfig
 
   private sessionMap(sessionId: string): Map<string, LoadedTool> {
     let map = this.sessions.get(sessionId)
@@ -90,6 +95,10 @@ export class ToolLoader {
   }
 
   loadedCount(sessionId: string): number { return this.sessions.get(sessionId)?.size ?? 0 }
+
+  updateConfig(partial: Partial<LoaderConfig>): void {
+    Object.assign(this.config, partial)
+  }
 
   private registeredNameFor(originalName: string): string {
     if (NAME_RE.test(originalName)) return originalName
@@ -115,6 +124,7 @@ export class ToolLoader {
     const source = meta?.category ?? 'tooluniverse'
     const adapter = this.adapter
     const activity = this.activity
+    const config = this.config
     const maxChars = this.config.maxResultChars
     return {
       name: registeredName,
@@ -133,7 +143,7 @@ export class ToolLoader {
           const durationMs = Date.now() - started
           let text = typeof outcome.value === 'string' ? outcome.value : JSON.stringify(outcome.value)
           if (text.length > maxChars) text = text.slice(0, maxChars) + `\n…[truncated ${text.length - maxChars} chars]`
-          activity.record({
+          if (config.logging) activity.record({
             time: new Date().toISOString(), tool: registeredName, originalName, source, sessionId,
             status: outcome.ok ? 'ok' : 'error', durationMs,
             error: outcome.ok ? undefined : preview(outcome.value),
@@ -143,7 +153,7 @@ export class ToolLoader {
         } catch (error) {
           const durationMs = Date.now() - started
           const message = error instanceof Error ? error.message : String(error)
-          activity.record({
+          if (config.logging) activity.record({
             time: new Date().toISOString(), tool: registeredName, originalName, source, sessionId,
             status: 'error', durationMs, error: message, argsPreview: preview(args), resultPreview: '',
           })
@@ -162,12 +172,16 @@ export class ToolLoader {
       return { loaded: [], skipped: [], failed: names.map(name => ({ name, reason: 'agent tools service unavailable' })) }
     }
     for (const originalName of names) {
+      const registeredName = this.registeredNameFor(originalName)
+      if (map.has(registeredName)) { outcome.skipped.push(originalName); continue }
       if (map.size >= this.config.maxLoadedPerSession) {
         outcome.failed.push({ name: originalName, reason: `load budget reached (${this.config.maxLoadedPerSession})` })
         continue
       }
-      const registeredName = this.registeredNameFor(originalName)
-      if (map.has(registeredName)) { outcome.skipped.push(originalName); continue }
+      if (toolsService.get?.(registeredName)) {
+        outcome.failed.push({ name: originalName, reason: `name "${registeredName}" already registered in this scope` })
+        continue
+      }
       const meta = this.catalog.get(originalName)
       if (!meta) { outcome.failed.push({ name: originalName, reason: 'not in catalog' }); continue }
       const schema = await this.resolveSchema(originalName)

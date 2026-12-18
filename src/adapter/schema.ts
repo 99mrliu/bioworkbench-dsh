@@ -27,10 +27,10 @@ function normalizeObject(node: Record<string, unknown>): void {
     } else if (prop.required === false) {
       delete prop.required
     }
-    if (prop.type === 'object' && prop.properties) normalizeObject(prop)
-    if (prop.type === 'array' && prop.items && typeof prop.items === 'object') {
+    if (prop.properties && typeof prop.properties === 'object') normalizeObject(prop)
+    if (prop.items && typeof prop.items === 'object') {
       const items = prop.items as Record<string, unknown>
-      if (items.type === 'object' && items.properties) normalizeObject(items)
+      if (items.properties && typeof items.properties === 'object') normalizeObject(items)
     }
   }
   if (required.length) node.required = required

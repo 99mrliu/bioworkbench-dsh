@@ -48,6 +48,7 @@ export class ToolUniverseAdapter {
   private instructions = ''
   private listeners = new Set<Listener>()
   private connecting: Promise<void> | null = null
+  private closing = false
 
   constructor(private config: AdapterConfig = defaultAdapterConfig) {}
 
@@ -70,6 +71,7 @@ export class ToolUniverseAdapter {
   async connect(): Promise<void> {
     if (this.state === 'connected') return
     if (this.connecting) return this.connecting
+    this.closing = false
     this.connecting = this.doConnect()
     try {
       await this.connecting
@@ -80,26 +82,28 @@ export class ToolUniverseAdapter {
 
   private async doConnect(): Promise<void> {
     this.setState('connecting')
+    const transport = new StdioClientTransport({
+      command: this.config.command,
+      args: this.config.args,
+      env: { ...process.env, ...this.config.env, PYTHONIOENCODING: 'utf-8' } as Record<string, string>,
+      stderr: 'pipe',
+    })
+    this.transport = transport
+    const timer = setTimeout(() => { transport.close().catch(() => {}) }, this.config.connectTimeoutMs)
     try {
       const client = new Client({ name: 'bioworkbench', version: '0.1.0' })
-      const transport = new StdioClientTransport({
-        command: this.config.command,
-        args: this.config.args,
-        env: { ...process.env, ...this.config.env, PYTHONIOENCODING: 'utf-8' } as Record<string, string>,
-        stderr: 'pipe',
-      })
-      const timer = setTimeout(() => transport.close().catch(() => {}), this.config.connectTimeoutMs)
-      try {
-        await client.connect(transport)
-      } finally {
-        clearTimeout(timer)
-      }
+      client.onclose = () => { if (!this.closing) this.setState('disconnected') }
+      client.onerror = (e) => { this.setState('error', e instanceof Error ? e.message : String(e)) }
+      await client.connect(transport)
+      clearTimeout(timer)
+      if (this.closing) { await transport.close().catch(() => {}); return }
       this.client = client
-      this.transport = transport
       this.serverVersion = client.getServerVersion?.() ?? null
       this.instructions = client.getInstructions?.() ?? ''
       this.setState('connected')
     } catch (error) {
+      clearTimeout(timer)
+      await transport.close().catch(() => {})
       this.client = null
       this.transport = null
       this.setState('error', error instanceof Error ? error.message : String(error))
@@ -120,8 +124,8 @@ export class ToolUniverseAdapter {
   }
 
   async listCompactTools(): Promise<ToolInfo[]> {
-    const client = this.requireClient()
-    const result = await client.listTools()
+    await this.ensureConnected()
+    const result = await this.requireClient().listTools()
     return (result.tools ?? []) as ToolInfo[]
   }
 
@@ -150,6 +154,19 @@ export class ToolUniverseAdapter {
   }
 
   async executeTool(name: string, args: Record<string, unknown>, signal?: AbortSignal): Promise<ExecuteOutcome> {
+    try {
+      return await this.executeOnce(name, args, signal)
+    } catch (error) {
+      // 后端死亡或连接断开：重连一次再试。
+      if (this.state !== 'connected') {
+        await this.connect().catch(() => {})
+        return await this.executeOnce(name, args, signal)
+      }
+      throw error
+    }
+  }
+
+  private async executeOnce(name: string, args: Record<string, unknown>, signal?: AbortSignal): Promise<ExecuteOutcome> {
     const client = this.requireClient()
     const result = await client.callTool(
       { name: 'execute_tool', arguments: { tool_name: name, arguments: args } },
@@ -164,11 +181,12 @@ export class ToolUniverseAdapter {
   }
 
   async close(): Promise<void> {
-    try {
-      await this.client?.close()
-    } catch { /* ignore */ }
+    this.closing = true
+    if (this.connecting) { await this.connecting.catch(() => {}) }
+    const transport = this.transport
     this.client = null
     this.transport = null
+    if (transport) await transport.close().catch(() => {})
     this.setState('disconnected')
   }
 

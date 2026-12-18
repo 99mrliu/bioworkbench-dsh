@@ -122,8 +122,10 @@ export class Catalog {
   }
 
   search(query: string, options: SearchOptions = {}): SearchResult {
-    const limit = Math.min(Math.max(options.limit ?? 20, 1), 200)
-    const offset = Math.max(options.offset ?? 0, 0)
+    const rawLimit = Number(options.limit ?? 20)
+    const rawOffset = Number(options.offset ?? 0)
+    const limit = Math.min(Math.max(Number.isFinite(rawLimit) ? rawLimit : 20, 1), 200)
+    const offset = Math.max(Number.isFinite(rawOffset) ? rawOffset : 0, 0)
     const includeGated = options.includeGated ?? true
     const domainFilter = options.domains?.length ? new Set(options.domains) : null
     const queryTokens = tokenize(query)

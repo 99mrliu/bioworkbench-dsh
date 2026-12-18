@@ -172,7 +172,7 @@ window.__ModuleLoader__.load({
       const [busy, setBusy] = useState(false)
       const find = async () => { setBusy(true); try { setCandidates({ data: await request(`search?task=${encodeURIComponent(task)}&limit=10`) }) } catch (e) { setCandidates({ error: e }) } finally { setBusy(false) } }
       const loadMany = async (names) => { setBusy(true); try { await post('load', { session, tools: names }); bump() } catch (e) { setCandidates({ error: e }) } finally { setBusy(false) } }
-      const unload = async (name) => { await post('unload', { session, tools: [name] }); bump() }
+      const unload = async (name) => { try { await post('unload', { session, tools: [name] }); bump() } catch (e) { setCandidates({ error: e }) } }
       return h('div', null,
         h('h2', null, t('当前 Agent 工具箱', 'Agent Toolbox')),
         h('p', { className: 'bw-muted' }, `${t('会话', 'Session')}: ${session}`),
