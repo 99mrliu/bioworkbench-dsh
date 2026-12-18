@@ -1,0 +1,266 @@
+[
+  {
+    "id": "t01",
+    "toolHit": true,
+    "top": [
+      "OMA_get_protein",
+      "EBIProteins_get_proteins_by_genomic_loc",
+      "PDBe_get_uniprot_structure_coverage",
+      "Pfam_get_protein_annotations",
+      "PDBeSIFTS_get_best_structures"
+    ]
+  },
+  {
+    "id": "t02",
+    "toolHit": true,
+    "top": [
+      "KLIFS_get_ligands",
+      "KLIFS_list_kinases",
+      "KLIFS_get_structures",
+      "RCSBAdvSearch_search_by_motif",
+      "KLIFS_get_kinase"
+    ]
+  },
+  {
+    "id": "t03",
+    "toolHit": true,
+    "top": [
+      "BRCAExchange_get_variant_counts",
+      "ClinVar_get_variant_details",
+      "InterVar_classify_variant",
+      "BRCAExchange_search_variants",
+      "ClinVar_get_clinical_significance"
+    ]
+  },
+  {
+    "id": "t04",
+    "toolHit": true,
+    "top": [
+      "OpenTargets_get_asso_drug_by_targ_ense",
+      "RCSBGraphQL_get_ligand_info",
+      "OpenTargets_get_asso_drug_by_dise_efoI",
+      "PharmacoDB_get_drug_targets",
+      "OpenTargets_get_known_drugs_by_drug_chemblId"
+    ]
+  },
+  {
+    "id": "t05",
+    "toolHit": true,
+    "top": [
+      "FAERS_search_adverse_event_reports",
+      "OpenFDADevice_search_adverse_events",
+      "OpenFDA_search_food_adverse_events",
+      "FAERS_search_reports_by_drug_and_indication",
+      "OpenFDA_search_drug_events"
+    ]
+  },
+  {
+    "id": "t06",
+    "toolHit": true,
+    "top": [
+      "ReactomeContent_search",
+      "Reactome_get_pathway_hierarchy",
+      "Reactome_list_top_pathways",
+      "SIGNOR_list_pathways",
+      "Reactome_get_diseases"
+    ]
+  },
+  {
+    "id": "t07",
+    "toolHit": true,
+    "top": [
+      "Orphanet_get_genes",
+      "ADA_search_standards",
+      "Orphanet_get_gene_diseases",
+      "MonarchV3_get_entity",
+      "KEGG_get_disease_genes"
+    ]
+  },
+  {
+    "id": "t08",
+    "toolHit": true,
+    "top": [
+      "PubMed_get_cited_by",
+      "OncoKB_annotate_variant",
+      "get_mageck_info",
+      "OncoKB_annotate_mutations",
+      "OpenTargets_get_target_depmap_essentiality"
+    ]
+  },
+  {
+    "id": "t09",
+    "toolHit": true,
+    "top": [
+      "CellAtlasApprox_list_organs",
+      "hca_search_projects",
+      "CellAtlasApprox_list_organisms",
+      "SCXA_search_gene",
+      "SCXA_list_experiments"
+    ]
+  },
+  {
+    "id": "t10",
+    "toolHit": true,
+    "top": [
+      "ARCHS4_get_gene_expression",
+      "Bgee_get_gene_expression",
+      "GTEx_get_median_gene_expression",
+      "GxA_get_experiment_expression",
+      "ProteomicsDB_get_protein_expression"
+    ]
+  },
+  {
+    "id": "t11",
+    "toolHit": true,
+    "top": [
+      "BridgeDb_attributes",
+      "LOTUS_search_natural_products",
+      "MetabolomicsWorkbench_search_compound_by_name",
+      "drugbank_get_dru_che_by_dru_nam_or_dru_id",
+      "GNPS_npclassifier_from_smiles"
+    ]
+  },
+  {
+    "id": "t12",
+    "toolHit": true,
+    "top": [
+      "ENCODE_search_methylation_experiments",
+      "GEO_search_methylation_datasets",
+      "REBASE_get_enzyme",
+      "EWASCatalog_search_by_cpg",
+      "SASBDB_search_entries"
+    ]
+  },
+  {
+    "id": "t13",
+    "toolHit": true,
+    "top": [
+      "EBIProteins_get_interactions",
+      "PDBe_KB_get_summary_stats",
+      "iPTMnet_get_ptm_ppi",
+      "ELM_get_instances",
+      "HPA_get_protein_interactions_by_gene"
+    ]
+  },
+  {
+    "id": "t14",
+    "toolHit": true,
+    "top": [
+      "search_clinical_trials",
+      "PharmacoDB_get_cell_line",
+      "get_clinical_trial_eligibility_criteria",
+      "get_clinical_trial_outcome_measures",
+      "get_clinical_trial_references"
+    ]
+  },
+  {
+    "id": "t15",
+    "toolHit": true,
+    "top": [
+      "Mcule_lookup_compound",
+      "BindingDB_get_targets_by_compound",
+      "ols_find_similar_terms",
+      "PubMed_get_related",
+      "UniChem_connectivity_search"
+    ]
+  },
+  {
+    "id": "t16",
+    "toolHit": true,
+    "top": [
+      "UniProt_get_enzyme_kinetics_by_accession",
+      "KEGG_get_enzyme",
+      "KEGG_get_reaction",
+      "Reactome_get_reaction",
+      "DNA_golden_gate_assemble"
+    ]
+  },
+  {
+    "id": "t17",
+    "toolHit": true,
+    "top": [
+      "OpenCell_get_interactors",
+      "gwas_search_snps",
+      "OpenTargets_get_study_credible_sets",
+      "gwas_get_variants_for_trait",
+      "gwas_get_associations_for_trait"
+    ]
+  },
+  {
+    "id": "t18",
+    "toolHit": true,
+    "top": [
+      "ZFIN_get_gene_orthologs",
+      "FlyBase_get_gene_orthologs",
+      "RGD_get_orthologs",
+      "PANTHER_ortholog",
+      "gProfiler_find_orthologs"
+    ]
+  },
+  {
+    "id": "t19",
+    "toolHit": true,
+    "top": [
+      "GWASSumStats_get_trait_studies",
+      "NCATSTranslator_resolve_entity",
+      "SIGNOR_list_pathways",
+      "JensenLabDISEASES_get_disease_genes",
+      "BioThings_list_apis"
+    ]
+  },
+  {
+    "id": "t20",
+    "toolHit": true,
+    "top": [
+      "ReMap_get_transcription_factor_binding",
+      "UCSC_get_tf_binding_clusters",
+      "MEME_tomtom_compare",
+      "MEME_fimo_scan",
+      "EnsemblReg_get_motif_features"
+    ]
+  },
+  {
+    "id": "t21",
+    "toolHit": true,
+    "top": [
+      "InterPro_get_protein_domains",
+      "InterPro_search_domains",
+      "CATH_get_superfamily",
+      "InterProScan_scan_sequence",
+      "PROSITE_get_entry"
+    ]
+  },
+  {
+    "id": "t22",
+    "toolHit": true,
+    "top": [
+      "Alliance_get_disease",
+      "Mondo_get_disease",
+      "RxClass_get_disease_relations",
+      "SGD_get_disease_annotations",
+      "Reactome_get_diseases"
+    ]
+  },
+  {
+    "id": "t23",
+    "toolHit": false,
+    "top": [
+      "iedb_search_tcell_assays",
+      "get_arxiv_info",
+      "IEDB_predict_mhci_binding",
+      "IEDB_predict_mhcii_binding",
+      "EBIProteins_get_epitopes"
+    ]
+  },
+  {
+    "id": "t24",
+    "toolHit": true,
+    "top": [
+      "cBioPortal_get_cancer_types",
+      "cBioPortal_get_mutations",
+      "cBioPortal_get_molecular_profiles",
+      "CancerPrognosis_get_gene_expression",
+      "cBioPortal_get_clinical_attributes"
+    ]
+  }
+]

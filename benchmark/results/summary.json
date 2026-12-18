@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-18T18:01:13.782Z",
+  "taskCount": 24,
+  "K": 10,
+  "staticSizes": {
+    "note": "精确静态测量。A=全量工具定义(name+description+parameter)；B=ToolUniverse Compact 5 工具+真实 Server Instructions；C≈DSH on-demand 目录代理(name+80字符描述，近似)；D=BioWorkbench 初始(领域概览+5入口工具描述)。",
+    "A_full_exposure_bytes": 3507819,
+    "A_full_exposure_tools": 3179,
+    "B_compact_bytes": 8472,
+    "B_compact_tools": 5,
+    "C_directory_proxy_bytes": 425760,
+    "C_note": "近似：DSH 原生 on-demand 仍需工具级目录，此处以 name+短描述目录代理，非精确 DSH 内部值。",
+    "D_bioworkbench_initial_bytes": 5669,
+    "D_domain_overview_bytes": 3469,
+    "D_entry_tools_bytes_approx": 2200,
+    "reduction_D_vs_A": 0.9984,
+    "reduction_D_vs_C": 0.9867
+  },
+  "routing": {
+    "D_bioworkbench": {
+      "recallAtK": 1,
+      "domainPrecision": 0.958,
+      "method": "deterministic local keyword routing + catalog search"
+    },
+    "B_tooluniverse_compact": {
+      "recallAtK": 0.958,
+      "note": "real ToolUniverse find_tools (BM25 keyword), backend v4.2.10",
+      "method": "real MCP find_tools"
+    }
+  },
+  "realModelExperiment": "not run in this script; see artifacts/e2e-report.json (real DeepSeek-V4.1-Flash via DSH web). 若缺凭据则记录原因。",
+  "realToolCalls": "see artifacts/cases/ (Phase F真实科研案例执行记录)。",
+  "limitations": [
+    "C 模式为目录代理近似，非 DSH 内部精确值。",
+    "D 入口工具描述字节为约值（2200B），领域概览为精确测量。",
+    "路由召回基于 acceptable 子串匹配，非人工金标准；用于相对比较。",
+    "未在本脚本运行真实模型对照实验（A/B/C/D 全量模型对照），避免高成本；真实模型 E2E 单独验证 D。"
+  ]
+}

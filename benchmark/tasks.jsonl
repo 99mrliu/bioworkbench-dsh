@@ -1,0 +1,24 @@
+{"id":"t01","task":"Get the UniProt protein entry and function for human TP53 (P04637)","expected_domains":["proteomics"],"acceptable":["UniProt"]}
+{"id":"t02","task":"Find the 3D crystal structure of human EGFR kinase domain","expected_domains":["proteomics"],"acceptable":["RCSB","PDB","AlphaFold","PDBe"]}
+{"id":"t03","task":"Is the BRCA1 c.68_69del variant pathogenic? Check ClinVar","expected_domains":["genomics","disease_phenotype"],"acceptable":["ClinVar","ncbi_variation","BRCA"]}
+{"id":"t04","task":"What are the known drug targets of metformin?","expected_domains":["drug_target"],"acceptable":["ChEMBL","DrugBank","PubChem","pharm"]}
+{"id":"t05","task":"Report adverse events for pembrolizumab from FDA FAERS","expected_domains":["drug_target"],"acceptable":["FAERS","fda","adverse"]}
+{"id":"t06","task":"List the pathway members of apoptosis in Reactome","expected_domains":["pathways_networks"],"acceptable":["Reactome","pathway"]}
+{"id":"t07","task":"Which genes are associated with type 2 diabetes?","expected_domains":["disease_phenotype","genomics"],"acceptable":["OpenTarget","DisGeNET","Monarch","gene"]}
+{"id":"t08","task":"Find recent literature on CRISPR in cancer therapy","expected_domains":["literature_evidence"],"acceptable":["PubMed","EuropePMC","OpenAlex","literature"]}
+{"id":"t09","task":"Explore a single-cell atlas of human lung tissue","expected_domains":["single_cell"],"acceptable":["cellxgene","CellAtlas","cell_atlas","single"]}
+{"id":"t10","task":"What is the gene expression of INS across human tissues?","expected_domains":["transcriptomics"],"acceptable":["GTEx","expression","ARCHS4"]}
+{"id":"t11","task":"Find metabolites and chemical properties of caffeine","expected_domains":["metabolomics","drug_target"],"acceptable":["HMDB","PubChem","ChEBI","metabol"]}
+{"id":"t12","task":"Look up DNA methylation status of the MLH1 promoter","expected_domains":["epigenomics"],"acceptable":["methylation","ENCODE","Epigen","meth"]}
+{"id":"t13","task":"What proteins interact with TP53?","expected_domains":["pathways_networks","proteomics"],"acceptable":["BioGRID","IntAct","STRING","interaction"]}
+{"id":"t14","task":"Find recruiting clinical trials for non-small cell lung cancer","expected_domains":["disease_phenotype"],"acceptable":["ClinicalTrials","clinical_trial","trial"]}
+{"id":"t15","task":"Find compounds structurally similar to aspirin","expected_domains":["drug_target"],"acceptable":["PubChem","ChEMBL","compound","similarity"]}
+{"id":"t16","task":"Get enzyme kinetics and reaction data for hexokinase","expected_domains":["metabolomics","proteomics"],"acceptable":["BRENDA","enzyme","KEGG"]}
+{"id":"t17","task":"Find GWAS significant hits for human height","expected_domains":["genomics"],"acceptable":["GWAS","gwas"]}
+{"id":"t18","task":"Find orthologs of human INS in mouse and zebrafish","expected_domains":["genomics"],"acceptable":["Ensembl","OMA","ortholog","Alliance"]}
+{"id":"t19","task":"Which drugs could be repurposed for Alzheimer disease?","expected_domains":["drug_target","disease_phenotype"],"acceptable":["ChEMBL","OpenTarget","DrugBank","drug"]}
+{"id":"t20","task":"Find transcription factor binding motifs for CTCF","expected_domains":["epigenomics"],"acceptable":["JASPAR","motif","TFBS","transcription"]}
+{"id":"t21","task":"What protein domains and families does EGFR belong to?","expected_domains":["proteomics"],"acceptable":["InterPro","Pfam","Prosite","domain"]}
+{"id":"t22","task":"Get the disease ontology classification for asthma","expected_domains":["disease_phenotype"],"acceptable":["EFO","Monarch","Orphanet","ontology","disease"]}
+{"id":"t23","task":"Find preprints about mRNA vaccine design","expected_domains":["literature_evidence"],"acceptable":["bioRxiv","medRxiv","EuropePMC","preprint"]}
+{"id":"t24","task":"Explore multi-omics cancer subtypes in cBioPortal","expected_domains":["multi_omics","genomics"],"acceptable":["cBioPortal","cbioportal","GDC","multi"]}

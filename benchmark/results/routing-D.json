@@ -1,0 +1,399 @@
+[
+  {
+    "id": "t01",
+    "domains": [
+      "proteomics",
+      "genomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "UniProt_get_features_by_accession",
+      "UniProt_get_uniparc_entry",
+      "OMA_get_protein",
+      "PDBe_get_uniprot_structure_coverage",
+      "ProteomicsDB_get_protein_expression"
+    ]
+  },
+  {
+    "id": "t02",
+    "domains": [
+      "proteomics",
+      "genomics",
+      "drug_target"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "InterPro_get_structures_for_domain",
+      "KLIFS_list_kinases",
+      "visualize_protein_structure_3d",
+      "KLIFS_get_structures",
+      "EMDB_get_structure"
+    ]
+  },
+  {
+    "id": "t03",
+    "domains": [
+      "genomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "ClinVar_get_variant_details",
+      "GeneBe_classify_variant",
+      "ClinVar_search_variants",
+      "BRCAExchange_get_variant_counts",
+      "ClinVar_search_by_region"
+    ]
+  },
+  {
+    "id": "t04",
+    "domains": [
+      "drug_target"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "OpenTargets_get_known_drugs_by_drug_chemblId",
+      "DrugCentral_get_targets",
+      "OpenTargets_get_associated_drugs_by_disease_efoId",
+      "drugbank_get_targets_by_drug_name_or_drugbank_id",
+      "KEGG_get_drug_targets"
+    ]
+  },
+  {
+    "id": "t05",
+    "domains": [
+      "drug_target"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "FAERS_search_adverse_event_reports",
+      "OpenFDADevice_search_adverse_events",
+      "FAERS_count_additive_adverse_reactions",
+      "FAERS_count_additive_event_reports_by_country",
+      "FAERS_count_additive_reports_by_reporter_country"
+    ]
+  },
+  {
+    "id": "t06",
+    "domains": [
+      "pathways_networks"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "Reactome_list_top_pathways",
+      "Reactome_get_pathway_hierarchy",
+      "Reactome_get_pathway_reactions",
+      "PlantReactome_get_pathway_participants",
+      "PlantReactome_list_species"
+    ]
+  },
+  {
+    "id": "t07",
+    "domains": [
+      "genomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "HPO_get_genes_by_phenotype",
+      "Alliance_get_disease_genes",
+      "DisGeNET_get_disease_genes",
+      "FinnGen_get_phenotype",
+      "IMGT_search_genes"
+    ]
+  },
+  {
+    "id": "t08",
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "CancerVar_classify_variant",
+      "advanced_literature_search_agent",
+      "cancer_biomarkers_disease_target_score",
+      "cancer_gene_census_disease_target_score",
+      "CancerPPD2_search_peptides"
+    ]
+  },
+  {
+    "id": "t09",
+    "domains": [
+      "single_cell"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "CellAtlasApprox_list_organisms",
+      "CellAtlasApprox_list_organs",
+      "CELLxGENE_get_cell_metadata",
+      "CellAtlasApprox_average_expression",
+      "CellAtlasApprox_highest_measurement"
+    ]
+  },
+  {
+    "id": "t10",
+    "domains": [
+      "genomics",
+      "transcriptomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "ARCHS4_get_gene_expression",
+      "Bgee_get_gene_expression",
+      "GTEx_get_median_gene_expression",
+      "GxA_get_experiment_expression",
+      "OpenGenes_get_gene"
+    ]
+  },
+  {
+    "id": "t11",
+    "domains": [
+      "metabolomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "BridgeDb_attributes",
+      "GNPS_npclassifier_from_smiles",
+      "BMRB_search_chemical_shifts",
+      "PubChem_get_compound_properties_by_CID",
+      "WikiPathways_get_pathway_metabolites"
+    ]
+  },
+  {
+    "id": "t12",
+    "domains": [
+      "epigenomics",
+      "genomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "NCBIVariation_rsid_lookup",
+      "EnsemblArchive_batch_lookup",
+      "AlphaGenome_atlas_lookup_variant",
+      "ClinGenAllele_lookup_hgvs",
+      "ClinGenAR_lookup_allele"
+    ]
+  },
+  {
+    "id": "t13",
+    "domains": [
+      "genomics",
+      "proteomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "EBIProteins_get_interactions",
+      "EBIProteins_get_interaction_details",
+      "ProteinsPlus_generate_interaction_diagram",
+      "EBIProteins_get_antigen",
+      "EBIProteins_get_coordinates"
+    ]
+  },
+  {
+    "id": "t14",
+    "domains": [
+      "disease_phenotype"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "ClinicalTrials_search_studies",
+      "search_clinical_trials",
+      "ClinicalTrials_search_by_sponsor",
+      "ClinicalTrials_search_by_intervention",
+      "CancerPPD2_search_peptides"
+    ]
+  },
+  {
+    "id": "t15",
+    "domains": [
+      "drug_target"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "PubChem_search_compounds_by_similarity",
+      "ChEMBL_search_similar_molecules",
+      "ChEMBL_search_similarity",
+      "OpenTargets_get_similar_entities_by_disease_efoId",
+      "OpenTargets_get_similar_entities_by_drug_chemblId"
+    ]
+  },
+  {
+    "id": "t16",
+    "domains": [
+      "proteomics",
+      "metabolomics",
+      "drug_target"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "UniProt_get_enzyme_kinetics_by_accession",
+      "BRENDA_get_enzyme_kinetics",
+      "KEGG_get_enzyme",
+      "BRENDA_get_enzyme_info",
+      "KEGG_get_reaction"
+    ]
+  },
+  {
+    "id": "t17",
+    "domains": [
+      "genomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "gwas_get_associations_for_trait",
+      "gwas_get_variants_for_trait",
+      "OpenGWAS_get_mr_instruments",
+      "gwas_get_association_by_id",
+      "gwas_get_snp_by_id"
+    ]
+  },
+  {
+    "id": "t18",
+    "domains": [],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": false,
+    "top": [
+      "FlyBase_get_gene_orthologs",
+      "MARRVEL_get_diopt_orthologs",
+      "ZFIN_get_gene_orthologs",
+      "gProfiler_find_orthologs",
+      "RGD_get_orthologs"
+    ]
+  },
+  {
+    "id": "t19",
+    "domains": [
+      "drug_target",
+      "disease_phenotype"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "OpenTargets_get_associated_drugs_by_disease_efoId",
+      "JensenLabDISEASES_get_disease_genes",
+      "KEGG_get_disease",
+      "KEGG_search_disease",
+      "RxClass_get_disease_relations"
+    ]
+  },
+  {
+    "id": "t20",
+    "domains": [
+      "epigenomics",
+      "transcriptomics",
+      "proteomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "ReMap_get_transcription_factor_binding",
+      "JASPAR_get_transcription_factors",
+      "FactorBook_get_tf_peaks_in_region",
+      "HOCOMOCO_search_motifs",
+      "MEME_discover_motifs"
+    ]
+  },
+  {
+    "id": "t21",
+    "domains": [
+      "proteomics",
+      "genomics"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "InterPro_get_protein_domains",
+      "SGD_get_protein_domains",
+      "EBIProteins_get_domains_sites",
+      "InterPro_search_domains",
+      "Pfam_search_families"
+    ]
+  },
+  {
+    "id": "t22",
+    "domains": [
+      "disease_phenotype"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "DiseaseOntology_get_parents",
+      "DiseaseOntology_get_term",
+      "Mondo_get_disease",
+      "civic_search_diseases",
+      "ClinGen_get_variant_classifications"
+    ]
+  },
+  {
+    "id": "t23",
+    "domains": [
+      "transcriptomics",
+      "literature_evidence"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "BioRxiv_list_recent_preprints",
+      "EBIProteins_get_epitopes",
+      "arrayexpress_get_experiment",
+      "BioRxiv_get_preprint",
+      "CancerPrognosis_get_gene_expression"
+    ]
+  },
+  {
+    "id": "t24",
+    "domains": [
+      "multi_omics",
+      "disease_phenotype"
+    ],
+    "fallback": false,
+    "toolHit": true,
+    "domainHit": true,
+    "top": [
+      "cBioPortal_get_cancer_types",
+      "cBioPortal_get_cancer_studies",
+      "cBioPortal_get_mutations",
+      "cBioPortal_get_clinical_attributes",
+      "cBioPortal_get_copy_number_alterations"
+    ]
+  }
+]
