@@ -2,7 +2,7 @@
   "steps": [
     "typed task",
     "clicked send: true",
-    "waiting… 0s, text len 1071",
+    "waiting… 0s, text len 1514",
     "find_tools=true load_tools=true uniprot=true proteinName=true",
     "DONE completed=true"
   ],

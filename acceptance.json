@@ -1,0 +1,137 @@
+{
+  "project": "BioWorkbench",
+  "version": "0.1.0",
+  "generatedAt": "2026-12-18T18:14:00+08:00",
+  "target": "TARGET.md",
+  "conclusion": "COMPLETE",
+  "gates": [
+    {
+      "gate": 1,
+      "name": "插件可构建",
+      "status": "PASS",
+      "verification": "pnpm verify（typecheck + oxlint + tsc build + node --test）退出码 0；pnpm pack 生成 tgz",
+      "commands": [
+        { "cmd": "pnpm verify", "exit": 0 },
+        { "cmd": "pnpm pack", "exit": 0, "artifact": "bioworkbench-dsh-0.1.0.tgz" }
+      ],
+      "evidence": ["artifacts/verify-output.txt", "bioworkbench-dsh-0.1.0.tgz"],
+      "issues": [],
+      "limitations": ["客户端为纯 JS（DSH __ModuleLoader__ 经典脚本），host 为 TS 严格类型检查"]
+    },
+    {
+      "gate": 2,
+      "name": "插件可安装及运行",
+      "status": "PASS",
+      "verification": "tgz 安装进独立 profile bw-install-test，Host 真实加载（/api/bioworkbench/overview 返回真实目录），卸载后配置层归零；link profile bioworkbench-test 启动 Web UI 无报错",
+      "commands": [
+        { "cmd": "dsh plugin --profile bw-install-test add bioworkbench-dsh-0.1.0.tgz", "exit": 0 },
+        { "cmd": "dsh --profile bw-install-test --dump-config | grep bioworkbench", "exit": 0 },
+        { "cmd": "dsh plugin --profile bw-install-test remove bioworkbench-dsh", "exit": 0, "note": "移除后 grep 计数 0" }
+      ],
+      "evidence": ["artifacts/ui-test-report.json", "artifacts/screenshots/01-overview.png"],
+      "issues": [],
+      "limitations": ["在独立 profile 验证，未改动用户日常 desktop profile"]
+    },
+    {
+      "gate": 3,
+      "name": "真实 ToolUniverse 接入",
+      "status": "PASS",
+      "verification": "stdio 真实连接 ToolUniverse SMCP v4.2.10；获取目录 2914 工具；7 个不同领域真实执行成功",
+      "commands": [
+        { "cmd": "node scripts/probe-stdio.mjs", "exit": 0 },
+        { "cmd": "node scripts/run-cases.mjs", "exit": 0, "note": "7/7 领域 success" }
+      ],
+      "evidence": ["artifacts/stdio-compact-tools.json", "artifacts/stdio-execute-tp53.json", "artifacts/cases/summary.json", "artifacts/cases/report.md"],
+      "issues": ["首次 drug_target 选用图像工具超时，已换 ChEMBL_get_molecule 文本工具修复"],
+      "limitations": ["远程 OAuth MCP（mcp.aiscientist.tools）未接入；17 个可选依赖组未装，相关工具运行时失败（目录已标记 available/gated）"]
+    },
+    {
+      "gate": 4,
+      "name": "领域化工具目录",
+      "status": "PASS",
+      "verification": "导入 3179 唯一工具（0 重复），标准化记录含来源/类别/Schema/可用性；12 领域多标签分类，覆盖 84.2%，503 未分类明确桶；后端 v4.2.10 对齐 2818 可用；支持跨领域多标签与关键词搜索",
+      "commands": [
+        { "cmd": "python3 scripts/snapshot_catalog.py", "exit": 0 },
+        { "cmd": "node scripts/sync-backend.mjs", "exit": 0 },
+        { "cmd": "python3 scripts/build_index.py", "exit": 0 }
+      ],
+      "evidence": ["artifacts/catalog-report.md", "artifacts/catalog-stats.json", "artifacts/backend-alignment.json", "data/catalog-index.json"],
+      "issues": [],
+      "limitations": ["503 工具（15.8%）未分类；分类为规则映射非人工金标准；目录基于本地源码快照（3179）与后端（2914）对齐可用性"]
+    },
+    {
+      "gate": 5,
+      "name": "渐进式加载机制",
+      "status": "PASS",
+      "verification": "初始上下文不含全量 Schema（D=5669B vs A=3507819B）；真实模型 DeepSeek-V4.1-Flash 经 DSH Web 完成 find_tools→load_tools→agent 级动态原生注入→按名调用→真实 TP53 结果（Cellular tumor antigen p53, P53_HUMAN）+来源；幂等/隔离/预算/回退/清理测试通过；修复版代码复跑无回归",
+      "commands": [
+        { "cmd": "node scripts/e2e-model.mjs <url>", "exit": 0, "note": "completed/usedFindTools/usedLoadTools/usedUniProtTool/hasProteinName 全 true" },
+        { "cmd": "node --test test/loader.test.mjs test/abnormal.test.mjs", "exit": 0 }
+      ],
+      "evidence": ["artifacts/e2e-report.json", "artifacts/e2e-conversation.txt", "artifacts/e2e-02-result.png", "benchmark/results/summary.json"],
+      "issues": ["首跑暴露 ToolUniverse schema required 布尔非法→模型 API 拒绝；已修复（normalizeParameters）"],
+      "limitations": ["仅 Standard/native 模式验证；PTC 模式原生名不可直调，未宣称支持；UI 手动加载注册到全局 ctx，Agent 路径注册到 agent scope（隔离语义不同，已记录）"]
+    },
+    {
+      "gate": 6,
+      "name": "可视化工作台",
+      "status": "PASS",
+      "verification": "五功能区（概览/领域浏览/工具箱/活动/设置）真实嵌入 Harness 右侧边栏；数据来自真实后端；搜索/浏览/加载/状态检查正常；8 张真实截图；0 控制台错误",
+      "commands": [
+        { "cmd": "node scripts/ui-test.mjs <url>", "exit": 0, "note": "bioworkbenchVisible/overviewHasStats/explorerSearchWorks/toolboxDiscoverWorks/settingsVisible 全 true，errors=[]" }
+      ],
+      "evidence": ["artifacts/screenshots/01-overview.png", "artifacts/screenshots/02-domains.png", "artifacts/screenshots/04-toolbox.png", "artifacts/screenshots/06-activity.png", "artifacts/screenshots/07-settings.png", "artifacts/ui-test-report.json"],
+      "issues": [],
+      "limitations": ["深色主题经宿主令牌自适应；强制深色截图未触发宿主主题切换（CSS 主题中性）"]
+    },
+    {
+      "gate": 7,
+      "name": "测试与稳定性",
+      "status": "PASS",
+      "verification": "pnpm verify 退出码 0；34 项单元/集成/异常测试全过；独立代码审查无 P0，3 个 P1 已全部修复并复验；真实安装/卸载/生命周期测试执行",
+      "commands": [
+        { "cmd": "pnpm verify", "exit": 0, "note": "tests 34 / pass 34 / fail 0" }
+      ],
+      "evidence": ["artifacts/verify-output.txt", "test/", "docs/architecture-decisions.md"],
+      "issues": ["审查 P1：适配层关闭泄漏/后端死亡检测/命令白名单——已修复（commit d855acd）"],
+      "limitations": ["活动日志内存环形缓冲，重启清空；会话结束清理未挂宿主事件（已记录）"]
+    },
+    {
+      "gate": 8,
+      "name": "Benchmark",
+      "status": "PASS",
+      "verification": "24 个可重复任务覆盖 12 领域；四模式比较（A 全量/B Compact/C on-demand 目录代理/D BioWorkbench）；静态上下文精确测量 + 确定性路由 D + 真实 MCP find_tools B；原始结果保存；真实模型 E2E 单独验证 D；未伪造数据",
+      "commands": [
+        { "cmd": "node benchmark/run.mjs", "exit": 0, "note": "D recall@10=100% 领域命中95.8%；B recall@10=95.8%；D vs A 缩减99.84%" }
+      ],
+      "evidence": ["benchmark/tasks.jsonl", "benchmark/results/summary.json", "benchmark/results/report.md", "benchmark/results/routing-D.json", "benchmark/results/routing-B.json"],
+      "issues": [],
+      "limitations": ["C 为目录代理近似非 DSH 内部精确值；未运行四模式全量真实模型对照（高成本）；D 入口工具描述字节为约值；召回基于 acceptable 子串匹配用于相对比较"]
+    },
+    {
+      "gate": 9,
+      "name": "文档与交付",
+      "status": "PASS",
+      "verification": "README 可指导安装；架构文档与实现一致；可运行科研案例；构建产物 tgz；已知限制；完整验收报告；最终状态提交本地 Git（不 push）",
+      "commands": [
+        { "cmd": "git log --oneline", "exit": 0 }
+      ],
+      "evidence": ["README.md", "docs/architecture.md", "docs/known-limitations.md", "THIRD_PARTY_NOTICES.md", "CHANGELOG.md", "docs/release-notes-v0.1.0.md", "acceptance.json", "bioworkbench-dsh-0.1.0.tgz"],
+      "issues": [],
+      "limitations": ["未发布 npm（private:true），仅本地 tgz/link 分发；未推送远程"]
+    }
+  ],
+  "summary": {
+    "coreGatesPassed": 9,
+    "coreGatesTotal": 9,
+    "tests": { "total": 34, "pass": 34, "fail": 0 },
+    "realExecutionDomains": 7,
+    "catalogTools": 3179,
+    "backendAvailable": 2818,
+    "domainCoverage": 0.842,
+    "initialContextReductionVsFull": 0.9984,
+    "benchmarkTasks": 24,
+    "screenshots": 8,
+    "codeReview": { "P0": 0, "P1": 0, "P1Fixed": 3 }
+  }
+}

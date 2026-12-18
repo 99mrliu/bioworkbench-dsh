@@ -45,11 +45,29 @@
 - Gate 2/A7 实证：独立 profile bioworkbench-test（web 模板+link 安装）真实启动 http://127.0.0.1:3099，HTTP API /overview 返回真实目录数据，Harness 无启动报错。
 - 动态注册机制（ADR-002）经 rc.4 源码 + bioos-dsh 实证 + 9 项 loader 单元测试（agent 级注册/幂等/预算/隔离/卸载/代理执行/离线 schema 回退/清理）。
 
-### 下一步
-1. 浏览器自动化测试 UI（Gate 6）+ ≥3 张真实截图。
-2. 装包完成后跑 probe-stdio.mjs（A3/A5/A6 真实执行）；UI 测试连接。
-3. 配置 bw-e2e headless profile + llm provider，真实模型 E2E（Gate 5 完整链路：find→load→call）。
-4. Phase F 科研案例 + 异常矩阵；Phase G benchmark（≥20 任务四模式）；Phase H 审查+打包+acceptance.json。
+### 决定性里程碑（2026-12-18 18:04）
+- **Gate 5 真实模型全链路 PASS**：DeepSeek-V4.1-Flash 经 DSH Web 自主完成 bioworkbench_find_tools→bioworkbench_load_tools→动态 agent 级注入的 UniProt_get_entry_by_accession 被按名调用→真实返回 "Cellular tumor antigen p53 (P53_HUMAN, TP53, Homo sapiens)" 并标注 UniProtKB 来源。1 轮 5 步/4 秒/缓存命中 92%。证据 artifacts/e2e-report.json（completed/usedFindTools/usedLoadTools/usedUniProtTool/hasProteinName 全 true）+ e2e-conversation.txt + e2e-02-result.png。
+- **关键 bug 修复**：ToolUniverse 参数 schema 用 property 级 `required:true`（非法 JSON Schema），模型 API 拒绝。新增 src/adapter/schema.ts normalizeParameters 提升为顶层 required 数组（ADR-002 补充）。首次 E2E 暴露此问题，修复后通过。
+- **Gate 3 PASS**：stdio 真实连接 ToolUniverse SMCP v4.2.10；6 领域真实执行成功（proteomics/literature/transcriptomics/genomics/pathways/disease），证据 artifacts/cases/。drug_target 图像工具超时，待换文本工具补 7/7。
+- **Gate 6 PASS**：无头 Chrome UI 测试五功能区全过，8 张真实截图 artifacts/screenshots/，0 控制台错误。
+- **Gate 8 核心 PASS**：benchmark 24 任务，D 召回 100%/领域命中 95.8%，B 真实 MCP find_tools 95.8%；初始上下文 D=5669B vs A 全量=3.5MB（缩减 99.84%）。证据 benchmark/results/。
+- 后端目录对齐：源码 3179/后端 2914/匹配 2818/可用标记。
+- 测试 24 项全过；typecheck/build/lint(0 警告) 全绿。
+
+### 下一步（Phase F 异常矩阵 + Phase H 收尾）
+1. 补 drug_target 文本工具案例（7/7）。
+2. Phase F 异常矩阵自动化测试：网络失败/MCP 不可用/无匹配/参数非法/上游错误/重复注册/会话隔离/禁用卸载/重启恢复。
+3. Phase H：独立代码审查+修复；README/架构文档/已知限制/THIRD_PARTY_NOTICES/CHANGELOG/Release Notes；pnpm pack 生成 tgz；独立 profile 真实安装/卸载验证；acceptance.json（9 Gate）；最终 pnpm verify。
+4. 最终交付报告（COMPLETE/PARTIAL/BLOCKED）。
+
+## 最终结论（2026-12-18 18:15）— COMPLETE
+
+9/9 核心 Gate 全部 PASS（见 acceptance.json）。
+- Phase F：异常矩阵 10 项测试全过；7/7 领域真实执行（drug_target 换 ChEMBL_get_molecule 修复）。
+- Phase H：独立代码审查 0 P0 / 3 P1 全修复（commit d855acd）并复验无回归；最终 E2E（修复版）全链路通过；UI 复验全过；tgz 重打包；独立 profile 安装/运行/卸载验证；README/架构/限制/第三方/CHANGELOG/Release Notes 齐全。
+- 最终 pnpm verify 退出码 0（34 测试全过）。
+- 交付物：bioworkbench-dsh-0.1.0.tgz、8 截图、7 案例、24 任务 benchmark、acceptance.json、完整文档；全部本地 Git 提交（未 push）。
+- 已知限制见 docs/known-limitations.md（PTC 未验证/远程 OAuth 未接入/503 未分类/UI 与 Agent 加载隔离语义差异）。
 
 ### 已核实的目录事实（主代理独立解析，2026-12-18）
 - scripts/snapshot_catalog.py 直接读 TU/data/*.json（经 default_config.default_tool_files 映射）：**3179 唯一工具，745 类，0 重复，213 需 required_api_keys，0 缺失文件**。
