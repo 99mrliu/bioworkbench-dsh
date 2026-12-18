@@ -1,0 +1,25 @@
+{
+  "steps": [
+    "loaded http://127.0.0.1:3099/",
+    "open right sidebar: true",
+    "click BioWorkbench tab: true",
+    "BioWorkbench panel visible: true",
+    "screenshot 01-overview.png",
+    "overview shows catalog total: true",
+    "screenshot 02-domains.png",
+    "explorer search typed: true",
+    "screenshot 03-domains-search.png",
+    "screenshot 04-toolbox.png",
+    "screenshot 05-toolbox-discover.png",
+    "screenshot 06-activity.png",
+    "screenshot 07-settings.png",
+    "screenshot 08-overview-dark.png",
+    "DONE"
+  ],
+  "errors": [],
+  "bioworkbenchVisible": true,
+  "overviewHasStats": true,
+  "explorerSearchWorks": true,
+  "toolboxDiscoverWorks": true,
+  "settingsVisible": true
+}
