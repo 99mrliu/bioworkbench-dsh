@@ -1,0 +1,55 @@
+{
+  "name": "bioworkbench-dsh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Domain-aware progressive tool discovery and loading workbench for DeepSeek Harness, powered by ToolUniverse.",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": { "dsh": ">=0.3.0-rc.1 <0.3.1" },
+  "exports": {
+    ".": "./lib/host/index.js",
+    "./client": "./lib/client/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "skills",
+    "data",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "oxlint src",
+    "test": "node --test test/",
+    "verify": "pnpm typecheck && pnpm lint && pnpm build && pnpm test",
+    "catalog": "python3 scripts/snapshot_catalog.py"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-tool"
+      ]
+    }
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "oxlint": "^0.15.0",
+    "typescript": "^5.6.0"
+  }
+}
