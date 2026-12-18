@@ -1,6 +1,7 @@
 import type { ToolDefinition, ToolRunContext, AgentHandle, Disposable, JsonSchemaNode } from '../host/dsh-host.js'
 import type { Catalog } from '../registry/catalog.js'
 import type { ToolUniverseAdapter } from '../adapter/tooluniverse.js'
+import { normalizeParameters } from '../adapter/schema.js'
 
 export interface SchemaRecord {
   parameter?: Record<string, unknown>
@@ -107,12 +108,10 @@ export class ToolLoader {
     return this.schemas[originalName] ?? null
   }
 
-  private buildTool(originalName: string, registeredName: string, schema: SchemaRecord, domains: string[], category: string | null): ToolDefinition {
+  private buildTool(originalName: string, registeredName: string, schema: SchemaRecord): ToolDefinition {
     const meta = this.catalog.get(originalName)
     const description = (meta?.description ?? `ToolUniverse tool ${originalName}`).slice(0, 1024)
-    const parameters: JsonSchemaNode = (schema.parameter && typeof schema.parameter === 'object' && (schema.parameter as any).type === 'object')
-      ? schema.parameter as JsonSchemaNode
-      : { type: 'object', properties: {}, additionalProperties: true }
+    const parameters: JsonSchemaNode = normalizeParameters(schema.parameter)
     const source = meta?.category ?? 'tooluniverse'
     const adapter = this.adapter
     const activity = this.activity
@@ -174,7 +173,7 @@ export class ToolLoader {
       const schema = await this.resolveSchema(originalName)
       if (!schema?.parameter) { outcome.failed.push({ name: originalName, reason: 'schema unavailable (backend offline and no bundled schema)' }); continue }
       try {
-        const tool = this.buildTool(originalName, registeredName, schema, meta.domains, meta.category)
+        const tool = this.buildTool(originalName, registeredName, schema)
         const disposer = toolsService.register(tool)
         map.set(registeredName, { registeredName, originalName, domains: meta.domains, category: meta.category, loadedAt: new Date().toISOString(), disposer })
         outcome.loaded.push(originalName)
