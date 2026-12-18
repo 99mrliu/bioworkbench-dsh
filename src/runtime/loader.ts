@@ -100,7 +100,7 @@ export class ToolLoader {
     Object.assign(this.config, partial)
   }
 
-  private registeredNameFor(originalName: string): string {
+  registeredNameFor(originalName: string): string {
     if (NAME_RE.test(originalName)) return originalName
     const cleaned = originalName.replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 56)
     return `tu_${cleaned}`

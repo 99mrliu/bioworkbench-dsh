@@ -7,7 +7,7 @@ import { ToolLoader, ActivityLog, defaultLoaderConfig, type SchemaRecord } from 
 import { discover, routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
 
 export const name = 'bioworkbench-dsh'
-export const inject = ['connection', 'tools', 'systemPrompt', 'skills', 'storage']
+export const inject = ['connection', 'tools', 'systemPrompt', 'skills', 'storage', 'agents']
 
 const base = '/api/bioworkbench'
 const loopback = /^(?:127\.0\.0\.1|localhost|\[::1\])(?::\d+)?$/i
@@ -183,7 +183,10 @@ export function apply(ctx: HostContext): void {
     try { return JSON.parse(text) } catch { throw Object.assign(new Error('invalid JSON body'), { status: 400 }) }
   }
   const sessionOf = (url: URL) => url.searchParams.get('session') ?? 'global'
-  const fakeAgent = (sessionId: string) => ({ ctx, session: { id: sessionId } }) as any
+  // 会话隔离：经 ctx.agents.get(sessionId) 解析该会话唯一 live agent，agent 级注册。
+  // 不再用全局 ctx 伪造会话加载；无 live agent 时返回 409，不自动创建/恢复会话。
+  const resolveAgent = (sessionId: string) => (ctx.agents?.get ? ctx.agents.get(sessionId) : undefined)
+  const noAgent = () => Object.assign(new Error('当前会话没有活动的 Agent。请先在 Harness 中打开/新建一个会话。'), { status: 409 })
 
   const routes: FetchRoute[] = [
     route('overview', () => ({
@@ -219,14 +222,18 @@ export function apply(ctx: HostContext): void {
     route('load', async (request, url) => {
       const body = await readBody(request)
       const sessionId = body.session ?? sessionOf(url)
+      const agent = resolveAgent(sessionId)
+      if (!agent) throw noAgent()
       if (adapter.getState() !== 'connected') { try { await adapter.connect() } catch { /* outcome reports */ } }
-      const outcome = await loader.load(fakeAgent(sessionId), Array.isArray(body.tools) ? body.tools : [])
-      return { ...outcome, backend: adapter.getState() }
+      const outcome = await loader.load(agent, Array.isArray(body.tools) ? body.tools : [])
+      return { ...outcome, backend: adapter.getState(), scope: 'agent' }
     }, ['POST']),
     route('unload', async (request, url) => {
       const body = await readBody(request)
       const sessionId = body.session ?? sessionOf(url)
-      return loader.unload(fakeAgent(sessionId), Array.isArray(body.tools) ? body.tools : [])
+      const agent = resolveAgent(sessionId)
+      if (!agent) throw noAgent()
+      return { ...loader.unload(agent, Array.isArray(body.tools) ? body.tools : []), scope: 'agent' }
     }, ['POST']),
     route('activity', (_req, url) => ({ entries: activity.list(Number(url.searchParams.get('limit') ?? 100)) })),
     route('backend', async (request) => {
@@ -262,8 +269,21 @@ export function apply(ctx: HostContext): void {
       return { candidateLimit: settings.candidateLimit, loadBudget: settings.loadBudget, logging: settings.logging, autoConnect: settings.autoConnect }
     }, ['GET', 'POST']),
     route('route', (_req, url) => ({ routed: routeTask(url.searchParams.get('task') ?? '') })),
+    route('agents', () => ({ sessions: (ctx.agents?.list?.() ?? []).map((a: any) => a?.session?.id).filter(Boolean) })),
+    // 验证用：直接读真实 agent 的工具可见性，证明会话级隔离（不依赖簿记）。
+    route('scope-check', (_req, url) => {
+      const sessionId = sessionOf(url)
+      const toolName = url.searchParams.get('tool') ?? ''
+      const agent = resolveAgent(sessionId)
+      if (!agent) return { session: sessionId, hasAgent: false, visible: false, loaded: loader.listLoaded(sessionId).map(t => t.originalName) }
+      const visible = (agent.ctx?.tools?.getAll?.(agent) ?? []).some((t: any) => t.name === toolName || t.name === loader.registeredNameFor(toolName))
+      return { session: sessionId, hasAgent: true, tool: toolName, visible, loaded: loader.listLoaded(sessionId).map(t => t.originalName) }
+    }),
   ]
   for (const r of routes) ctx.effect(() => ctx.connection.fetch.register(r), `bioworkbench: route ${r.path}`)
+
+  // 会话 Agent 销毁时清理簿记（scoped 工具注册由 scope 自动回滚，disposer 幂等）。
+  ;(ctx as any).on?.('agent/disposed', ({ agent }: any) => { if (agent?.session?.id) loader.cleanupSession(agent.session.id) })
 
   // ---- Entry skill ----
   try {

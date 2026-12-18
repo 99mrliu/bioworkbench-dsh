@@ -96,7 +96,7 @@ export interface HostContext {
   systemPrompt: SystemPromptService
   effect: (execute: () => Disposable | void, label?: string) => Disposable
   get: (name: string) => any
-  agents?: { list?: () => AgentHandle[]; [key: string]: unknown }
+  agents?: { get?: (sessionId: string) => AgentHandle | undefined; list?: () => AgentHandle[]; [key: string]: unknown }
   logger?: { info: (...a: unknown[]) => void; warn: (...a: unknown[]) => void; error: (...a: unknown[]) => void }
   [key: string]: unknown
 }
