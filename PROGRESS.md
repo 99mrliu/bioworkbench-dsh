@@ -37,11 +37,19 @@
 - （Phase A 实验证据将落盘 artifacts/）
 
 ### 下一步
-1. 等两个子代理报告，主代理抽查关键源码核实。
-2. A3：用 MCP SDK 写探针脚本连接 https://aiscientist.tools/mcp（initialize + tools/list）。
-3. A4–A6：目录快照、单工具定义、真实查询执行。
-4. A7–A8：独立 profile 最小插件 + 动态注册可见性实验（Gate 5 生死线）。
-5. A9：架构决策文档；Phase A 收尾 commit。
+1. 等子代理 2（DSH 运行时）报告，主代理抽查动态注册源码核实（Gate 5 关键）。
+2. 后台 `uvx tu status` 装包完成后运行 scripts/probe-stdio.mjs（A3/A5/A6：stdio 连接 + get_tool_info + 真实查询 UniProt TP53 P04637）。
+3. A7–A8：独立 profile 最小插件 + 动态注册可见性实验（Gate 5 生死线）。
+4. A9：架构决策文档；Phase A 收尾 commit。
+
+### 已核实的目录事实（主代理独立解析，2026-12-18）
+- scripts/snapshot_catalog.py 直接读 TU/data/*.json（经 default_config.default_tool_files 映射）：**3179 唯一工具，745 类，0 重复，213 需 required_api_keys，0 缺失文件**。
+- 证据：artifacts/catalog-snapshot.json、artifacts/catalog-stats.json、artifacts/category-list.txt。
+- Top 类别：fda_drug_label:157 boltz_api:72 opentarget:60 rcsb_pdb:39 software_bioinformatics:37 ChEMBL:29 agents:23 clinical_calculators:22 ensembl:22 pubchem:21 …
+- 类别≈数据库/来源名，非生物医学领域 → 需"来源类别→12 领域"多标签映射（Phase C）。TU/data/packages/ 已有 genomics/single_cell/structural_biology 等软件分组可借鉴。
+- Compact Mode 5 入口工具定义：TU/data/compact_mode_tools.json；find_tools 默认 BM25 关键词检索（Tool_Finder_Keyword），支持 categories 过滤。
+- 真实远程 MCP 端点 = https://mcp.aiscientist.tools（OAuth 浏览器登录，hosted 省略文件/代码执行工具）；非 aiscientist.tools/mcp。v0.1 用本地 stdio 免认证路径；远程需 OAuth（无用户授权则记为 BLOCKED 可选后端）。
+- 基础安装约 586MB（faiss-cpu/mcp/fastmcp/pandas/pdfplumber），装入 uv 隔离缓存；REST 默认超时 30s；返回 >100k 字符截断。
 
 ### 阻塞
 - （暂无；真实模型实验若缺 API Key 将按 Target 记录原因并继续其他实验）

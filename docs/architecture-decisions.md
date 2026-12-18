@@ -15,7 +15,9 @@
   - https://aiscientist.tools/mcp 为 SPA 介绍页，POST initialize 返回 HTTP 405（curl 实测 2026-12-18）。
   - aiscientist.tools/setup.md：官方推荐 `uvx tooluniverse`（stdio），未提供公共远程 HTTP 端点；CLI 有 remote/connect 子命令（能力待核实）。
   - 本机 uv 0.6.12 / uvx 已装。
-- 后果：无需密钥即可跑基础数据库查询；首次运行 uvx 装包到隔离缓存；不污染系统 python。远程后端若后续核实存在可作为可选配置。SDK 直调作为 Catalog 批量导入的备选（避免 2700 次 MCP 往返）。
+- 后果：无需密钥即可跑基础数据库查询；首次运行 uvx 装包到隔离缓存（约 586MB）；不污染系统 python。
+- 补充（子代理核实）：真实远程端点为 `https://mcp.aiscientist.tools`（OAuth 浏览器登录，hosted 省略文件/代码执行工具，密钥服务端存储），证据 ToolUniverse/plugins/tooluniverse/skills/tooluniverse-connect/SKILL.md。v0.1 不依赖 OAuth 远程；如需远程后端须用户授权登录，记为可选/BLOCKED。
+- Catalog 批量导入决定：直接读本地源码 TU/data/*.json（经 default_config 映射），已验证 3179 唯一工具/745 类/0 重复（scripts/snapshot_catalog.py），避免 2700+ 次 MCP 往返；运行时单工具定义/执行仍走 MCP get_tool_info/execute_tool。
 
 ## ADR-002：动态工具注册机制（待定，依赖 A2/A8 实验）
 
