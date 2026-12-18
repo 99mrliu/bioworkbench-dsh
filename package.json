@@ -11,12 +11,10 @@
   "exports": {
     ".": "./lib/host/index.js",
     "./client": "./lib/client/index.js",
-    "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "lib",
-    "locale",
     "skills",
     "data",
     "cordis.patch.yml",
