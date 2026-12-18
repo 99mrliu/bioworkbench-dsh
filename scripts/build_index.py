@@ -10,6 +10,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 snapshot = json.loads((ROOT / "artifacts/catalog-snapshot.json").read_text(encoding="utf-8"))
 rules = json.loads((ROOT / "data/domain-rules.json").read_text(encoding="utf-8"))
+backend_path = ROOT / "artifacts/backend-tools.json"
+backend_names = None
+backend_version = None
+if backend_path.exists():
+    backend_doc = json.loads(backend_path.read_text(encoding="utf-8"))
+    backend_names = set(backend_doc.get("names", []))
+    backend_version = (backend_doc.get("serverVersion") or {}).get("version")
 domains_meta = rules["domains"]
 category_rules = [(r["pattern"].lower(), r["domains"]) for r in rules["category_rules"]]
 keyword_rules = [(r["pattern"].lower(), r["domains"]) for r in rules["keyword_rules"]]
@@ -55,6 +62,7 @@ for tool in snapshot["tools"]:
         "gated": bool(keys),
         "timeout": tool.get("timeout"),
         "has_parameter": bool(tool.get("parameter")),
+        "available": (backend_names is None) or (tool["name"] in backend_names),
     })
     if tool.get("parameter"):
         schemas[tool["name"]] = {
@@ -68,7 +76,9 @@ catalog_version = snapshot.get("generated_at", "")
 index_doc = {
     "version": catalog_version,
     "source": snapshot.get("source"),
+    "backend_version": backend_version,
     "total": len(index),
+    "available_total": sum(1 for t in index if t["available"]),
     "domains": domains_meta,
     "tools": index,
 }

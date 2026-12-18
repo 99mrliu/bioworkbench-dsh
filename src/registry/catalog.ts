@@ -9,6 +9,7 @@ export interface CatalogTool {
   gated: boolean
   timeout: number | null
   has_parameter: boolean
+  available: boolean
 }
 
 export interface DomainMeta { zh: string; en: string }
@@ -81,12 +82,14 @@ export class Catalog {
 
   byDomainTools(domain: string): CatalogTool[] { return this.byDomain.get(domain) ?? [] }
 
-  stats(): { total: number; classified: number; unclassified: number; gated: number; coverage: number; domains: { id: string; count: number }[] } {
+  stats(): { total: number; classified: number; unclassified: number; gated: number; available: number; coverage: number; domains: { id: string; count: number }[] } {
     let unclassified = 0
     let gated = 0
+    let available = 0
     for (const tool of this.byName.values()) {
       if (tool.domains.length === 1 && tool.domains[0] === 'unclassified') unclassified++
       if (tool.gated) gated++
+      if (tool.available) available++
     }
     const classified = this.total - unclassified
     return {
@@ -94,6 +97,7 @@ export class Catalog {
       classified,
       unclassified,
       gated,
+      available,
       coverage: this.total ? classified / this.total : 0,
       domains: this.domainList().map(d => ({ id: d.id, count: d.count })),
     }
