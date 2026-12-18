@@ -1,0 +1,18 @@
+{
+ "domain": "proteomics",
+ "label": "TP53 蛋白入口（P04637）",
+ "tool": "UniProt_get_entry_by_accession",
+ "source": "uniprot",
+ "args": {
+  "accession": "P04637"
+ },
+ "backendVersion": "4.2.10",
+ "status": "success",
+ "durationMs": 2537,
+ "resultPreview": "[release-removed: third-party response payload omitted; sha256=90c99a76da1875de80045677d8e32c2752b8061322c4573f3002f37507296bd7]",
+ "resultChars": 100000,
+ "_releaseSanitization": {
+  "originalSHA256": "db6bc2e61ebc353781ab9a698ee3d3f69b761750800d528a2aaee1943b877e24",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}

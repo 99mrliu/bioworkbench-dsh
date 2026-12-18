@@ -1,0 +1,18 @@
+{
+ "domain": "pathways_networks",
+ "label": "Reactome 通路查询",
+ "tool": "Reactome_get_complex",
+ "source": "reactome",
+ "args": {
+  "stId": "R-HSA-3209194"
+ },
+ "backendVersion": "4.2.10",
+ "status": "success",
+ "durationMs": 1195,
+ "resultPreview": "[release-removed: third-party response payload omitted; sha256=2059d64dc2d9c7050bb9040a01ead825d4eccd003942fd771871f06b18ee5237]",
+ "resultChars": 3864,
+ "_releaseSanitization": {
+  "originalSHA256": "607caa9b95682bfa68a326e92dd58476855b892bdc619ed72e248cc90a5b87e4",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}

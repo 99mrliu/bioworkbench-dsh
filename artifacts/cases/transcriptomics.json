@@ -1,0 +1,20 @@
+{
+ "domain": "transcriptomics",
+ "label": "TP53 基因共表达",
+ "tool": "ARCHS4_get_gene_correlations",
+ "source": "archs4",
+ "args": {
+  "operation": "get_gene_correlations",
+  "gene": "TP53",
+  "count": 10
+ },
+ "backendVersion": "4.2.10",
+ "status": "success",
+ "durationMs": 2413,
+ "resultPreview": "[release-removed: third-party response payload omitted; sha256=2f801d3702bcbb3524afe580ab433f8902a0c99d9edfb0bd552a2a0c9eeb2568]",
+ "resultChars": 798,
+ "_releaseSanitization": {
+  "originalSHA256": "b3d8d2dce6fc680c7a88018afcc5548e04c534045734587009abb495869b0544",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}

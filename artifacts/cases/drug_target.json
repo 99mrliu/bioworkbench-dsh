@@ -1,0 +1,15 @@
+{
+  "domain": "drug_target",
+  "label": "PubChem 化合物查询",
+  "tool": "PubChem_get_compound_2D_image_by_CID",
+  "source": "pubchem",
+  "args": {
+    "cid": 2244,
+    "image_size": "large"
+  },
+  "backendVersion": "4.2.10",
+  "status": "error",
+  "durationMs": 30034,
+  "resultPreview": "{\"status\": \"error\", \"error\": \"Request to PubChem PUG-REST timed out, try reducing query scope or retry later.\"}",
+  "resultChars": 111
+}

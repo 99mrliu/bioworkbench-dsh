@@ -1,0 +1,148 @@
+{
+ "generatedAt": "2026-12-18T18:04:21.641Z",
+ "backendVersion": "4.2.10",
+ "total": 7,
+ "success": 6,
+ "successDomains": [
+  "proteomics",
+  "literature_evidence",
+  "transcriptomics",
+  "genomics",
+  "pathways_networks",
+  "disease_phenotype"
+ ],
+ "results": [
+  {
+   "domain": "proteomics",
+   "label": "TP53 蛋白入口（P04637）",
+   "tool": "UniProt_get_entry_by_accession",
+   "source": "uniprot",
+   "args": {
+    "accession": "P04637"
+   },
+   "backendVersion": "4.2.10",
+   "status": "success",
+   "durationMs": 2537,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=90c99a76da1875de80045677d8e32c2752b8061322c4573f3002f37507296bd7]",
+   "resultChars": 100000,
+   "_releaseSanitization": {
+    "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "domain": "literature_evidence",
+   "label": "CRISPR 癌症文献检索",
+   "tool": "PubMed_search_articles",
+   "source": "pubmed",
+   "args": {
+    "query": "CRISPR cancer",
+    "max_results": 2
+   },
+   "backendVersion": "4.2.10",
+   "status": "success",
+   "durationMs": 786,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=3eb8234f64c9803c00400d929f3bf54928ec82a2c9468248b8f23719a06dfe94]",
+   "resultChars": 1274,
+   "_releaseSanitization": {
+    "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "domain": "transcriptomics",
+   "label": "TP53 基因共表达",
+   "tool": "ARCHS4_get_gene_correlations",
+   "source": "archs4",
+   "args": {
+    "operation": "get_gene_correlations",
+    "gene": "TP53",
+    "count": 10
+   },
+   "backendVersion": "4.2.10",
+   "status": "success",
+   "durationMs": 2413,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=2f801d3702bcbb3524afe580ab433f8902a0c99d9edfb0bd552a2a0c9eeb2568]",
+   "resultChars": 798,
+   "_releaseSanitization": {
+    "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "domain": "genomics",
+   "label": "HLA 等位基因频率",
+   "tool": "AFND_search_hla_allele_frequencies",
+   "source": "afnd",
+   "args": {
+    "allele": "A*01:01",
+    "size": 5
+   },
+   "backendVersion": "4.2.10",
+   "status": "success",
+   "durationMs": 11298,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=04b0323049b2759aab1f1bc3b1f0b234f6b714f88ac2c5310a272c0710e0fcaf]",
+   "resultChars": 1928,
+   "_releaseSanitization": {
+    "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "domain": "drug_target",
+   "label": "PubChem 化合物查询",
+   "tool": "PubChem_get_compound_2D_image_by_CID",
+   "source": "pubchem",
+   "args": {
+    "cid": 2244,
+    "image_size": "large"
+   },
+   "backendVersion": "4.2.10",
+   "status": "error",
+   "durationMs": 30034,
+   "resultPreview": "{\"status\": \"error\", \"error\": \"Request to PubChem PUG-REST timed out, try reducing query scope or retry later.\"}",
+   "resultChars": 111
+  },
+  {
+   "domain": "pathways_networks",
+   "label": "Reactome 通路查询",
+   "tool": "Reactome_get_complex",
+   "source": "reactome",
+   "args": {
+    "stId": "R-HSA-3209194"
+   },
+   "backendVersion": "4.2.10",
+   "status": "success",
+   "durationMs": 1195,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=2059d64dc2d9c7050bb9040a01ead825d4eccd003942fd771871f06b18ee5237]",
+   "resultChars": 3864,
+   "_releaseSanitization": {
+    "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "domain": "disease_phenotype",
+   "label": "疾病/表型查询",
+   "tool": "Monarch_get_associations",
+   "source": "monarch_new",
+   "args": {
+    "subject": "HGNC:11998",
+    "limit": 5
+   },
+   "backendVersion": "4.2.10",
+   "status": "success",
+   "durationMs": 2050,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=1f730b45e84d6e7ad7ca5444abb61d613bf1996d36574b2048b72aefa4551837]",
+   "resultChars": 5799,
+   "_releaseSanitization": {
+    "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "3be9d2874b872e29df00bbbcc8548d2342602f90313c22a60ae839cca988cf74",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}

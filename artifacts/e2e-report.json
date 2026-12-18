@@ -2,25 +2,14 @@
   "steps": [
     "typed task",
     "clicked send: true",
-    "waiting… 0s, text len 803",
-    "waiting… 15s, text len 957",
-    "waiting… 30s, text len 957",
-    "waiting… 45s, text len 957",
-    "waiting… 60s, text len 957",
-    "waiting… 75s, text len 957",
-    "waiting… 90s, text len 957",
-    "waiting… 105s, text len 957",
-    "waiting… 120s, text len 957",
-    "waiting… 135s, text len 957",
-    "waiting… 150s, text len 957",
-    "waiting… 165s, text len 957",
-    "find_tools=true load_tools=true uniprot=true proteinName=false",
-    "DONE completed=false"
+    "waiting… 0s, text len 1071",
+    "find_tools=true load_tools=true uniprot=true proteinName=true",
+    "DONE completed=true"
   ],
   "errors": [],
-  "completed": false,
+  "completed": true,
   "usedFindTools": true,
   "usedLoadTools": true,
   "usedUniProtTool": true,
-  "hasProteinName": false
+  "hasProteinName": true
 }
