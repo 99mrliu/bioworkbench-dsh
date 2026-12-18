@@ -1,0 +1,282 @@
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import type { HostContext, ToolDefinition, FetchRoute, ToolRunContext } from './dsh-host.js'
+import { Catalog, type CatalogIndex } from '../registry/catalog.js'
+import { ToolUniverseAdapter, defaultAdapterConfig, type AdapterConfig } from '../adapter/tooluniverse.js'
+import { ToolLoader, ActivityLog, defaultLoaderConfig, type SchemaRecord } from '../runtime/loader.js'
+import { discover, routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
+
+export const name = 'bioworkbench-dsh'
+export const inject = ['connection', 'tools', 'systemPrompt', 'skills', 'storage']
+
+const base = '/api/bioworkbench'
+const loopback = /^(?:127\.0\.0\.1|localhost|\[::1\])(?::\d+)?$/i
+
+const dataUrl = (file: string) => fileURLToPath(new URL(`../../data/${file}`, import.meta.url))
+const catalogIndex: CatalogIndex = JSON.parse(readFileSync(dataUrl('catalog-index.json'), 'utf8'))
+const schemas: Record<string, SchemaRecord> = JSON.parse(readFileSync(dataUrl('catalog-schemas.json'), 'utf8'))
+
+const textOutput = {
+  schema: { type: 'object', properties: { text: { type: 'string' } }, required: ['text'], additionalProperties: false },
+  render: (_args: unknown, value: any) => [{ type: 'text' as const, text: String(value?.text ?? '') }],
+}
+const textResult = (value: unknown) => ({ text: JSON.stringify(value) })
+
+function json(status: number, body: unknown): Response {
+  return Response.json(body, { status, headers: { 'cache-control': 'no-store', 'x-content-type-options': 'nosniff' } })
+}
+
+interface Settings {
+  backend: AdapterConfig
+  candidateLimit: number
+  loadBudget: number
+  logging: boolean
+  autoConnect: boolean
+}
+
+export function apply(ctx: HostContext): void {
+  const catalog = new Catalog(catalogIndex)
+  const activity = new ActivityLog()
+  const settings: Settings = {
+    backend: { ...defaultAdapterConfig },
+    candidateLimit: 10,
+    loadBudget: defaultLoaderConfig.maxLoadedPerSession,
+    logging: true,
+    autoConnect: false,
+  }
+  let adapter = new ToolUniverseAdapter(settings.backend)
+  let loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget })
+
+  const rebuildAdapter = () => {
+    adapter.close().catch(() => {})
+    adapter = new ToolUniverseAdapter(settings.backend)
+    loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget })
+  }
+
+  const sessionIdOf = (exec: ToolRunContext) => exec.agent?.session?.id ?? 'global'
+
+  const entryTools: ToolDefinition[] = [
+    {
+      name: 'bioworkbench_status',
+      description: 'Report BioWorkbench status: ToolUniverse backend connection, catalog size and domain coverage, and tools loaded in the current session. Call first if unsure whether the backend is connected.',
+      parameters: { type: 'object', properties: {}, additionalProperties: false },
+      output: textOutput,
+      async execute(_args, exec) {
+        const sessionId = sessionIdOf(exec)
+        return textResult({
+          backend: { state: adapter.getState(), serverVersion: adapter.getServerVersion(), lastError: adapter.getLastError() || undefined },
+          catalog: catalog.stats(),
+          loadedInSession: loader.listLoaded(sessionId).map(t => t.originalName),
+          loadBudget: settings.loadBudget,
+        })
+      },
+    },
+    {
+      name: 'bioworkbench_domains',
+      description: 'List the biomedical research domains BioWorkbench organizes ToolUniverse tools into, with tool counts and example keywords. Use to understand available capabilities before discovering tools.',
+      parameters: { type: 'object', properties: {}, additionalProperties: false },
+      output: textOutput,
+      async execute() {
+        return textResult({
+          domains: catalog.domainList(),
+          keywords: DOMAIN_KEYWORDS,
+          totalTools: catalog.total,
+        })
+      },
+    },
+    {
+      name: 'bioworkbench_find_tools',
+      description: 'Discover candidate ToolUniverse tools for a natural-language research task. Routes the task to relevant biomedical domains, searches and ranks candidates, falls back to global search if no domain match. Returns tool names, descriptions, domains and whether an API key is required. Then call bioworkbench_load_tools to activate chosen tools.',
+      parameters: {
+        type: 'object',
+        properties: {
+          task: { type: 'string', description: 'Natural-language research task, e.g. "find protein structures and drug targets for human EGFR".' },
+          domains: { type: 'array', items: { type: 'string' }, description: 'Optional explicit domain ids to restrict search.' },
+          limit: { type: 'number', description: `Max candidates (default ${settings.candidateLimit}).` },
+        },
+        required: ['task'],
+        additionalProperties: false,
+      },
+      output: textOutput,
+      async execute(args: { task: string; domains?: string[]; limit?: number }) {
+        const result = discover(catalog, String(args.task ?? ''), { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
+        return textResult({
+          domains: result.domains,
+          routed: result.routed,
+          fallback: result.fallback,
+          total: result.total,
+          candidates: result.candidates.map(t => ({ name: t.name, description: t.description.slice(0, 300), domains: t.domains, category: t.category, gated: t.gated, required_api_keys: t.required_api_keys })),
+        })
+      },
+    },
+    {
+      name: 'bioworkbench_load_tools',
+      description: 'Dynamically load selected ToolUniverse tools into the CURRENT agent so they become directly callable by their native names in the next step. Fetches each tool schema and registers an agent-scoped proxy that executes via ToolUniverse. Idempotent; respects the per-session load budget. Requires the backend connected for execution.',
+      parameters: {
+        type: 'object',
+        properties: { tools: { type: 'array', items: { type: 'string' }, description: 'ToolUniverse tool names to load (from bioworkbench_find_tools).' } },
+        required: ['tools'],
+        additionalProperties: false,
+      },
+      output: textOutput,
+      async execute(args: { tools: string[] }, exec) {
+        if (adapter.getState() !== 'connected' && settings.autoConnect) {
+          try { await adapter.connect() } catch { /* reported in outcome */ }
+        }
+        const outcome = await loader.load(exec.agent, Array.isArray(args.tools) ? args.tools : [])
+        return textResult({ ...outcome, backend: adapter.getState(), loadedInSession: loader.listLoaded(sessionIdOf(exec)).map(t => t.originalName) })
+      },
+    },
+    {
+      name: 'bioworkbench_unload_tools',
+      description: 'Remove previously loaded ToolUniverse tools from the current agent, releasing their registration.',
+      parameters: {
+        type: 'object',
+        properties: { tools: { type: 'array', items: { type: 'string' } } },
+        required: ['tools'],
+        additionalProperties: false,
+      },
+      output: textOutput,
+      async execute(args: { tools: string[] }, exec) {
+        return textResult(loader.unload(exec.agent, Array.isArray(args.tools) ? args.tools : []))
+      },
+    },
+  ]
+
+  for (const tool of entryTools) ctx.effect(() => ctx.tools.register(tool), `bioworkbench: tool ${tool.name}`)
+
+  // ---- HTTP API for the Web UI ----
+  const guard = (request: Request): Response | null => {
+    const host = request.headers.get('host') ?? ''
+    const origin = request.headers.get('origin')
+    if (!loopback.test(host) || request.headers.get('x-bioworkbench') !== '1' ||
+      request.headers.get('sec-fetch-site') === 'cross-site' ||
+      (origin && origin !== 'dsh-app://app' && origin !== `http://${host}` && origin !== `https://${host}`)) {
+      return json(403, { message: 'Only the local Harness owner may access BioWorkbench.' })
+    }
+    return null
+  }
+  const route = (path: string, handler: (request: Request, url: URL) => Promise<unknown> | unknown, methods = ['GET']): FetchRoute => ({
+    path: `${base}/${path}`, methods, requestBody: 'buffered',
+    async fetch(request) {
+      const denied = guard(request); if (denied) return denied
+      if (!methods.includes(request.method)) return json(405, { message: 'Method not allowed.' })
+      try {
+        const url = new URL(request.url)
+        return json(200, await handler(request, url))
+      } catch (error) {
+        return json(500, { message: error instanceof Error ? error.message : String(error) })
+      }
+    },
+  })
+  const readBody = async (request: Request): Promise<any> => {
+    const text = await request.text()
+    if (!text) return {}
+    if (text.length > 8192) throw new Error('request body too large')
+    return JSON.parse(text)
+  }
+  const sessionOf = (url: URL) => url.searchParams.get('session') ?? 'global'
+  const fakeAgent = (sessionId: string) => ({ ctx, session: { id: sessionId } }) as any
+
+  const routes: FetchRoute[] = [
+    route('overview', () => ({
+      backend: { state: adapter.getState(), serverVersion: adapter.getServerVersion(), lastError: adapter.getLastError() || undefined, command: settings.backend.command, args: settings.backend.args },
+      catalog: catalog.stats(),
+      catalogVersion: catalog.version,
+      activityCount: activity.count,
+      settings: { candidateLimit: settings.candidateLimit, loadBudget: settings.loadBudget, logging: settings.logging, autoConnect: settings.autoConnect },
+    })),
+    route('domains', () => ({ domains: catalog.domainList(), keywords: DOMAIN_KEYWORDS })),
+    route('tools', (_req, url) => {
+      const q = url.searchParams.get('q') ?? ''
+      const domains = url.searchParams.getAll('domain')
+      const limit = Number(url.searchParams.get('limit') ?? 30)
+      const offset = Number(url.searchParams.get('offset') ?? 0)
+      const includeGated = url.searchParams.get('gated') !== 'exclude'
+      const result = catalog.search(q, { domains, limit, offset, includeGated })
+      return { ...result, tools: result.tools.map(t => ({ name: t.name, description: t.description.slice(0, 240), domains: t.domains, category: t.category, gated: t.gated })) }
+    }),
+    route('tool', (_req, url) => {
+      const name = url.searchParams.get('name') ?? ''
+      const meta = catalog.get(name)
+      if (!meta) throw new Error('tool not found')
+      const schema = schemas[name] ?? null
+      return { ...meta, schema }
+    }),
+    route('search', (_req, url) => {
+      const task = url.searchParams.get('task') ?? ''
+      const limit = Number(url.searchParams.get('limit') ?? settings.candidateLimit)
+      return discover(catalog, task, { limit })
+    }),
+    route('loaded', (_req, url) => ({ session: sessionOf(url), tools: loader.listLoaded(sessionOf(url)) })),
+    route('load', async (request, url) => {
+      const body = await readBody(request)
+      const sessionId = body.session ?? sessionOf(url)
+      if (adapter.getState() !== 'connected') { try { await adapter.connect() } catch { /* outcome reports */ } }
+      const outcome = await loader.load(fakeAgent(sessionId), Array.isArray(body.tools) ? body.tools : [])
+      return { ...outcome, backend: adapter.getState() }
+    }, ['POST']),
+    route('unload', async (request, url) => {
+      const body = await readBody(request)
+      const sessionId = body.session ?? sessionOf(url)
+      return loader.unload(fakeAgent(sessionId), Array.isArray(body.tools) ? body.tools : [])
+    }, ['POST']),
+    route('activity', (_req, url) => ({ entries: activity.list(Number(url.searchParams.get('limit') ?? 100)) })),
+    route('backend', async (request) => {
+      if (request.method === 'GET') return { state: adapter.getState(), serverVersion: adapter.getServerVersion(), lastError: adapter.getLastError() || undefined, config: settings.backend, instructions: adapter.getInstructions().slice(0, 4000) }
+      const body = await readBody(request)
+      if (body.command) settings.backend.command = String(body.command)
+      if (Array.isArray(body.args)) settings.backend.args = body.args.map(String)
+      if (typeof body.autoConnect === 'boolean') settings.autoConnect = body.autoConnect
+      rebuildAdapter()
+      return { state: adapter.getState(), config: settings.backend }
+    }, ['GET', 'POST']),
+    route('backend-test', async () => {
+      try {
+        await adapter.connect()
+        const tools = await adapter.listCompactTools()
+        return { ok: true, state: adapter.getState(), serverVersion: adapter.getServerVersion(), compactTools: tools.map(t => t.name) }
+      } catch (error) {
+        return { ok: false, state: adapter.getState(), error: error instanceof Error ? error.message : String(error) }
+      }
+    }, ['POST']),
+    route('settings', async (request) => {
+      if (request.method === 'GET') return { candidateLimit: settings.candidateLimit, loadBudget: settings.loadBudget, logging: settings.logging, autoConnect: settings.autoConnect }
+      const body = await readBody(request)
+      if (typeof body.candidateLimit === 'number') settings.candidateLimit = Math.min(Math.max(body.candidateLimit, 1), 100)
+      if (typeof body.loadBudget === 'number') settings.loadBudget = Math.min(Math.max(body.loadBudget, 1), 200)
+      if (typeof body.logging === 'boolean') settings.logging = body.logging
+      if (typeof body.autoConnect === 'boolean') settings.autoConnect = body.autoConnect
+      return { candidateLimit: settings.candidateLimit, loadBudget: settings.loadBudget, logging: settings.logging, autoConnect: settings.autoConnect }
+    }, ['GET', 'POST']),
+    route('route', (_req, url) => ({ routed: routeTask(url.searchParams.get('task') ?? '') })),
+  ]
+  for (const r of routes) ctx.effect(() => ctx.connection.fetch.register(r), `bioworkbench: route ${r.path}`)
+
+  // ---- Entry skill ----
+  try {
+    const skillDir = fileURLToPath(new URL('../../skills/bioworkbench/', import.meta.url))
+    const text = readFileSync(skillDir + 'SKILL.md', 'utf8')
+    const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---[ \t]*\r?\n?/)
+    const body = match ? text.slice(match[0].length).trim() : text.trim()
+    const descMatch = match?.[1]?.match(/^description:[ \t]*(.*)$/m)
+    const description = descMatch?.[1]?.trim().replace(/^(['"])([\s\S]*)\1$/, '$2') ?? 'Biomedical research workbench powered by ToolUniverse.'
+    ctx.effect(() => ctx.skills.register({
+      name: 'bioworkbench', description, content: body,
+      resourceBase: { kind: 'directory', path: skillDir }, provider: 'bioworkbench-dsh', source: 'bundled',
+    }), 'bioworkbench: skill')
+  } catch { /* skill optional */ }
+
+  // ---- System prompt section ----
+  ctx.effect(() => ctx.systemPrompt.section({
+    name: 'tool:bioworkbench',
+    order: 620,
+    text: ({ scope }) => !ctx.tools.get('bioworkbench_find_tools', scope) ? '' :
+      'BioWorkbench provides domain-aware access to 3000+ ToolUniverse biomedical research tools (genomics, proteomics, drug/target, disease, pathways, literature, etc.). For factual biomedical questions, call bioworkbench_find_tools with the task to discover candidate tools, then bioworkbench_load_tools to activate chosen tools so they become directly callable by name. Use bioworkbench_domains to see capabilities and bioworkbench_status to check the backend. Cite the database/source returned by each tool. Do not paste API keys in chat.',
+  }), 'bioworkbench: prompt')
+
+  ctx.effect(() => () => { loader.cleanupAll(); adapter.close().catch(() => {}) }, 'bioworkbench: lifetime')
+
+  if (settings.autoConnect) adapter.connect().catch(() => {})
+  ctx.logger?.info?.(`bioworkbench loaded: ${catalog.total} tools, ${catalog.domainList().length} domains`)
+}

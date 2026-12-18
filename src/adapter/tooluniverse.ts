@@ -85,7 +85,7 @@ export class ToolUniverseAdapter {
       const transport = new StdioClientTransport({
         command: this.config.command,
         args: this.config.args,
-        env: { ...process.env, ...(this.config.env ?? {}), PYTHONIOENCODING: 'utf-8' } as Record<string, string>,
+        env: { ...process.env, ...this.config.env, PYTHONIOENCODING: 'utf-8' } as Record<string, string>,
         stderr: 'pipe',
       })
       const timer = setTimeout(() => transport.close().catch(() => {}), this.config.connectTimeoutMs)
