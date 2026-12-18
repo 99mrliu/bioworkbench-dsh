@@ -1,15 +1,18 @@
 {
-  "domain": "drug_target",
-  "label": "PubChem 化合物查询",
-  "tool": "PubChem_get_compound_2D_image_by_CID",
-  "source": "pubchem",
-  "args": {
-    "cid": 2244,
-    "image_size": "large"
-  },
-  "backendVersion": "4.2.10",
-  "status": "error",
-  "durationMs": 30034,
-  "resultPreview": "{\"status\": \"error\", \"error\": \"Request to PubChem PUG-REST timed out, try reducing query scope or retry later.\"}",
-  "resultChars": 111
+ "domain": "drug_target",
+ "label": "ChEMBL 化合物查询（阿司匹林 CHEMBL25）",
+ "tool": "ChEMBL_get_molecule",
+ "source": "ChEMBL",
+ "args": {
+  "chembl_id": "CHEMBL25"
+ },
+ "backendVersion": "4.2.10",
+ "status": "success",
+ "durationMs": 1351,
+ "resultPreview": "[release-removed: third-party response payload omitted; sha256=e01fca06041eb8010445a1494f945328e3166becad052af08dd0110fe6374a95]",
+ "resultChars": 11647,
+ "_releaseSanitization": {
+  "originalSHA256": "4fb3b9a10aa629a2b077d53174faf2e64df8677413da2f9d48e371be35f2420a",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
 }

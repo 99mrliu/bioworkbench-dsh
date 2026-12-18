@@ -16,7 +16,7 @@ const caseSpecs = [
   { domain: 'literature_evidence', prefixes: ['PubMed_search_articles'], args: { query: 'CRISPR cancer', max_results: 2 }, label: 'CRISPR 癌症文献检索' },
   { domain: 'transcriptomics', prefixes: ['ARCHS4_get_gene_correlations', 'GTEx'], args: null, label: 'TP53 基因共表达' },
   { domain: 'genomics', prefixes: ['AFND_search_hla_allele_frequencies', 'Ensembl_get_gene'], args: null, label: 'HLA 等位基因频率' },
-  { domain: 'drug_target', prefixes: ['PubChem_get_compound', 'PubChem_search', 'ChEMBL_get'], args: null, label: 'PubChem 化合物查询' },
+  { domain: 'drug_target', prefixes: ['ChEMBL_get_molecule', 'PubChem_get_compound_by_name'], args: { chembl_id: 'CHEMBL25' }, label: 'ChEMBL 化合物查询（阿司匹林 CHEMBL25）' },
   { domain: 'pathways_networks', prefixes: ['Reactome_get', 'Reactome_search', 'Reactome_list'], args: null, label: 'Reactome 通路查询' },
   { domain: 'disease_phenotype', prefixes: ['Monarch_get', 'EFO_search', 'OpenTargets_get', 'Orphanet_get'], args: null, label: '疾病/表型查询' },
 ]
