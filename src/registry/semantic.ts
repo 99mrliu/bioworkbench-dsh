@@ -7,7 +7,7 @@ import type { DataType, Tensor } from '@huggingface/transformers'
 
 type FeatureExtractor = (
   texts: string[],
-  options: { pooling: 'mean'; normalize: true },
+  options: { pooling: 'mean' | 'cls'; normalize: true },
 ) => Promise<Tensor>
 
 /** Original model and the Transformers.js-compatible ONNX conversion actually loaded. */
@@ -16,6 +16,24 @@ export const DEFAULT_EMBEDDING_MODEL_ID = 'Xenova/multilingual-e5-small'
 export const DEFAULT_EMBEDDING_MODEL_REVISION = '761b726dd34fb83930e26aab4e9ac3899aa1fa78'
 export const DEFAULT_EMBEDDING_DTYPE = 'q8'
 export const E5_DIMENSIONS = 384
+export const BGE_M3_MODEL_ID = 'Xenova/bge-m3'
+export const BGE_M3_BASE_MODEL_ID = 'BAAI/bge-m3'
+export const BGE_M3_DIMENSIONS = 1024
+
+/** 每种 embedding 模型的推理约定：pooling 方式、是否加 E5 角色前缀、向量维度。 */
+export interface EmbeddingProfile {
+  pooling: 'mean' | 'cls'
+  rolePrefix: boolean
+  dimensions: number
+  baseModelId: string
+}
+const E5_PROFILE: EmbeddingProfile = { pooling: 'mean', rolePrefix: true, dimensions: E5_DIMENSIONS, baseModelId: E5_BASE_MODEL_ID }
+const BGE_M3_PROFILE: EmbeddingProfile = { pooling: 'cls', rolePrefix: false, dimensions: BGE_M3_DIMENSIONS, baseModelId: BGE_M3_BASE_MODEL_ID }
+
+/** 按 runtime modelId 选择推理约定；未知模型回退到 E5 约定（保持向后兼容）。 */
+export function embeddingProfileFor(modelId: string): EmbeddingProfile {
+  return modelId.toLowerCase().includes('bge-m3') ? BGE_M3_PROFILE : E5_PROFILE
+}
 export const SEMANTIC_INDEX_FORMAT_VERSION = 1
 export const SEMANTIC_TEXT_FORMAT_VERSION = 2
 export const DEFAULT_DESCRIPTION_MAX_CHARS = 600
@@ -228,8 +246,9 @@ export class E5EmbeddingProvider {
     const extractor = this.extractor
     if (!extractor) return null
     try {
-      const inputs = texts.map(text => formatE5Input(text, role))
-      const output = await extractor(inputs, { pooling: 'mean', normalize: true })
+      const profile = embeddingProfileFor(this.modelId)
+      const inputs = profile.rolePrefix ? texts.map(text => formatE5Input(text, role)) : texts
+      const output = await extractor(inputs, { pooling: profile.pooling, normalize: true })
       const dimensions = output.dims[1]
       if (output.dims.length !== 2 || output.dims[0] !== texts.length || !dimensions) {
         output.dispose()

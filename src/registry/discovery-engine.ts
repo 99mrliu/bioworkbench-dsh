@@ -29,6 +29,15 @@ interface SemanticProvider {
   search: (query: string, limit: number) => Promise<{ name: string; score: number }[]>
 }
 
+/** RRF 融合可调参数：k、各通道权重，以及"单通道强命中"奖励（纠正 RRF 偏向"两通道都平庸"的偏差）。 */
+export interface FusionConfig {
+  k?: number
+  keywordWeight?: number
+  domainWeight?: number
+  semanticWeight?: number
+  bestChannelBonus?: number
+}
+
 const CN = JSON.parse(readFileSync(fileURLToPath(new URL('../../data/cn-concepts.json', import.meta.url)), 'utf8')) as Record<string, { en: string[]; domains: string[] }>
 const CN_KEYS = Object.keys(CN).sort((a, b) => b.length - a.length)
 
@@ -146,7 +155,7 @@ export class DiscoveryEngine {
     return { score, matched }
   }
 
-  async discover(query: string, options: { limit?: number; domains?: string[]; includeUnavailable?: boolean; channels?: { keyword?: boolean; domain?: boolean; semantic?: boolean }; rerank?: boolean } = {}): Promise<DiscoveryResult> {
+  async discover(query: string, options: { limit?: number; domains?: string[]; includeUnavailable?: boolean; channels?: { keyword?: boolean; domain?: boolean; semantic?: boolean }; rerank?: boolean; fusion?: FusionConfig } = {}): Promise<DiscoveryResult> {
     const limit = Math.min(Math.max(options.limit ?? 10, 1), 100)
     const useKeyword = options.channels?.keyword !== false
     const useDomain = options.channels?.domain !== false
@@ -208,21 +217,26 @@ export class DiscoveryEngine {
       try { semanticRanked = await this.semantic.search(query, 50) } catch { semanticRanked = [] }
     }
 
-    // RRF 融合
-    const k = 60
-    const fused = new Map<string, { score: number; channels: Set<string>; matched: string[] }>()
+    // RRF 融合（可调）。bestChannelBonus 奖励"在某一通道排名靠前"的工具，纠正 RRF 偏向"两通道都平庸"的偏差。
+    const k = options.fusion?.k ?? 60
+    const bestChannelBonus = options.fusion?.bestChannelBonus ?? 0
+    const fused = new Map<string, { score: number; channels: Set<string>; matched: string[]; bestRank: number }>()
     const addRrf = (ranked: { name: string; score: number }[], channel: string, weight: number) => {
       ranked.forEach((r, i) => {
-        const cur = fused.get(r.name) ?? { score: 0, channels: new Set<string>(), matched: [] }
+        const cur = fused.get(r.name) ?? { score: 0, channels: new Set<string>(), matched: [], bestRank: Infinity }
         cur.score += weight / (k + i + 1)
+        if (i < cur.bestRank) cur.bestRank = i
         cur.channels.add(channel)
         if (channel === 'keyword') cur.matched = (keywordRanked.find(kr => kr.name === r.name)?.matched) ?? []
         fused.set(r.name, cur)
       })
     }
-    addRrf(keywordRanked.slice(0, 100), 'keyword', 1.0)
-    addRrf(domainRanked.slice(0, 100), 'domain', 0.8)
-    addRrf(semanticRanked, 'semantic', 1.0)
+    addRrf(keywordRanked.slice(0, 100), 'keyword', options.fusion?.keywordWeight ?? 1.0)
+    addRrf(domainRanked.slice(0, 100), 'domain', options.fusion?.domainWeight ?? 0.8)
+    addRrf(semanticRanked, 'semantic', options.fusion?.semanticWeight ?? 1.0)
+    if (bestChannelBonus > 0) {
+      for (const f of fused.values()) if (Number.isFinite(f.bestRank)) f.score += bestChannelBonus / (k + f.bestRank + 1)
+    }
 
     // 重排：意图/实体/物种/可用性 + 解释
     const STRUCTURE_DB = ['rcsb', 'pdb', 'pdbe', 'alphafold', 'esm_atlas', 'emdb', 'cryoet', 'cryoem', 'modelarchive', 'alphafill', 'ped']

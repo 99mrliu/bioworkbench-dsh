@@ -121,5 +121,33 @@
 - 升级更强跨语言向量模型（BGE-M3 q8=569.7MB 已核查可行，或 e5-base）；改进 RRF 前分数归一化；对多相关工具题做更细分级；在保持召回下抑制误推荐。
 - 演示实例：bw-clean2 在 3103 运行（最终制品），可继续查看/复跑。
 
+---
+
+## 2026-12-19 05:38 — Closing the 0.75 gap：召回缺口定位 + BGE-M3 实测
+
+> 目标未 COMPLETE（Gate 4 未达）。继续冲击 frozen Recall@10≥0.75。本轮为缺口驱动的检索质量迭代。
+
+### 缺口定位（benchmark/diagnose-recall.mjs，frozen 可回答任务 138）
+- **关键口径修正**：v3 现有 recall 把 12 个"0 相关工具"负样本也按 recall=0 计入均值，压低了表观值。标准 IR 中 recall 仅在有相关文档的查询上定义。frozen 可回答任务上 E 模式实测 **Recall@10=0.651**（非 0.599）、Recall@20=0.740、Recall@50=0.839。无任何任务 >10 相关 → 0.75 无结构性上限，可达。
+- **缺口分解**（151 个未进 top-10 的相关工具）：**77 个(51%) 是排名问题**（在 top50 内但排 11-50）；**74 个(49%) 是真召回缺失**（top50 都没有，且高度集中于中文）。
+- 结论：一半是排名、一半是召回；召回缺失几乎全是中文 → 指向 e5-small 跨语言上限。
+
+### 已排除的杠杆（如实记录，不堆砌工作量）
+- **融合调参（benchmark/tune-fusion.mjs，dev-only）**：扫描 RRF k∈{20,40,60}、语义权重、单通道强命中奖励 bestChannelBonus∈{0,0.5,1,2,3}。最优 k60 bonus3 仅 devAnswerable R10≈0.625（基线≈0.61），**增益仅 +0.01~0.02**。原因：排名 11-50 的相关工具在所有通道都平庸（非单通道优秀），RRF 算术救不了。→ 融合不是主杠杆。DiscoveryEngine 已加可选 `fusion:{k,keywordWeight,domainWeight,semanticWeight,bestChannelBonus}`（向后兼容，默认原行为）。
+- **中文词典扩充**：dev 中文查询未覆盖 bigram 多为"返回/整理/不要/根据/记录"等查询样板语（非生物医学概念），领域词覆盖已好。→ 词典扩编边际价值低，不做。
+
+### BGE-M3 可行性（scripts/bge-probe.mjs，实测）
+- 直连 huggingface.co 被墙（HTTP 000）；**hf-mirror.com 可用**。provider 已支持 `HF_ENDPOINT`。
+- `Xenova/bge-m3`(q8) 经 mirror 下载+加载 24s，**1024 维**；CLS pooling、无 E5 前缀。
+- **跨语言语义一致性显著优于 e5**：EN↔ZH 同义对 cos=0.900 / 0.931，无关对 cos=0.266（区分度好）。
+- 这正是中文召回缺失所需的能力。Phase 2B 要求的"实测 BGE-M3"由此落地。
+
+### 进行中
+- `scripts/bge-eval.mjs`（后台 bc4cxls5p）：自包含构建 3179×1024 BGE 索引（缓存 data/embeddings/bge-index.{json,bin}），把 BGE 作为 SemanticProvider 插入现有 DiscoveryEngine，跑 D(纯向量)/E(BM25+向量) 全量 500 任务对比。**不改生产 semantic.ts**，先取 frozen 证据再决定是否转正。
+
+### 下一步（依 BGE 结果分支）
+1. 若 BGE E 模式 frozen R10 明显超 e5（0.651）且内存/延迟可接受 → 泛化 semantic.ts 支持 pooling/rolePrefix/dimensions（向后兼容 e5），BGE 转正为默认，重建生产索引，重跑七模式，repack+干净重装+九视图复验，更新 acceptance。
+2. 若提升不足 → 如实记录 BGE 实测值，尝试 BGE+e5 双通道 RRF（互补召回），或承认 0.75 在本机资源/模型约束下不可达并写明原因。
+
 
 
