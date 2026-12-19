@@ -1,4 +1,4 @@
-// BioWorkbench v0.2 Research Edition — classic DSH client module (no ESM).
+// BioWorkbench v0.3 Intelligent Discovery Edition — classic DSH client module (no ESM).
 window.__ModuleLoader__.load({
   id: 'bioworkbench-dsh',
   factory(require) {
@@ -718,10 +718,71 @@ window.__ModuleLoader__.load({
         h(StateCard, { pending: evidence.pending, error: evidence.error, retry: evidence.retry, empty: !evidence.pending && !entries.length && t('没有匹配证据。真实工具执行后，记录会持久化显示在这里。', 'No matching evidence. Records appear here after real tool execution.') }, h('div', { className: 'bw-evidence' }, entries.map(entry => { const entities = extractEntities(entry); return h('article', { className: 'bw-card', key: entry.id || entry.time + entry.originalName }, h('div', { className: 'bw-tool-head' }, h('div', null, h('h3', { className: 'bw-code' }, entry.originalName), h('p', { className: 'bw-muted' }, `${entry.source || 'ToolUniverse'} · ${fmtDate(entry.time)}`)), h('div', { className: 'bw-chips' }, Badge(t('数据库/工具返回', 'Database/tool response'), entry.status === 'ok' ? 'verified' : 'error'), Badge(entry.status), entry.durationMs != null ? Badge(`${entry.durationMs} ms`) : null)), entities.length ? h('div', { className: 'bw-chips', style: { margin: '9px 0' } }, entities.map(entity => h('span', { key: entity.value, className: 'bw-badge bw-entity', title: entity.type }, `${entity.type} · ${entity.value}`))) : null, h('dl', { className: 'bw-definition' }, h('dt', null, t('会话', 'Session')), h('dd', { className: 'bw-code' }, entry.sessionId || '—'), h('dt', null, t('脱敏参数预览', 'Redacted args preview')), h('dd', { className: 'bw-code' }, entry.argsPreview || '—')), entry.error ? h('div', { className: 'bw-notice', role: 'alert', style: { marginTop: '8px' } }, entry.error) : null, h('details', { style: { marginTop: '8px' } }, h('summary', null, t('结果预览与原始记录', 'Result preview & raw record')), entry.resultPreview ? h('pre', { className: 'bw-json' }, entry.resultPreview) : null, h('pre', { className: 'bw-json' }, JSON.stringify(entry, null, 2)), Button(t('导出此记录', 'Export this record'), () => downloadJson(`${entry.originalName}-${entry.time}.json`, entry), { icon: 'download' }))) }))))
     }
 
+    function BenchmarkV3({ data, report, refresh }) {
+      const [selectedMode, setSelectedMode] = useState('G-domain-aware')
+      const modeResult = useData(`benchmark/mode?mode=${encodeURIComponent(selectedMode)}`, refresh)
+      const modes = Array.isArray(data.modes) ? data.modes : []
+      const splitCounts = data.splitCounts || {}
+      const langCounts = data.langCounts || {}
+      const methodology = data.methodology || {}
+      const fmtMetric = value => value == null || value === '' || !Number.isFinite(Number(value)) ? '—' : Number(value).toFixed(3)
+      const recall10Values = modes.map(mode => mode.frozen?.recall10).filter(value => value != null && Number.isFinite(Number(value))).map(Number)
+      const bestRecall10 = recall10Values.length ? Math.max(...recall10Values) : null
+      const rows = Array.isArray(modeResult.data?.rows) ? modeResult.data.rows : []
+      const failureRows = rows.filter(row => row.zeroRecall === 1 || row.recall10 === 0)
+      const visibleFailures = failureRows.slice(0, 50)
+      return h('div', { className: 'bw-section', 'data-benchmark-version': 'v3' },
+        h(Section, { title: t('v3 七模式消融概览', 'v3 seven-mode ablation overview') },
+          h('div', { className: 'bw-grid bw-metrics' },
+            h(Metric, { icon: 'file', value: fmtNumber(data.taskCount), label: t('任务总数', 'Total tasks'), note: t('v3 真实消融数据集', 'Real v3 ablation dataset') }),
+            h(Metric, { icon: 'filter', value: `${fmtNumber(splitCounts.dev)} / ${fmtNumber(splitCounts.frozen)}`, label: t('dev / frozen 分布', 'dev / frozen split'), note: t('开发集 / 冻结集任务数', 'Development / frozen task counts') }),
+            h(Metric, { icon: 'capabilities', value: `${fmtNumber(langCounts.en)} / ${fmtNumber(langCounts.zh)} / ${fmtNumber(langCounts.mixed)}`, label: 'EN / ZH / mixed', note: t('英文、中文与混合语言任务数', 'English, Chinese, and mixed-language task counts') }),
+            h(Metric, { icon: 'clock', value: fmtDate(data.generatedAt), label: t('生成时间', 'Generated at'), note: t('v3 summary 生成时间', 'v3 summary generation time') })),
+          h('div', { className: 'bw-notice' }, h('strong', null, t('语义索引', 'Semantic index')), h('p', null, data.semanticBuild?.note || t('未提供语义索引构建信息。', 'Semantic index build information was not provided.')), data.semanticBuild?.indexPath ? h('p', { className: 'bw-code bw-muted' }, data.semanticBuild.indexPath) : null)),
+        h(Section, { title: t('七模式消融结果', 'Seven-mode ablation results') }, h('div', { className: 'bw-table-wrap' }, h('table', { className: 'bw-table' },
+          h('thead', null, h('tr', null, [t('模式', 'Mode'), 'frozen Recall@5', 'frozen Recall@10', 'frozen MRR', 'frozen nDCG', t('overall 零召回率', 'Overall zero-recall rate'), t('overall 误推荐', 'Overall unsuitable in Top-K'), 'P50 (ms)', 'P95 (ms)'].map(label => h('th', { key: label }, label)))),
+          h('tbody', null, modes.map(mode => {
+            const isBest = bestRecall10 !== null && mode.frozen?.recall10 != null && Number(mode.frozen.recall10) === bestRecall10
+            return h('tr', { key: mode.mode },
+              h('td', { 'data-label': t('模式', 'Mode') }, h('div', { className: 'bw-chips' }, h('strong', null, mode.mode), isBest ? Badge(t('最优', 'Best'), 'verified') : null)),
+              h('td', { 'data-label': 'frozen Recall@5' }, fmtMetric(mode.frozen?.recall5)),
+              h('td', { 'data-label': 'frozen Recall@10' }, isBest ? h('strong', null, fmtMetric(mode.frozen?.recall10)) : fmtMetric(mode.frozen?.recall10)),
+              h('td', { 'data-label': 'frozen MRR' }, fmtMetric(mode.frozen?.mrr)),
+              h('td', { 'data-label': 'frozen nDCG' }, fmtMetric(mode.frozen?.ndcg)),
+              h('td', { 'data-label': t('overall 零召回率', 'Overall zero-recall rate') }, fmtMetric(mode.overall?.zeroRecallRate)),
+              h('td', { 'data-label': t('overall 误推荐', 'Overall unsuitable in Top-K') }, fmtMetric(mode.overall?.unsuitableInTopK)),
+              h('td', { 'data-label': 'P50 (ms)' }, fmtMetric(mode.overall?.latencyP50)),
+              h('td', { 'data-label': 'P95 (ms)' }, fmtMetric(mode.overall?.latencyP95)))
+          }))))),
+        h(Section, { title: t('中英分组 frozen Recall@10', 'Language-group frozen Recall@10') }, h('div', { className: 'bw-table-wrap' }, h('table', { className: 'bw-table' },
+          h('thead', null, h('tr', null, [t('模式', 'Mode'), 'EN', 'ZH', 'mixed'].map(label => h('th', { key: label }, label)))),
+          h('tbody', null, modes.map(mode => h('tr', { key: mode.mode },
+            h('td', { 'data-label': t('模式', 'Mode') }, mode.mode),
+            h('td', { 'data-label': 'EN' }, fmtMetric(mode.byLang?.en?.recall10)),
+            h('td', { 'data-label': 'ZH' }, fmtMetric(mode.byLang?.zh?.recall10)),
+            h('td', { 'data-label': 'mixed' }, fmtMetric(mode.byLang?.mixed?.recall10)))))))),
+        h(Section, { title: t('失败案例下钻', 'Failure-case drilldown') },
+          h('div', { className: 'bw-toolbar' }, h('label', { className: 'bw-field', style: { width: 'min(300px, 100%)', maxWidth: '100%' } }, h('span', { className: 'bw-field-label' }, t('选择模式', 'Select mode')), h('select', { className: 'bw-select', value: selectedMode, onChange: event => setSelectedMode(event.target.value), 'aria-label': t('失败案例模式', 'Failure-case mode') }, modes.map(mode => h('option', { key: mode.mode, value: mode.mode }, mode.mode))))),
+          modeResult.data ? h('p', { className: 'bw-muted' }, `${t('失败案例总数', 'Total failure cases')}: ${failureRows.length} · ${t('当前显示', 'Showing')}: ${visibleFailures.length}${failureRows.length > 50 ? t('（最多 50 行）', ' (maximum 50 rows)') : ''}`) : null,
+          h(StateCard, { pending: modeResult.pending, error: modeResult.error, retry: modeResult.retry, empty: !modeResult.pending && !failureRows.length && t('该模式无零召回案例', 'This mode has no zero-recall cases') }, visibleFailures.length ? h('div', { className: 'bw-table-wrap' }, h('table', { className: 'bw-table' },
+            h('thead', null, h('tr', null, [t('题号', 'Task ID'), t('语言', 'Language'), t('数据集', 'Split'), t('失败说明', 'Failure explanation')].map(label => h('th', { key: label }, label)))),
+            h('tbody', null, visibleFailures.map((row, index) => h('tr', { key: `${row.id}-${row.split}-${index}` },
+              h('td', { 'data-label': t('题号', 'Task ID') }, h('span', { className: 'bw-code' }, row.id)),
+              h('td', { 'data-label': t('语言', 'Language') }, row.lang || '—'),
+              h('td', { 'data-label': t('数据集', 'Split') }, row.split || '—'),
+              h('td', { 'data-label': t('失败说明', 'Failure explanation') }, row.zeroRecall === 1 ? t('零召回：Top-K 结果未命中相关工具。', 'Zero recall: no relevant tool appeared in the Top-K results.') : t('Recall@10 为 0：前 10 个结果未命中相关工具。', 'Recall@10 is zero: no relevant tool appeared in the top 10 results.'))))))) : null)),
+        h(Section, { title: t('方法学说明', 'Methodology') }, h('div', { className: 'bw-grid bw-three' },
+          h('article', { className: 'bw-card' }, h('h3', null, t('相关性判定', 'Relevance')), h('p', { className: 'bw-muted', style: { marginTop: '7px', overflowWrap: 'anywhere' } }, methodology.relevance || '—')),
+          h('article', { className: 'bw-card' }, h('h3', null, t('真实模型', 'Real model')), h('p', { className: 'bw-muted', style: { marginTop: '7px', overflowWrap: 'anywhere' } }, methodology.realModel || '—')),
+          h('article', { className: 'bw-card' }, h('h3', null, t('Token 成本', 'Token cost')), h('p', { className: 'bw-muted', style: { marginTop: '7px', overflowWrap: 'anywhere' } }, methodology.tokenCost || '—')))),
+        h(Section, { title: t('原始报告', 'Raw report') }, h('pre', { className: 'bw-card bw-report bw-code' }, report || '—')))
+    }
+
     function BenchmarkLab({ refresh }) {
       const benchmark = useData('benchmark', refresh)
       const overview = useData('overview', refresh)
       const summary = benchmark.data?.summary
+      const v3 = benchmark.data?.v3
       const report = benchmark.data?.report || ''
       const modes = summary ? [
         { id: 'A', name: t('全量工具暴露', 'Full tool exposure'), bytes: summary.staticSizes?.A_full_exposure_bytes, tools: summary.staticSizes?.A_full_exposure_tools, status: t('静态精确测量', 'Exact static measurement'), note: t('完整工具定义', 'Complete tool definitions') },
@@ -732,7 +793,7 @@ window.__ModuleLoader__.load({
       const failureLines = report.split('\n').filter(line => line.includes('✗'))
       return h('div', { className: 'bw-view', 'data-view': 'benchmark' },
         h(PageHead, { kicker: 'Evaluation laboratory / 08', title: t('Benchmark Lab', 'Benchmark Lab'), description: t('只读取 benchmark/results 的真实结果。字节、Token、近似测量和未运行实验严格区分。', 'Reads only real benchmark/results data. Bytes, tokens, approximations, and unrun experiments remain explicitly distinct.') }, h('div', { className: 'bw-actions' }, Button(t('原始结果 JSON', 'Raw results JSON'), () => downloadJson('bioworkbench-benchmark-summary.json', summary), { icon: 'download', disabled: !summary }), Button(t('原始报告', 'Raw report'), () => { const blob = new Blob([report], { type: 'text/markdown' }); const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = 'bioworkbench-benchmark-report.md'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000) }, { icon: 'file', disabled: !report }))),
-        h(StateCard, { pending: benchmark.pending, error: benchmark.error, retry: benchmark.retry, empty: !benchmark.pending && !summary && t('尚未生成 Benchmark 结果。本页不会填入演示数据。', 'No benchmark results have been generated. This page never inserts demo data.') }, summary ? h('div', { className: 'bw-section' },
+        v3 ? h(BenchmarkV3, { data: v3, report, refresh }) : h(StateCard, { pending: benchmark.pending, error: benchmark.error, retry: benchmark.retry, empty: !benchmark.pending && !summary && t('尚未生成 Benchmark 结果。本页不会填入演示数据。', 'No benchmark results have been generated. This page never inserts demo data.') }, summary ? h('div', { className: 'bw-section' },
           h('div', { className: 'bw-grid bw-metrics' }, h(Metric, { icon: 'file', value: fmtNumber(summary.taskCount), label: t('数据集任务数', 'Dataset tasks'), note: t('覆盖目录中的真实研究问题', 'Research questions in the evaluation dataset') }), h(Metric, { icon: 'search', value: summary.K ?? '—', label: 'K / recall@K', note: t('检索截断位置', 'Retrieval cutoff') }), h(Metric, { icon: 'clock', value: fmtDate(summary.generatedAt), label: t('生成时间', 'Generated at'), note: versionText(overview.data?.backend?.serverVersion) || 'ToolUniverse' }), h(Metric, { icon: 'check', value: t('未测量', 'Not measured'), label: t('真实任务完成率', 'Real task completion'), note: t('静态检索实验不推断任务完成', 'Static retrieval does not imply task completion') })),
           h(Section, { title: t('实验配置与边界', 'Experiment configuration & limits') }, h('div', { className: 'bw-card' }, h('p', null, summary.staticSizes?.note), h('p', { className: 'bw-muted', style: { marginTop: '7px' } }, benchmark.data.note))),
           h(Section, { title: t('A / B / C / D 模式对比', 'Mode comparison A / B / C / D') }, h('div', { className: 'bw-benchmark-modes' }, modes.map(mode => h('div', { className: 'bw-card bw-mode', key: mode.id }, h('div', { className: 'bw-card-header' }, h('span', { className: 'bw-mode-letter' }, mode.id), Badge(mode.status, mode.id === 'C' ? 'requires-dependencies' : '')), h('h3', null, mode.name), h('strong', null, fmtBytes(mode.bytes)), h('small', { className: 'bw-muted' }, mode.tools != null ? `${fmtNumber(mode.tools)} ${t('工具', 'tools')}` : t('工具数未单独报告', 'Tool count not separately reported')), h('p', { className: 'bw-muted' }, mode.note))))),
@@ -806,7 +867,7 @@ window.__ModuleLoader__.load({
       else content = h(SettingsView, common)
       const sessions = agents.data?.sessions || []
       return h('div', { className: 'bw', 'data-bw-ready': 'true' }, style(), h('div', { className: 'bw-shell' },
-        h('nav', { className: 'bw-nav', 'aria-label': t('BioWorkbench 主导航', 'BioWorkbench primary navigation') }, h('div', { className: 'bw-brand' }, h('span', { className: 'bw-brand-mark' }, h(BrandGlyph, { size: 18 })), h('div', null, h('div', { className: 'bw-brand-name' }, 'BioWorkbench'), h('div', { className: 'bw-edition' }, 'Research · v0.2'))), h('div', { className: 'bw-navlist', role: 'list' }, Navigation.map(([key, labels]) => h('button', { key, type: 'button', className: 'bw-navitem', 'data-bw-nav': key, 'aria-current': view === key ? 'page' : undefined, title: t(...labels), onClick: () => navigate(key) }, h(Icon, { name: key, size: 16 }), h('span', null, t(...labels))))), h('div', { className: 'bw-navfoot' }, h('p', { className: 'bw-edition' }, 'ToolUniverse'), h('p', { className: 'bw-muted bw-small' }, t('真实目录 · 真实调用 · 可追溯证据', 'Real catalog · real calls · traceable evidence')))),
+        h('nav', { className: 'bw-nav', 'aria-label': t('BioWorkbench 主导航', 'BioWorkbench primary navigation') }, h('div', { className: 'bw-brand' }, h('span', { className: 'bw-brand-mark' }, h(BrandGlyph, { size: 18 })), h('div', null, h('div', { className: 'bw-brand-name' }, 'BioWorkbench'), h('div', { className: 'bw-edition' }, 'Discovery · v0.3'))), h('div', { className: 'bw-navlist', role: 'list' }, Navigation.map(([key, labels]) => h('button', { key, type: 'button', className: 'bw-navitem', 'data-bw-nav': key, 'aria-current': view === key ? 'page' : undefined, title: t(...labels), onClick: () => navigate(key) }, h(Icon, { name: key, size: 16 }), h('span', null, t(...labels))))), h('div', { className: 'bw-navfoot' }, h('p', { className: 'bw-edition' }, 'ToolUniverse'), h('p', { className: 'bw-muted bw-small' }, t('真实目录 · 真实调用 · 可追溯证据', 'Real catalog · real calls · traceable evidence')))),
         h('main', { className: 'bw-main' }, h('header', { className: 'bw-topbar' }, h('div', { className: 'bw-session' }, h('span', { className: 'bw-session-label' }, t('当前会话', 'Session')), h('select', { className: 'bw-select', value: session, onChange: event => setSession(event.target.value), 'aria-label': t('当前研究会话', 'Current research session') }, !sessions.includes(session) ? h('option', { value: session }, `${session} (${t('无活动 Agent', 'no live agent')})`) : null, sessions.map(item => h('option', { key: item, value: item }, item))), h(StatusDot, { state: sessions.includes(session) ? 'connected' : 'error', label: sessions.includes(session) ? t('Agent 在线', 'Agent live') : t('Agent 离线', 'Agent offline') })), h('div', { className: 'bw-topactions' }, h('span', { className: 'bw-session-caption' }, h(StatusDot, { state: overview.data?.backend?.state || 'unknown', label: overview.data?.backend?.state === 'connected' ? versionText(overview.data.backend.serverVersion) : t('后端未连接', 'Backend disconnected') })), !props.root ? Button(t('完整工作台', 'Full workbench'), () => props.openMain?.(session, view), { icon: 'expand' }) : null, IconButton('refresh', t('刷新当前工作台', 'Refresh workbench'), refresh))), h('div', { className: 'bw-content', ref: contentRef }, content)), h(FloatingOperation, { operation: operations.operation, onClose: () => operations.setOperation(null) })))
     }
 
