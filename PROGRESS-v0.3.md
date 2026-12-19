@@ -97,4 +97,29 @@
 2. 最终 rebuild+repack 0.3.0（含版本标头修复），对 bw-clean2 做最终干净重装复验。
 3. 写 acceptance-v0.3.json（12 Gate，frozen Recall@10 0.599<0.75 如实标注 INCOMPLETE 项）。
 
+---
+
+## 2026-12-19 05:23 — 交付定稿（INCOMPLETE，功能全做、数值目标未全达）
+
+### 最终验收结果（acceptance-v0.3.json，12 Gate）
+- **pass**：Gate 1（元数据）、2（统一检索）、3（中文基本召回）、6（30/30 真实 Agent E2E）、7（不整注索引）、8（76 测试无回归）、9（中文名+中文检索+真实 Benchmark）、10（干净安装/启用/查询/执行/卸载）、11（真实截图+报告+失败分析）、12（缺陷修复不伪装）。
+- **not-met**：Gate 4（frozen Recall@10≥0.75；实测最优 0.599，较 v0.2 +39% 且超原生）。
+- **partial**：Gate 5（常见任务零召回已消除，但整体含负样本口径 0.104；误推荐 0.308 vs v0.2 0.204 略升）。
+- **结论 INCOMPLETE**：功能目标全做且真实验证，0.75 数值目标未达，按约定如实提交，不宣称完全通过。
+
+### 真实 Agent E2E（30/30 确认）
+- 批量 29 ok + e2e-20 隔离复跑 ok = 30/30。插件主动使用率 0.967。唯一 no-evidence 是驱动器会话时序竞态（非插件缺陷），隔离复跑即 ok（真实执行 6 个跨库工具）。
+- 复跑：`node scripts/run-e2e-v3.mjs "http://127.0.0.1:3103/?token=<见 /tmp/bw-token.txt>"`（bw-clean2 分离常驻，最终制品）。
+
+### 交付物（全部本地 Git 提交，tag v0.3.0，未 push）
+- 源码 + 统一 Discovery Engine（src/registry/discovery-engine.ts）+ 双语元数据（data/metadata/tools.json + 管线）+ 语义索引（data/embeddings/）。
+- 正式包 bioworkbench-dsh-0.3.0.tgz（含 v0.3 标头，干净安装 exit 0）。
+- 500 任务 Benchmark（run-v3.mjs + v3-summary.json + 逐任务行 + report）+ 30 E2E（e2e-tasks.json + run-e2e-v3.mjs + artifacts/e2e-v3/）。
+- 截图 artifacts/screenshots/verify/；报告 failure-analysis-v03.md / known-limitations.md / demo-showcase.md / CHANGELOG / README。
+
+### 后续建议（ Closing the 0.75 gap ）
+- 升级更强跨语言向量模型（BGE-M3 q8=569.7MB 已核查可行，或 e5-base）；改进 RRF 前分数归一化；对多相关工具题做更细分级；在保持召回下抑制误推荐。
+- 演示实例：bw-clean2 在 3103 运行（最终制品），可继续查看/复跑。
+
+
 
