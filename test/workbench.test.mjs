@@ -4,7 +4,7 @@ import { readFileSync, mkdtempSync, existsSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { Catalog } from '../lib/registry/catalog.js'
+import { Catalog, enrichIndex } from '../lib/registry/catalog.js'
 import { SearchEngineV2 } from '../lib/registry/search-v2.js'
 import { DiscoveryEngine } from '../lib/registry/discovery-engine.js'
 import { PluginStore } from '../lib/host/store.js'
@@ -12,7 +12,9 @@ import { createWorkbenchRoutes } from '../lib/host/workbench.js'
 import { ActivityLog } from '../lib/runtime/loader.js'
 
 const index = JSON.parse(readFileSync(fileURLToPath(new URL('../data/catalog-index.json', import.meta.url)), 'utf8'))
-const catalog = new Catalog(index)
+let metadata = null
+try { metadata = JSON.parse(readFileSync(fileURLToPath(new URL('../data/metadata/tools.json', import.meta.url)), 'utf8')) } catch { /* 无增强元数据时降级 */ }
+const catalog = new Catalog(enrichIndex(index, metadata))
 const engine = new SearchEngineV2(catalog)
 
 function makeCtx() {
@@ -49,6 +51,31 @@ test('graph builds domain/resource/tool nodes with real edges', async () => {
   assert.ok(out.nodes.some(n => n.type === 'domain'))
   assert.ok(out.nodes.some(n => n.type === 'tool'))
   assert.ok(out.edges.length > 0)
+})
+
+test('search2 中文查询返回非零候选且带本地化中文字段', async () => {
+  const { byPath } = setup()
+  const out = await byPath.search2.handler(null, new URL('http://x/search2?task=' + encodeURIComponent('查找文献') + '&limit=5'))
+  assert.equal(out.intent.id, 'literature_search')
+  assert.ok(out.candidates.length > 0, '中文文献查询不应零候选')
+  // 至少一个候选提供中文显示名与中文摘要（前端据此渲染中文而非原始英文描述）
+  assert.ok(out.candidates.some(c => c.nameZh && c.summaryZh), '候选应带 nameZh/summaryZh')
+  assert.ok(out.candidates.every(c => c.name), '保留不可变原始工具 ID')
+})
+
+test('benchmark 路由返回 v3 七模式消融与逐任务下钻', async () => {
+  const { byPath } = setup()
+  const out = await byPath.benchmark.handler(null, new URL('http://x/benchmark'))
+  if (out.v3) {
+    assert.ok(Array.isArray(out.v3.modes) && out.v3.modes.length === 7, 'v3 应含 7 个模式')
+    assert.ok(out.v3.modes.every(m => m.frozen && typeof m.frozen.recall10 === 'number'))
+    assert.ok(out.report && out.report.includes('Benchmark'), '应返回真实报告 markdown')
+    const mode = await byPath['benchmark/mode'].handler(null, new URL('http://x/benchmark/mode?mode=G-domain-aware'))
+    assert.ok(Array.isArray(mode.rows) && mode.rows.length > 0, 'mode 下钻应返回逐任务行')
+  } else {
+    // 未生成 v3 结果时应诚实回退，不伪造
+    assert.ok('summary' in out && 'report' in out)
+  }
 })
 
 test('task create/read/update/delete lifecycle with persistence', async () => {
