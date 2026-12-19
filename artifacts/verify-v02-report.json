@@ -1,0 +1,65 @@
+{
+  "views": [
+    {
+      "view": "dashboard",
+      "clicked": true,
+      "contentLen": 1229,
+      "overflow": false
+    },
+    {
+      "view": "capabilities",
+      "clicked": true,
+      "contentLen": 8503,
+      "overflow": false
+    },
+    {
+      "view": "graph",
+      "clicked": true,
+      "contentLen": 904,
+      "overflow": false
+    },
+    {
+      "view": "toolbox",
+      "clicked": true,
+      "contentLen": 1021,
+      "overflow": false
+    },
+    {
+      "view": "playground",
+      "clicked": true,
+      "contentLen": 2930,
+      "overflow": false
+    },
+    {
+      "view": "studio",
+      "clicked": true,
+      "contentLen": 908,
+      "overflow": false
+    },
+    {
+      "view": "evidence",
+      "clicked": true,
+      "contentLen": 1638,
+      "overflow": false
+    },
+    {
+      "view": "benchmark",
+      "clicked": true,
+      "contentLen": 3520,
+      "overflow": false
+    },
+    {
+      "view": "settings",
+      "clicked": true,
+      "contentLen": 2039,
+      "overflow": false
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "workbenchOpened": true,
+  "hasRealStats": true,
+  "zeroOverflow": true,
+  "allViewsClicked": true,
+  "cleanConsole": true
+}

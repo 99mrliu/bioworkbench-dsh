@@ -1,0 +1,25 @@
+{
+  "url": "about:blank",
+  "steps": [
+    "BioWorkbench tab clicked: true",
+    "screenshot probe-sidebar.png",
+    "Full workbench clicked: true",
+    "screenshot probe-main.png"
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "screenshots": [
+    "probe-sidebar.png",
+    "probe-main.png"
+  ],
+  "layouts": [
+    {
+      "index": 0,
+      "width": 1160,
+      "height": 1000,
+      "view": "dashboard",
+      "body": "BioWorkbench\nRESEARCH · V0.2\n科研工作台\n能力生态\n能力图谱\n会话工具箱\n工具实验台\n研究工作室\n证据与活动\nBenchmark Lab\n后端设置\n\nTOOLUNIVERSE\n\n真实目录 · 真实调用 · 可追溯证据\n\n当前会话\nsession-90ccf998-24e3-4e66-970e-84724a3beb85\nAgent 在线\nToolUniverse ToolUniverse SMCP Server 4.2.10\n\nRESEARCH WORKSPACE / 01\n\n从研究问题开始\n\n发现、验证并组织生物医学工具。目录收录、后端可用和真实执行验证始终分开呈现",
+      "scrollWidth": 1160
+    }
+  ]
+}
