@@ -1,0 +1,99 @@
+{
+  "sessionDir": "<DSH_HOME>/sessions/--Users-localuser-PycharmProjects-~9884~9632~9884~8B66~95E8~6237-playground--/session-246316f3-175f-40c3-9022-f17a2337df35",
+  "sessionId": "session-246316f3-175f-40c3-9022-f17a2337df35",
+  "requestHeaders": [
+    {
+      "seq": 12,
+      "reason": "initial",
+      "toolCount": 39,
+      "toolsJsonBytes": 39172
+    },
+    {
+      "seq": 32,
+      "reason": "change",
+      "toolCount": 40,
+      "toolsJsonBytes": 41662
+    }
+  ],
+  "assistantUsage": [
+    {
+      "seq": 19,
+      "turn": 1,
+      "step": 1,
+      "inputTokens": 273,
+      "outputTokens": 98,
+      "cacheReadTokens": 18304,
+      "cacheWriteTokens": 0,
+      "totalTokens": 18675
+    },
+    {
+      "seq": 27,
+      "turn": 1,
+      "step": 2,
+      "inputTokens": 1662,
+      "outputTokens": 80,
+      "cacheReadTokens": 18560,
+      "cacheWriteTokens": 0,
+      "totalTokens": 20302
+    },
+    {
+      "seq": 35,
+      "turn": 1,
+      "step": 3,
+      "inputTokens": 764,
+      "outputTokens": 188,
+      "cacheReadTokens": 20224,
+      "cacheWriteTokens": 0,
+      "totalTokens": 21176
+    },
+    {
+      "seq": 41,
+      "turn": 1,
+      "step": 4,
+      "inputTokens": 4538,
+      "outputTokens": 124,
+      "cacheReadTokens": 21120,
+      "cacheWriteTokens": 0,
+      "totalTokens": 25782
+    }
+  ],
+  "toolCalls": [
+    {
+      "seq": 20,
+      "name": "skill"
+    },
+    {
+      "seq": 22,
+      "name": "bioworkbench_find_tools"
+    },
+    {
+      "seq": 28,
+      "name": "bioworkbench_load_tools"
+    },
+    {
+      "seq": 36,
+      "name": "UniProt_get_entry_by_accession"
+    }
+  ],
+  "systemMessages": 1,
+  "toolResults": 4,
+  "contextWindow": 1048576,
+  "provider": "deepseek-official",
+  "model": "deepseek-flash",
+  "totals": {
+    "inputTokens": 7237,
+    "outputTokens": 490,
+    "totalTokens": 85935,
+    "cacheReadTokens": 78208,
+    "cacheWriteTokens": 0,
+    "reasoningTokens": 0
+  },
+  "assistantCallCount": 4,
+  "bioworkbenchToolsUsed": [
+    "bioworkbench_find_tools",
+    "bioworkbench_load_tools",
+    "UniProt_get_entry_by_accession"
+  ],
+  "contextBreakdown": null,
+  "tokenMeasurement": null
+}
