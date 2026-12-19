@@ -5,6 +5,9 @@ import { Catalog, type CatalogIndex } from '../registry/catalog.js'
 import { ToolUniverseAdapter, defaultAdapterConfig, type AdapterConfig } from '../adapter/tooluniverse.js'
 import { ToolLoader, ActivityLog, defaultLoaderConfig, type SchemaRecord } from '../runtime/loader.js'
 import { discover, routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
+import { SearchEngineV2 } from '../registry/search-v2.js'
+import { PluginStore } from './store.js'
+import { createWorkbenchRoutes } from './workbench.js'
 
 export const name = 'bioworkbench-dsh'
 export const inject = ['connection', 'tools', 'systemPrompt', 'skills', 'storage', 'agents']
@@ -44,14 +47,14 @@ export function apply(ctx: HostContext): void {
     logging: true,
     autoConnect: false,
   }
-  let adapter = new ToolUniverseAdapter(settings.backend)
-  let loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
+  const adapter = new ToolUniverseAdapter(settings.backend)
+  const loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
+  const store = new PluginStore()
+  const engine = new SearchEngineV2(catalog)
 
   const rebuildAdapter = () => {
-    loader.cleanupAll()
-    adapter.close().catch(() => {})
-    adapter = new ToolUniverseAdapter(settings.backend)
-    loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
+    loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
+    adapter.reconfigure(settings.backend).catch(() => {})
   }
 
   const ALLOWED_COMMANDS = new Set(['uvx', 'uv', 'tooluniverse', 'tooluniverse-smcp-stdio', 'tu', 'python', 'python3', 'node'])
@@ -284,6 +287,13 @@ export function apply(ctx: HostContext): void {
 
   // 会话 Agent 销毁时清理簿记（scoped 工具注册由 scope 自动回滚，disposer 幂等）。
   ;(ctx as any).on?.('agent/disposed', ({ agent }: any) => { if (agent?.session?.id) loader.cleanupSession(agent.session.id) })
+
+  // v0.2 工作台路由 + 执行持久化（每条真实执行落盘 execution-log.jsonl）
+  const origRecord = activity.record.bind(activity)
+  ;(activity as any).record = (e: any) => { const full = origRecord(e); try { store.appendJsonl('execution-log.jsonl', full) } catch { /* ignore */ } return full }
+  for (const r of createWorkbenchRoutes(ctx, { catalog, engine, adapter, loader, activity, store, settings, resolveAgent, sessionOf }, route, readBody)) {
+    ctx.effect(() => ctx.connection.fetch.register(r), `bioworkbench: route ${r.path}`)
+  }
 
   // ---- Entry skill ----
   try {

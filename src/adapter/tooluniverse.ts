@@ -190,6 +190,12 @@ export class ToolUniverseAdapter {
     this.setState('disconnected')
   }
 
+  /** 后端配置变更：复用同一实例，关闭旧连接，下次使用时按新配置重连（不产生悬空 loader）。 */
+  async reconfigure(config: AdapterConfig): Promise<void> {
+    this.config = config
+    await this.close()
+  }
+
   private textOf(result: unknown): string {
     const content = (result as any)?.content
     if (!Array.isArray(content)) return ''
