@@ -318,7 +318,7 @@ export function apply(ctx: HostContext): void {
     name: 'tool:bioworkbench',
     order: 620,
     text: ({ scope }) => !ctx.tools.get('bioworkbench_find_tools', scope) ? '' :
-      'BioWorkbench provides domain-aware access to 3000+ ToolUniverse biomedical research tools (genomics, proteomics, drug/target, disease, pathways, literature, etc.). For factual biomedical questions, call bioworkbench_find_tools with the task to discover candidate tools, then bioworkbench_load_tools to activate chosen tools so they become directly callable by name. Use bioworkbench_domains to see capabilities and bioworkbench_status to check the backend. Cite the database/source returned by each tool. Do not paste API keys in chat.',
+      'BioWorkbench provides domain-aware access to 3000+ ToolUniverse biomedical research tools (genomics, proteomics, drug/target, disease, pathways, literature, etc.). For factual biomedical questions, call bioworkbench_find_tools with the task to discover candidate tools, then bioworkbench_load_tools to activate chosen tools so they become directly callable by name, then CALL the loaded tool to obtain real database results. Never answer factual questions from tool descriptions alone — you must execute the loaded tool and cite the returned database/source. Use bioworkbench_domains to see capabilities and bioworkbench_status to check the backend. Prefer available tools; note any credentials/dependencies a tool requires. Do not paste API keys in chat.',
   }), 'bioworkbench: prompt')
 
   ctx.effect(() => () => { loader.cleanupAll(); adapter.close().catch(() => {}) }, 'bioworkbench: lifetime')
