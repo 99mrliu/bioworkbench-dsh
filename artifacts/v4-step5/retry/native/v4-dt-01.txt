@@ -1,0 +1,16 @@
+根据 ChEMBL 当前记录：
+
+| 项目 | 信息 |
+|---|---|
+| 药物 | **Gefitinib**（吉非替尼；Iressa、ZD1839） |
+| ChEMBL 化合物编号 | **[CHEMBL939](https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL939.json)** |
+| 主要靶点 | **表皮生长因子受体 EGFR**（又称 ERBB1、HER1） |
+| ChEMBL 靶点编号 | **[CHEMBL203](https://www.ebi.ac.uk/chembl/api/data/target/CHEMBL203.json)** |
+| 物种 | 人（*Homo sapiens*） |
+| UniProt | **P00533** |
+| 作用机制 | EGFR 抑制剂；直接相互作用，具有分子层面机制证据 |
+| 机制记录 | ChEMBL mechanism ID **244** |
+
+ChEMBL 的正式机制条目将 gefitinib 的作用描述为 **“Epidermal growth factor receptor erbB1 inhibitor”**，动作类型为 **INHIBITOR**。[机制来源](https://www.ebi.ac.uk/chembl/api/data/mechanism.json?molecule_chembl_id=CHEMBL939)
+
+注：其活性数据还关联到 HER2 等其他蛋白和多种细胞系，但 ChEMBL 正式收录的药物机制靶点为 **EGFR**。

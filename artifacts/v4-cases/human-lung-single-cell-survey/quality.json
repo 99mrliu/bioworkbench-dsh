@@ -1,0 +1,142 @@
+{
+  "case_id": "human-lung-single-cell-survey",
+  "generated_at": "2026-12-19T20:37:33+08:00",
+  "status": "pass",
+  "quality_status": "pass",
+  "qualified_dataset_count": 3,
+  "qualified_datasets": [
+    {
+      "canonical_id": "GSE227136",
+      "aliases": ["f14bc322-1322-4184-8d16-409557525ea5"],
+      "species": "Homo sapiens",
+      "tissue": "lung / primary human lung tissue",
+      "modality": "scRNA-seq",
+      "sources": ["CELLxGENE Discovery", "NCBI GEO"],
+      "record_ids": ["R001", "R002", "R003", "R004", "R005", "R006"],
+      "eligible": true
+    },
+    {
+      "canonical_id": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "aliases": [],
+      "returned_raw_data_links": ["E-MTAB-11528 (link only; not independently queried)"],
+      "species": "Homo sapiens",
+      "tissue": "lung",
+      "modality": "scRNA-seq",
+      "sources": ["CELLxGENE Discovery"],
+      "record_ids": ["R007", "R008", "R009", "R010", "R011", "R012"],
+      "eligible": true
+    },
+    {
+      "canonical_id": "GSE190889",
+      "aliases": [],
+      "species": "Homo sapiens",
+      "tissue": "IPF lung / distal honeycomb cysts",
+      "modality": "scRNA-seq",
+      "sources": ["NCBI GEO"],
+      "record_ids": ["R013", "R014", "R015", "R016", "R017"],
+      "eligible": true
+    }
+  ],
+  "checks": {
+    "schema": {
+      "status": "pass",
+      "records_total": 17,
+      "required_record_fields": ["category", "subject", "predicate", "value", "source_database", "source_identifier", "evidence_type", "source_url", "query_tool", "query_parameters", "observed_at", "confidence", "notes", "evidence_call_ids", "verification_status"],
+      "all_records_have_required_fields": true,
+      "all_evidence_call_ids_nonempty": true,
+      "query_parameters_and_observed_at_match_raw_trace": true
+    },
+    "field_completeness": {
+      "status": "pass",
+      "scope": "每个核心数据集均有稳定标识、标题、物种、肺组织关系、单细胞类型、来源链接；平台/规模和 PMID/DOI 在实际返回时填写，未返回时显式为 null。",
+      "missing_or_partial_record_ids": ["R005", "R009", "R011", "R012", "R014", "R015", "R017"],
+      "missing_values_were_not_imputed": true
+    },
+    "accession_deduplication": {
+      "status": "pass",
+      "unique_qualified_logical_datasets": 3,
+      "duplicate_aliases_not_counted": [{"canonical_id": "GSE227136", "alias": "f14bc322-1322-4184-8d16-409557525ea5", "basis": "CELLxGENE RAW_DATA link", "call_id": "call_01a28e45eed57071926d7ec4"}],
+      "scope_limit": "按逻辑数据集、accession/稳定 ID 和已返回别名去重；未进行表达矩阵或全样本级重叠检测。"
+    },
+    "species_tissue_modality_verification": {
+      "status": "pass",
+      "all_qualified_are_human": true,
+      "all_qualified_have_direct_lung_relationship": true,
+      "all_qualified_are_scrna_or_snrna": true,
+      "bulk_other_species_other_tissue_in_qualified_count": 0,
+      "per_dataset": [
+        {"id": "GSE227136", "human": "pass", "lung": "pass", "single_cell": "pass", "evidence_call_ids": ["call_01a28e45eed57071926d7ec4", "call_01a28e46768e79e084d7a998"]},
+        {"id": "350237e0-9f48-4cbd-9140-3b44495549f3", "human": "pass", "lung": "pass", "single_cell": "pass", "evidence_call_ids": ["call_01a28e46389a70c09cb9baec"]},
+        {"id": "GSE190889", "human": "pass", "lung": "pass", "single_cell": "pass", "evidence_call_ids": ["call_01a28e4675a47e539d43a72f"]}
+      ]
+    },
+    "cross_database_consistency": {
+      "status": "pass",
+      "handling": "检出并原样保留差异，没有把不同来源的数字合并为单一值。",
+      "dataset_id": "GSE227136",
+      "consistent": ["Homo sapiens", "lung", "scRNA-seq", "RAW_DATA link"],
+      "discrepant": {
+        "title": {"cellxgene": "Single-cell RNA-seq analysis of Interstitial Lung Disease (ILD) subtypes", "geo": "Cell type-specific and disease-associated eQTL in the human lung"},
+        "cell_count": {"cellxgene": 471905, "geo": 475047},
+        "individual_count": {"cellxgene": 114, "geo": 116}
+      },
+      "version_level_explanation_available": false
+    },
+    "source_verification": {
+      "status": "pass",
+      "independent_source_types_used": ["CELLxGENE Discovery", "NCBI GEO"],
+      "source_type_count": 2,
+      "all_core_facts_bound_to_real_calls": true,
+      "failed_scxa_hca_results_used_as_dataset_evidence": false,
+      "external_verification_added_by_this_curation": false
+    },
+    "minimum_three_qualified_datasets": {
+      "status": "pass",
+      "required": 3,
+      "observed": 3,
+      "borderline_or_mixed_candidates_used_to_reach_minimum": false
+    },
+    "second_source_cross_check": {
+      "status": "pass",
+      "checked_dataset": "GSE227136",
+      "first_source": "CELLxGENE Discovery / call_01a28e45eed57071926d7ec4",
+      "second_source": "NCBI GEO / call_01a28e46768e79e084d7a998",
+      "direct_cross_accession_link": true,
+      "coverage_note": "完成一个跨库独立详情核验；没有声称其余两个数据集均已第二来源验证。E-MTAB-11528 仅链接，不算独立 BioStudies 核验。"
+    },
+    "execution_trace": {
+      "status": "pass",
+      "all_raw_calls_included": true,
+      "raw_trace_call_count": 31,
+      "scientific_call_count": 17,
+      "scientific_call_limit": 24,
+      "within_limit": true,
+      "full_results_location": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json"
+    }
+  },
+  "excluded_or_not_counted_candidates": [
+    {"id": "9f222629-9e39-47d0-b83f-e08d610c7479", "disposition": "not_counted", "reason": "HLCA full 同时含鼻/气道并为49来源整合图谱；非无肺数据。", "call_id": "call_01a28e45efbe7751b11bbf1a"},
+    {"id": "066943a2-fdac-4b29-b348-40cede398e4e", "disposition": "not_counted", "reason": "HLCA core 为整合数据且含鼻/气道。", "call_id": "call_01a28e45efbe7751b11bbf1a"},
+    {"id": "f72958f5-7f42-4ebb-98da-445b0c6de516", "disposition": "not_counted", "reason": "Azimuth/HLCA 衍生整合数据且含鼻/气道，不作为独立原始研究。", "call_id": "call_01a28e45ee1b7f40a047856d"},
+    {"id": "GSE143706", "disposition": "not_counted", "reason": "有人正常/IPF lung scRNA-seq，但摘要还含 organoid/ALI，13个series GSM未逐样本确认均为原代肺组织。", "call_id": "call_01a28e46ae7a73b1a83edef7"},
+    {"id": "GSE274199", "disposition": "not_counted", "reason": "有人新鲜肺组织scRNA-seq，但69个GSM混合RNA/TCR/BCR/ATAC，不以混合总数凑目标。", "call_id": "call_01a28e46aed879c3964e28ab"},
+    {"id": "GSE137026", "disposition": "excluded", "reason": "体外肺成纤维细胞侵袭实验，不作为原代肺组织核心数据。", "call_id": "call_01a28e4675a47e539d43a72f"},
+    {"id": "GSE303413", "disposition": "excluded", "reason": "bulk RNA-seq。", "call_id": "call_01a28e46398174508085948d"},
+    {"id": "GSE352100", "disposition": "excluded", "reason": "human midbrain snRNA-seq，其他组织。", "call_id": "call_01a28e44b66575a182b3878f"},
+    {"id": "GSE313903", "disposition": "excluded", "reason": "Homo sapiens; Mus musculus 混合物种设计。", "call_id": "call_01a28e46398174508085948d"},
+    {"id": "GSE246650", "disposition": "excluded", "reason": "人iPSC衍生respiratory organoids。", "call_id": "call_01a28e46398174508085948d"},
+    {"id": "GSE310318", "disposition": "excluded", "reason": "人iPSC衍生lung organoids。", "call_id": "call_01a28e46398174508085948d"}
+  ],
+  "missing_and_uncertainty": [
+    {"record_id": "R005", "field": "platform_name", "value": null, "reason": "GEO platformtitle 为空，仅返回 GPL24676。"},
+    {"record_id": "R009", "field": "donor_count", "value": null, "reason": "所选胎肺 dataset 未返回供体数。"},
+    {"record_id": "R011", "field": "PMID", "value": null, "reason": "实际 CELLxGENE 调用未返回。"},
+    {"record_id": "R012", "field": "E-MTAB-11528 second-source verification", "value": null, "reason": "只有 RAW_DATA 链接，未调用 BioStudies。"},
+    {"record_id": "R014", "field": "cell_count", "value": null, "reason": "GSE190889 检索结果未返回。"},
+    {"record_id": "R015", "field": "platform", "value": null, "reason": "GSE190889 检索结果未返回。"},
+    {"record_id": "R017", "field": "DOI", "value": null, "reason": "GSE190889 检索结果未返回。"},
+    {"record_id": null, "field": "sample-level disjointness", "value": null, "reason": "未下载矩阵或全样本元数据；只保证逻辑数据集及已返回别名不重复。"}
+  ],
+  "unsupported_record_ids": [],
+  "pass_rationale": "三个核心数据集均逐项满足人类、肺组织、scRNA-seq/snRNA-seq；跨库别名只计一次；使用两类真实来源；全部记录有真实 callId、精确参数和时间；混合/不合格候选未进入核心计数；缺失未被编造。跨库数值差异和未独立核验项均已显式保留，而不是为 pass 隐去。"
+}

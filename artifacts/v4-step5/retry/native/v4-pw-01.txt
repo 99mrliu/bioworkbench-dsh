@@ -1,0 +1,30 @@
+人 **TP53**（UniProt：P04637；Reactome 核质实体：**R-HSA-69488**）在 Reactome 中参与以下 **22 条通路**：
+
+| 通路名称 | Reactome 编号 |
+|---|---|
+| **TP53 Regulates Metabolic Genes** | **R-HSA-5628897** |
+| Negative transcriptional regulation of urea cycle enzymes | R-HSA-9988426 |
+| Regulation of TP53 Degradation | R-HSA-6804757 |
+| Oxidative Stress Induced Senescence | R-HSA-2559580 |
+| Oncogene Induced Senescence | R-HSA-2559585 |
+| Regulation of TP53 Expression | R-HSA-6804754 |
+| Regulation of TP53 Activity through Phosphorylation | R-HSA-6804756 |
+| PKR-mediated signaling | R-HSA-9833482 |
+| Stabilization of p53 | R-HSA-69541 |
+| Regulation of PTEN gene transcription | R-HSA-8943724 |
+| DNA Damage/Telomere Stress Induced Senescence | R-HSA-2559586 |
+| Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks | R-HSA-5693565 |
+| G2/M DNA damage checkpoint | R-HSA-69473 |
+| Regulation of TP53 Activity through Methylation | R-HSA-6804760 |
+| Regulation of TP53 Activity through Association with Co-factors | R-HSA-6804759 |
+| Pre-NOTCH Transcription and Translation | R-HSA-1912408 |
+| RUNX3 regulates CDKN1A transcription | R-HSA-8941855 |
+| Factors involved in megakaryocyte development and platelet production | R-HSA-983231 |
+| Transcriptional Regulation by VENTX | R-HSA-8853884 |
+| Interleukin-4 and Interleukin-13 signaling | R-HSA-6785807 |
+| SUMOylation of transcription factors | R-HSA-3232118 |
+| Ub-specific processing proteases | R-HSA-5689880 |
+
+例如，可点击查看 [TP53 Regulates Metabolic Genes（R-HSA-5628897）](https://reactome.org/database/entities/R-HSA-5628897)。
+
+*数据来源：通过 ToolUniverse 调用 Reactome Content Service，查询物种为 Homo sapiens，实体 R-HSA-69488。*

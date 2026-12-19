@@ -1,0 +1,13 @@
+可用的公开数据集示例：
+
+**GSE136831 — IPF Cell Atlas**
+- **数据库**：NCBI Gene Expression Omnibus（GEO）
+- **登录号**：[GSE136831](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136831)
+- **物种**：人类（*Homo sapiens*）
+- **样本类型**：全肺组织解离样本的单细胞 RNA 测序
+- **研究内容**：包含特发性肺纤维化（IPF）、慢性阻塞性肺疾病（COPD）及对照肺组织
+- **测序平台**：10x Genomics Illumina NextSeq 500（GPL20301）
+- **数据规模**：78 个样本
+- **可用数据**：GEO 提供 MTX、RDS、TXT 格式补充文件，原始读段可通过 SRA 项目 SRP395406 获取
+
+该数据集适合研究人类肺组织细胞类型、免疫细胞以及肺纤维化相关表达变化。

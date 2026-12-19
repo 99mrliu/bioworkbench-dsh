@@ -1,0 +1,119 @@
+{
+  "case_id": "human-lung-single-cell-survey",
+  "generated_at": "2026-12-19T20:37:33+08:00",
+  "raw_evidence_path": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json",
+  "raw_case_path": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.json",
+  "records": [
+    {
+      "record_id": "R001",
+      "subject": "GSE227136",
+      "call_ids": ["call_01a28e45eed57071926d7ec4"],
+      "key_excerpts": [{"call_id": "call_01a28e45eed57071926d7ec4", "trace_index": 18, "excerpt": "datasets[0]: dataset_id=f14bc322-1322-4184-8d16-409557525ea5; name=Single-cell RNA-seq analysis of Interstitial Lung Disease (ILD) subtypes; tissues=[lung]; organisms=[Homo sapiens]; collection organisms[0].ontology_term_id=NCBITaxon:9606."}]
+    },
+    {
+      "record_id": "R002",
+      "subject": "GSE227136",
+      "call_ids": ["call_01a28e45eed57071926d7ec4", "call_01a28e46768e79e084d7a998"],
+      "key_excerpts": [
+        {"call_id": "call_01a28e45eed57071926d7ec4", "trace_index": 18, "excerpt": "links[0]: link_name=GSE227136; link_type=RAW_DATA; link_url=https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227136."},
+        {"call_id": "call_01a28e46768e79e084d7a998", "trace_index": 26, "excerpt": "result.200227136.accession=GSE227136; entrytype=GSE."}
+      ]
+    },
+    {
+      "record_id": "R003",
+      "subject": "GSE227136",
+      "call_ids": ["call_01a28e45eed57071926d7ec4"],
+      "key_excerpts": [{"call_id": "call_01a28e45eed57071926d7ec4", "trace_index": 18, "excerpt": "datasets[0].assays=[10x 5' v1, 10x 5' v2]; assay_count=2."}]
+    },
+    {
+      "record_id": "R004",
+      "subject": "GSE227136",
+      "call_ids": ["call_01a28e45eed57071926d7ec4"],
+      "key_excerpts": [{"call_id": "call_01a28e45eed57071926d7ec4", "trace_index": 18, "excerpt": "datasets[0].cell_count=471905. description: scRNA-seq profiles for 114 individuals, including 66 (58%) with ILD and 48 (42%) unaffected donors."}]
+    },
+    {
+      "record_id": "R005",
+      "subject": "GSE227136",
+      "call_ids": ["call_01a28e46768e79e084d7a998", "call_01a28e45eed57071926d7ec4"],
+      "key_excerpts": [
+        {"call_id": "call_01a28e46768e79e084d7a998", "trace_index": 26, "excerpt": "title=Cell type-specific and disease-associated eQTL in the human lung; taxon=Homo sapiens; gpl=24676; n_samples=127; bioproject=PRJNA945854; platformtitle is empty. summary: 475,047 cells from primary human lung tissue from 116 individuals, including 67 with PF and 49 unaffected donors."},
+        {"call_id": "call_01a28e45eed57071926d7ec4", "trace_index": 18, "excerpt": "对照来源为 cell_count=471905、description 中 114 individuals；与 GEO 的 475047/116 不同，未合并。"}
+      ]
+    },
+    {
+      "record_id": "R006",
+      "subject": "GSE227136",
+      "call_ids": ["call_01a28e46768e79e084d7a998", "call_01a28e45eed57071926d7ec4"],
+      "key_excerpts": [
+        {"call_id": "call_01a28e46768e79e084d7a998", "trace_index": 26, "excerpt": "pubmedids=[36993211, 38548990, 42231150]."},
+        {"call_id": "call_01a28e45eed57071926d7ec4", "trace_index": 18, "excerpt": "doi=10.1038/s41588-024-01702-0; publication.journal=Nat Genet; publication_year=2024."}
+      ]
+    },
+    {
+      "record_id": "R007",
+      "subject": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "call_ids": ["call_01a28e46389a70c09cb9baec"],
+      "key_excerpts": [{"call_id": "call_01a28e46389a70c09cb9baec", "trace_index": 21, "excerpt": "description: We profiled human embryonic and fetal lung immune cells using scRNA-seq. datasets[2]: dataset_id=350237e0-9f48-4cbd-9140-3b44495549f3; name=Fetal lung + Pan-fetal immune; tissues=[lung]; organisms=[Homo sapiens]; is_primary_data=[true,false]; collection tissue ontology=UBERON:0002048 and organism ontology=NCBITaxon:9606."}]
+    },
+    {
+      "record_id": "R008",
+      "subject": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "call_ids": ["call_01a28e46389a70c09cb9baec"],
+      "key_excerpts": [{"call_id": "call_01a28e46389a70c09cb9baec", "trace_index": 21, "excerpt": "datasets[2].assays=[10x 3' v2, 10x 5' transcription profiling, 10x 5' v1]."}]
+    },
+    {
+      "record_id": "R009",
+      "subject": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "call_ids": ["call_01a28e46389a70c09cb9baec"],
+      "key_excerpts": [{"call_id": "call_01a28e46389a70c09cb9baec", "trace_index": 21, "excerpt": "datasets[2].cell_count=670749；该 dataset 对象没有 donor_count/个体数字段。"}]
+    },
+    {
+      "record_id": "R010",
+      "subject": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "call_ids": ["call_01a28e46389a70c09cb9baec"],
+      "key_excerpts": [{"call_id": "call_01a28e46389a70c09cb9baec", "trace_index": 21, "excerpt": "doi=10.1126/sciimmunol.adf9988; publication.journal=Sci. Immunol.; publication_year=2023."}]
+    },
+    {
+      "record_id": "R011",
+      "subject": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "call_ids": ["call_01a28e46389a70c09cb9baec"],
+      "key_excerpts": [{"call_id": "call_01a28e46389a70c09cb9baec", "trace_index": 21, "excerpt": "返回对象含 doi 与 publication 元数据，但无 PMID/pubmed_id 字段；故 PMID 标为未返回，而非推断值。"}]
+    },
+    {
+      "record_id": "R012",
+      "subject": "350237e0-9f48-4cbd-9140-3b44495549f3",
+      "call_ids": ["call_01a28e46389a70c09cb9baec"],
+      "key_excerpts": [{"call_id": "call_01a28e46389a70c09cb9baec", "trace_index": 21, "excerpt": "links 中 link_type=RAW_DATA，link_url=https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11528；本次 trace 无 BioStudies 查询。"}]
+    },
+    {
+      "record_id": "R013",
+      "subject": "GSE190889",
+      "call_ids": ["call_01a28e4675a47e539d43a72f"],
+      "key_excerpts": [{"call_id": "call_01a28e4675a47e539d43a72f", "trace_index": 25, "excerpt": "datasets[0]: accession=GSE190889; title=Single cell RNA Sequencing Identifies G-protein Coupled Receptor 87 as a Basal Cell Marker Expressed in Distal Honeycomb Cysts in Idiopathic Pulmonary Fibrosis; organism=Homo sapiens. summary 以 Idiopathic Pulmonary Fibrosis (IPF) is a devastating and life-threatening lung disease 开头，并明确 IPF lung。"}]
+    },
+    {
+      "record_id": "R014",
+      "subject": "GSE190889",
+      "call_ids": ["call_01a28e4675a47e539d43a72f"],
+      "key_excerpts": [{"call_id": "call_01a28e4675a47e539d43a72f", "trace_index": 25, "excerpt": "GSE190889: n_samples=6; samples_returned=6; samples_truncated=false; GSM5733429/GSM5733430/GSM5733431/GSM5733432/GSM5733433/GSM5733434，标题分别为 Control/IPF；未返回 cell_count。"}]
+    },
+    {
+      "record_id": "R015",
+      "subject": "GSE190889",
+      "call_ids": ["call_01a28e4675a47e539d43a72f"],
+      "key_excerpts": [{"call_id": "call_01a28e4675a47e539d43a72f", "trace_index": 25, "excerpt": "GSE190889 检索条目含 accession/title/summary/organism/n_samples/date_published/pubmed_ids/samples 等字段，无 gpl/platform 字段。"}]
+    },
+    {
+      "record_id": "R016",
+      "subject": "GSE190889",
+      "call_ids": ["call_01a28e4675a47e539d43a72f"],
+      "key_excerpts": [{"call_id": "call_01a28e4675a47e539d43a72f", "trace_index": 25, "excerpt": "GSE190889.pubmed_ids=[35604813]."}]
+    },
+    {
+      "record_id": "R017",
+      "subject": "GSE190889",
+      "call_ids": ["call_01a28e4675a47e539d43a72f"],
+      "key_excerpts": [{"call_id": "call_01a28e4675a47e539d43a72f", "trace_index": 25, "excerpt": "GSE190889 检索条目无 doi/DOI 字段；因此 DOI=null（未返回）。"}]
+    }
+  ]
+}

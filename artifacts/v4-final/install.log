@@ -1,0 +1,12 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Packages: +93
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: <USER_HOME>/Library/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 93, reused 93, downloaded 0, added 93, done
+
+dependencies:
++ bioworkbench-dsh 0.3.0
+
+Done in 819ms using pnpm v11.28.5

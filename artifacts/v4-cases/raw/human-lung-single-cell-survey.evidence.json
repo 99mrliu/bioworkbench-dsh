@@ -1,0 +1,614 @@
+{
+ "case_id": "human-lung-single-cell-survey",
+ "sessionPath": "<DSH_SESSIONS_ROOT>/session-7536b905-c51b-43fd-9b06-6b0a0f6642e0/session.v4.jsonl.zstd",
+ "generatedAt": "2026-12-19T13:01:01.764Z",
+ "toolVersion": "ToolUniverse v4.2.10 / BioWorkbench v0.3.0",
+ "trace": [
+  {
+   "index": 1,
+   "observedAt": "2026-12-19T12:26:24.989Z",
+   "callId": "call_01a28e4484777a72a476345b",
+   "name": "skill",
+   "arguments": {
+    "name": "bioworkbench"
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "[release-removed: third-party response payload omitted; sha256=fb0957297586ec94270eae20b9386ace75de3e42412c410ca1803e8b2c07ba31]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 2,
+   "observedAt": "2026-12-19T12:26:27.829Z",
+   "callId": "call_01a28e448cff79b1aa8a147f",
+   "name": "bioworkbench_status",
+   "arguments": {},
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 3,
+   "observedAt": "2026-12-19T12:26:27.838Z",
+   "callId": "call_01a28e448d297ad198b345bb",
+   "name": "todo_write",
+   "arguments": {
+    "todos": [
+     {
+      "content": "发现 CELLxGENE、GEO、Single Cell Expression Atlas 或 HCA 检索工具",
+      "status": "in_progress"
+     },
+     {
+      "content": "执行跨库检索并筛选至少三个互不重复的人肺单细胞/单核数据集",
+      "status": "pending"
+     },
+     {
+      "content": "核验标识、平台/规模、PMID/DOI 并整理中文 Markdown 与合法 JSON",
+      "status": "pending"
+     }
+    ]
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "Updated todo list: 2 pending, 1 in progress, 0 completed.",
+   "resultTruncated": false
+  },
+  {
+   "index": 4,
+   "observedAt": "2026-12-19T12:26:31.142Z",
+   "callId": "call_01a28e4497777883aeb96c19",
+   "name": "bioworkbench_find_tools",
+   "arguments": {
+    "task": "Find CELLxGENE datasets human lung single-cell RNA sequencing and query dataset metadata",
+    "domains": [
+     "single_cell"
+    ],
+    "limit": 8
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"intent\":{\"id\":\"dataset_discovery\",\"label\":{\"zh\":\"组学数据集发现\",\"en\":\"Omics dataset discovery\"},\"species\":[\"human\"],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1198,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"CxGDisc_search_datasets\",\"nameEn\":\"Search CELLxGENE Discover datasets\",\"description\":\"Search CellxGene Discovery single-cell RNA-seq datasets by tissue, disease, organism, or cell type, sorted by cell count descending, with exact totals and pagination fields.\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_cell_metadata\",\"nameEn\":\"Get CELLxGENE Census cell metadata\",\"description\":\"Query human or mouse single-cell metadata from CELLxGENE Census using filters such as tissue, cell type, and disease, returning cell type, tissue, disease, and donor information. An obs_value_filter i\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CxGDisc_get_collection\",\"nameEn\":\"Get CELLxGENE Discover collection details\",\"description\":\"Retrieve detailed information for a CellxGene Discovery collection by ID, including all datasets and every tissue, disease, organism, cell-type, and assay label without truncating cell-type lists.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_cellxgene_census_info\",\"nameEn\":\"Get CELLxGENE Census info\",\"description\":\"Returns comprehensive information about cellxgene-census for accessing CELLxGENE Census single-cell data.\",\"domains\":[\"general_scientific\",\"single_cell\"],\"category\":\"software_genomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CxGDisc_list_collections\",\"nameEn\":\"List CELLxGENE Discover collections\",\"description\":\"List curated single-cell RNA-seq collections from CZI CellxGene Discovery, returning collection names, full descriptions, DOIs, dataset counts, total cell counts, curator information, and exact pagina\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_download_h5ad\",\"nameEn\":\"Download CELLxGENE H5AD files\",\"description\":\"Download original H5AD (AnnData) files or retrieve their URIs for CELLxGENE Discover datasets, enabling access to unprocessed data, complete metadata, and analysis results.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_expression_data\",\"nameEn\":\"Get CELLxGENE Census expression data\",\"description\":\"Query gene expression data from CELLxGENE Census using cell/tissue and gene filters, returning an AnnData summary with dimensions and metadata. At least one filter is required to avoid timeouts.\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_gene_metadata\",\"nameEn\":\"Get CELLxGENE Census gene metadata\",\"description\":\"Query gene metadata from CELLxGENE Census, returning gene symbols, Ensembl IDs, feature types, and summary statistics, with filtering by gene name or feature type.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 5,
+   "observedAt": "2026-12-19T12:26:31.159Z",
+   "callId": "call_01a28e4498cd7443b52703cc",
+   "name": "bioworkbench_find_tools",
+   "arguments": {
+    "task": "Search NCBI GEO for human lung single-cell or single-nucleus RNA-seq datasets and metadata",
+    "domains": [
+     "single_cell",
+     "genomics"
+    ],
+    "limit": 8
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"intent\":{\"id\":\"dataset_discovery\",\"label\":{\"zh\":\"组学数据集发现\",\"en\":\"Omics dataset discovery\"},\"species\":[\"human\"],\"entities\":[\"NCBI\",\"GEO\"]},\"total\":8,\"debug\":{\"keywordCount\":1217,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"GEO_search_rnaseq_datasets\",\"nameEn\":\"Search GEO RNA-seq datasets\",\"description\":\"Search NCBI GEO GSE series for RNA-seq datasets, returning accessions, summaries, exact totals, pagination fields, and associated GSM samples.\",\"domains\":[\"epigenomics\",\"transcriptomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GTEx_get_single_nucleus_expression\",\"nameEn\":\"Get GTEx single-nucleus expression\",\"description\":\"Return cell-type-resolved gene expression from the GTEx snRNA-seq pilot dataset: detail mode gives per-cell-type means, medians, cell counts, and zero counts, while summary mode gives tissue-by-cell-t\",\"domains\":[\"transcriptomics\"],\"category\":\"gtex_v2\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_atacseq_datasets\",\"nameEn\":\"Search GEO ATAC-seq datasets\",\"description\":\"Search NCBI GEO GSE series for ATAC-seq datasets, returning accessions, summaries, total counts, pagination state, and associated GSM sample information.\",\"domains\":[\"epigenomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_chipseq_datasets\",\"nameEn\":\"Search GEO ChIP-seq datasets\",\"description\":\"Search NCBI GEO GSE series for ChIP-seq datasets, returning accessions, summaries, total counts, pagination state, and associated GSM sample information.\",\"domains\":[\"epigenomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"geo_search_datasets\",\"nameEn\":\"Search GEO datasets\",\"description\":\"Search GEO datasets by query, organism, study type, or platform with NCBI ESearch offset pagination, returning total results, returned count, has_more, and next_offset.\",\"domains\":[\"transcriptomics\"],\"category\":\"geo\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_velocyto_info\",\"nameEn\":\"Get velocyto info\",\"description\":\"Returns package information about velocyto, an RNA velocity analysis package for single-cell RNA-seq data.\",\"domains\":[\"single_cell\",\"general_scientific\",\"transcriptomics\"],\"category\":\"software_single_cell\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_methylation_datasets\",\"nameEn\":\"Search GEO DNA methylation datasets\",\"description\":\"Search NCBI GEO GSE series for DNA methylation datasets, returning accessions, summaries, exact totals, pagination fields, and associated GSM samples.\",\"domains\":[\"epigenomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CxGDisc_search_datasets\",\"nameEn\":\"Search CELLxGENE Discover datasets\",\"description\":\"Search CellxGene Discovery single-cell RNA-seq datasets by tissue, disease, organism, or cell type, sorted by cell count descending, with exact totals and pagination fields.\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 6,
+   "observedAt": "2026-12-19T12:26:31.173Z",
+   "callId": "call_01a28e449a4b78f2b5265317",
+   "name": "bioworkbench_find_tools",
+   "arguments": {
+    "task": "Query Single Cell Expression Atlas human lung single-cell experiments metadata",
+    "domains": [
+     "single_cell"
+    ],
+    "limit": 8
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"intent\":{\"id\":\"dataset_discovery\",\"label\":{\"zh\":\"组学数据集发现\",\"en\":\"Omics dataset discovery\"},\"species\":[\"human\"],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1163,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"SCXA_list_experiments\",\"nameEn\":\"List Single Cell Expression Atlas experiments\",\"description\":\"List Single Cell Expression Atlas experiments using the original ToolUniverse Single Cell Expression Atlas operation.\",\"domains\":[\"single_cell\",\"transcriptomics\"],\"category\":\"scxa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"SCXA_search_gene\",\"nameEn\":\"Search Single Cell Expression Atlas gene\",\"description\":\"Search Single Cell Expression Atlas gene using the original ToolUniverse Single Cell Expression Atlas operation.\",\"domains\":[\"single_cell\",\"transcriptomics\"],\"category\":\"scxa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"SCXA_get_cluster_marker_genes\",\"nameEn\":\"Get Single Cell Expression Atlas cluster marker genes\",\"description\":\"Get Single Cell Expression Atlas cluster marker genes using the original ToolUniverse Single Cell Expression Atlas operation.\",\"domains\":[\"single_cell\"],\"category\":\"scxa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ExpressionAtlas_search_experiments\",\"nameEn\":\"Search Expression Atlas experiments\",\"description\":\"Search all baseline and differential-expression experiments in EBI Expression Atlas with offset pagination; condition performs text filtering while gene is only a text-search coincidence.\",\"domains\":[\"transcriptomics\"],\"category\":\"expression_atlas\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"hca_search_projects\",\"nameEn\":\"Search Human Cell Atlas projects\",\"description\":\"Search single-cell projects in the Human Cell Atlas Data Coordination Platform, filtering by organ and disease state.\",\"domains\":[\"disease_phenotype\",\"single_cell\"],\"category\":\"hca_tools\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GxA_list_experiments\",\"nameEn\":\"List Expression Atlas experiments\",\"description\":\"List gene expression experiments from the EBI Gene Expression Atlas in resumable pages, filterable by species and experiment type, with exact post-filter totals and next-page offsets.\",\"domains\":[\"transcriptomics\"],\"category\":\"gxa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_comparative_expression_by_gene_and_cellline\",\"nameEn\":\"Get HPA comparative expression by gene and cell line\",\"description\":\"Compare a gene's expression level between a specified cell line and healthy tissues using the gene name and cell line name.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_rna_expression_by_source\",\"nameEn\":\"Get HPA RNA expression by source\",\"description\":\"Retrieve Human Protein Atlas RNA expression for a gene in a specified biological source, supporting tissue, blood, brain, and single-cell sources with expression units taken from HPA column headers.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 7,
+   "observedAt": "2026-12-19T12:26:34.690Z",
+   "callId": "call_01a28e44a8787400a3bc1590",
+   "name": "bioworkbench_load_tools",
+   "arguments": {
+    "tools": [
+     "CxGDisc_search_datasets",
+     "GEO_search_rnaseq_datasets",
+     "geo_search_datasets",
+     "SCXA_list_experiments",
+     "hca_search_projects"
+    ]
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"loaded\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\"]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 8,
+   "observedAt": "2026-12-19T12:26:38.594Z",
+   "callId": "call_01a28e44b57b75d2875734c2",
+   "name": "CxGDisc_search_datasets",
+   "arguments": {
+    "tissue": "lung",
+    "organism": "Homo sapiens",
+    "limit": 30
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=ce12e5cc91720ca265507648f16ee226c99c583d1e2f72ae1198dc095dd1e94c]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 9,
+   "observedAt": "2026-12-19T12:26:40.483Z",
+   "callId": "call_01a28e44b66575a182b3878f",
+   "name": "GEO_search_rnaseq_datasets",
+   "arguments": {
+    "organism": "Homo sapiens",
+    "query": "lung single-cell OR single-nucleus RNA-seq",
+    "limit": 30
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=ae6bcf88b1407c4d5e6201b87de3775f7c6ba8e3d76ad1b345afbad10cc2e220]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 10,
+   "observedAt": "2026-12-19T12:26:42.461Z",
+   "callId": "call_01a28e44b7b175d1b92795c5",
+   "name": "SCXA_list_experiments",
+   "arguments": {
+    "species": "Homo sapiens",
+    "keyword": "lung",
+    "limit": 40
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": true,
+   "success": false,
+   "result": "Error: tool call timed out after 60000ms",
+   "resultTruncated": false
+  },
+  {
+   "index": 11,
+   "observedAt": "2026-12-19T12:27:42.468Z",
+   "callId": "call_01a28e44b88a7822b9bff675",
+   "name": "hca_search_projects",
+   "arguments": {
+    "organ": "lung",
+    "limit": 20
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": false,
+   "result": "{\"status\":\"error\",\"error\":\"HTTPSConnectionPool(host='service.azul.data.humancellatlas.org', port=443): Max retries exceeded with url: /index/projects?size=20&filters=%7B%22organ%22%3A+%7B%22is%22%3A+%5B%22lung%22%5D%7D%7D (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}",
+   "resultTruncated": false
+  },
+  {
+   "index": 12,
+   "observedAt": "2026-12-19T12:27:47.380Z",
+   "callId": "call_01a28e45c23d7733a5a8bd3b",
+   "name": "bioworkbench_find_tools",
+   "arguments": {
+    "task": "Get GEO series metadata summary platform publication PMID DOI by GSE accession",
+    "limit": 10
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"intent\":{\"id\":\"literature_search\",\"label\":{\"zh\":\"文献检索\",\"en\":\"Literature search\"},\"species\":[],\"entities\":[\"GEO\",\"PMID\",\"DOI\",\"GSE\"]},\"total\":10,\"debug\":{\"keywordCount\":1016,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"GEO_get_dataset_details\",\"nameEn\":\"Get GEO dataset details\",\"description\":\"Retrieve detailed GEO dataset metadata by GSE accession, including title, summary, experiment type, platform, organism, sample count, publication date, and supplementary data links.\",\"domains\":[\"epigenomics\",\"literature_evidence\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_rnaseq_datasets\",\"nameEn\":\"Search GEO RNA-seq datasets\",\"description\":\"Search NCBI GEO GSE series for RNA-seq datasets, returning accessions, summaries, exact totals, pagination fields, and associated GSM samples.\",\"domains\":[\"epigenomics\",\"transcriptomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_methylation_datasets\",\"nameEn\":\"Search GEO DNA methylation datasets\",\"description\":\"Search NCBI GEO GSE series for DNA methylation datasets, returning accessions, summaries, exact totals, pagination fields, and associated GSM samples.\",\"domains\":[\"epigenomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"geo_list_supplementary_files\",\"nameEn\":\"List GEO supplementary files\",\"description\":\"List downloadable supplementary or raw files for a GEO Series or Sample, returning file name, byte size, type, modification time, and direct download URL.\",\"domains\":[\"transcriptomics\"],\"category\":\"geo\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_atacseq_datasets\",\"nameEn\":\"Search GEO ATAC-seq datasets\",\"description\":\"Search NCBI GEO GSE series for ATAC-seq datasets, returning accessions, summaries, total counts, pagination state, and associated GSM sample information.\",\"domains\":[\"epigenomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"GEO_search_chipseq_datasets\",\"nameEn\":\"Search GEO ChIP-seq datasets\",\"description\":\"Search NCBI GEO GSE series for ChIP-seq datasets, returning accessions, summaries, total counts, pagination state, and associated GSM sample information.\",\"domains\":[\"epigenomics\"],\"category\":\"epigenomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"geo_get_dataset_info\",\"nameEn\":\"Get GEO dataset info\",\"description\":\"Retrieve detailed information for a specific GEO dataset, including title, summary, and metadata.\",\"domains\":[\"transcriptomics\"],\"category\":\"geo\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"TCIA_get_series_metadata\",\"nameEn\":\"Get TCIA series metadata\",\"description\":\"Get TCIA series metadata using the original ToolUniverse TCIA operation.\",\"domains\":[\"genomics\",\"disease_phenotype\"],\"category\":\"tcia\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"geo_search_datasets\",\"nameEn\":\"Search GEO datasets\",\"description\":\"Search GEO datasets by query, organism, study type, or platform with NCBI ESearch offset pagination, returning total results, returned count, has_more, and next_offset.\",\"domains\":[\"transcriptomics\"],\"category\":\"geo\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"geo_get_sample_info\",\"nameEn\":\"Get GEO sample info\",\"description\":\"Retrieve sample information for a GEO dataset, including sample characteristics and experimental conditions.\",\"domains\":[\"transcriptomics\"],\"category\":\"geo\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 13,
+   "observedAt": "2026-12-19T12:27:47.398Z",
+   "callId": "call_01a28e45c36f7cd0b272d8c4",
+   "name": "bioworkbench_find_tools",
+   "arguments": {
+    "task": "Get CELLxGENE Discover dataset details collection DOI publication links",
+    "limit": 10
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"intent\":{\"id\":\"literature_search\",\"label\":{\"zh\":\"文献检索\",\"en\":\"Literature search\"},\"species\":[],\"entities\":[\"DOI\"]},\"total\":10,\"debug\":{\"keywordCount\":633,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"CxGDisc_get_collection\",\"nameEn\":\"Get CELLxGENE Discover collection details\",\"description\":\"Retrieve detailed information for a CellxGene Discovery collection by ID, including all datasets and every tissue, disease, organism, cell-type, and assay label without truncating cell-type lists.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CxGDisc_list_collections\",\"nameEn\":\"List CELLxGENE Discover collections\",\"description\":\"List curated single-cell RNA-seq collections from CZI CellxGene Discovery, returning collection names, full descriptions, DOIs, dataset counts, total cell counts, curator information, and exact pagina\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CxGDisc_search_datasets\",\"nameEn\":\"Search CELLxGENE Discover datasets\",\"description\":\"Search CellxGene Discovery single-cell RNA-seq datasets by tissue, disease, organism, or cell type, sorted by cell count descending, with exact totals and pagination fields.\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_discovery\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_cellxgene_census_info\",\"nameEn\":\"Get CELLxGENE Census info\",\"description\":\"Returns comprehensive information about cellxgene-census for accessing CELLxGENE Census single-cell data.\",\"domains\":[\"general_scientific\",\"single_cell\"],\"category\":\"software_genomics\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_presence_matrix\",\"nameEn\":\"Get CELLxGENE Census presence matrix\",\"description\":\"Retrieve the feature presence matrix showing which genes are measured in which datasets, returning sparse matrix dimensions and density for assessing data completeness and selecting datasets.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_download_h5ad\",\"nameEn\":\"Download CELLxGENE H5AD files\",\"description\":\"Download original H5AD (AnnData) files or retrieve their URIs for CELLxGENE Discover datasets, enabling access to unprocessed data, complete metadata, and analysis results.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenNeuro_get_dataset\",\"nameEn\":\"Get OpenNeuro dataset details\",\"description\":\"Retrieve full metadata for an OpenNeuro dataset by dataset ID, including modalities, tasks, subject list, BIDS version, authors, DOI, README, and download statistics.\",\"domains\":[\"general_scientific\"],\"category\":\"openneuro\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_embeddings\",\"nameEn\":\"Get CELLxGENE Census embeddings\",\"description\":\"Access pre-calculated cell embeddings such as scVI and Geneformer from CELLxGENE Census, returning available embedding names or specific embedding data for visualization and cell similarity analysis.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_census_versions\",\"nameEn\":\"Get CELLxGENE Census versions\",\"description\":\"List available CELLxGENE Census versions with release dates and descriptions, helping users select stable or latest builds and understand data updates.\",\"domains\":[\"genomics\",\"single_cell\",\"transcriptomics\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CELLxGENE_get_gene_metadata\",\"nameEn\":\"Get CELLxGENE Census gene metadata\",\"description\":\"Query gene metadata from CELLxGENE Census, returning gene symbols, Ensembl IDs, feature types, and summary statistics, with filtering by gene name or feature type.\",\"domains\":[\"genomics\",\"single_cell\"],\"category\":\"cellxgene_census\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 14,
+   "observedAt": "2026-12-19T12:27:51.788Z",
+   "callId": "call_01a28e45d6de7ce0ad6d820c",
+   "name": "bioworkbench_load_tools",
+   "arguments": {
+    "tools": [
+     "GEO_get_dataset_details",
+     "CxGDisc_get_collection"
+    ]
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"loaded\":[\"GEO_get_dataset_details\",\"CxGDisc_get_collection\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\",\"GEO_get_dataset_details\",\"CxGDisc_get_collection\"]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 15,
+   "observedAt": "2026-12-19T12:27:59.013Z",
+   "callId": "call_01a28e45eb997350944d4b45",
+   "name": "GEO_search_rnaseq_datasets",
+   "arguments": {
+    "organism": "Homo sapiens",
+    "query": "human lung[Title/Abstract] AND (single-cell[Title/Abstract] OR single-nucleus[Title/Abstract])",
+    "limit": 50
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": false,
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to API. Check network connectivity.\"}",
+   "resultTruncated": false
+  },
+  {
+   "index": 16,
+   "observedAt": "2026-12-19T12:27:59.404Z",
+   "callId": "call_01a28e45ec9278c1a068f05c",
+   "name": "geo_search_datasets",
+   "arguments": {
+    "organism": "Homo sapiens",
+    "query": "human lung[Title/Abstract] AND (single-cell[Title/Abstract] OR single-nucleus[Title/Abstract])",
+    "record_type": "series",
+    "study_type": "Expression profiling by high throughput sequencing",
+    "limit": 100
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": false,
+   "result": "[release-removed: third-party response payload omitted; sha256=11468ed146e6f0af214078c528ee7f34c3a4dcba52e250384123bb2e3373a2c5]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 17,
+   "observedAt": "2026-12-19T12:27:59.744Z",
+   "callId": "call_01a28e45ee1b7f40a047856d",
+   "name": "CxGDisc_get_collection",
+   "arguments": {
+    "collection_id": "2f75d249-1bec-459b-bf2b-b86221097ced"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=f96d27b38190518b8d01a9d0dc2c059a3e2a50367700f6bdf99681051fc07416]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 18,
+   "observedAt": "2026-12-19T12:28:01.060Z",
+   "callId": "call_01a28e45eed57071926d7ec4",
+   "name": "CxGDisc_get_collection",
+   "arguments": {
+    "collection_id": "07e12576-b41b-4350-adfc-059bfc4328ea"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=280dba951cb15e80ecc00dfbf028ebfec322c252e6f642d6e394c64c2298790d]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 19,
+   "observedAt": "2026-12-19T12:28:02.202Z",
+   "callId": "call_01a28e45efbe7751b11bbf1a",
+   "name": "CxGDisc_get_collection",
+   "arguments": {
+    "collection_id": "6f6d381a-7701-4781-935c-db10d30de293"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=175351a8d86e6c747ea5968f00c476f8322343df5ba6295ab8b870ae6cc9401c]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 20,
+   "observedAt": "2026-12-19T12:28:17.032Z",
+   "callId": "call_01a28e46380e7ba293d05596",
+   "name": "GEO_get_dataset_details",
+   "arguments": {
+    "geo_id": "227136"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": false,
+   "result": "{\"status\":\"error\",\"error\":\"Dataset with ID '227136' not found in GEO\"}",
+   "resultTruncated": false
+  },
+  {
+   "index": 21,
+   "observedAt": "2026-12-19T12:28:17.716Z",
+   "callId": "call_01a28e46389a70c09cb9baec",
+   "name": "CxGDisc_get_collection",
+   "arguments": {
+    "collection_id": "ec329aed-22bc-4d6e-8935-8282dcb1acac"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=53e9c2d7bd0df85228296c7baf9f91620d0d54ed133610a5dc59efd85c3bb193]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 22,
+   "observedAt": "2026-12-19T12:28:18.885Z",
+   "callId": "call_01a28e46398174508085948d",
+   "name": "GEO_search_rnaseq_datasets",
+   "arguments": {
+    "organism": "Homo sapiens",
+    "query": "human lung single-cell RNA sequencing",
+    "limit": 40
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=14e9ab94cdae26c2f608c35703cb7055c41c1438c233567d2f43b8f4389f21a5]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 23,
+   "observedAt": "2026-12-19T12:28:28.529Z",
+   "callId": "call_01a28e4666eb77d299ce1027",
+   "name": "bioworkbench_load_tools",
+   "arguments": {
+    "tools": [
+     "geo_get_dataset_info"
+    ]
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "{\"loaded\":[\"geo_get_dataset_info\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\",\"GEO_get_dataset_details\",\"CxGDisc_get_collection\",\"geo_get_dataset_info\"]}",
+   "resultTruncated": false
+  },
+  {
+   "index": 24,
+   "observedAt": "2026-12-19T12:28:33.516Z",
+   "callId": "call_01a28e4675107991ac216b43",
+   "name": "GEO_get_dataset_details",
+   "arguments": {
+    "geo_id": "274199"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": false,
+   "result": "{\"status\":\"error\",\"error\":\"Dataset with ID '274199' not found in GEO\"}",
+   "resultTruncated": false
+  },
+  {
+   "index": 25,
+   "observedAt": "2026-12-19T12:28:34.491Z",
+   "callId": "call_01a28e4675a47e539d43a72f",
+   "name": "GEO_search_rnaseq_datasets",
+   "arguments": {
+    "organism": "Homo sapiens",
+    "query": "interstitial lung disease single-cell RNA-seq subtypes",
+    "limit": 15
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=68d6a0a1c5eb692703f8b6804930561e2cfd236828de20ff1d45b181e7c14ac1]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 26,
+   "observedAt": "2026-12-19T12:28:36.749Z",
+   "callId": "call_01a28e46768e79e084d7a998",
+   "name": "geo_get_dataset_info",
+   "arguments": {
+    "dataset_id": "GSE227136"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=a2051576487c2530cf55b0ecd081ec5b5b1fb79c48bf31c6a871c9acbb6cad29]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 27,
+   "observedAt": "2026-12-19T12:28:47.445Z",
+   "callId": "call_01a28e46ae7a73b1a83edef7",
+   "name": "geo_get_dataset_info",
+   "arguments": {
+    "dataset_id": "GSE143706"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=d3fa0a278554148bba2179cf14a17b52fe8c0f00b7dd2952d2786685f601044c]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 28,
+   "observedAt": "2026-12-19T12:28:48.349Z",
+   "callId": "call_01a28e46aed879c3964e28ab",
+   "name": "geo_get_dataset_info",
+   "arguments": {
+    "dataset_id": "GSE274199"
+   },
+   "scientific": true,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": true,
+   "result": "[release-removed: third-party response payload omitted; sha256=f2bfbdfe999682f5d0fa61fc6eced61e6ebcaf0480e2f5d83b71f71843569c2d]",
+   "resultTruncated": false,
+   "_releaseSanitization": {
+    "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "index": 29,
+   "observedAt": "2026-12-19T12:28:49.931Z",
+   "callId": "call_01a28e46af5478b089a7ac13",
+   "name": "bash",
+   "arguments": {
+    "command": "date -Iseconds",
+    "description": "Record current observation time in timezone"
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "2026-12-19T20:28:49+08:00\n",
+   "resultTruncated": false
+  },
+  {
+   "index": 30,
+   "observedAt": "2026-12-19T12:29:05.851Z",
+   "callId": "call_01a28e46f1ae7e61b73cbb25",
+   "name": "todo_write",
+   "arguments": {
+    "todos": [
+     {
+      "content": "发现 CELLxGENE、GEO、Single Cell Expression Atlas 或 HCA 检索工具",
+      "status": "completed"
+     },
+     {
+      "content": "执行跨库检索并筛选至少三个互不重复的人肺单细胞/单核数据集",
+      "status": "completed"
+     },
+     {
+      "content": "核验标识、平台/规模、PMID/DOI 并整理中文 Markdown 与合法 JSON",
+      "status": "in_progress"
+     }
+    ]
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "Updated todo list: 0 pending, 1 in progress, 2 completed.",
+   "resultTruncated": false
+  },
+  {
+   "index": 31,
+   "observedAt": "2026-12-19T12:29:20.592Z",
+   "callId": "call_01a28e472efb7543be995996",
+   "name": "todo_write",
+   "arguments": {
+    "todos": [
+     {
+      "content": "发现 CELLxGENE、GEO、Single Cell Expression Atlas 或 HCA 检索工具",
+      "status": "completed"
+     },
+     {
+      "content": "执行跨库检索并筛选至少三个互不重复的人肺单细胞/单核数据集",
+      "status": "completed"
+     },
+     {
+      "content": "核验标识、平台/规模、PMID/DOI 并整理中文 Markdown 与合法 JSON",
+      "status": "completed"
+     }
+    ]
+   },
+   "scientific": false,
+   "matchStatus": "matched",
+   "isError": false,
+   "success": null,
+   "result": "Updated todo list: 0 pending, 0 in progress, 3 completed.",
+   "resultTruncated": false
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "5ec916fd46975fcc48403d75beca9a81ed6eca45d16b1b1c1a987db6db848a33",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}

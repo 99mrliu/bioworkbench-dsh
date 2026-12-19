@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.4 — Scientific Validation Edition (2026-12-19)
+
+基于冻结的 v0.3.0 轻量插件完成真实科学验证；插件版本与检索算法均未改变，未根据本轮结果调参，也未引入新的 Embedding、Reranker 或向量数据库。
+
+### 60×2 真实 Agent A/B 与重复实验
+- DeepSeek 主模型配额耗尽后，A/B 两组统一改用 `stepfun/step-5` High。120 个首轮独立会话均核对原始问题、主模型 High 请求、完成状态和最终回答。
+- 主动工具调用率两组均 100%；相关工具选择率原生 96.7%、BioWorkbench 100%；专用工具至少一次正常返回率原生 86.7%、BioWorkbench 96.7%。
+- 六领域独立科研评审后，最终任务完成率两组均 56/60（93.3%）：本轮没有回答完成率优势。通路组原生 9/10、BioWorkbench 8/10，失败和附加科学错误均保留。
+- 总工具调用 868→742，输出 Token 151035→100404，总 Token（含缓存口径）41420452→17526882；输入 Token 3233961→3891246，耗时中位数 28.5→33.5 秒，未宣称全面上下文优势。
+- 六领域各一题的第二轮共 12 个独立会话，11/12 保持成功；B 组 v4-pw-01 将 Reactome 原始 46 条误写为 54 条，记为部分正确。
+- 产物：artifacts/v4-step5/{results.jsonl,results.csv,summary.json,REPORT.md} 与 retry/{results.jsonl,results.csv,summary.json,REPEAT.md}。
+
+### 三个真实科研案例与数据质量
+- TP53：24 条记录、39 次调用，12 成功 7 失败，质量 partial；涵盖 HGNC/Ensembl/NCBI/UniProt/InterPro/RCSB/Reactome/PubMed。
+- EGFR/NSCLC：15 条记录、42 次调用，8 成功 6 失败，质量 partial；数据库关联不写成实验因果。
+- 人肺单细胞：17 条记录、31 次调用，11 成功 6 失败，质量 pass；严格得到 3 个合格且不重复的人肺 scRNA-seq 数据集。
+- 每案均交付 case.json、records.csv、report.md、evidence.json、execution-trace.json/.csv、quality.json；Schema、完整性、去重、跨库一致性、来源、第二来源和不确定性检查见 docs/data-quality-v04.md。
+
+### 审计与复跑可靠性
+- 分析器强制唯一 session/path、原始问题绑定、主模型 High、首个 completed turn 和 Token 同源核对；缺失 Token 为 null，并输出 knownCount/partialSum 与勾稽差异。
+- 案例驱动器按 callId 唯一匹配结果，结构化错误 fail-closed，参数/结果/错误递归脱敏；三案例补充完整 Token coverage。
+- 新增 scripts/analyze-step5-v4.mjs、scripts/case-session.mjs、scripts/run-cases-v4.mjs 及 12 项审计测试；完整 `pnpm verify` 通过，88/88 测试成功，lint 0 错误（2 个既有警告）。
+
+### 安装与展示
+- 全新 bw-v4-final profile 安装正式 v0.3.0 tgz（93 包）并启动；九视图、真实目录统计和 Benchmark Lab 验收通过，零横向溢出、零控制台/页面错误。
+- docs/demo-v04.md 提供从自然语言问题、发现、动态加载、多数据库执行到结构化结果和证据导出的完整参赛演示；artifacts/v4-final/acceptance.json 记录正式安装验收。
+
 ## v0.3.0 — Intelligent Discovery Edition (2026-12-19)
 
 针对 v0.2 实测缺陷做检索引擎重构、元数据治理与产品体验修复。分支 v0.3-dev，基线 v0.2.1-baseline。

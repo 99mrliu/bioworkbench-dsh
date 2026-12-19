@@ -1,0 +1,46 @@
+{
+  "task_id": "v4-ps-01",
+  "domain": "protein_structure_function",
+  "difficulty": "medium",
+  "group": "bioworkbench",
+  "durationSec": 38,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-a8adbf61-f382-4e96-a0c1-9b21a4ef29c0/session.v4.jsonl.zstd",
+  "quotaExceeded": false,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "bioworkbench_status",
+    "bioworkbench_find_tools"
+  ],
+  "executedTools": [
+    "UniProt_get_function_by_accession",
+    "UniProt_get_entry_by_accession",
+    "PDBe_get_uniprot_structure_coverage"
+  ],
+  "toolResultOk": 7,
+  "toolResultError": 0,
+  "usage": {
+    "inputTokens": 20794,
+    "outputTokens": 531,
+    "totalTokens": 42829,
+    "cacheReadTokens": 21504
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "UniProt_get_function_by_accession",
+    "UniProt_get_entry_by_accession",
+    "PDBe_get_compound_structures"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": "P04637",
+  "anchorHit": true,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "ok",
+  "responseChars": 787
+}

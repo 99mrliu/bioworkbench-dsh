@@ -1,0 +1,309 @@
+{
+  "case_id": "tp53-dossier",
+  "evaluated_at": "2026-12-19T12:50:52.858Z",
+  "overall_status": "partial",
+  "overall_reason": "24 条记录均有直接工具证据且核心覆盖完整；但 16 条记录尚无第二独立数据库来源，UniProt 原结果截断且 raw 截断标志不准，PubMed 全文和部分规范 URL 未进一步核验，因此不评为完全 pass。",
+  "summary": {
+    "records_total": 24,
+    "records_directly_verified": 24,
+    "trace_calls": 39,
+    "scientific_calls": 19,
+    "scientific_successes": 12,
+    "scientific_errors": 7,
+    "single_database_source_records": 16,
+    "cross_validated_records": 8
+  },
+  "checks": {
+    "schema_validation": {
+      "status": "pass",
+      "method": "对实际文件执行字段/type/required/non-empty/ISO-time/HTTPS 结构校验；随后重新解析全部 JSON。",
+      "required_top_level_fields": [
+        "case_id",
+        "title",
+        "generated_at",
+        "model",
+        "tool_version",
+        "session_path",
+        "discovery_used",
+        "dynamic_load_used",
+        "records",
+        "limitations"
+      ],
+      "required_record_fields": [
+        "record_id",
+        "category",
+        "subject",
+        "predicate",
+        "value",
+        "source_database",
+        "source_identifier",
+        "evidence_type",
+        "source_url",
+        "query_tool",
+        "query_parameters",
+        "observed_at",
+        "confidence",
+        "notes",
+        "evidence_call_ids",
+        "verification_status"
+      ],
+      "required_trace_call_fields": [
+        "index",
+        "time",
+        "callId",
+        "name",
+        "arguments",
+        "isError",
+        "resultTruncated",
+        "result_excerpt"
+      ],
+      "errors": []
+    },
+    "required_field_completeness": {
+      "status": "pass",
+      "records_checked": 24,
+      "trace_calls_checked": 39,
+      "missing_or_blank": []
+    },
+    "identifier_deduplication": {
+      "status": "pass",
+      "record_id_duplicates": [],
+      "semantic_duplicate_count": 0,
+      "semantic_key": [
+        "category",
+        "subject",
+        "predicate",
+        "source_database",
+        "source_identifier"
+      ],
+      "canonical_identifier_conflicts": [],
+      "note": "同一来源标识可支持多个不同 predicate，不视为重复；record_id 与语义键均唯一。"
+    },
+    "cross_database_consistency": {
+      "status": "pass",
+      "consistent": true,
+      "expected": {
+        "symbol": "TP53",
+        "HGNC": "HGNC:11998",
+        "NCBI_Gene": "7157",
+        "Ensembl": "ENSG00000141510",
+        "UniProt": "P04637",
+        "cytogenetic_location": "17p13.1"
+      },
+      "evidence_call_ids": [
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[7]:call_01a28e4180017790ab36f139",
+        "trace[8]:call_01a28e4181367850b61b1554",
+        "trace[20]:call_01a28e420baf7832bacb7e7b"
+      ],
+      "inconsistencies": [],
+      "notes": [
+        "LRG_321 为额外返回，不与 ENSG00000141510 混用。",
+        "基因名称与蛋白推荐名称属于不同命名层级。"
+      ]
+    },
+    "source_verification": {
+      "status": "pass",
+      "records_checked": 24,
+      "direct_value_matches": 24,
+      "query_parameter_or_time_mismatch_record_ids": [],
+      "unsupported_record_ids": [],
+      "canonical_url_live_fetch": "not_performed",
+      "note": "所有记录值回查原始结果；部分 URL 为按已核验标识构造的规范链接，未把未抓取页面当作额外证据。"
+    },
+    "critical_conclusion_spot_checks": {
+      "status": "pass",
+      "checked_record_ids": [
+        "tp53-r001",
+        "tp53-r005",
+        "tp53-r011",
+        "tp53-r015",
+        "tp53-r017",
+        "tp53-r019",
+        "tp53-r020",
+        "tp53-r022"
+      ],
+      "failed_record_ids": [],
+      "items": [
+        {
+          "record_id": "tp53-r001",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[6]:call_01a28e417f9976b1a25a4e40",
+            "trace[8]:call_01a28e4181367850b61b1554"
+          ]
+        },
+        {
+          "record_id": "tp53-r005",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[8]:call_01a28e4181367850b61b1554"
+          ]
+        },
+        {
+          "record_id": "tp53-r011",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[20]:call_01a28e420baf7832bacb7e7b"
+          ]
+        },
+        {
+          "record_id": "tp53-r015",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[17]:call_01a28e41d6887732bd151877"
+          ]
+        },
+        {
+          "record_id": "tp53-r017",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[36]:call_01a28e42fde87831b316d5f1"
+          ]
+        },
+        {
+          "record_id": "tp53-r019",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[36]:call_01a28e42fde87831b316d5f1"
+          ]
+        },
+        {
+          "record_id": "tp53-r020",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[26]:call_01a28e4247977073b9346dc0"
+          ]
+        },
+        {
+          "record_id": "tp53-r022",
+          "result": "matched_raw_tool_output",
+          "evidence_call_ids": [
+            "trace[27]:call_01a28e4248127ae29eeb4a7c"
+          ]
+        }
+      ]
+    },
+    "second_independent_source_cross_validation": {
+      "status": "partial",
+      "cross_validated_record_ids": [
+        "tp53-r001",
+        "tp53-r002",
+        "tp53-r003",
+        "tp53-r004",
+        "tp53-r006",
+        "tp53-r007",
+        "tp53-r008",
+        "tp53-r010"
+      ],
+      "single_database_source_record_ids": [
+        "tp53-r005",
+        "tp53-r009",
+        "tp53-r011",
+        "tp53-r012",
+        "tp53-r013",
+        "tp53-r014",
+        "tp53-r015",
+        "tp53-r016",
+        "tp53-r017",
+        "tp53-r018",
+        "tp53-r019",
+        "tp53-r020",
+        "tp53-r021",
+        "tp53-r022",
+        "tp53-r023",
+        "tp53-r024"
+      ],
+      "note": "跨库核验主要覆盖核心标识、位置和蛋白长度；RCSB 搜索+元数据仍属同一数据库，InterPro 中 Pfam 集成签名也不算独立 Pfam 来源。"
+    },
+    "record_to_evidence_mapping": {
+      "status": "pass",
+      "records_mapped": 24,
+      "empty_evidence_record_ids": [],
+      "mapping_errors": [],
+      "verbatim_excerpt_errors": [],
+      "verbatim_excerpts_checked": 32
+    },
+    "raw_session_reconciliation": {
+      "status": "pass",
+      "evidence_calls": 39,
+      "session_calls": 39,
+      "session_results": 39,
+      "mismatch_indices": [],
+      "compared": [
+        "arguments",
+        "observedAt",
+        "isError",
+        "complete raw result text"
+      ]
+    },
+    "scientific_call_accounting": {
+      "status": "pass",
+      "scientific_calls": 19,
+      "successes": 12,
+      "errors": 7,
+      "error_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        25,
+        33
+      ],
+      "transport_isError_true": 0,
+      "raw_model_claim": {
+        "failures": 5,
+        "successes": 19
+      },
+      "finding": "raw 模型计数不准确；本资产按结果体 status=error 纠正。"
+    },
+    "truncation_integrity": {
+      "status": "partial",
+      "truncated_indices": [
+        20
+      ],
+      "raw_flag_mismatch_indices": [
+        20
+      ],
+      "handling": "trace[20] 的 resultTruncated 已按实际截断标记改为 true，rawResultTruncated=false 另行保留；仅使用截断点前字段。"
+    },
+    "csv_json_readability_and_parity": {
+      "status": "pass",
+      "records_csv_rows": 24,
+      "execution_trace_csv_rows": 39,
+      "array_object_encoding": "compact JSON strings",
+      "errors": []
+    },
+    "coverage": {
+      "status": "pass",
+      "sources": [
+        "HGNC",
+        "Ensembl",
+        "NCBI Gene",
+        "UniProtKB/Swiss-Prot",
+        "InterPro with integrated Pfam",
+        "RCSB PDB",
+        "Reactome",
+        "PubMed"
+      ],
+      "required_facts_missing": [],
+      "note": "至少四类独立来源的要求已满足；PDBe 失败不影响 RCSB PDB 覆盖。"
+    },
+    "missing_and_uncertainty": {
+      "status": "partial",
+      "required_facts_missing": [],
+      "unsupported_record_ids": [],
+      "pending_verification": [
+        "16 条单数据库来源记录的第二独立来源确认",
+        "PMID 39774325 全文",
+        "由标识构造且未重新抓取的规范 URL",
+        "野生型全长 TP53 结构（本次未核验）",
+        "PDBe SIFTS 直接映射（调用失败）"
+      ],
+      "causality_boundary": "数据库关联、功能注释、通路映射和文献摘要均不表述为本次实验因果验证。"
+    }
+  },
+  "unsupported_record_ids": [],
+  "limitations_reference": "case.json#/limitations"
+}

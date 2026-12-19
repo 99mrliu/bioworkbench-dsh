@@ -1,0 +1,14 @@
+人 **TP53**（p53；Cellular tumor antigen p53）的 UniProt 编号为 **P04637**，长度 **393 aa**。
+
+### 主要功能注释
+- **多能转录因子与肿瘤抑制蛋白**：结合靶 DNA 序列后，根据生理环境和细胞类型诱导**细胞周期阻滞、DNA 修复或凋亡**。
+- **负向调控细胞分裂**：调控细胞周期相关基因表达，其中可激活细胞周期蛋白依赖性激酶抑制剂。
+- **促进凋亡**：可刺激 **BAX、FAS** 表达或抑制 **Bcl-2** 表达；其促凋亡活性受 ASPP1/ASPP2 与 iASPP 相互作用调节。
+- **参与非转录相关过程**：与线粒体 PPIF 协作，参与氧化应激诱导的坏死。
+- 还参与 lincRNA-p21 相关转录调控、Notch 信号交叉调节、DNA 损伤后抑制 CDK7 活性，以及昼夜节律调控。
+- 形成同源二聚体和同源四聚体，通常以四聚体形式结合 DNA；每个亚基结合 **1 个 Zn²⁺**。
+
+### 一个已知 PDB 结构
+**PDB：8RCI** — *Human p53 DNA-binding domain bound to DARPin C10*，X 射线衍射，分辨率 **1.5 Å**，对应 UniProt **P04637**，主要覆盖 DNA 结合域（约 **97–292** 位残基有结构观测）。
+
+来源：[UniProtKB P04637](https://www.uniprot.org/uniprotkb/P04637/entry) · [RCSB PDB 8RCI](https://www.rcsb.org/structure/8RCI)（结构信息通过 BioWorkbench 的 UniProt 与 PDBe 数据库查询获得）。

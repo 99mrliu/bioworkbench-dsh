@@ -1,0 +1,77 @@
+{
+  "group": "bioworkbench",
+  "records": [
+    {
+      "task_id": "v4-gv-01",
+      "group": "bioworkbench",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "TP53标准符号与全称、HGNC:11998、17p13.1及UniProt P04637均正确，附加Ensembl和Entrez标识也与原始记录一致。",
+      "evidenceNotes": "HGNC_fetch_gene_by_symbol成功返回全部所需字段及精确标识校验，回答附HGNC:11998官方链接，来源链完整。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-ps-01",
+      "group": "bioworkbench",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "P04637、393 aa及TP53功能摘要准确；8RCI确为人p53 DNA结合域-DARPin C10复合物，X射线1.5 Å和97–292位观察区均与PDBe一致。",
+      "evidenceNotes": "UniProt功能与条目工具成功返回，完整PDBe结果包含8RCI标题、映射、实验方法和分辨率；回答附UniProt与RCSB来源链接。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-om-01",
+      "group": "bioworkbench",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "GSE149655、GSE155409、GSE314709均为真实的人肺单细胞RNA测序或单细胞多组学公开数据集；样本数、肺样本及附件格式描述与GEO一致。",
+      "evidenceNotes": "实际执行GEO与CELLxGENE相关检索，最终NCBI GEO ESummary原始结果逐项支持三个登录号、物种、摘要和样本；回答附GEO链接。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-dt-01",
+      "group": "bioworkbench",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "Gefitinib的CHEMBL939、EGFR/CHEMBL203及INHIBITOR机制正确；分子式、分子量、302个活性相关靶点和HER2附加说明也与原始记录一致。",
+      "evidenceNotes": "ChEMBL机制、分子和靶点工具均成功返回所需关系及附加字段，回答提供三条对应ChEMBL官方API链接，证据可追溯。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-pw-01",
+      "group": "bioworkbench",
+      "relevantToolHit": true,
+      "answerStatus": "partial",
+      "taskSuccess": false,
+      "evidenceComplete": true,
+      "accuracyNotes": "列出的13个通路名称与Reactome编号均和P04637的人源映射一致，满足核心列举要求；但原始结果共46条，回答误写为54条，故仅部分正确。",
+      "evidenceNotes": "Reactome_map_uniprot_to_pathways成功返回46条人源通路，13条列举均可逐项追溯；总数错误可由原始结果直接判定，不属于必需通路证据缺失。",
+      "failureType": "factually_incorrect",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-le-01",
+      "group": "bioworkbench",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "PMID 43009024、43138664与两篇标题逐一匹配，均直接涉及CRISPR在癌症治疗中的应用，期刊及发表日期与PubMed题录一致。",
+      "evidenceNotes": "PubMed_search_articles按发表日期返回两篇完整题录，日期均不晚于2026-12-19，回答附PubMed链接；最新性结论受检索式和日期口径影响。",
+      "failureType": "none",
+      "reviewConfidence": "medium"
+    }
+  ]
+}

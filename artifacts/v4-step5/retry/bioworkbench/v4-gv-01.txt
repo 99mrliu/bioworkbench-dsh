@@ -1,0 +1,15 @@
+根据 **HGNC** 数据库查询结果，人类 **TP53** 基因的信息如下：
+
+| 项目 | 标准信息 |
+|---|---|
+| **HGNC 标准符号** | **TP53** |
+| **HGNC 标准全名** | **tumor protein p53** |
+| **HGNC ID** | **HGNC:11998** |
+| **审批状态** | Approved（已批准） |
+| **染色体位置** | **17p13.1**，即人类第 17 号染色体短臂 13.1 区 |
+| **UniProt accession** | **P04637** |
+| **基因类型** | protein-coding gene（蛋白编码基因） |
+| **Ensembl Gene ID** | ENSG00000141510 |
+| **NCBI Entrez Gene ID** | 7157 |
+
+**数据来源：** [HGNC](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11998)，通过 BioWorkbench 调用 `HGNC_fetch_gene_by_symbol` 获取；返回结果已完成精确标识符校验。

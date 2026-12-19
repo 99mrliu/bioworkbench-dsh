@@ -1,0 +1,15 @@
+按 PubMed 发表日期检索（截至 2026 年 12 月 19 日），以下两篇与 **CRISPR 在癌症治疗中的应用**直接相关：
+
+1. **Stimuli-responsive CRISPR-based genome editing delivery system for cancer treatment: A review of fundamentals and applications**
+   - **PMID：** [43009024](https://pubmed.ncbi.nlm.nih.gov/43009024/)
+   - 期刊：*Journal of Controlled Release*
+   - 发表日期：2026-12-10
+   - 内容：综述刺激响应型 CRISPR 基因编辑递送系统在癌症治疗中的基础原理与应用。
+
+2. **CRISPR/Cas9-Driven Modulation of the Tumor Microenvironment: Fas/FasL Pathway, Immune Modification, and Translation Challenges**
+   - **PMID：** [43138664](https://pubmed.ncbi.nlm.nih.gov/43138664/)
+   - 期刊：*International Immunopharmacology*
+   - 发表日期：2026-12-04
+   - 内容：综述 CRISPR/Cas9 通过 Fas/FasL 通路调节肿瘤微环境、增强抗肿瘤免疫及转化面临的挑战。
+
+来源：PubMed / MEDLINE（通过 BioWorkbench 检索）。

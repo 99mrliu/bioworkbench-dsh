@@ -1,0 +1,9 @@
+可以。以下均为 **NCBI GEO 公开的人类肺组织单细胞 RNA 测序数据集**，至少可选择第一个：
+
+| GEO 登录号 | 数据集内容 | 样本/数据情况 |
+|---|---|---|
+| **[GSE149655](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149655)** | 人类早期肺腺癌（KRAS 激活突变）及配对正常肺组织的单细胞 RNA 测序，重点分析肺泡 II 型上皮细胞 | 4 个样本：2 个肿瘤、2 个正常肺；提供 `MTX`、`TSV`、`TXT` |
+| **[GSE155409](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155409)** | 唐氏综合征多器官单细胞景观，包含正常肺和唐氏综合征肺样本 | 16 个样本，其中肺样本包括 `Normal Lung_1/2` 和 `DS Lung` |
+| **[GSE314709](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314709)** | 人肺纤维化单细胞多组学研究，包含正常肺和特发性肺纤维化（IPF）肺组织 | 8 个样本：5 个正常肺、3 个 IPF 肺；提供 `MTX`、`TSV` |
+
+**推荐优先使用 [GSE149655](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149655)**：它同时包含肿瘤和正常肺组织，且已有配套论文（PubMed ID：32891189），适合作为人类肺组织 scRNA-seq 的公开数据资源。

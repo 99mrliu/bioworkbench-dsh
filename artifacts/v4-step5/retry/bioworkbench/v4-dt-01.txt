@@ -1,0 +1,25 @@
+根据 **ChEMBL** 数据库查询结果：
+
+### 药物记录
+- **通用名**：Gefitinib（吉非替尼）
+- **ChEMBL 分子编号**：**CHEMBL939**
+- **分子式**：C₂₂H₂₄ClFN₄O₃
+- **分子量**：446.91
+- **药物类型**：小分子；最高研发阶段为 4 期
+- **常见别名**：Iressa、ZD1839
+
+### 靶点
+ChEMBL 收录的作用机制靶点为：
+
+| 靶点 | ChEMBL 靶点编号 | 物种 | 作用类型 |
+|---|---|---|---|
+| **表皮生长因子受体（EGFR / erbB1）** | **CHEMBL203** | 人（*Homo sapiens*） | 抑制剂（INHIBITOR） |
+
+作用机制描述为：**Epidermal growth factor receptor erbB1 inhibitor**（表皮生长因子受体 erbB1 抑制剂）。
+
+> **说明**：若按该分子的实验活性记录查询，ChEMBL 会返回 302 个相关靶点条目，其中包括 HER2/erbB-2（CHEMBL1824）及其他激酶、细胞系等；这些属于活性测定关联，不等同于正式标注的主要作用靶点。正式机制记录中列出的主要靶点仍是 **EGFR（CHEMBL203）**。
+
+**数据来源**：
+- [ChEMBL 分子记录 CHEMBL939](https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL939.json)
+- [ChEMBL gefitinib 作用机制记录](https://www.ebi.ac.uk/chembl/api/data/mechanism.json?parent_molecule_chembl_id=CHEMBL939)
+- [ChEMBL gefitinib 相关活性靶点](https://www.ebi.ac.uk/chembl/api/data/activity.json?molecule_chembl_id=CHEMBL939)

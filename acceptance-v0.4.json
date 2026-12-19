@@ -1,0 +1,90 @@
+{
+  "target": "BioWorkbench v0.4 — Scientific Validation Edition",
+  "branch": "v0.4-dev",
+  "pluginVersion": "0.3.0",
+  "pluginGitTag": "v0.3.0",
+  "pluginGitCommit": "1753650",
+  "generatedAt": "2026-12-19T13:12:00Z",
+  "conclusion": "COMPLETE",
+  "conclusionNote": "冻结的 v0.3.0 轻量插件已完成 60×2 真实 A/B、12 个代表性重复会话、3 个真实多数据库案例、结构化证据包、数据质量报告、正式安装和参赛演示。BioWorkbench 在相关工具选择、专用工具正常返回、总调用与部分 Token 指标上更好，但首轮最终科研任务完成率两组均为 56/60，未宣称全面优于原生。",
+  "gates": [
+    { "id": 1, "name": "v0.3 轻量架构与检索算法冻结", "status": "pass", "evidence": "tag v0.3.0 / commit 1753650；本轮未修改检索算法，未引入大型检索模型。" },
+    { "id": 2, "name": "60 个独立科研任务", "status": "pass", "evidence": "benchmark/v4/tasks.jsonl，六领域各 10，未复用 v0.3 调参集。" },
+    { "id": 3, "name": "两组完整真实 Agent 实验", "status": "pass", "evidence": "120 个唯一 session/path；原始问题、stepfun/step-5、主请求 High、completed、回答逐条绑定。artifacts/v4-step5/results.*。" },
+    { "id": 4, "name": "执行、选择、回答和证据分层指标", "status": "pass", "evidence": "六领域独立评审；执行正常返回不等于回答成功，taskSuccess 仅 correct+evidenceComplete。REPORT.md 与 review-*.json。" },
+    { "id": 5, "name": "代表性重复实验与波动", "status": "pass", "evidence": "12 个第二轮独立会话，11/12 保持成功；B 组 v4-pw-01 通路总数错误导致成功→部分正确。retry/REPEAT.md。" },
+    { "id": 6, "name": "可复跑 Benchmark 与审计", "status": "pass", "evidence": "scripts/run-ab-v4.mjs、run-cases-v4.mjs、analyze-step5-v4.mjs、case-session.mjs；唯一会话、首个 turn、Token 同源/覆盖、callId 配对和脱敏测试。" },
+    { "id": 7, "name": "至少三个真实多数据库案例", "status": "pass", "evidence": "TP53、EGFR/NSCLC、人肺单细胞均真实发现+动态加载+执行；每案 JSON/CSV/MD/evidence/trace 齐全。" },
+    { "id": 8, "name": "结构化科研数据与质量核验", "status": "pass", "evidence": "24+15+17 条记录均有非空证据 callId；unsupported_record_ids 均为空。质量 TP53 partial、EGFR partial、肺数据 pass。docs/data-quality-v04.md。" },
+    { "id": 9, "name": "正式插件安装验证", "status": "pass", "evidence": "全新 bw-v4-final 安装 v0.3.0 tgz exit 0（93 包），启动与九视图验收通过。artifacts/v4-final/acceptance.json。" },
+    { "id": 10, "name": "工作台与参赛演示", "status": "pass", "evidence": "九视图全点、真实目录统计与 Benchmark Lab、零横向溢出、零控制台/页面错误；docs/demo-v04.md。" },
+    { "id": 11, "name": "自动化回归与敏感信息检查", "status": "pass", "evidence": "pnpm verify exit 0，88/88 测试通过，lint 0 错误（2 个既有警告）；337 个实验文本产物未发现未脱敏凭据，server.log token 已脱敏。" },
+    { "id": 12, "name": "完整版本说明与本地 Git 收尾", "status": "pass", "evidence": "CHANGELOG.md、PROGRESS-v0.4.md、acceptance-v0.4.json；仅本地提交，不 push。" }
+  ],
+  "realMetrics": {
+    "model": "stepfun/step-5",
+    "reasoningEffort": "high",
+    "turnScope": "first completed turn only",
+    "native": {
+      "tasks": 60,
+      "anyToolCallRate": 1,
+      "relevantToolHitRate": 0.967,
+      "execSuccessRate": 0.867,
+      "taskSuccessRate": 0.933,
+      "medianSeconds": 28.5,
+      "totalCalls": 868,
+      "inputTokens": 3233961,
+      "outputTokens": 151035,
+      "cacheReadTokens": 38035456,
+      "cacheWriteTokens": null,
+      "totalTokens": 41420452,
+      "totalMinusInputOutputCacheRead": 0
+    },
+    "bioworkbench": {
+      "tasks": 60,
+      "anyToolCallRate": 1,
+      "relevantToolHitRate": 1,
+      "execSuccessRate": 0.967,
+      "taskSuccessRate": 0.933,
+      "medianSeconds": 33.5,
+      "totalCalls": 742,
+      "inputTokens": 3891246,
+      "outputTokens": 100404,
+      "cacheReadTokens": null,
+      "cacheReadCoverage": "45/60 complete sessions; partialSum=8474624",
+      "cacheWriteTokens": null,
+      "totalTokens": 17526882,
+      "totalMinusInputOutputCacheRead": null
+    },
+    "repeat": { "tasks": 12, "stableSuccess": 11, "nativeSecondSuccess": 6, "bioworkbenchSecondSuccess": 5 },
+    "cases": {
+      "tp53": { "records": 24, "traceCalls": 39, "scientificSuccess": 12, "scientificFailure": 7, "quality": "partial" },
+      "egfrNsclc": { "records": 15, "traceCalls": 42, "scientificSuccess": 8, "scientificFailure": 6, "quality": "partial" },
+      "humanLungSingleCell": { "records": 17, "traceCalls": 31, "scientificSuccess": 11, "scientificFailure": 6, "qualifiedDatasets": 3, "quality": "pass" },
+      "tokenTotals": { "totalTokens": 2846504, "inputTokens": 832911, "outputTokens": 51609, "cacheReadTokens": null, "cacheWriteTokens": null }
+    },
+    "tests": { "total": 88, "passed": 88, "failed": 0, "lintErrors": 0, "lintWarnings": 2 },
+    "cleanInstall": { "profile": "bw-v4-final", "installExit": 0, "packages": 93, "views": 9, "consoleErrors": 0, "pageErrors": 0 }
+  },
+  "artifacts": {
+    "environment": "benchmark/v4/environment.json",
+    "tasks": "benchmark/v4/tasks.jsonl",
+    "caseTasks": "benchmark/v4/cases.jsonl",
+    "abReport": "artifacts/v4-step5/REPORT.md",
+    "abData": "artifacts/v4-step5/{results.jsonl,results.csv,summary.json,verified.json,Step5-AB.html,Step5-AB.csv}",
+    "repeatReport": "artifacts/v4-step5/retry/REPEAT.md",
+    "casePackages": "artifacts/v4-cases/{tp53-dossier,egfr-nsclc-evidence,human-lung-single-cell-survey}/",
+    "rawCaseAudit": "artifacts/v4-cases/raw/summary.json",
+    "qualityReport": "docs/data-quality-v04.md",
+    "demo": "docs/demo-v04.md",
+    "installAcceptance": "artifacts/v4-final/acceptance.json",
+    "versionNotes": "CHANGELOG.md"
+  },
+  "limitations": [
+    "首轮全量每组一次，代表性重复仅六题/组，不据此声称统计显著或因果优势。",
+    "科研评分依赖任务标准、原始工具结果和公开来源复核；部分正确与低置信度项不计完全成功。",
+    "cacheRead/cacheWrite 未完整上报时写 null，并报告 knownCount/partialSum，不把缺失当 0。",
+    "TP53 和 EGFR 案例为 partial，单源、失败调用、截断与第二来源不足均保留。",
+    "19 个首轮会话的内置 web_search 出现 DeepSeek 402，但主模型均完成；辅助工具失败未误判为主模型失败。"
+  ]
+}

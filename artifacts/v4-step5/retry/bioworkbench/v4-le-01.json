@@ -1,0 +1,43 @@
+{
+  "task_id": "v4-le-01",
+  "domain": "literature_evidence",
+  "difficulty": "easy",
+  "group": "bioworkbench",
+  "durationSec": 50,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-201e8f02-d037-4688-80e1-6944814e344f/session.v4.jsonl.zstd",
+  "quotaExceeded": false,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "bioworkbench_status",
+    "bioworkbench_find_tools"
+  ],
+  "executedTools": [
+    "PubMed_search_articles"
+  ],
+  "toolResultOk": 9,
+  "toolResultError": 0,
+  "usage": {
+    "inputTokens": 2357,
+    "outputTokens": 323,
+    "totalTokens": 33400,
+    "cacheReadTokens": 30720
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "PubMed_search_articles",
+    "PubMed_get_article"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": null,
+  "anchorHit": null,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "ok",
+  "responseChars": 752
+}

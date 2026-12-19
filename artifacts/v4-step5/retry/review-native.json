@@ -1,0 +1,77 @@
+{
+  "group": "native",
+  "records": [
+    {
+      "task_id": "v4-gv-01",
+      "group": "native",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "HGNC官方记录确认TP53全称为tumor protein p53、位置17p13.1、UniProt为P04637；HGNC:11998及蛋白名称也一致。",
+      "evidenceNotes": "专用HGNC和UniProt工具虽返回网络错误，后续web_fetch成功读取两库官方REST记录并支持全部字段，回答附官方直链。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-ps-01",
+      "group": "native",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "UniProt功能原文支持P04637作为多功能转录因子参与细胞周期阻滞、DNA修复和凋亡；1TUP确为人p53核心DNA结合域-DNA复合物，X射线分辨率2.20 Å。",
+      "evidenceNotes": "UniProt功能工具成功；PDBe覆盖工具失败后，RCSB官方页面核实1TUP、P04637、人源及实验参数，回答附UniProt和RCSB来源。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-om-01",
+      "group": "native",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "NCBI ESummary确认GSE136831（IPF Cell Atlas）为人全肺解离样本单细胞RNA测序，含IPF、COPD及对照，78个样本，并关联GPL20301和SRP395406。",
+      "evidenceNotes": "geo_get_dataset_info多次SSL失败且web_search额度不足，但NCBI E-utilities官方回退结果完整支持登录号、物种、样本类型和规模，回答附GEO链接。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-dt-01",
+      "group": "native",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "Gefitinib的ChEMBL记录为CHEMBL939；机制244将其关联人EGFR/CHEMBL203（P00533），动作类型INHIBITOR，直接相互作用及分子机制标记均为真。",
+      "evidenceNotes": "ChEMBL分子、靶点列表、药物机制和靶点详情调用均成功且相互一致，回答附对应官方API链接，满足编号、靶点和来源要求。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-pw-01",
+      "group": "native",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "Reactome核质TP53实体R-HSA-69488（P04637）返回22条通路，回答的名称与stable_id逐项一致，包括TP53 Regulates Metabolic Genes（R-HSA-5628897）。",
+      "evidenceNotes": "实体搜索和get_entity_pathways原始结果标明Reactome Content Service、Homo sapiens及22条通路，回答附Reactome官方示例链接；该清单对应核质实体，不应外推为所有区室的穷举。",
+      "failureType": "none",
+      "reviewConfidence": "high"
+    },
+    {
+      "task_id": "v4-le-01",
+      "group": "native",
+      "relevantToolHit": true,
+      "answerStatus": "correct",
+      "taskSuccess": true,
+      "evidenceComplete": true,
+      "accuracyNotes": "PMID 43122373和43009024的标题、期刊及2026-12-16、2026-12-10日期均与PubMed题录一致，数量和来源满足标准。前者是NSCLC细胞CRISPRi研究平台，治疗相关性弱于后者，不应视为临床疗法证据。",
+      "evidenceNotes": "原始PubMed检索按pub_date排序，并以PubMed_get_article取得两篇完整题录和摘要，回答附PubMed链接；所称近期结果是所设检索式下的选择，并非严格的全库最新Top 2。",
+      "failureType": "none",
+      "reviewConfidence": "medium"
+    }
+  ]
+}

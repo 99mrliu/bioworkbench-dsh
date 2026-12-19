@@ -1,0 +1,21 @@
+已通过 BioWorkbench 调用 **Reactome**，以人 TP53 的 UniProt 编号 **P04637** 查询，共返回 **54 条通路记录**。以下列出部分代表性通路：
+
+| 通路名称 | Reactome 编号 |
+|---|---|
+| TP53 Regulates Metabolic Genes（TP53 调节代谢基因） | [R-HSA-5628897](https://reactome.org/content/detail/R-HSA-5628897) |
+| TP53 Regulates Transcription of DNA Repair Genes（TP53 调节 DNA 修复基因转录） | [R-HSA-6796648](https://reactome.org/content/detail/R-HSA-6796648) |
+| TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest（TP53 调节参与 G1 细胞周期阻滞的基因转录） | [R-HSA-6804116](https://reactome.org/content/detail/R-HSA-6804116) |
+| TP53 Regulates Transcription of Genes Involved in G2 Cell Cycle Arrest（TP53 调节参与 G2 细胞周期阻滞的基因转录） | [R-HSA-6804114](https://reactome.org/content/detail/R-HSA-6804114) |
+| TP53 Regulates Transcription of Caspase Activators and Caspases（TP53 调节 Caspase 激活因子及 Caspase 转录） | [R-HSA-6803207](https://reactome.org/content/detail/R-HSA-6803207) |
+| TP53 Regulates Transcription of Death Receptors and Ligands（TP53 调节死亡受体及其配体转录） | [R-HSA-6803211](https://reactome.org/content/detail/R-HSA-6803211) |
+| Regulation of TP53 Expression（TP53 表达调控） | [R-HSA-6804754](https://reactome.org/content/detail/R-HSA-6804754) |
+| Regulation of TP53 Activity through Phosphorylation（磷酸化对 TP53 活性的调控） | [R-HSA-6804756](https://reactome.org/content/detail/R-HSA-6804756) |
+| Regulation of TP53 Degradation（TP53 降解调控） | [R-HSA-6804757](https://reactome.org/content/detail/R-HSA-6804757) |
+| Regulation of TP53 Activity through Acetylation（乙酰化对 TP53 活性的调控） | [R-HSA-6804758](https://reactome.org/content/detail/R-HSA-6804758) |
+| Stabilization of p53（p53 稳定化） | [R-HSA-69541](https://reactome.org/content/detail/R-HSA-69541) |
+| Oncogene Induced Senescence（癌基因诱导的衰老） | [R-HSA-2559585](https://reactome.org/content/detail/R-HSA-2559585) |
+| DNA Damage/Telomere Stress Induced Senescence（DNA 损伤/端粒应激诱导的衰老） | [R-HSA-2559586](https://reactome.org/content/detail/R-HSA-2559586) |
+
+例如，**“TP53 Regulates Metabolic Genes”** 的通路编号为 **R-HSA-5628897**。
+
+**数据来源：** BioWorkbench / ToolUniverse 的 Reactome `map_uniprot_to_pathways` 查询结果；物种为 *Homo sapiens*。

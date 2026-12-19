@@ -1,0 +1,47 @@
+{
+  "task_id": "v4-dt-01",
+  "domain": "drug_target",
+  "difficulty": "medium",
+  "group": "native",
+  "durationSec": 124,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-b356f6f6-9699-4ee2-ae28-0ef17e4e5ac5/session.v4.jsonl.zstd",
+  "quotaExceeded": false,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "mcp__tooluniverse__find_tools"
+  ],
+  "executedTools": [
+    "mcp__tooluniverse__get_tool_info",
+    "ChEMBL_search_drugs",
+    "ChEMBL_get_molecule",
+    "ChEMBL_get_molecule_targets",
+    "ChEMBL_get_drug_mechanisms",
+    "ChEMBL_get_target"
+  ],
+  "toolResultOk": 7,
+  "toolResultError": 0,
+  "usage": {
+    "inputTokens": 21603,
+    "outputTokens": 536,
+    "totalTokens": 69243,
+    "cacheReadTokens": 47104
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "ChEMBL_get_activity",
+    "chembl_disease_target_score"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": null,
+  "anchorHit": null,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "ok",
+  "responseChars": 708
+}

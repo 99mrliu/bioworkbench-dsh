@@ -4,7 +4,9 @@
   "host": { "name": "DeepSeek Harness Desktop", "version": "0.3.0-rc.4", "cli": "/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" },
   "plugin": { "name": "bioworkbench-dsh", "version": "0.3.0", "gitTag": "v0.3.0", "gitCommit": "1753650", "retrieval": "字段加权 BM25（纯轻量，无 Embedding/Reranker/向量库依赖）", "semanticChannel": "默认关闭（BIOWB_SEMANTIC 未设置）" },
   "tooluniverse": { "backend": "本地 stdio MCP（uvx tooluniverse）", "version": "v4.2.10", "catalogTools": 3179, "backendAvailable": 2818 },
-  "runtime": { "node": "v24.22.1", "platform": "darwin/arm64", "model": "DeepSeek Harness 桌面默认模型（各 profile 继承 web 模板配置）" },
+  "runtime": { "node": "v24.22.1", "platform": "darwin/arm64", "model": "stepfun/step-5", "reasoningEffort": "high", "originalModel": "DeepSeek Harness 桌面默认模型", "modelChangeReason": "DeepSeek 主模型账户配额于首轮实验期间耗尽（402）；后续 A/B 与案例统一改用 Step-5 High，120 个对照会话均由原始日志确认模型与推理等级" },
   "experimentProfile": "bw-v4",
-  "notes": "v0.3 检索算法已冻结，本轮不做任何检索调参；不引入大型模型。A 组=原生 ToolUniverse Compact MCP，B 组=BioWorkbench v0.3，同一模型同一任务输入，独立会话真实执行。"
+  "experimentProfiles": { "native": "bw-v4-native", "bioworkbench": "bw-v4" },
+  "auxiliaryToolNote": "部分会话的内置 web_search 仍调用 DeepSeek 并出现 402；主模型均正常完成，web_search 失败单独记录，不等同整题失败",
+  "notes": "v0.3 检索算法已冻结，本轮不做任何检索调参；不引入大型检索模型。A 组=原生 ToolUniverse Compact MCP，B 组=BioWorkbench v0.3，同一 Step-5 High 模型与任务输入，独立会话真实执行。"
 }

@@ -1,0 +1,410 @@
+{
+  "case_id": "egfr-nsclc-evidence",
+  "generated_at": "2026-12-19T12:44:30.988Z",
+  "overall_status": "partial",
+  "status_vocabulary": [
+    "pass",
+    "partial",
+    "fail"
+  ],
+  "status_counts": {
+    "pass": 5,
+    "partial": 3,
+    "fail": 0
+  },
+  "checks": {
+    "schema_validation": {
+      "status": "pass",
+      "description": "Schema/结构校验：Python 解析 JSON 与 CSV，校验顶层键、记录字段类型、行数和 42 条 trace。",
+      "details": {
+        "case_top_keys_exact": true,
+        "record_count": 15,
+        "records_csv_rows": 15,
+        "trace_json_calls": 42,
+        "trace_csv_rows": 42,
+        "json_csv_parseable": true,
+        "query_parameters_are_objects": true,
+        "evidence_call_ids_are_nonempty_arrays": true
+      }
+    },
+    "field_completeness": {
+      "status": "pass",
+      "description": "字段完整性：15 个必填字段及 record_id 均须存在且非空。",
+      "required_fields": [
+        "category",
+        "subject",
+        "predicate",
+        "value",
+        "source_database",
+        "source_identifier",
+        "evidence_type",
+        "source_url",
+        "query_tool",
+        "query_parameters",
+        "observed_at",
+        "confidence",
+        "notes",
+        "evidence_call_ids",
+        "verification_status"
+      ],
+      "missing_fields": [],
+      "complete_records": 15,
+      "total_records": 15
+    },
+    "identifier_deduplication": {
+      "status": "pass",
+      "description": "标识符去重：record_id、语义记录键和规范标识符命名空间/值均唯一；跨记录复用是显式引用。",
+      "duplicate_record_ids": [],
+      "duplicate_semantic_record_keys": [],
+      "canonical_identifier_catalog": [
+        {
+          "namespace": "Ensembl Gene",
+          "identifier": "ENSG00000146648",
+          "record_ids": [
+            "R001"
+          ]
+        },
+        {
+          "namespace": "HGNC",
+          "identifier": "HGNC:3236",
+          "record_ids": [
+            "R002"
+          ]
+        },
+        {
+          "namespace": "UniProtKB",
+          "identifier": "P00533",
+          "record_ids": [
+            "R003"
+          ]
+        },
+        {
+          "namespace": "ChEMBL Molecule",
+          "identifier": "CHEMBL3353410",
+          "record_ids": [
+            "R004",
+            "R006"
+          ]
+        },
+        {
+          "namespace": "ChEMBL Molecule",
+          "identifier": "CHEMBL3545063",
+          "record_ids": [
+            "R005"
+          ]
+        },
+        {
+          "namespace": "ChEMBL Target",
+          "identifier": "CHEMBL203",
+          "record_ids": [
+            "R006"
+          ]
+        },
+        {
+          "namespace": "MONDO",
+          "identifier": "MONDO_0005233",
+          "record_ids": [
+            "R007",
+            "R008",
+            "R009"
+          ]
+        },
+        {
+          "namespace": "WikiPathways",
+          "identifier": "WP437",
+          "record_ids": [
+            "R010"
+          ]
+        },
+        {
+          "namespace": "NCBI Gene",
+          "identifier": "1956",
+          "record_ids": [
+            "R010"
+          ]
+        },
+        {
+          "namespace": "Reactome",
+          "identifier": "R-HSA-177929",
+          "record_ids": [
+            "R011"
+          ]
+        },
+        {
+          "namespace": "Reactome",
+          "identifier": "R-HSA-1643713",
+          "record_ids": [
+            "R012"
+          ]
+        },
+        {
+          "namespace": "STRING",
+          "identifier": "9606.ENSP00000275493",
+          "record_ids": [
+            "R013"
+          ]
+        },
+        {
+          "namespace": "STRING",
+          "identifier": "9606.ENSP00000216373",
+          "record_ids": [
+            "R013"
+          ]
+        },
+        {
+          "namespace": "PubMed",
+          "identifier": "31562956",
+          "record_ids": [
+            "R014"
+          ]
+        },
+        {
+          "namespace": "PubMed",
+          "identifier": "31564718",
+          "record_ids": [
+            "R015"
+          ]
+        }
+      ],
+      "canonical_identifier_count": 15
+    },
+    "cross_database_consistency": {
+      "status": "partial",
+      "description": "跨库一致性：主要标识一致，但 ChEMBL 注释与变体字段覆盖不完全一致，且部分结果并非直接机构 API。",
+      "consistent_observations": [
+        {
+          "record_ids": [
+            "R001"
+          ],
+          "observation": "Ensembl 查询输入/交叉引用与 Open Targets target.id 均为 ENSG00000146648，approvedSymbol=EGFR。",
+          "status": "pass"
+        },
+        {
+          "record_ids": [
+            "R003"
+          ],
+          "observation": "Ensembl UniProtKB Gene Name xref 与两条 ChEMBL variant_sequence.accession 均为 P00533。",
+          "status": "pass"
+        },
+        {
+          "record_ids": [
+            "R004",
+            "R005"
+          ],
+          "observation": "ChEMBL 分子检索与机制记录的母体 CHEMBL3353410、盐形式 CHEMBL3545063 及 parent 关系一致；属于同库双端点。",
+          "status": "pass"
+        },
+        {
+          "record_ids": [
+            "R010"
+          ],
+          "observation": "WikiPathways EGFR gene product 的 Entrez Gene 1956 与 Ensembl EntrezGene xref 一致。",
+          "status": "pass"
+        }
+      ],
+      "inconsistencies": [
+        {
+          "record_ids": [
+            "R006"
+          ],
+          "type": "within_source_field_coverage_mismatch",
+          "observation": "机制注释列 T790M、L858R、exon 19 deletion，但 variant_sequence.mutation 仅列 T790M；未自行补齐字段。",
+          "status": "partial"
+        }
+      ],
+      "conflicting_identifier_record_ids": []
+    },
+    "source_verification": {
+      "status": "pass",
+      "description": "来源核验：记录只使用成功科学调用；工具名、参数、callId/index 和批次采样时间回查 raw trace。",
+      "details": {
+        "raw_json_and_evidence_trace_equal": true,
+        "all_evidence_call_ids_exist": true,
+        "all_evidence_calls_successful": true,
+        "query_tool_match": true,
+        "query_parameters_match_raw": true,
+        "observed_at_values_from_raw_date_calls": true,
+        "failed_call_ids_used_as_positive_evidence": [],
+        "records_with_source_url": 15
+      }
+    },
+    "key_conclusion_second_source_check": {
+      "status": "partial",
+      "description": "关键结论第二来源检查：区分独立跨库、同库双端点和单一来源；没有第二来源不冒充已独立验证。",
+      "checks": [
+        {
+          "conclusion": "EGFR Ensembl ID",
+          "record_ids": [
+            "R001"
+          ],
+          "status": "pass",
+          "second_source": "Open Targets/IntOGen target.id，独立于 Ensembl xrefs。"
+        },
+        {
+          "conclusion": "UniProt accession",
+          "record_ids": [
+            "R003"
+          ],
+          "status": "pass",
+          "second_source": "ChEMBL variant_sequence.accession 与 Ensembl xref 一致；但 UniProt 直查失败，结论限于 accession 映射。"
+        },
+        {
+          "conclusion": "HGNC ID",
+          "record_ids": [
+            "R002"
+          ],
+          "status": "partial",
+          "second_source": "无；只有 Ensembl HGNC xref，HGNC 直查失败。"
+        },
+        {
+          "conclusion": "osimertinib 母体/盐形式 ID",
+          "record_ids": [
+            "R004",
+            "R005"
+          ],
+          "status": "partial",
+          "second_source": "ChEMBL 分子与机制端点相互一致，但不是独立数据库。"
+        },
+        {
+          "conclusion": "EGFR 抑制机制",
+          "record_ids": [
+            "R006"
+          ],
+          "status": "partial",
+          "second_source": "无独立复査；ChEMBL 记录附 DailyMed/PubMed 引用，但本次未读取。"
+        },
+        {
+          "conclusion": "NSCLC 关联",
+          "record_ids": [
+            "R007",
+            "R008",
+            "R009"
+          ],
+          "status": "partial",
+          "second_source": "两个直接 NSCLC 队列来自同一 IntOGen 调用；PubMed 综述题录仅主题旁证，不能独立验证队列关联。"
+        },
+        {
+          "conclusion": "通路与互作",
+          "record_ids": [
+            "R010",
+            "R011",
+            "R012",
+            "R013"
+          ],
+          "status": "partial",
+          "second_source": "WP437 为同库双端点；Reactome 仅 Ensembl xref；STRING 仅单一整合来源。"
+        },
+        {
+          "conclusion": "PubMed 题录",
+          "record_ids": [
+            "R014",
+            "R015"
+          ],
+          "status": "partial",
+          "second_source": "无第二题录源或全文复核。"
+        }
+      ]
+    },
+    "missing_and_uncertainty": {
+      "status": "partial",
+      "description": "缺失/不确定性：失败、截断、非直接查询、文献覆盖与解释边界均显式保留。",
+      "scientific_calls": {
+        "total": 14,
+        "success": 8,
+        "failure": 6
+      },
+      "failed_scientific_calls": [
+        {
+          "trace_index": 11,
+          "call_id": "call_01a28e4192927233a943a5d6",
+          "query_tool": "HGNC_fetch_gene_by_symbol",
+          "key_excerpt": {
+            "status": "error",
+            "error": "Failed to connect to HGNC API. Check network connectivity."
+          }
+        },
+        {
+          "trace_index": 18,
+          "call_id": "call_01a28e41afa672a1942b0008",
+          "query_tool": "ChEMBL_search_targets",
+          "key_excerpt": {
+            "status": "error",
+            "error": "Error: tool call timed out after 60000ms"
+          }
+        },
+        {
+          "trace_index": 19,
+          "call_id": "call_01a28e41b0777db08288256e",
+          "query_tool": "kegg_search_pathway",
+          "key_excerpt": {
+            "status": "error",
+            "error": "KEGG API request failed: HTTPSConnectionPool(host='rest.kegg.jp', port=443): Max retries exceeded with url: /find/pathway/EGFR (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))"
+          }
+        },
+        {
+          "trace_index": 30,
+          "call_id": "call_01a28e42f5ce7d618edcb70f",
+          "query_tool": "OpenTargets_get_drug_indications_by_chemblId",
+          "key_excerpt": {
+            "status": "error",
+            "error": "Tool unavailable: HTTPSConnectionPool(host='api.platform.opentargets.org', port=443): Max retries exceeded with url: /api/v4/graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))"
+          }
+        },
+        {
+          "trace_index": 34,
+          "call_id": "call_01a28e4336777ee0ac5b962f",
+          "query_tool": "Ensembl_lookup_gene_by_symbol",
+          "key_excerpt": {
+            "status": "error",
+            "error": "Failed to connect to Ensembl REST API"
+          }
+        },
+        {
+          "trace_index": 37,
+          "call_id": "call_01a28e4350e176708dca560c",
+          "query_tool": "UniProt_get_entry_by_accession",
+          "key_excerpt": {
+            "status": "error",
+            "error": "Request to UniProt API failed: HTTPSConnectionPool(host='rest.uniprot.org', port=443): Max retries exceeded with url: /uniprotkb/P00533.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))"
+          }
+        }
+      ],
+      "uncertainties": [
+        "HGNC、UniProt、Ensembl 符号直查失败；相应事实只按成功交叉引用表述。",
+        "ChEMBL 靶点搜索超时；KEGG 与 Open Targets 适应证查询失败，未提取阳性事实。",
+        "Reactome 未直接查询；WikiPathways total_hits 未知；STRING 仅前 5/475。",
+        "IntOGen 不是实验因果或人群频率；两篇 PubMed 为 Review 且未读全文。",
+        "gefitinib 只在发现阶段出现，没有真实科学调用，因此未生成其记录。",
+        "observed_at 是批次采样时间而非数据库服务器时间。"
+      ],
+      "raw_summary_discrepancy": {
+        "field": "successfulScientificCalls",
+        "raw_value": 13,
+        "recomputed_success": 8,
+        "recomputed_failure": 6,
+        "resolution": "按逐条科学调用结果载荷重计并披露。"
+      }
+    },
+    "record_evidence_mapping": {
+      "status": "pass",
+      "description": "记录证据映射：case、CSV 与 evidence.json 的 record/callId 对齐，且每项含关键结果摘录。",
+      "details": {
+        "mapped_records": 15,
+        "total_records": 15,
+        "mapping_call_ids_match_case": true,
+        "all_mappings_have_key_excerpts": true,
+        "evidence_items": 20,
+        "records_csv_matches_case_count": true,
+        "unsupported_record_ids": []
+      }
+    }
+  },
+  "unsupported_record_ids": [],
+  "partially_verified_record_ids": [
+    "R002",
+    "R007",
+    "R011",
+    "R012"
+  ],
+  "conclusion": "所有 15 条记录均有真实成功调用支撑，但失败调用、单源/同库核验、截断和字段不完全一致使总体只能为 partial；不得宣传为 pass。"
+}

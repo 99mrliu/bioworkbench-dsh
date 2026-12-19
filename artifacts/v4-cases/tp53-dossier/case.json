@@ -1,0 +1,658 @@
+{
+  "case_id": "tp53-dossier",
+  "title": "TP53 基因与蛋白质多维度知识档案",
+  "generated_at": "2026-12-19T12:26:14.703Z",
+  "model": "stepfun/step-5",
+  "tool_version": "ToolUniverse v4.2.10 / BioWorkbench v0.3.0",
+  "session_path": "<DSH_SESSIONS_ROOT>/session-5f37330a-397d-4dab-9c88-9005a1c3fd47/session.v4.jsonl.zstd",
+  "discovery_used": true,
+  "dynamic_load_used": true,
+  "records": [
+    {
+      "record_id": "tp53-r001",
+      "category": "gene_identity",
+      "subject": "human TP53 gene",
+      "predicate": "has HGNC ID",
+      "value": "HGNC:11998",
+      "source_database": "HGNC",
+      "source_identifier": "HGNC:11998",
+      "evidence_type": "curated_gene_record",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11998",
+      "query_tool": "HGNC_fetch_gene_by_symbol",
+      "query_parameters": {
+        "symbol": "TP53"
+      },
+      "observed_at": "2026-12-19T12:23:07.770Z",
+      "confidence": "high",
+      "notes": "HGNC num_found=1 且 exact_identifier_verified=true；NCBI nomenclature_authority 交叉一致。",
+      "evidence_call_ids": [
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r002",
+      "category": "gene_identity",
+      "subject": "human TP53 gene",
+      "predicate": "has official symbol",
+      "value": "TP53",
+      "source_database": "HGNC",
+      "source_identifier": "HGNC:11998",
+      "evidence_type": "curated_gene_record",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11998",
+      "query_tool": "HGNC_fetch_gene_by_symbol",
+      "query_parameters": {
+        "symbol": "TP53"
+      },
+      "observed_at": "2026-12-19T12:23:07.770Z",
+      "confidence": "high",
+      "notes": "HGNC status=Approved；NCBI symbol 交叉一致。",
+      "evidence_call_ids": [
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r003",
+      "category": "gene_identity",
+      "subject": "human TP53 gene",
+      "predicate": "has official name",
+      "value": "tumor protein p53",
+      "source_database": "HGNC",
+      "source_identifier": "HGNC:11998",
+      "evidence_type": "curated_gene_record",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11998",
+      "query_tool": "HGNC_fetch_gene_by_symbol",
+      "query_parameters": {
+        "symbol": "TP53"
+      },
+      "observed_at": "2026-12-19T12:23:07.770Z",
+      "confidence": "high",
+      "notes": "NCBI description 一致；与 UniProt 推荐蛋白名称属于不同命名层级。",
+      "evidence_call_ids": [
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r004",
+      "category": "genomic_location",
+      "subject": "human TP53 gene",
+      "predicate": "has cytogenetic location",
+      "value": "17p13.1",
+      "source_database": "HGNC",
+      "source_identifier": "HGNC:11998",
+      "evidence_type": "curated_gene_record",
+      "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11998",
+      "query_tool": "HGNC_fetch_gene_by_symbol",
+      "query_parameters": {
+        "symbol": "TP53"
+      },
+      "observed_at": "2026-12-19T12:23:07.770Z",
+      "confidence": "high",
+      "notes": "NCBI map_locations 的 Cytogenetic 值交叉一致。",
+      "evidence_call_ids": [
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r005",
+      "category": "genomic_location",
+      "subject": "human TP53 gene",
+      "predicate": "has GRCh38.p14 genomic coordinates",
+      "value": "NC_000017.11:7668421-7687490, minus strand",
+      "source_database": "NCBI Gene",
+      "source_identifier": "Gene ID 7157; GRCh38.p14; NC_000017.11",
+      "evidence_type": "genomic_annotation",
+      "source_url": "https://www.ncbi.nlm.nih.gov/gene/7157",
+      "query_tool": "NCBIDatasets_get_gene_by_symbol",
+      "query_parameters": {
+        "organism": "human",
+        "species": "human",
+        "symbol": "TP53",
+        "taxon": "human"
+      },
+      "observed_at": "2026-12-19T12:23:10.118Z",
+      "confidence": "high",
+      "notes": "tax_id=9606，chromosome=17，orientation=minus；坐标采用返回值，未改为 1-based 闭区间以外的表示。",
+      "evidence_call_ids": [
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r006",
+      "category": "gene_identity",
+      "subject": "human TP53 gene",
+      "predicate": "has NCBI Gene ID",
+      "value": "7157",
+      "source_database": "NCBI Gene",
+      "source_identifier": "7157",
+      "evidence_type": "curated_gene_record",
+      "source_url": "https://www.ncbi.nlm.nih.gov/gene/7157",
+      "query_tool": "NCBIDatasets_get_gene_by_symbol",
+      "query_parameters": {
+        "organism": "human",
+        "species": "human",
+        "symbol": "TP53",
+        "taxon": "human"
+      },
+      "observed_at": "2026-12-19T12:23:10.118Z",
+      "confidence": "high",
+      "notes": "查询明确指定 human，query_taxon_defaulted=false；HGNC entrez_id 交叉一致。",
+      "evidence_call_ids": [
+        "trace[8]:call_01a28e4181367850b61b1554",
+        "trace[6]:call_01a28e417f9976b1a25a4e40"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r007",
+      "category": "gene_identity",
+      "subject": "human TP53 gene",
+      "predicate": "has Ensembl gene ID",
+      "value": "ENSG00000141510",
+      "source_database": "Ensembl",
+      "source_identifier": "ENSG00000141510",
+      "evidence_type": "identifier_mapping",
+      "source_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000141510",
+      "query_tool": "Ensembl_lookup_gene_by_symbol",
+      "query_parameters": {
+        "external_db": "HGNC",
+        "limit": 50,
+        "offset": 0,
+        "species": "human",
+        "symbol": "TP53"
+      },
+      "observed_at": "2026-12-19T12:23:08.508Z",
+      "confidence": "high",
+      "notes": "Ensembl 返回 type=gene；HGNC 与 NCBI 交叉一致。另返回 LRG_321，未混作 Ensembl gene ID。",
+      "evidence_call_ids": [
+        "trace[7]:call_01a28e4180017790ab36f139",
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r008",
+      "category": "protein_identity",
+      "subject": "human TP53 protein",
+      "predicate": "has UniProt accession",
+      "value": "P04637",
+      "source_database": "UniProtKB/Swiss-Prot",
+      "source_identifier": "P04637",
+      "evidence_type": "curated_protein_entry",
+      "source_url": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "query_tool": "UniProt_get_entry_by_accession",
+      "query_parameters": {
+        "accession": "P04637",
+        "comment_limit": 10,
+        "comment_offset": 0,
+        "compact": true,
+        "feature_limit": 30,
+        "feature_offset": 0,
+        "include_publications": false,
+        "publication_cursor": null,
+        "publication_limit": 25,
+        "publication_source": "computational",
+        "reference_limit": 10,
+        "reference_offset": 0
+      },
+      "observed_at": "2026-12-19T12:23:44.099Z",
+      "confidence": "high",
+      "notes": "entryType=UniProtKB reviewed (Swiss-Prot)，uniProtkbId=P53_HUMAN；HGNC 与 NCBI 交叉一致。",
+      "evidence_call_ids": [
+        "trace[20]:call_01a28e420baf7832bacb7e7b",
+        "trace[6]:call_01a28e417f9976b1a25a4e40",
+        "trace[8]:call_01a28e4181367850b61b1554"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r009",
+      "category": "protein_identity",
+      "subject": "human TP53 protein",
+      "predicate": "has recommended protein name",
+      "value": "Cellular tumor antigen p53",
+      "source_database": "UniProtKB/Swiss-Prot",
+      "source_identifier": "P04637",
+      "evidence_type": "curated_protein_entry",
+      "source_url": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "query_tool": "UniProt_get_entry_by_accession",
+      "query_parameters": {
+        "accession": "P04637",
+        "comment_limit": 10,
+        "comment_offset": 0,
+        "compact": true,
+        "feature_limit": 30,
+        "feature_offset": 0,
+        "include_publications": false,
+        "publication_cursor": null,
+        "publication_limit": 25,
+        "publication_source": "computational",
+        "reference_limit": 10,
+        "reference_offset": 0
+      },
+      "observed_at": "2026-12-19T12:23:44.099Z",
+      "confidence": "high",
+      "notes": "来自成功返回的 protein_name 字段；未使用先前失败的专用名称端点作为证据。",
+      "evidence_call_ids": [
+        "trace[20]:call_01a28e420baf7832bacb7e7b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r010",
+      "category": "protein_identity",
+      "subject": "human TP53 protein",
+      "predicate": "has sequence length",
+      "value": "393 amino acids",
+      "source_database": "UniProtKB/Swiss-Prot",
+      "source_identifier": "P04637; sequence.length=393",
+      "evidence_type": "curated_protein_entry",
+      "source_url": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "query_tool": "UniProt_get_entry_by_accession",
+      "query_parameters": {
+        "accession": "P04637",
+        "comment_limit": 10,
+        "comment_offset": 0,
+        "compact": true,
+        "feature_limit": 30,
+        "feature_offset": 0,
+        "include_publications": false,
+        "publication_cursor": null,
+        "publication_limit": 25,
+        "publication_source": "computational",
+        "reference_limit": 10,
+        "reference_offset": 0
+      },
+      "observed_at": "2026-12-19T12:23:44.099Z",
+      "confidence": "high",
+      "notes": "UniProt sequence.length=393；InterPro 返回的 reviewed P04637 protein_length 也为 393。",
+      "evidence_call_ids": [
+        "trace[20]:call_01a28e420baf7832bacb7e7b",
+        "trace[17]:call_01a28e41d6887732bd151877"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r011",
+      "category": "protein_function",
+      "subject": "human TP53 protein",
+      "predicate": "has functional annotation",
+      "value": "Multifunctional transcription factor that induces cell cycle arrest, DNA repair or apoptosis upon binding to its target DNA sequence",
+      "source_database": "UniProtKB/Swiss-Prot",
+      "source_identifier": "P04637; FUNCTION comment",
+      "evidence_type": "curated_function_annotation",
+      "source_url": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "query_tool": "UniProt_get_entry_by_accession",
+      "query_parameters": {
+        "accession": "P04637",
+        "comment_limit": 10,
+        "comment_offset": 0,
+        "compact": true,
+        "feature_limit": 30,
+        "feature_offset": 0,
+        "include_publications": false,
+        "publication_cursor": null,
+        "publication_limit": 25,
+        "publication_source": "computational",
+        "reference_limit": 10,
+        "reference_offset": 0
+      },
+      "observed_at": "2026-12-19T12:23:44.099Z",
+      "confidence": "high",
+      "notes": "UniProt FUNCTION 原文首句（省略其句后 PubMed 列表）；数据库注释不表示本次独立实验验证。",
+      "evidence_call_ids": [
+        "trace[20]:call_01a28e420baf7832bacb7e7b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r012",
+      "category": "protein_function",
+      "subject": "human TP53 protein",
+      "predicate": "has tumor suppressor functional annotation",
+      "value": "Acts as a tumor suppressor in many tumor types; induces growth arrest or apoptosis depending on the physiological circumstances and cell type",
+      "source_database": "UniProtKB/Swiss-Prot",
+      "source_identifier": "P04637; FUNCTION comment",
+      "evidence_type": "curated_function_annotation",
+      "source_url": "https://www.uniprot.org/uniprotkb/P04637/entry",
+      "query_tool": "UniProt_get_entry_by_accession",
+      "query_parameters": {
+        "accession": "P04637",
+        "comment_limit": 10,
+        "comment_offset": 0,
+        "compact": true,
+        "feature_limit": 30,
+        "feature_offset": 0,
+        "include_publications": false,
+        "publication_cursor": null,
+        "publication_limit": 25,
+        "publication_source": "computational",
+        "reference_limit": 10,
+        "reference_offset": 0
+      },
+      "observed_at": "2026-12-19T12:23:44.099Z",
+      "confidence": "high",
+      "notes": "UniProt FUNCTION 原文第二句（省略其句后 PubMed 列表）；不是由基因标识关联推断。",
+      "evidence_call_ids": [
+        "trace[20]:call_01a28e420baf7832bacb7e7b"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r013",
+      "category": "protein_domain",
+      "subject": "human TP53 protein",
+      "predicate": "has InterPro domain",
+      "value": "p53, DNA-binding domain",
+      "source_database": "InterPro",
+      "source_identifier": "IPR011615; UniProt P04637",
+      "evidence_type": "domain_annotation",
+      "source_url": "https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/UniProt/P04637",
+      "query_tool": "InterPro_get_protein_domains",
+      "query_parameters": {
+        "protein_id": "P04637"
+      },
+      "observed_at": "2026-12-19T12:23:30.054Z",
+      "confidence": "high",
+      "notes": "返回 type=domain，member_databases 同时列出 CDD cd08367 与 Pfam PF00870。",
+      "evidence_call_ids": [
+        "trace[17]:call_01a28e41d6887732bd151877"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r014",
+      "category": "protein_domain",
+      "subject": "human TP53 protein",
+      "predicate": "has Pfam signature",
+      "value": "PF00870, P53 DNA-binding domain",
+      "source_database": "InterPro/Pfam",
+      "source_identifier": "PF00870; IPR011615",
+      "evidence_type": "integrated_signature_annotation",
+      "source_url": "https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/UniProt/P04637",
+      "query_tool": "InterPro_get_protein_domains",
+      "query_parameters": {
+        "protein_id": "P04637"
+      },
+      "observed_at": "2026-12-19T12:23:30.054Z",
+      "confidence": "high",
+      "notes": "Pfam 标识来自 InterPro 集成注释；没有成功的独立 Pfam 查询，不能称为第二独立来源。",
+      "evidence_call_ids": [
+        "trace[17]:call_01a28e41d6887732bd151877"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r015",
+      "category": "protein_domain",
+      "subject": "human TP53 protein",
+      "predicate": "has domain residue range",
+      "value": "100-288",
+      "source_database": "InterPro",
+      "source_identifier": "IPR011615; UniProt P04637",
+      "evidence_type": "domain_annotation",
+      "source_url": "https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/UniProt/P04637",
+      "query_tool": "InterPro_get_protein_domains",
+      "query_parameters": {
+        "protein_id": "P04637"
+      },
+      "observed_at": "2026-12-19T12:23:30.054Z",
+      "confidence": "high",
+      "notes": "IPR011615 的 entry_protein_locations fragments start=100、end=288；其他 InterPro 条目的边界不同，未混用。",
+      "evidence_call_ids": [
+        "trace[17]:call_01a28e41d6887732bd151877"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r016",
+      "category": "structure",
+      "subject": "human TP53 protein",
+      "predicate": "has PDB structure entry",
+      "value": "3D06",
+      "source_database": "RCSB PDB",
+      "source_identifier": "3D06",
+      "evidence_type": "structure_search_and_metadata",
+      "source_url": "https://www.rcsb.org/structure/3D06",
+      "query_tool": "RCSBAdvSearch_search_structures",
+      "query_parameters": {
+        "experimental_method": "X-RAY DIFFRACTION",
+        "max_resolution": 3,
+        "min_deposition_date": null,
+        "organism": "Homo sapiens",
+        "polymer_description": "Cellular tumor antigen p53",
+        "query": "Cellular tumor antigen p53",
+        "rows": 5,
+        "sort_by": "resolution",
+        "start": 0
+      },
+      "observed_at": "2026-12-19T12:24:35.281Z",
+      "confidence": "high",
+      "notes": "精确检索返回 3D06，trace[36] 元数据确认 rcsb_id；两次调用均属 RCSB，不是两个独立数据库。",
+      "evidence_call_ids": [
+        "trace[34]:call_01a28e42d5d07030850928ac",
+        "trace[36]:call_01a28e42fde87831b316d5f1"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r017",
+      "category": "structure",
+      "subject": "human TP53 protein",
+      "predicate": "has PDB entry title",
+      "value": "Human p53 core domain with hot spot mutation R249S (I)",
+      "source_database": "RCSB PDB",
+      "source_identifier": "3D06",
+      "evidence_type": "structure_metadata",
+      "source_url": "https://www.rcsb.org/structure/3D06",
+      "query_tool": "get_protein_metadata_by_pdb_id",
+      "query_parameters": {
+        "pdb_id": "3D06"
+      },
+      "observed_at": "2026-12-19T12:24:45.073Z",
+      "confidence": "high",
+      "notes": "该条目为携带 R249S 突变的 p53 核心结构域，不是野生型全长 TP53 结构。",
+      "evidence_call_ids": [
+        "trace[36]:call_01a28e42fde87831b316d5f1"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r018",
+      "category": "structure",
+      "subject": "human TP53 protein",
+      "predicate": "has experimental method",
+      "value": "X-RAY DIFFRACTION",
+      "source_database": "RCSB PDB",
+      "source_identifier": "3D06",
+      "evidence_type": "structure_metadata",
+      "source_url": "https://www.rcsb.org/structure/3D06",
+      "query_tool": "get_protein_metadata_by_pdb_id",
+      "query_parameters": {
+        "pdb_id": "3D06"
+      },
+      "observed_at": "2026-12-19T12:24:45.073Z",
+      "confidence": "high",
+      "notes": "直接取自 exptl[0].method。",
+      "evidence_call_ids": [
+        "trace[36]:call_01a28e42fde87831b316d5f1"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r019",
+      "category": "structure",
+      "subject": "human TP53 protein",
+      "predicate": "has resolution",
+      "value": "1.2 Angstrom",
+      "source_database": "RCSB PDB",
+      "source_identifier": "3D06",
+      "evidence_type": "structure_metadata",
+      "source_url": "https://www.rcsb.org/structure/3D06",
+      "query_tool": "get_protein_metadata_by_pdb_id",
+      "query_parameters": {
+        "pdb_id": "3D06"
+      },
+      "observed_at": "2026-12-19T12:24:45.073Z",
+      "confidence": "high",
+      "notes": "直接取自 rcsb_entry_info.resolution_combined=[1.2]。",
+      "evidence_call_ids": [
+        "trace[36]:call_01a28e42fde87831b316d5f1"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r020",
+      "category": "pathway",
+      "subject": "human TP53 protein",
+      "predicate": "is mapped to Reactome pathway",
+      "value": "TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest",
+      "source_database": "Reactome",
+      "source_identifier": "R-HSA-6804116",
+      "evidence_type": "pathway_membership_mapping",
+      "source_url": "https://reactome.org/content/detail/R-HSA-6804116",
+      "query_tool": "Reactome_map_uniprot_to_pathways",
+      "query_parameters": {
+        "uniprot_id": "P04637"
+      },
+      "observed_at": "2026-12-19T12:23:59.187Z",
+      "confidence": "high",
+      "notes": "返回 speciesName=Homo sapiens、isInferred=false；仅表示 P04637 到通路的数据库映射，不表示实验因果。",
+      "evidence_call_ids": [
+        "trace[26]:call_01a28e4247977073b9346dc0"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r021",
+      "category": "pathway",
+      "subject": "human TP53 protein",
+      "predicate": "has Reactome stable ID",
+      "value": "R-HSA-6804116",
+      "source_database": "Reactome",
+      "source_identifier": "R-HSA-6804116",
+      "evidence_type": "pathway_mapping",
+      "source_url": "https://reactome.org/content/detail/R-HSA-6804116",
+      "query_tool": "Reactome_map_uniprot_to_pathways",
+      "query_parameters": {
+        "uniprot_id": "P04637"
+      },
+      "observed_at": "2026-12-19T12:23:59.187Z",
+      "confidence": "high",
+      "notes": "返回 stId=R-HSA-6804116，stIdVersion=R-HSA-6804116.6；与 r020 为同一条通路的名称和标识。",
+      "evidence_call_ids": [
+        "trace[26]:call_01a28e4247977073b9346dc0"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r022",
+      "category": "literature",
+      "subject": "human TP53 tumor suppressor function",
+      "predicate": "has directly related PubMed article",
+      "value": "Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations.",
+      "source_database": "PubMed",
+      "source_identifier": "PMID 39774325",
+      "evidence_type": "bibliographic_record",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39774325/",
+      "query_tool": "PubMed_search_articles",
+      "query_parameters": {
+        "datetype": "pdat",
+        "include_abstract": true,
+        "limit": 3,
+        "max_results": 3,
+        "maxdate": "2026/12/19",
+        "mindate": "1979/01/01",
+        "query": "TP53[Title/Abstract] AND tumor suppressor[Title/Abstract]",
+        "sort": "relevance"
+      },
+      "observed_at": "2026-12-19T12:23:59.693Z",
+      "confidence": "high",
+      "notes": "摘要明确称 TP53 为肿瘤抑制基因并描述 CRISPR 功能扫描；仅核验题录和摘要，未复核全文。",
+      "evidence_call_ids": [
+        "trace[27]:call_01a28e4248127ae29eeb4a7c"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r023",
+      "category": "literature",
+      "subject": "human TP53 tumor suppressor function",
+      "predicate": "has PMID",
+      "value": "39774325",
+      "source_database": "PubMed",
+      "source_identifier": "PMID 39774325",
+      "evidence_type": "bibliographic_record",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/39774325/",
+      "query_tool": "PubMed_search_articles",
+      "query_parameters": {
+        "datetype": "pdat",
+        "include_abstract": true,
+        "limit": 3,
+        "max_results": 3,
+        "maxdate": "2026/12/19",
+        "mindate": "1979/01/01",
+        "query": "TP53[Title/Abstract] AND tumor suppressor[Title/Abstract]",
+        "sort": "relevance"
+      },
+      "observed_at": "2026-12-19T12:23:59.693Z",
+      "confidence": "high",
+      "notes": "PubMed 检索结果直接返回 pmid=39774325。",
+      "evidence_call_ids": [
+        "trace[27]:call_01a28e4248127ae29eeb4a7c"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "tp53-r024",
+      "category": "literature",
+      "subject": "human TP53 tumor suppressor function",
+      "predicate": "has DOI",
+      "value": "10.1038/s41588-024-02039-4",
+      "source_database": "PubMed",
+      "source_identifier": "PMID 39774325",
+      "evidence_type": "bibliographic_record",
+      "source_url": "https://doi.org/10.1038/s41588-024-02039-4",
+      "query_tool": "PubMed_search_articles",
+      "query_parameters": {
+        "datetype": "pdat",
+        "include_abstract": true,
+        "limit": 3,
+        "max_results": 3,
+        "maxdate": "2026/12/19",
+        "mindate": "1979/01/01",
+        "query": "TP53[Title/Abstract] AND tumor suppressor[Title/Abstract]",
+        "sort": "relevance"
+      },
+      "observed_at": "2026-12-19T12:23:59.693Z",
+      "confidence": "high",
+      "notes": "DOI 与 doi_url 均由 PubMed 检索结果直接返回。",
+      "evidence_call_ids": [
+        "trace[27]:call_01a28e4248127ae29eeb4a7c"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "limitations": [
+    "原始 trace 共 39 次调用，其中科学工具 19 次；按结果体 status 判定 12 次成功、7 次失败（trace 12、13、14、15、16、25、33）。传输层 isError 全为 false，不能据此把 19 次都记为成功；原始模型报告的“5 次失败、19 次成功”不准确。",
+    "UniProt 专用名称/功能端点在 trace 12、13、15、16 因 TLS UNEXPECTED_EOF_WHILE_READING 失败；trace 20 改用 UniProt_get_entry_by_accession 成功，蛋白事实仅采用成功结果。",
+    "trace 20 的 UniProt 结果在 40000 字符处带工具截断标记，原始 resultTruncated=false 与内容不一致；本资产只使用截断点之前可逐字核验的标识、长度和 FUNCTION 文本，未使用后部截断内容。",
+    "InterPro trace 14 TLS 失败，trace 17 重试成功；结构域证据只来自 trace 17。PDBe SIFTS trace 25 连接失败，因此没有 PDBe 直接结构映射。",
+    "RCSB 宽泛结果 8SVI 经 trace 32 核验为 53BP1 Tudor 相关结构，已排除；9C5S 是 p53 衍生肽二聚体，未选作本档案代表结构。3D06 是 R249S 突变的 p53 核心结构域，不代表野生型全长 TP53。",
+    "Ensembl 同次返回 LRG_321，但仅 ENSG00000141510 被记录为 Ensembl gene ID。HGNC 基因名称与 UniProt 推荐蛋白名称属于不同命名层级，不视为冲突。",
+    "Reactome 结果仅证明数据库通路成员映射；UniProt 功能注释和 PubMed 摘要也不构成本次研究独立实验验证的因果机制。",
+    "PubMed 证据限于题录和摘要，未额外下载全文复核。16 条记录仅有单一数据库来源，尚未完成第二独立数据库确认；其 verified 状态仅表示值可由所列工具输出直接复核。",
+    "除工具实际返回的 URL 外，部分 source_url 是依据已核验标识构造的数据库规范链接，未在本次整理中重新联网抓取。",
+    "必需档案字段缺失：无。未获得或未核验：PDBe SIFTS 直接映射、野生型全长 TP53 结构、PubMed 全文、单来源记录的第二独立数据库确认。",
+    "observed_at 已改为各主证据调用的真实 UTC observedAt，纠正原始报告统一使用报告生成时间的做法。tool_version 按 raw evidence 保留，未把原始 BioWorkbench v0.3.0 改写为资产管理版本 v0.4。"
+  ]
+}

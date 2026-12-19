@@ -1,0 +1,98 @@
+{
+  "generatedAt": "2026-12-19T13:01:57.367Z",
+  "models": [
+    "stepfun/step-5"
+  ],
+  "reasoningEffort": "high",
+  "turnScope": "first completed turn only",
+  "tasksPerGroup": 6,
+  "totalTasks": 12,
+  "stableSuccess": 11,
+  "successChanged": 1,
+  "groups": {
+    "native": {
+      "tasks": 6,
+      "firstSuccessCount": 6,
+      "secondSuccessCount": 6,
+      "stableSuccessCount": 6,
+      "successChangedCount": 0,
+      "relevantToolHitRate": 1,
+      "evidenceRate": 1,
+      "secondMedianSeconds": 39.5,
+      "secondTokenCoverage": {
+        "secondTotalTokens": {
+          "knownCount": 6,
+          "totalCount": 6,
+          "partialSum": 1448997,
+          "value": 1448997
+        },
+        "secondInputTokens": {
+          "knownCount": 6,
+          "totalCount": 6,
+          "partialSum": 273308,
+          "value": 273308
+        },
+        "secondOutputTokens": {
+          "knownCount": 6,
+          "totalCount": 6,
+          "partialSum": 8329,
+          "value": 8329
+        },
+        "secondCacheReadTokens": {
+          "knownCount": 5,
+          "totalCount": 6,
+          "partialSum": 1039360,
+          "value": null
+        },
+        "secondCacheWriteTokens": {
+          "knownCount": 0,
+          "totalCount": 6,
+          "partialSum": 0,
+          "value": null
+        }
+      }
+    },
+    "bioworkbench": {
+      "tasks": 6,
+      "firstSuccessCount": 6,
+      "secondSuccessCount": 5,
+      "stableSuccessCount": 5,
+      "successChangedCount": 1,
+      "relevantToolHitRate": 1,
+      "evidenceRate": 1,
+      "secondMedianSeconds": 34.5,
+      "secondTokenCoverage": {
+        "secondTotalTokens": {
+          "knownCount": 6,
+          "totalCount": 6,
+          "partialSum": 1391267,
+          "value": 1391267
+        },
+        "secondInputTokens": {
+          "knownCount": 6,
+          "totalCount": 6,
+          "partialSum": 324119,
+          "value": 324119
+        },
+        "secondOutputTokens": {
+          "knownCount": 6,
+          "totalCount": 6,
+          "partialSum": 8332,
+          "value": 8332
+        },
+        "secondCacheReadTokens": {
+          "knownCount": 4,
+          "totalCount": 6,
+          "partialSum": 901120,
+          "value": null
+        },
+        "secondCacheWriteTokens": {
+          "knownCount": 0,
+          "totalCount": 6,
+          "partialSum": 0,
+          "value": null
+        }
+      }
+    }
+  }
+}

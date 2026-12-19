@@ -1,0 +1,158 @@
+{
+  "generatedAt": "2026-12-19T13:01:01.766Z",
+  "total": 3,
+  "results": [
+    {
+      "case_id": "tp53-dossier",
+      "title": "TP53 基因与蛋白质多维度知识档案",
+      "sessionPath": "<DSH_SESSIONS_ROOT>/session-5f37330a-397d-4dab-9c88-9005a1c3fd47/session.v4.jsonl.zstd",
+      "observedAt": "2026-12-19T13:01:01.745Z",
+      "durationSec": 212,
+      "end": "completed",
+      "models": [
+        "stepfun/step-5"
+      ],
+      "reasoningHigh": true,
+      "discoveryUsed": true,
+      "dynamicLoadUsed": true,
+      "executedTools": [
+        "HGNC_fetch_gene_by_symbol",
+        "Ensembl_lookup_gene_by_symbol",
+        "NCBIDatasets_get_gene_by_symbol",
+        "UniProt_get_recommended_name_by_accession",
+        "UniProt_get_function_by_accession",
+        "InterPro_get_protein_domains",
+        "UniProt_get_entry_by_accession",
+        "PDBeSIFTS_get_best_structures",
+        "Reactome_map_uniprot_to_pathways",
+        "PubMed_search_articles",
+        "RCSBAdvSearch_search_structures",
+        "get_protein_metadata_by_pdb_id"
+      ],
+      "scientificToolCalls": 19,
+      "successfulScientificCalls": 12,
+      "failedScientificCalls": 7,
+      "unknownScientificCalls": 0,
+      "postFirstTurnAssistantMessages": 0,
+      "inputTokens": 363639,
+      "outputTokens": 16926,
+      "cacheReadTokens": null,
+      "cacheWriteTokens": null,
+      "totalTokens": 1507989,
+      "status": "ok"
+    },
+    {
+      "case_id": "egfr-nsclc-evidence",
+      "title": "EGFR 与非小细胞肺癌药靶、通路及研究证据整合",
+      "sessionPath": "<DSH_SESSIONS_ROOT>/session-940c900b-fe8a-43a9-88a4-b52c7e5ceac3/session.v4.jsonl.zstd",
+      "observedAt": "2026-12-19T13:01:01.754Z",
+      "durationSec": 234,
+      "end": "completed",
+      "models": [
+        "stepfun/step-5"
+      ],
+      "reasoningHigh": true,
+      "discoveryUsed": true,
+      "dynamicLoadUsed": true,
+      "executedTools": [
+        "HGNC_fetch_gene_by_symbol",
+        "ChEMBL_search_targets",
+        "kegg_search_pathway",
+        "STRING_get_interaction_partners",
+        "ChEMBL_search_molecules",
+        "WikiPathways_search",
+        "PubMed_search_articles",
+        "ChEMBL_get_drug_mechanisms",
+        "OpenTargets_get_drug_indications_by_chemblId",
+        "OpenTargets_target_disease_evidence",
+        "Ensembl_lookup_gene_by_symbol",
+        "WikiPathways_get_pathway_genes",
+        "UniProt_get_entry_by_accession",
+        "ensembl_get_xrefs"
+      ],
+      "scientificToolCalls": 14,
+      "successfulScientificCalls": 8,
+      "failedScientificCalls": 6,
+      "unknownScientificCalls": 0,
+      "postFirstTurnAssistantMessages": 0,
+      "inputTokens": 261192,
+      "outputTokens": 18670,
+      "cacheReadTokens": null,
+      "cacheWriteTokens": null,
+      "totalTokens": 592182,
+      "status": "ok"
+    },
+    {
+      "case_id": "human-lung-single-cell-survey",
+      "title": "人类肺组织公开单细胞转录组数据集调查",
+      "sessionPath": "<DSH_SESSIONS_ROOT>/session-7536b905-c51b-43fd-9b06-6b0a0f6642e0/session.v4.jsonl.zstd",
+      "observedAt": "2026-12-19T13:01:01.764Z",
+      "durationSec": 234,
+      "end": "completed",
+      "models": [
+        "stepfun/step-5"
+      ],
+      "reasoningHigh": true,
+      "discoveryUsed": true,
+      "dynamicLoadUsed": true,
+      "executedTools": [
+        "CxGDisc_search_datasets",
+        "GEO_search_rnaseq_datasets",
+        "SCXA_list_experiments",
+        "hca_search_projects",
+        "geo_search_datasets",
+        "CxGDisc_get_collection",
+        "GEO_get_dataset_details",
+        "geo_get_dataset_info"
+      ],
+      "scientificToolCalls": 17,
+      "successfulScientificCalls": 11,
+      "failedScientificCalls": 6,
+      "unknownScientificCalls": 0,
+      "postFirstTurnAssistantMessages": 0,
+      "inputTokens": 208080,
+      "outputTokens": 16013,
+      "cacheReadTokens": null,
+      "cacheWriteTokens": null,
+      "totalTokens": 746333,
+      "status": "ok"
+    }
+  ],
+  "models": [
+    "stepfun/step-5"
+  ],
+  "reasoningEffort": "high",
+  "turnScope": "first completed turn only",
+  "tokenCoverage": {
+    "totalTokens": {
+      "knownCount": 3,
+      "totalCount": 3,
+      "partialSum": 2846504,
+      "value": 2846504
+    },
+    "inputTokens": {
+      "knownCount": 3,
+      "totalCount": 3,
+      "partialSum": 832911,
+      "value": 832911
+    },
+    "outputTokens": {
+      "knownCount": 3,
+      "totalCount": 3,
+      "partialSum": 51609,
+      "value": 51609
+    },
+    "cacheReadTokens": {
+      "knownCount": 0,
+      "totalCount": 3,
+      "partialSum": 0,
+      "value": null
+    },
+    "cacheWriteTokens": {
+      "knownCount": 0,
+      "totalCount": 3,
+      "partialSum": 0,
+      "value": null
+    }
+  }
+}

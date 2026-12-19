@@ -1,0 +1,43 @@
+{
+  "task_id": "v4-pw-01",
+  "domain": "pathway_network",
+  "difficulty": "medium",
+  "group": "bioworkbench",
+  "durationSec": 38,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-dd3c8416-b1df-4e08-bbeb-f9b2a9367056/session.v4.jsonl.zstd",
+  "quotaExceeded": false,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "bioworkbench_status",
+    "bioworkbench_find_tools"
+  ],
+  "executedTools": [
+    "Reactome_map_uniprot_to_pathways"
+  ],
+  "toolResultOk": 5,
+  "toolResultError": 0,
+  "usage": {
+    "inputTokens": 7092,
+    "outputTokens": 1076,
+    "totalTokens": 28648,
+    "cacheReadTokens": 20480
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "Reactome_get_complex",
+    "reactome_disease_target_score"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": null,
+  "anchorHit": null,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "ok",
+  "responseChars": 2077
+}

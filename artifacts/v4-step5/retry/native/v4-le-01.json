@@ -1,0 +1,45 @@
+{
+  "task_id": "v4-le-01",
+  "domain": "literature_evidence",
+  "difficulty": "easy",
+  "group": "native",
+  "durationSec": 60,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-0d4d619e-fbce-42bd-84ee-3610476aa18b/session.v4.jsonl.zstd",
+  "quotaExceeded": false,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "mcp__tooluniverse__find_tools"
+  ],
+  "executedTools": [
+    "mcp__tooluniverse__get_tool_info",
+    "PubMed_search_articles",
+    "grep",
+    "PubMed_get_article"
+  ],
+  "toolResultOk": 8,
+  "toolResultError": 0,
+  "usage": {
+    "inputTokens": 3369,
+    "outputTokens": 226,
+    "totalTokens": 56843,
+    "cacheReadTokens": 53248
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "PubMed_search_articles",
+    "PubMed_get_article"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": null,
+  "anchorHit": null,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "ok",
+  "responseChars": 546
+}

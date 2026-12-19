@@ -1,0 +1,1041 @@
+{
+ "case_id": "tp53-dossier",
+ "generated_at": "2026-12-19T12:26:14.703Z",
+ "session_path": "<DSH_SESSIONS_ROOT>/session-5f37330a-397d-4dab-9c88-9005a1c3fd47/session.v4.jsonl.zstd",
+ "source_files": [
+  "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/tp53-dossier.json",
+  "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/tp53-dossier.md",
+  "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/tp53-dossier.evidence.json",
+  "<BIOWORKBENCH_ROOT>/benchmark/v4/cases.jsonl"
+ ],
+ "verification_scope": "值、主查询参数、调用时间与 callId 逐项对照 raw evidence；39 次调用又与原始 zstd session 对账。verified 仅指工具输出可复核，不是独立实验验证。",
+ "entities": [
+  {
+   "entity_id": "gene:HGNC:11998",
+   "entity_type": "gene",
+   "preferred_symbol": "TP53",
+   "name": "tumor protein p53",
+   "taxon": {
+    "id": "9606",
+    "name": "Homo sapiens"
+   },
+   "identifiers": {
+    "HGNC": "HGNC:11998",
+    "NCBI_Gene": "7157",
+    "Ensembl": "ENSG00000141510",
+    "LRG": "LRG_321"
+   },
+   "evidence_call_ids": [
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[7]:call_01a28e4180017790ab36f139",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "notes": "LRG_321 是 Ensembl 查询的额外返回类型 gene 记录，不作为 ENSG 标识。"
+  },
+  {
+   "entity_id": "protein:P04637",
+   "entity_type": "protein",
+   "name": "Cellular tumor antigen p53",
+   "taxon": {
+    "id": "9606",
+    "name": "Homo sapiens"
+   },
+   "identifiers": {
+    "UniProtKB": "P04637",
+    "UniProtKB_entry": "P53_HUMAN",
+    "review_status": "UniProtKB reviewed (Swiss-Prot)"
+   },
+   "length_amino_acids": 393,
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b",
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554",
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ]
+  },
+  {
+   "entity_id": "domain:IPR011615",
+   "entity_type": "protein_domain",
+   "name": "p53, DNA-binding domain",
+   "identifiers": {
+    "InterPro": "IPR011615",
+    "Pfam": "PF00870",
+    "CDD": "cd08367"
+   },
+   "protein": "P04637",
+   "residue_range": {
+    "start": 100,
+    "end": 288
+   },
+   "evidence_call_ids": [
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "notes": "Pfam 为 InterPro 集成签名，不是独立 Pfam 查询。"
+  },
+  {
+   "entity_id": "structure:3D06",
+   "entity_type": "experimental_structure",
+   "title": "Human p53 core domain with hot spot mutation R249S (I)",
+   "identifiers": {
+    "PDB": "3D06"
+   },
+   "method": "X-RAY DIFFRACTION",
+   "resolution_angstrom": 1.2,
+   "evidence_call_ids": [
+    "trace[34]:call_01a28e42d5d07030850928ac",
+    "trace[36]:call_01a28e42fde87831b316d5f1"
+   ],
+   "notes": "R249S 突变核心结构域；不是野生型全长结构。"
+  },
+  {
+   "entity_id": "pathway:R-HSA-6804116",
+   "entity_type": "pathway",
+   "name": "TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest",
+   "identifiers": {
+    "Reactome": "R-HSA-6804116",
+    "versioned": "R-HSA-6804116.6"
+   },
+   "species": "Homo sapiens",
+   "isInferred": false,
+   "evidence_call_ids": [
+    "trace[26]:call_01a28e4247977073b9346dc0"
+   ]
+  },
+  {
+   "entity_id": "publication:PMID:39774325",
+   "entity_type": "publication",
+   "title": "Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations.",
+   "identifiers": {
+    "PMID": "39774325",
+    "DOI": "10.1038/s41588-024-02039-4",
+    "PMCID": "PMC11735402"
+   },
+   "journal": "Nature genetics",
+   "publication_date": "2025 Jan",
+   "evidence_call_ids": [
+    "trace[27]:call_01a28e4248127ae29eeb4a7c"
+   ],
+   "notes": "复核范围为 PubMed 题录与摘要，未复核全文。"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "src-hgnc",
+   "database": "HGNC",
+   "source_identifier": "HGNC:11998",
+   "source_url": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11998",
+   "evidence_call_ids": [
+    "trace[6]:call_01a28e417f9976b1a25a4e40"
+   ],
+   "url_provenance": "canonical_url_from_verified_identifier_not_refetched"
+  },
+  {
+   "source_id": "src-ensembl",
+   "database": "Ensembl REST API",
+   "source_identifier": "ENSG00000141510",
+   "source_url": "https://www.ensembl.org/Homo_sapiens/Gene/Summary?g=ENSG00000141510",
+   "evidence_call_ids": [
+    "trace[7]:call_01a28e4180017790ab36f139"
+   ],
+   "url_provenance": "canonical_url_from_verified_identifier_not_refetched"
+  },
+  {
+   "source_id": "src-ncbi",
+   "database": "NCBI Datasets API v2 / NCBI Gene",
+   "source_identifier": "7157",
+   "source_url": "https://www.ncbi.nlm.nih.gov/gene/7157",
+   "evidence_call_ids": [
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "url_provenance": "canonical_url_from_verified_identifier_not_refetched"
+  },
+  {
+   "source_id": "src-uniprot",
+   "database": "UniProtKB/Swiss-Prot",
+   "source_identifier": "P04637",
+   "source_url": "https://www.uniprot.org/uniprotkb/P04637/entry",
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b"
+   ],
+   "url_provenance": "canonical_url_from_verified_identifier_not_refetched"
+  },
+  {
+   "source_id": "src-interpro",
+   "database": "InterPro",
+   "source_identifier": "IPR011615; P04637",
+   "source_url": "https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/UniProt/P04637",
+   "evidence_call_ids": [
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "url_provenance": "returned_by_tool"
+  },
+  {
+   "source_id": "src-pfam-integrated",
+   "database": "Pfam via InterPro integration",
+   "source_identifier": "PF00870",
+   "source_url": "https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/UniProt/P04637",
+   "evidence_call_ids": [
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "url_provenance": "returned_by_tool",
+   "independence": "integrated_annotation_not_independent_query"
+  },
+  {
+   "source_id": "src-rcsb",
+   "database": "RCSB PDB",
+   "source_identifier": "3D06",
+   "source_url": "https://www.rcsb.org/structure/3D06",
+   "evidence_call_ids": [
+    "trace[34]:call_01a28e42d5d07030850928ac",
+    "trace[36]:call_01a28e42fde87831b316d5f1"
+   ],
+   "url_provenance": "canonical_url_from_verified_identifier_not_refetched"
+  },
+  {
+   "source_id": "src-reactome",
+   "database": "Reactome",
+   "source_identifier": "R-HSA-6804116",
+   "source_url": "https://reactome.org/content/detail/R-HSA-6804116",
+   "evidence_call_ids": [
+    "trace[26]:call_01a28e4247977073b9346dc0"
+   ],
+   "url_provenance": "canonical_url_from_verified_identifier_not_refetched"
+  },
+  {
+   "source_id": "src-pubmed",
+   "database": "PubMed",
+   "source_identifier": "PMID 39774325",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39774325/",
+   "evidence_call_ids": [
+    "trace[27]:call_01a28e4248127ae29eeb4a7c"
+   ],
+   "url_provenance": "returned_by_tool"
+  }
+ ],
+ "record_evidence": [
+  {
+   "record_id": "tp53-r001",
+   "source_ids": [
+    "src-hgnc"
+   ],
+   "evidence_call_ids": [
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-6",
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r002",
+   "source_ids": [
+    "src-hgnc"
+   ],
+   "evidence_call_ids": [
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-6",
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r003",
+   "source_ids": [
+    "src-hgnc"
+   ],
+   "evidence_call_ids": [
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-6",
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r004",
+   "source_ids": [
+    "src-hgnc"
+   ],
+   "evidence_call_ids": [
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-6",
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r005",
+   "source_ids": [
+    "src-ncbi"
+   ],
+   "evidence_call_ids": [
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r006",
+   "source_ids": [
+    "src-ncbi"
+   ],
+   "evidence_call_ids": [
+    "trace[8]:call_01a28e4181367850b61b1554",
+    "trace[6]:call_01a28e417f9976b1a25a4e40"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-8",
+    "excerpt-call-6"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r007",
+   "source_ids": [
+    "src-ensembl"
+   ],
+   "evidence_call_ids": [
+    "trace[7]:call_01a28e4180017790ab36f139",
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-7",
+    "excerpt-call-6",
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r008",
+   "source_ids": [
+    "src-uniprot"
+   ],
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b",
+    "trace[6]:call_01a28e417f9976b1a25a4e40",
+    "trace[8]:call_01a28e4181367850b61b1554"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-20",
+    "excerpt-call-6",
+    "excerpt-call-8"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r009",
+   "source_ids": [
+    "src-uniprot"
+   ],
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-20"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r010",
+   "source_ids": [
+    "src-uniprot"
+   ],
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b",
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-20",
+    "excerpt-call-17"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r011",
+   "source_ids": [
+    "src-uniprot"
+   ],
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-20"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r012",
+   "source_ids": [
+    "src-uniprot"
+   ],
+   "evidence_call_ids": [
+    "trace[20]:call_01a28e420baf7832bacb7e7b"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-20"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r013",
+   "source_ids": [
+    "src-interpro"
+   ],
+   "evidence_call_ids": [
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-17"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r014",
+   "source_ids": [
+    "src-interpro",
+    "src-pfam-integrated"
+   ],
+   "evidence_call_ids": [
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-17"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r015",
+   "source_ids": [
+    "src-interpro"
+   ],
+   "evidence_call_ids": [
+    "trace[17]:call_01a28e41d6887732bd151877"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-17"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r016",
+   "source_ids": [
+    "src-rcsb"
+   ],
+   "evidence_call_ids": [
+    "trace[34]:call_01a28e42d5d07030850928ac",
+    "trace[36]:call_01a28e42fde87831b316d5f1"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-34",
+    "excerpt-call-36"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r017",
+   "source_ids": [
+    "src-rcsb"
+   ],
+   "evidence_call_ids": [
+    "trace[36]:call_01a28e42fde87831b316d5f1"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-36"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r018",
+   "source_ids": [
+    "src-rcsb"
+   ],
+   "evidence_call_ids": [
+    "trace[36]:call_01a28e42fde87831b316d5f1"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-36"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r019",
+   "source_ids": [
+    "src-rcsb"
+   ],
+   "evidence_call_ids": [
+    "trace[36]:call_01a28e42fde87831b316d5f1"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-36"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r020",
+   "source_ids": [
+    "src-reactome"
+   ],
+   "evidence_call_ids": [
+    "trace[26]:call_01a28e4247977073b9346dc0"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-26"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r021",
+   "source_ids": [
+    "src-reactome"
+   ],
+   "evidence_call_ids": [
+    "trace[26]:call_01a28e4247977073b9346dc0"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-26"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r022",
+   "source_ids": [
+    "src-pubmed"
+   ],
+   "evidence_call_ids": [
+    "trace[27]:call_01a28e4248127ae29eeb4a7c"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-27"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r023",
+   "source_ids": [
+    "src-pubmed"
+   ],
+   "evidence_call_ids": [
+    "trace[27]:call_01a28e4248127ae29eeb4a7c"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-27"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  },
+  {
+   "record_id": "tp53-r024",
+   "source_ids": [
+    "src-pubmed"
+   ],
+   "evidence_call_ids": [
+    "trace[27]:call_01a28e4248127ae29eeb4a7c"
+   ],
+   "excerpt_ids": [
+    "excerpt-call-27"
+   ],
+   "verification_status": "verified",
+   "verification_basis": "record value and primary query parameters directly checked against cited tool result"
+  }
+ ],
+ "call_excerpts": [
+  {
+   "excerpt_id": "excerpt-call-6",
+   "index": 6,
+   "callId": "call_01a28e417f9976b1a25a4e40",
+   "query_tool": "HGNC_fetch_gene_by_symbol",
+   "observed_at": "2026-12-19T12:23:07.770Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/5/result",
+   "extracted_fields": {
+    "status": "success",
+    "data": {
+     "hgnc_id": "HGNC:11998",
+     "symbol": "TP53",
+     "name": "tumor protein p53",
+     "status": "Approved",
+     "location": "17p13.1",
+     "ensembl_gene_id": "ENSG00000141510",
+     "entrez_id": "7157",
+     "uniprot_ids": [
+      "P04637"
+     ]
+    },
+    "metadata": {
+     "source": "HGNC",
+     "query_field": "symbol",
+     "query_value": "TP53",
+     "num_found": 1,
+     "returned": 1,
+     "exact_identifier_verified": true,
+     "result_set_complete": true
+    }
+   },
+   "verbatim_excerpts": [
+    "\"hgnc_id\":\"HGNC:11998\"",
+    "\"location\":\"17p13.1\"",
+    "\"uniprot_ids\":[\"P04637\"]",
+    "\"ensembl_gene_id\":\"ENSG00000141510\"",
+    "\"name\":\"tumor protein p53\"",
+    "\"entrez_id\":\"7157\""
+   ]
+  },
+  {
+   "excerpt_id": "excerpt-call-7",
+   "index": 7,
+   "callId": "call_01a28e4180017790ab36f139",
+   "query_tool": "Ensembl_lookup_gene_by_symbol",
+   "observed_at": "2026-12-19T12:23:08.508Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/6/result",
+   "extracted_fields": {
+    "status": "success",
+    "data": {
+     "symbol": "TP53",
+     "species": "human",
+     "ensembl_ids": [
+      {
+       "id": "ENSG00000141510",
+       "type": "gene"
+      },
+      {
+       "id": "LRG_321",
+       "type": "gene"
+      }
+     ]
+    },
+    "metadata": {
+     "source": "Ensembl REST API (rest.ensembl.org)",
+     "total_results": 2,
+     "returned": 2,
+     "offset": 0,
+     "limit": 50,
+     "has_more": false,
+     "next_offset": null,
+     "truncated": false,
+     "result_set_complete": true
+    }
+   },
+   "verbatim_excerpts": [
+    "{\"status\":\"success\",\"data\":{\"symbol\":\"TP53\",\"species\":\"human\",\"ensembl_ids\":[{\"id\":\"ENSG00000141510\",\"type\":\"gene\"},{\"id\":\"LRG_321\",\"type\":\"gene\"}]},\"metadata\":{\"source\":\"Ensembl REST API (rest.ensembl.org)\",\"total_results\":2,\"returned\":2,\"offset\":0,\"limit\":50,\"has_more\":false,\"next_offset\":null,\"truncated\":false,\"result_set_complete\":true}}"
+   ]
+  },
+  {
+   "excerpt_id": "excerpt-call-8",
+   "index": 8,
+   "callId": "call_01a28e4181367850b61b1554",
+   "query_tool": "NCBIDatasets_get_gene_by_symbol",
+   "observed_at": "2026-12-19T12:23:10.118Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/7/result",
+   "extracted_fields": {
+    "gene_id": "7157",
+    "symbol": "TP53",
+    "description": "tumor protein p53",
+    "tax_id": "9606",
+    "taxname": "Homo sapiens",
+    "type": "PROTEIN_CODING",
+    "chromosomes": [
+     "17"
+    ],
+    "swiss_prot_accessions": [
+     "P04637"
+    ],
+    "ensembl_gene_ids": [
+     "ENSG00000141510"
+    ],
+    "orientation": "minus",
+    "nomenclature_authority": {
+     "authority": "HGNC",
+     "identifier": "HGNC:11998"
+    },
+    "genomic_locations": [
+     {
+      "assembly": "GRCh38.p14",
+      "accession": "NC_000017.11",
+      "chromosome": "17",
+      "begin": "7668421",
+      "end": "7687490",
+      "orientation": "minus"
+     },
+     {
+      "assembly": "T2T-CHM13v2.0",
+      "accession": "NC_060941.1",
+      "chromosome": "17",
+      "begin": "7572544",
+      "end": "7591594",
+      "orientation": "minus"
+     }
+    ],
+    "map_locations": [
+     {
+      "map_type": "Cytogenetic",
+      "map_value": "17p13.1"
+     }
+    ],
+    "annotation_releases": [
+     {
+      "assembly_accession": "GCF_000001405.40",
+      "assembly_name": "GRCh38.p14",
+      "annotation_name": "GCF_000001405.40-RS_2026_11",
+      "annotation_release_date": "2026-11-07"
+     },
+     {
+      "assembly_accession": "GCF_009914755.1",
+      "assembly_name": "T2T-CHM13v2.0",
+      "annotation_name": "GCF_009914755.1-RS_2026_11",
+      "annotation_release_date": "2026-11-07"
+     }
+    ]
+   },
+   "verbatim_excerpts": [
+    "\"gene_id\":\"7157\"",
+    "\"description\":\"tumor protein p53\"",
+    "\"swiss_prot_accessions\":[\"P04637\"]",
+    "\"ensembl_gene_ids\":[\"ENSG00000141510\"]",
+    "\"assembly\":\"GRCh38.p14\",\"accession\":\"NC_000017.11\",\"chromosome\":\"17\",\"begin\":\"7668421\",\"end\":\"7687490\",\"orientation\":\"minus\""
+   ]
+  },
+  {
+   "excerpt_id": "excerpt-call-17",
+   "index": 17,
+   "callId": "call_01a28e41d6887732bd151877",
+   "query_tool": "InterPro_get_protein_domains",
+   "observed_at": "2026-12-19T12:23:30.054Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/16/result",
+   "extracted_fields": {
+    "selected_entry": {
+     "metadata": {
+      "accession": "IPR011615",
+      "name": "p53, DNA-binding domain",
+      "source_database": "interpro",
+      "type": "domain",
+      "integrated": null,
+      "member_databases": {
+       "cdd": {
+        "cd08367": "P53 DNA-binding domain"
+       },
+       "pfam": {
+        "PF00870": "P53 DNA-binding domain"
+       }
+      },
+      "go_terms": [
+       {
+        "identifier": "GO:0000976",
+        "name": "transcription cis-regulatory region binding",
+        "category": {
+         "code": "F",
+         "name": "molecular_function"
+        }
+       }
+      ]
+     },
+     "proteins": [
+      {
+       "accession": "p04637",
+       "protein_length": 393,
+       "source_database": "reviewed",
+       "organism": "9606",
+       "in_alphafold": true,
+       "entry_protein_locations": [
+        {
+         "fragments": [
+          {
+           "start": 100,
+           "end": 288,
+           "dc-status": "CONTINUOUS"
+          }
+         ],
+         "representative": false,
+         "model": null,
+         "score": null
+        }
+       ]
+      }
+     ]
+    },
+    "count": 9,
+    "metadata": {
+     "total_results": 9,
+     "returned": 9,
+     "has_more": false,
+     "truncated": false,
+     "next_cursor": null,
+     "previous_cursor": null,
+     "next_url": null,
+     "previous_url": null
+    },
+    "url": "https://www.ebi.ac.uk/interpro/api/entry/interpro/protein/UniProt/P04637"
+   },
+   "verbatim_excerpts": [
+    "\"accession\":\"IPR011615\"",
+    "\"name\":\"p53, DNA-binding domain\"",
+    "\"pfam\":{\"PF00870\":\"P53 DNA-binding domain\"}",
+    "\"start\":100,\"end\":288"
+   ]
+  },
+  {
+   "excerpt_id": "excerpt-call-20",
+   "index": 20,
+   "callId": "call_01a28e420baf7832bacb7e7b",
+   "query_tool": "UniProt_get_entry_by_accession",
+   "observed_at": "2026-12-19T12:23:44.099Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/19/result",
+   "extracted_fields": {
+    "entryType": "UniProtKB reviewed (Swiss-Prot)",
+    "primaryAccession": "P04637",
+    "uniProtkbId": "P53_HUMAN",
+    "protein_name": "Cellular tumor antigen p53",
+    "gene_names": [
+     "TP53"
+    ],
+    "sequence.length": 393
+   },
+   "verbatim_excerpts": [
+    "\"entryType\":\"UniProtKB reviewed (Swiss-Prot)\"",
+    "\"primaryAccession\":\"P04637\"",
+    "\"uniProtkbId\":\"P53_HUMAN\"",
+    "\"protein_name\":\"Cellular tumor antigen p53\"",
+    "\"length\":393",
+    "Multifunctional transcription factor that induces cell cycle arrest, DNA repair or apoptosis upon binding to its target DNA sequence",
+    "Acts as a tumor suppressor in many tumor types; induces growth arrest or apoptosis depending on the physiological circumstances and cell type"
+   ],
+   "excerpt_note": "FUNCTION 两句为原文句子，未复制其句后 PubMed 列表。原结果在 40000 字符处截断，所用字段均位于截断点之前。"
+  },
+  {
+   "excerpt_id": "excerpt-call-26",
+   "index": 26,
+   "callId": "call_01a28e4247977073b9346dc0",
+   "query_tool": "Reactome_map_uniprot_to_pathways",
+   "observed_at": "2026-12-19T12:23:59.187Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/25/result",
+   "extracted_fields": {
+    "returned_pathways": 46,
+    "selected_pathway": {
+     "dbId": 6804116,
+     "displayName": "TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest",
+     "stId": "R-HSA-6804116",
+     "stIdVersion": "R-HSA-6804116.6",
+     "isInDisease": false,
+     "isInferred": false,
+     "maxDepth": 2,
+     "name": [
+      "TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest"
+     ],
+     "releaseDate": "2016-03-23",
+     "speciesName": "Homo sapiens",
+     "doi": "10.3180/R-HSA-6804116.2",
+     "hasDiagram": false,
+     "hasEHLD": false,
+     "lastUpdatedDate": "2019-06-12",
+     "schemaClass": "Pathway",
+     "className": "Pathway"
+    }
+   },
+   "verbatim_excerpts": [
+    "\"displayName\":\"TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest\"",
+    "\"stId\":\"R-HSA-6804116\"",
+    "\"stIdVersion\":\"R-HSA-6804116.6\""
+   ]
+  },
+  {
+   "excerpt_id": "excerpt-call-27",
+   "index": 27,
+   "callId": "call_01a28e4248127ae29eeb4a7c",
+   "query_tool": "PubMed_search_articles",
+   "observed_at": "2026-12-19T12:23:59.693Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/26/result",
+   "extracted_fields": {
+    "selected_article": {
+     "pmid": "39774325",
+     "title": "Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations.",
+     "authors": [
+      "Funk JS",
+      "Klimovich M",
+      "Drangenstein D",
+      "Pielhoop O",
+      "Hunold P"
+     ],
+     "author_count": 25,
+     "authors_truncated": true,
+     "journal": "Nature genetics",
+     "pub_date": "2025 Jan",
+     "pub_year": "2025",
+     "doi": "10.1038/s41588-024-02039-4",
+     "pmcid": "PMC11735402",
+     "article_type": "Journal Article, Research Support, Non-U.S. Gov't",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39774325/",
+     "doi_url": "https://doi.org/10.1038/s41588-024-02039-4",
+     "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11735402/",
+     "abstract": "The mutational landscape of TP53, a tumor suppressor mutated in about half of all cancers, includes over 2,000 known missense mutations. To fully leverage TP53 mutation status for personalized medicine, a thorough understanding of the functional diversity of these mutations is essential. We conducted a deep mutational scan using saturation genome editing with CRISPR-mediated homology-directed repair to engineer 9,225 TP53 variants in cancer cells. This high-resolution approach, covering 94.5% of all cancer-associated TP53 missense mutations, precisely mapped the impact of individual mutations on tumor cell fitness, surpassing previous deep mutational scan studies in distinguishing benign from pathogenic variants. Our results revealed even subtle loss-of-function phenotypes and identified promising mutants for pharmacological reactivation. Moreover, we uncovered the roles of splicing alterations and nonsense-mediated messenger RNA decay in mutation-driven TP53 dysfunction. These findings underscore the power of saturation genome editing in advancing clinical TP53 variant interpretation for genetic counseling and personalized cancer therapy.",
+     "abstract_source": "PubMed"
+    },
+    "metadata": {
+     "count": 3,
+     "total": 3220,
+     "query": "TP53[Title/Abstract] AND tumor suppressor[Title/Abstract]",
+     "source": "PubMed"
+    }
+   },
+   "verbatim_excerpts": [
+    "\"pmid\":\"39774325\"",
+    "\"title\":\"Deep CRISPR mutagenesis characterizes the functional diversity of TP53 mutations.\"",
+    "\"doi\":\"10.1038/s41588-024-02039-4\"",
+    "The mutational landscape of TP53, a tumor suppressor mutated in about half of all cancers, includes over 2,000 known missense mutations."
+   ]
+  },
+  {
+   "excerpt_id": "excerpt-call-34",
+   "index": 34,
+   "callId": "call_01a28e42d5d07030850928ac",
+   "query_tool": "RCSBAdvSearch_search_structures",
+   "observed_at": "2026-12-19T12:24:35.281Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/33/result",
+   "extracted_fields": {
+    "status": "success",
+    "data": [
+     {
+      "pdb_id": "9C5S",
+      "score": 0.7930914778617517
+     },
+     {
+      "pdb_id": "4PZ3",
+      "score": 0.6223349235058243
+     },
+     {
+      "pdb_id": "3D06",
+      "score": 0.7951376203843215
+     },
+     {
+      "pdb_id": "8UQR",
+      "score": 0.7882574022688538
+     },
+     {
+      "pdb_id": "6GGC",
+      "score": 0.7994218060910498
+     }
+    ],
+    "metadata": {
+     "source": "RCSB PDB Advanced Search",
+     "total_count": 266,
+     "returned": 5,
+     "start": 0,
+     "rows": 5,
+     "max_rows_per_page": 50,
+     "note": "Showing results 1-5 of 266. Re-run with start=5 for the next page."
+    }
+   },
+   "verbatim_excerpts": "[release-removed: third-party response payload omitted; sha256=28d86fc1037bfc1761c6bcd777004be3d20d777e021b05a44a5c2932974f954c]",
+   "_releaseSanitization": {
+    "originalSHA256": "115a94d59c1a1b735a9f7211287de8aad3d263614dc3d11b17be70ee734bd011",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "excerpt_id": "excerpt-call-36",
+   "index": 36,
+   "callId": "call_01a28e42fde87831b316d5f1",
+   "query_tool": "get_protein_metadata_by_pdb_id",
+   "observed_at": "2026-12-19T12:24:45.073Z",
+   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/35/result",
+   "extracted_fields": {
+    "data": {
+     "entries": [
+      {
+       "rcsb_id": "3D06",
+       "struct": {
+        "title": "Human p53 core domain with hot spot mutation R249S (I)"
+       },
+       "exptl": [
+        {
+         "method": "X-RAY DIFFRACTION"
+        }
+       ],
+       "rcsb_entry_info": {
+        "resolution_combined": [
+         1.2
+        ]
+       },
+       "rcsb_accession_info": {
+        "initial_release_date": "2009-01-20T00:00:00Z"
+       }
+      }
+     ]
+    }
+   },
+   "verbatim_excerpts": [
+    "{\"data\":{\"entries\":[{\"rcsb_id\":\"3D06\",\"struct\":{\"title\":\"Human p53 core domain with hot spot mutation R249S (I)\"},\"exptl\":[{\"method\":\"X-RAY DIFFRACTION\"}],\"rcsb_entry_info\":{\"resolution_combined\":[1.2]},\"rcsb_accession_info\":{\"initial_release_date\":\"2009-01-20T00:00:00Z\"}}]}}"
+   ]
+  }
+ ],
+ "excluded_results": [
+  {
+   "index": 32,
+   "callId": "call_01a28e42ad5b749185602f19",
+   "pdb_id": "8SVI",
+   "reason": "标题为 Ubiquitin variant i53:Mutant L67H with 53BP1 Tudor domain，与 TP53 代表结构误配，排除。"
+  },
+  {
+   "index": 35,
+   "callId": "call_01a28e42ed717a419ac99a4f",
+   "pdb_id": "9C5S",
+   "reason": "标题为 Disulfide-linked, antiparallel p53-derived peptide dimer (CV1)；是 p53 衍生肽而非所选核心结构域条目，未采用。"
+  },
+  {
+   "error_indices": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    25,
+    33
+   ],
+   "reason": "结果体 status=error，只用于失败核算，不支持任何 record。"
+  }
+ ],
+ "truncation_notes": [
+  {
+   "index": 20,
+   "raw_resultTruncated": false,
+   "actual_truncation_marker": "…[truncated 29343 chars]",
+   "handling": "execution-trace.json 将 resultTruncated 纠正为 true；只使用截断点前的字段。"
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "115a94d59c1a1b735a9f7211287de8aad3d263614dc3d11b17be70ee734bd011",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ }
+}

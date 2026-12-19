@@ -1,0 +1,42 @@
+{
+  "task_id": "v4-gv-01",
+  "domain": "gene_variant",
+  "difficulty": "easy",
+  "group": "bioworkbench",
+  "durationSec": 25,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-d99c31ce-e5c8-41ca-9562-5c366ed163ee/session.v4.jsonl.zstd",
+  "quotaExceeded": false,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "bioworkbench_status",
+    "bioworkbench_find_tools"
+  ],
+  "executedTools": [
+    "HGNC_fetch_gene_by_symbol"
+  ],
+  "toolResultOk": 5,
+  "toolResultError": 0,
+  "usage": {
+    "inputTokens": 1881,
+    "outputTokens": 242,
+    "totalTokens": 22603,
+    "cacheReadTokens": 20480
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "HGNC_fetch_gene_by_symbol"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": "P04637",
+  "anchorHit": true,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "ok",
+  "responseChars": 564
+}

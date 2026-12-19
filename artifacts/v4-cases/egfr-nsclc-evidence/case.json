@@ -1,0 +1,390 @@
+{
+  "case_id": "egfr-nsclc-evidence",
+  "title": "EGFR 与非小细胞肺癌药靶、通路及研究证据整合",
+  "generated_at": "2026-12-19T12:44:30.988Z",
+  "model": "stepfun/step-5",
+  "tool_version": "ToolUniverse v4.2.10 / BioWorkbench v0.3.0",
+  "session_path": "<DSH_SESSIONS_ROOT>/session-940c900b-fe8a-43a9-88a4-b52c7e5ceac3/session.v4.jsonl.zstd",
+  "discovery_used": true,
+  "dynamic_load_used": true,
+  "records": [
+    {
+      "record_id": "R001",
+      "category": "entity_identifier",
+      "subject": "EGFR",
+      "predicate": "has Ensembl gene identifier",
+      "value": "ENSG00000146648",
+      "source_database": "Ensembl",
+      "source_identifier": "ENSG00000146648",
+      "evidence_type": "database identifier/cross-reference",
+      "source_url": "https://rest.ensembl.org/xrefs/id/ENSG00000146648",
+      "query_tool": "ensembl_get_xrefs",
+      "query_parameters": {
+        "id": "ENSG00000146648",
+        "object_type": "gene"
+      },
+      "observed_at": "2026-12-19T20:25:19+08:00",
+      "confidence": "high",
+      "notes": "Ensembl xrefs 查询以 ENSG00000146648 为输入并返回 EGFR 交叉引用；Open Targets/IntOGen 行独立返回 target.id=ENSG00000146648、approvedSymbol=EGFR。Ensembl 符号直查失败，但 xrefs 调用成功。",
+      "evidence_call_ids": [
+        "call_01a28e437c167482a1d2feb5",
+        "call_01a28e42f65475339397fb3a"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R002",
+      "category": "entity_identifier",
+      "subject": "EGFR",
+      "predicate": "has HGNC identifier cross-reference",
+      "value": "HGNC:3236",
+      "source_database": "Ensembl (HGNC xref)",
+      "source_identifier": "HGNC:3236",
+      "evidence_type": "database cross-reference",
+      "source_url": "https://rest.ensembl.org/xrefs/id/ENSG00000146648",
+      "query_tool": "ensembl_get_xrefs",
+      "query_parameters": {
+        "id": "ENSG00000146648",
+        "object_type": "gene"
+      },
+      "observed_at": "2026-12-19T20:25:19+08:00",
+      "confidence": "high",
+      "notes": "Ensembl 返回 HGNC primary_id=HGNC:3236、display_id=EGFR，别名 ERBB/ERBB1/ERRP；HGNC API 直查失败，因此仅核验到 Ensembl 介导的交叉引用。",
+      "evidence_call_ids": [
+        "call_01a28e437c167482a1d2feb5"
+      ],
+      "verification_status": "partially_verified"
+    },
+    {
+      "record_id": "R003",
+      "category": "entity_identifier",
+      "subject": "EGFR",
+      "predicate": "has UniProtKB accession cross-reference",
+      "value": "P00533",
+      "source_database": "Ensembl (UniProtKB Gene Name xref)",
+      "source_identifier": "P00533",
+      "evidence_type": "database cross-reference",
+      "source_url": "https://rest.ensembl.org/xrefs/id/ENSG00000146648",
+      "query_tool": "ensembl_get_xrefs",
+      "query_parameters": {
+        "id": "ENSG00000146648",
+        "object_type": "gene"
+      },
+      "observed_at": "2026-12-19T20:25:19+08:00",
+      "confidence": "high",
+      "notes": "Ensembl 返回 UniProtKB Gene Name primary_id=P00533；ChEMBL 两条机制记录的 variant_sequence.accession 也都是 P00533。UniProt 条目直查失败，未声称 UniProt API 核验成功。",
+      "evidence_call_ids": [
+        "call_01a28e437c167482a1d2feb5",
+        "call_01a28e42f4f57ef1a6def897"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R004",
+      "category": "drug_identifier",
+      "subject": "osimertinib",
+      "predicate": "has ChEMBL molecule identifier",
+      "value": "CHEMBL3353410",
+      "source_database": "ChEMBL",
+      "source_identifier": "CHEMBL3353410",
+      "evidence_type": "database entity identifier",
+      "source_url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?limit=5&format=json&only=molecule_chembl_id%2Cpref_name%2Cmolecule_type%2Cmax_phase&pref_name__icontains=osimertinib",
+      "query_tool": "ChEMBL_search_molecules",
+      "query_parameters": {
+        "query": "osimertinib",
+        "limit": 5,
+        "fields": [
+          "molecule_chembl_id",
+          "pref_name",
+          "molecule_type",
+          "max_phase"
+        ]
+      },
+      "observed_at": "2026-12-19T20:24:39+08:00",
+      "confidence": "high",
+      "notes": "ChEMBL 分子检索返回 OSIMERTINIB=CHEMBL3353410（Small molecule，max_phase=4.0）；机制查询也返回 molecule_chembl_id/parent_molecule_chembl_id=CHEMBL3353410。",
+      "evidence_call_ids": [
+        "call_01a28e42cfd970a0b9b11a54",
+        "call_01a28e42f4f57ef1a6def897"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R005",
+      "category": "drug_identifier",
+      "subject": "osimertinib mesylate",
+      "predicate": "has ChEMBL molecule identifier",
+      "value": "CHEMBL3545063",
+      "source_database": "ChEMBL",
+      "source_identifier": "CHEMBL3545063",
+      "evidence_type": "database entity identifier",
+      "source_url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?limit=5&format=json&only=molecule_chembl_id%2Cpref_name%2Cmolecule_type%2Cmax_phase&pref_name__icontains=osimertinib",
+      "query_tool": "ChEMBL_search_molecules",
+      "query_parameters": {
+        "query": "osimertinib",
+        "limit": 5,
+        "fields": [
+          "molecule_chembl_id",
+          "pref_name",
+          "molecule_type",
+          "max_phase"
+        ]
+      },
+      "observed_at": "2026-12-19T20:24:39+08:00",
+      "confidence": "high",
+      "notes": "ChEMBL 分子检索返回 OSIMERTINIB MESYLATE=CHEMBL3545063（Small molecule，max_phase=4.0）；机制记录 2472960 返回 molecule_chembl_id=CHEMBL3545063、parent_molecule_chembl_id=CHEMBL3353410。盐形式不与母体 ID 混用。",
+      "evidence_call_ids": [
+        "call_01a28e42cfd970a0b9b11a54",
+        "call_01a28e42f4f57ef1a6def897"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R006",
+      "category": "drug_target",
+      "subject": "osimertinib",
+      "predicate": "is annotated as an inhibitor of",
+      "value": "EGFR target CHEMBL203; Epidermal growth factor receptor erbB1 inhibitor; action_type=INHIBITOR",
+      "source_database": "ChEMBL",
+      "source_identifier": "mechanism record 2473534; target CHEMBL203",
+      "evidence_type": "curated mechanism-of-action annotation",
+      "source_url": "https://www.ebi.ac.uk/chembl/api/data/mechanism.json?limit=20&format=json&parent_molecule_chembl_id=CHEMBL3353410",
+      "query_tool": "ChEMBL_get_drug_mechanisms",
+      "query_parameters": {
+        "drug_chembl_id": "CHEMBL3353410",
+        "limit": 20
+      },
+      "observed_at": "2026-12-19T20:24:48+08:00",
+      "confidence": "high",
+      "notes": "ChEMBL 母体机制记录 2473534：target_chembl_id=CHEMBL203、action_type=INHIBITOR、direct_interaction=1、molecular_mechanism=1。注释称不可逆结合某些 EGFR 突变形式（T790M、L858R、exon 19 deletion），但 variant_sequence.mutation 仅列 T790M。该记录是策展机制注释，不是本次独立实验验证；disease_efficacy=1 不单独证明 NSCLC 临床疗效。",
+      "evidence_call_ids": [
+        "call_01a28e42f4f57ef1a6def897"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R007",
+      "category": "disease_association",
+      "subject": "EGFR",
+      "predicate": "has somatic driver evidence in",
+      "value": "non-small cell lung carcinoma (MONDO_0005233); 2 direct NSCLC cohort rows among 8 returned evidence rows",
+      "source_database": "Open Targets (IntOGen)",
+      "source_identifier": "ENSG00000146648; MONDO_0005233; HARTWIG_WGS_NSCLC_2023; CBIOP_WXS_NSCLC_MSKCC_2018",
+      "evidence_type": "computational/statistical somatic driver evidence from cohort data",
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "query_tool": "OpenTargets_target_disease_evidence",
+      "query_parameters": {
+        "gene_symbol": "EGFR",
+        "disease_name": "non-small cell lung cancer"
+      },
+      "observed_at": "2026-12-19T20:24:48+08:00",
+      "confidence": "medium",
+      "notes": "Open Targets/IntOGen 返回疾病 MONDO_0005233（non-small cell lung carcinoma），evidences.count=8、returned=8、truncated=false；其中 2 行直接 NSCLC，另 6 行为肺腺癌 MONDO_0005061。此记录只表述队列层面的计算/统计体细胞驱动证据，不外推为人群突变率、治疗反应或实验因果。",
+      "evidence_call_ids": [
+        "call_01a28e42f65475339397fb3a"
+      ],
+      "verification_status": "partially_verified"
+    },
+    {
+      "record_id": "R008",
+      "category": "disease_association",
+      "subject": "EGFR",
+      "predicate": "has IntOGen cohort-level somatic driver evidence in",
+      "value": "HARTWIG_WGS_NSCLC_2023: numberSamplesTested=136; numberMutatedSamples=136; gain_of_function_variant; resourceScore=7.813648758266737e-56",
+      "source_database": "Open Targets (IntOGen)",
+      "source_identifier": "HARTWIG_WGS_NSCLC_2023; MONDO_0005233; ENSG00000146648",
+      "evidence_type": "computational/statistical somatic driver evidence from cohort data",
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "query_tool": "OpenTargets_target_disease_evidence",
+      "query_parameters": {
+        "gene_symbol": "EGFR",
+        "disease_name": "non-small cell lung cancer"
+      },
+      "observed_at": "2026-12-19T20:24:48+08:00",
+      "confidence": "medium",
+      "notes": "直接 NSCLC 队列行；significantDriverMethods 包括 oncodrivefml、oncodriveclustl、dndscv、smregions、cbase、mutpanning、hotmaps。136/136 是返回字段原值，不解释为 NSCLC 总体突变率。",
+      "evidence_call_ids": [
+        "call_01a28e42f65475339397fb3a"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R009",
+      "category": "disease_association",
+      "subject": "EGFR",
+      "predicate": "has IntOGen cohort-level somatic driver evidence in",
+      "value": "CBIOP_WXS_NSCLC_MSKCC_2018: numberSamplesTested=12; numberMutatedSamples=12; gain_of_function_variant; resourceScore=1.817717258915495e-08",
+      "source_database": "Open Targets (IntOGen)",
+      "source_identifier": "CBIOP_WXS_NSCLC_MSKCC_2018; MONDO_0005233; ENSG00000146648",
+      "evidence_type": "computational/statistical somatic driver evidence from cohort data",
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "query_tool": "OpenTargets_target_disease_evidence",
+      "query_parameters": {
+        "gene_symbol": "EGFR",
+        "disease_name": "non-small cell lung cancer"
+      },
+      "observed_at": "2026-12-19T20:24:48+08:00",
+      "confidence": "medium",
+      "notes": "直接 NSCLC 队列行；significantDriverMethods=[smregions]。12/12 是返回字段原值，样本量很小，不解释为 NSCLC 总体突变率或治疗反应率。",
+      "evidence_call_ids": [
+        "call_01a28e42f65475339397fb3a"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R010",
+      "category": "pathway_membership",
+      "subject": "EGFR",
+      "predicate": "is a gene product in",
+      "value": "WP437: EGF/EGFR signaling; EGFR is a gene product mapped to Entrez Gene 1956; gene_count=132",
+      "source_database": "WikiPathways",
+      "source_identifier": "WP437; Entrez Gene 1956",
+      "evidence_type": "curated pathway membership",
+      "source_url": "https://identifiers.org/wikipathways/WP437_r141382",
+      "query_tool": "WikiPathways_get_pathway_genes",
+      "query_parameters": {
+        "pathway_id": "WP437",
+        "code": "L"
+      },
+      "observed_at": "2026-12-19T20:25:02+08:00",
+      "confidence": "high",
+      "notes": "WikiPathways 检索返回 WP437（EGF/EGFR signaling，Homo sapiens）；成员查询确认 gene_products 中 identifier=https://identifiers.org/ncbigene/1956、labels=[EGFR]，gene_count=132、label_count=196。通路成员关系是策展注释，不是因果证明。",
+      "evidence_call_ids": [
+        "call_01a28e42d0f77cd0a6e45998",
+        "call_01a28e4337277090940b75d0"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R011",
+      "category": "pathway",
+      "subject": "EGFR",
+      "predicate": "has Reactome pathway cross-reference",
+      "value": "R-HSA-177929: Signaling by EGFR",
+      "source_database": "Ensembl (Reactome xref)",
+      "source_identifier": "R-HSA-177929",
+      "evidence_type": "curated pathway cross-reference",
+      "source_url": "https://rest.ensembl.org/xrefs/id/ENSG00000146648",
+      "query_tool": "ensembl_get_xrefs",
+      "query_parameters": {
+        "id": "ENSG00000146648",
+        "object_type": "gene"
+      },
+      "observed_at": "2026-12-19T20:25:19+08:00",
+      "confidence": "high",
+      "notes": "Ensembl xrefs 返回 Reactome_gene primary_id=R-HSA-177929、description=Signaling by EGFR。未直接调用 Reactome，因此只核验到 Ensembl 介导的通路交叉引用。",
+      "evidence_call_ids": [
+        "call_01a28e437c167482a1d2feb5"
+      ],
+      "verification_status": "partially_verified"
+    },
+    {
+      "record_id": "R012",
+      "category": "pathway",
+      "subject": "EGFR",
+      "predicate": "has Reactome pathway cross-reference",
+      "value": "R-HSA-1643713: Signaling by EGFR in Cancer",
+      "source_database": "Ensembl (Reactome xref)",
+      "source_identifier": "R-HSA-1643713",
+      "evidence_type": "curated pathway cross-reference",
+      "source_url": "https://rest.ensembl.org/xrefs/id/ENSG00000146648",
+      "query_tool": "ensembl_get_xrefs",
+      "query_parameters": {
+        "id": "ENSG00000146648",
+        "object_type": "gene"
+      },
+      "observed_at": "2026-12-19T20:25:19+08:00",
+      "confidence": "high",
+      "notes": "Ensembl xrefs 返回 Reactome_gene primary_id=R-HSA-1643713、description=Signaling by EGFR in Cancer。未直接调用 Reactome；该注释不单独证明 EGFR 对 NSCLC 的实验因果。",
+      "evidence_call_ids": [
+        "call_01a28e437c167482a1d2feb5"
+      ],
+      "verification_status": "partially_verified"
+    },
+    {
+      "record_id": "R013",
+      "category": "interaction",
+      "subject": "EGFR",
+      "predicate": "has ranked interaction partner",
+      "value": "SOS2 (9606.ENSP00000216373); combined score 0.999",
+      "source_database": "STRING",
+      "source_identifier": "9606.ENSP00000275493; 9606.ENSP00000216373",
+      "evidence_type": "computational/integrated interaction association",
+      "source_url": "https://string-db.org/api/json/interaction_partners",
+      "query_tool": "STRING_get_interaction_partners",
+      "query_parameters": {
+        "identifiers": "EGFR",
+        "species": 9606,
+        "limit": 5,
+        "required_score": 700
+      },
+      "observed_at": "2026-12-19T20:24:25+08:00",
+      "confidence": "medium",
+      "notes": "STRING 首行返回 EGFR(9606.ENSP00000275493)–SOS2(9606.ENSP00000216373)、score=0.999；仅返回前 5 个伙伴，total_before_limit=475、truncated=true。高综合评分表示整合关联，不等同直接物理结合或因果调控。",
+      "evidence_call_ids": [
+        "call_01a28e41b4c675a28da89eca"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R014",
+      "category": "literature",
+      "subject": "EGFR mutation",
+      "predicate": "is directly addressed in",
+      "value": "Rare epidermal growth factor receptor (EGFR) mutations in non-small cell lung cancer.",
+      "source_database": "PubMed",
+      "source_identifier": "PMID 31562956; DOI 10.1016/j.semcancer.2019.09.015",
+      "evidence_type": "bibliographic metadata; review article",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31562956/",
+      "query_tool": "PubMed_search_articles",
+      "query_parameters": {
+        "query": "EGFR mutation AND non-small cell lung cancer",
+        "limit": 3,
+        "sort": "relevance"
+      },
+      "observed_at": "2026-12-19T20:24:39+08:00",
+      "confidence": "high",
+      "notes": "PubMed 元数据：Seminars in Cancer Biology，2020 Apr；PMID=31562956、DOI=10.1016/j.semcancer.2019.09.015、PMCID=PMC7083237；article_type 含 Review。本次未读取全文，未将其当作原始实验研究。",
+      "evidence_call_ids": [
+        "call_01a28e42d1b67aa0bec467ae"
+      ],
+      "verification_status": "verified"
+    },
+    {
+      "record_id": "R015",
+      "category": "literature",
+      "subject": "osimertinib resistance in EGFR-mutated NSCLC",
+      "predicate": "is directly addressed in",
+      "value": "Resistance mechanisms to osimertinib in EGFR-mutated non-small cell lung cancer.",
+      "source_database": "PubMed",
+      "source_identifier": "PMID 31564718; DOI 10.1038/s41416-019-0573-8",
+      "evidence_type": "bibliographic metadata; review article",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/31564718/",
+      "query_tool": "PubMed_search_articles",
+      "query_parameters": {
+        "query": "EGFR mutation AND non-small cell lung cancer",
+        "limit": 3,
+        "sort": "relevance"
+      },
+      "observed_at": "2026-12-19T20:24:39+08:00",
+      "confidence": "high",
+      "notes": "PubMed 元数据：British Journal of Cancer，2019 Oct；PMID=31564718、DOI=10.1038/s41416-019-0573-8、PMCID=PMC6889286；article_type 含 Review。本次未读取全文，未将其当作原始实验研究。",
+      "evidence_call_ids": [
+        "call_01a28e42d1b67aa0bec467ae"
+      ],
+      "verification_status": "verified"
+    }
+  ],
+  "limitations": [
+    "42 条 trace 中 14 条为科学工具调用；按结果载荷重计为 8 次成功、6 次失败。raw JSON 的 successfulScientificCalls=13 与逐条结果不一致，本交付不沿用该计数。",
+    "HGNC、Ensembl 符号查询及 UniProt 条目直查失败；HGNC:3236 与 P00533 主要来自成功的 Ensembl xrefs，P00533 另见 ChEMBL 变体序列字段。",
+    "ChEMBL 靶点搜索 60 秒超时；CHEMBL203 来自成功的机制查询。KEGG 通路搜索和 Open Targets 药物适应证查询发生 SSL EOF 错误，未从失败调用提取阳性事实。",
+    "发现阶段提到 gefitinib，但没有实际执行 gefitinib 科学查询；本案例仅整理实际获得证据的 osimertinib。",
+    "ChEMBL 机制是策展注释而非本次独立实验验证；机制注释列出 T790M/L858R/exon 19 deletion，而 variant_sequence.mutation 仅列 T790M。",
+    "Open Targets/IntOGen 是队列层面的计算/统计体细胞驱动证据；2 条直接 NSCLC 与 6 条肺腺癌记录分开处理，未把肺腺癌结果泛化为全部 NSCLC，也未解释为人群频率或因果。",
+    "WikiPathways 搜索返回 6 条但 total_hits 未知；仅对 WP437 做了成员确认。Reactome 结果来自 Ensembl xrefs，未直接查询 Reactome。",
+    "STRING 只展示前 5/475 个伙伴，属于整合关联证据，不等同直接物理结合。",
+    "两篇选定 PubMed 文章均为综述，只核验题录元数据，未读取全文；PubMed 搜索总数 16059，仅返回 3 条，文献覆盖不完整。",
+    "observed_at 使用 trace 中 Asia/Shanghai 的批次采样时间，不是数据库服务器时间；并行调用可能共用采样时间。"
+  ]
+}

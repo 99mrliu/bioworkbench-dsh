@@ -1,0 +1,48 @@
+{
+  "task_id": "v4-om-01",
+  "domain": "omics_discovery",
+  "difficulty": "medium",
+  "group": "bioworkbench",
+  "durationSec": 111,
+  "model": "step-5",
+  "end": "completed",
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-e28c0028-38c2-4adc-bbc8-a61108d394a1/session.v4.jsonl.zstd",
+  "quotaExceeded": true,
+  "usedAnyTool": true,
+  "discoveryUsed": true,
+  "discoveryCalls": [
+    "bioworkbench_status",
+    "bioworkbench_find_tools"
+  ],
+  "executedTools": [
+    "CxGDisc_search_datasets",
+    "GEO_search_rnaseq_datasets",
+    "geo_search_datasets",
+    "CxGDisc_get_collection",
+    "web_search",
+    "web_fetch"
+  ],
+  "toolResultOk": 20,
+  "toolResultError": 1,
+  "usage": {
+    "inputTokens": 3698,
+    "outputTokens": 903,
+    "totalTokens": 53753,
+    "cacheReadTokens": 49152
+  },
+  "relevantToolHit": true,
+  "hitTools": [
+    "GEO_get_dataset_details",
+    "geo_get_dataset_info"
+  ],
+  "evidenceInAnswer": true,
+  "anchor": null,
+  "anchorHit": null,
+  "hasError": false,
+  "needsCredentials": false,
+  "retrievalSuccess": true,
+  "execSuccess": true,
+  "taskSuccess": true,
+  "status": "quota-exceeded",
+  "responseChars": 754
+}

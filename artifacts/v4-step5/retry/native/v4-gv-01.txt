@@ -1,0 +1,14 @@
+人类 **TP53** 基因的标准信息如下：
+
+| 项目 | 标准信息 |
+|---|---|
+| **HGNC 批准的基因符号** | **TP53** |
+| **HGNC 批准的基因全名** | **tumor protein p53** |
+| **HGNC ID** | **HGNC:11998** |
+| **染色体位置** | **17p13.1**，即人类 17 号染色体短臂 1 区 3 带 1 亚带 |
+| **对应 UniProt accession** | **P04637** |
+| **UniProt 蛋白名称** | Cellular tumor antigen p53（Swiss-Prot 已审阅条目） |
+
+**来源：**
+- [HGNC：TP53 官方记录](https://rest.genenames.org/fetch/symbol/TP53)
+- [UniProtKB：P04637](https://rest.uniprot.org/uniprotkb/P04637.json)

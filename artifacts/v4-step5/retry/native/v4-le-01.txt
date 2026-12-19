@@ -1,0 +1,9 @@
+按出版日期检索，近期与 **CRISPR 在癌症治疗中的应用** 直接相关的 2 篇文献如下：
+
+1. **Inducible and reversible gene silencing in human non-small cell lung cancer cells by CRISPR interference.**  
+   **PMID：43122373**｜*Bioscience Reports*｜2026-12-16｜原创研究  
+   [PubMed 链接](https://pubmed.ncbi.nlm.nih.gov/43122373/)
+
+2. **Stimuli-responsive CRISPR-based genome editing delivery system for cancer treatment: A review of fundamentals and applications.**  
+   **PMID：43009024**｜*Journal of Controlled Release*｜2026-12-10｜综述  
+   [PubMed 链接](https://pubmed.ncbi.nlm.nih.gov/43009024/)

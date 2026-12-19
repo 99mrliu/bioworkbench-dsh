@@ -1,0 +1,17 @@
+人 **TP53**（细胞肿瘤抗原 p53）的 UniProt 登录号为 **[P04637](https://www.uniprot.org/uniprotkb/P04637/entry)**。
+
+### UniProt 功能注释摘要
+TP53 是一种**多功能转录因子**，结合靶 DNA 序列后，可根据细胞类型和生理条件诱导：
+- **细胞周期停滞**
+- **DNA 修复**
+- **凋亡**
+
+它在多种肿瘤中发挥**抑癌作用**：通过调控细胞分裂相关基因的表达负向调节细胞增殖，例如诱导细胞周期蛋白依赖性激酶抑制剂 p21。其促凋亡作用可涉及激活 **BAX、FAS** 或抑制 **Bcl-2** 表达，并受 ASPP1/ASPP2 与 iASPP 相互作用调控。此外，UniProt 还注释了其参与氧化应激诱导的坏死、DNA 损伤响应及昼夜节律调控等功能。
+
+### 一个已知的 PDB 结构
+**[1TUP](https://www.rcsb.org/structure/1TUP)** — *TUMOR SUPPRESSOR P53 COMPLEXED WITH DNA*
+
+- **物种：** 人（*Homo sapiens*）
+- **方法：** X 射线晶体学
+- **分辨率：** 2.20 Å
+- **内容：** 人 p53 **核心 DNA 结合结构域与 DNA 的复合物**，并非完整长度蛋白。

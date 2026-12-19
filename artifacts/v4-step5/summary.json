@@ -1,0 +1,774 @@
+{
+  "generatedAt": "2026-12-19T12:54:32.233Z",
+  "models": [
+    "stepfun/step-5"
+  ],
+  "reasoningEffort": "high",
+  "turnScope": "first completed turn only",
+  "reviewFiles": [
+    "review-drug-target.json",
+    "review-gene-variant.json",
+    "review-literature-evidence.json",
+    "review-omics-discovery.json",
+    "review-pathway-network.json",
+    "review-protein-structure.json"
+  ],
+  "groups": {
+    "native": {
+      "tasks": 60,
+      "completedAnswerRate": 1,
+      "anyToolCallRate": 1,
+      "retrievalSuccessRate": 1,
+      "relevantToolHitRate": 0.967,
+      "scientificExecutionRate": 0.983,
+      "execSuccessRate": 0.867,
+      "answerCorrectRate": 0.933,
+      "answerPartialRate": 0.067,
+      "taskSuccessRate": 0.933,
+      "evidenceRate": 1,
+      "medianSeconds": 28.5,
+      "over180Count": 4,
+      "webSearchQuotaRate": 0.25,
+      "totalCalls": 868,
+      "scientificExecutionCalls": 344,
+      "successfulScientificCalls": 214,
+      "totalTokens": 41420452,
+      "meanTokens": 690341,
+      "inputTokens": 3233961,
+      "outputTokens": 151035,
+      "cacheReadTokens": 38035456,
+      "cacheWriteTokens": null,
+      "tokenCoverage": {
+        "totalTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 41420452
+        },
+        "inputTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 3233961
+        },
+        "outputTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 151035
+        },
+        "cacheReadTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 38035456
+        },
+        "cacheWriteTokens": {
+          "knownCount": 0,
+          "totalCount": 60,
+          "partialSum": 0
+        }
+      },
+      "totalMinusInputOutputCacheRead": 0
+    },
+    "bioworkbench": {
+      "tasks": 60,
+      "completedAnswerRate": 1,
+      "anyToolCallRate": 1,
+      "retrievalSuccessRate": 1,
+      "relevantToolHitRate": 1,
+      "scientificExecutionRate": 1,
+      "execSuccessRate": 0.967,
+      "answerCorrectRate": 0.933,
+      "answerPartialRate": 0.05,
+      "taskSuccessRate": 0.933,
+      "evidenceRate": 0.983,
+      "medianSeconds": 33.5,
+      "over180Count": 2,
+      "webSearchQuotaRate": 0.067,
+      "totalCalls": 742,
+      "scientificExecutionCalls": 354,
+      "successfulScientificCalls": 234,
+      "totalTokens": 17526882,
+      "meanTokens": 292115,
+      "inputTokens": 3891246,
+      "outputTokens": 100404,
+      "cacheReadTokens": null,
+      "cacheWriteTokens": null,
+      "tokenCoverage": {
+        "totalTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 17526882
+        },
+        "inputTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 3891246
+        },
+        "outputTokens": {
+          "knownCount": 60,
+          "totalCount": 60,
+          "partialSum": 100404
+        },
+        "cacheReadTokens": {
+          "knownCount": 45,
+          "totalCount": 60,
+          "partialSum": 8474624
+        },
+        "cacheWriteTokens": {
+          "knownCount": 0,
+          "totalCount": 60,
+          "partialSum": 0
+        }
+      },
+      "totalMinusInputOutputCacheRead": null
+    }
+  },
+  "byDomain": {
+    "gene_variant": {
+      "native": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 0.9,
+        "answerCorrectRate": 0.8,
+        "answerPartialRate": 0.2,
+        "taskSuccessRate": 0.8,
+        "evidenceRate": 1,
+        "medianSeconds": 24,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0.3,
+        "totalCalls": 71,
+        "scientificExecutionCalls": 29,
+        "successfulScientificCalls": 17,
+        "totalTokens": 2098935,
+        "meanTokens": 209894,
+        "inputTokens": 318248,
+        "outputTokens": 20431,
+        "cacheReadTokens": 1760256,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 2098935
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 318248
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 20431
+          },
+          "cacheReadTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1760256
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": 0
+      },
+      "bioworkbench": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 0.9,
+        "answerPartialRate": 0.1,
+        "taskSuccessRate": 0.9,
+        "evidenceRate": 1,
+        "medianSeconds": 25.5,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0,
+        "totalCalls": 94,
+        "scientificExecutionCalls": 44,
+        "successfulScientificCalls": 35,
+        "totalTokens": 2012689,
+        "meanTokens": 201269,
+        "inputTokens": 539947,
+        "outputTokens": 12518,
+        "cacheReadTokens": null,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 2012689
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 539947
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 12518
+          },
+          "cacheReadTokens": {
+            "knownCount": 6,
+            "totalCount": 10,
+            "partialSum": 622592
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": null
+      }
+    },
+    "protein_structure_function": {
+      "native": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 0.7,
+        "answerCorrectRate": 0.9,
+        "answerPartialRate": 0.1,
+        "taskSuccessRate": 0.9,
+        "evidenceRate": 1,
+        "medianSeconds": 25.5,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0.1,
+        "totalCalls": 73,
+        "scientificExecutionCalls": 29,
+        "successfulScientificCalls": 15,
+        "totalTokens": 1884740,
+        "meanTokens": 188474,
+        "inputTokens": 362408,
+        "outputTokens": 9884,
+        "cacheReadTokens": 1512448,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1884740
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 362408
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 9884
+          },
+          "cacheReadTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1512448
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": 0
+      },
+      "bioworkbench": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 0.9,
+        "answerPartialRate": 0.1,
+        "taskSuccessRate": 0.9,
+        "evidenceRate": 1,
+        "medianSeconds": 36,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0,
+        "totalCalls": 88,
+        "scientificExecutionCalls": 32,
+        "successfulScientificCalls": 24,
+        "totalTokens": 2076469,
+        "meanTokens": 207647,
+        "inputTokens": 538867,
+        "outputTokens": 10818,
+        "cacheReadTokens": null,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 2076469
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 538867
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 10818
+          },
+          "cacheReadTokens": {
+            "knownCount": 9,
+            "totalCount": 10,
+            "partialSum": 1396736
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": null
+      }
+    },
+    "omics_discovery": {
+      "native": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 0.8,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 0.8,
+        "answerCorrectRate": 1,
+        "answerPartialRate": 0,
+        "taskSuccessRate": 1,
+        "evidenceRate": 1,
+        "medianSeconds": 164,
+        "over180Count": 4,
+        "webSearchQuotaRate": 0.9,
+        "totalCalls": 521,
+        "scientificExecutionCalls": 174,
+        "successfulScientificCalls": 92,
+        "totalTokens": 32157800,
+        "meanTokens": 3215780,
+        "inputTokens": 1723779,
+        "outputTokens": 83685,
+        "cacheReadTokens": 30350336,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 32157800
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1723779
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 83685
+          },
+          "cacheReadTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 30350336
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": 0
+      },
+      "bioworkbench": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 1,
+        "answerPartialRate": 0,
+        "taskSuccessRate": 1,
+        "evidenceRate": 1,
+        "medianSeconds": 85.5,
+        "over180Count": 2,
+        "webSearchQuotaRate": 0.3,
+        "totalCalls": 306,
+        "scientificExecutionCalls": 181,
+        "successfulScientificCalls": 96,
+        "totalTokens": 7363842,
+        "meanTokens": 736384,
+        "inputTokens": 1444876,
+        "outputTokens": 45302,
+        "cacheReadTokens": null,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 7363842
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1444876
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 45302
+          },
+          "cacheReadTokens": {
+            "knownCount": 7,
+            "totalCount": 10,
+            "partialSum": 3694592
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": null
+      }
+    },
+    "drug_target": {
+      "native": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 1,
+        "answerPartialRate": 0,
+        "taskSuccessRate": 1,
+        "evidenceRate": 1,
+        "medianSeconds": 47,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0,
+        "totalCalls": 111,
+        "scientificExecutionCalls": 78,
+        "successfulScientificCalls": 61,
+        "totalTokens": 2648698,
+        "meanTokens": 264870,
+        "inputTokens": 425391,
+        "outputTokens": 21707,
+        "cacheReadTokens": 2201600,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 2648698
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 425391
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 21707
+          },
+          "cacheReadTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 2201600
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": 0
+      },
+      "bioworkbench": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 1,
+        "answerPartialRate": 0,
+        "taskSuccessRate": 1,
+        "evidenceRate": 1,
+        "medianSeconds": 65.5,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0,
+        "totalCalls": 111,
+        "scientificExecutionCalls": 55,
+        "successfulScientificCalls": 41,
+        "totalTokens": 2732316,
+        "meanTokens": 273232,
+        "inputTokens": 639835,
+        "outputTokens": 15809,
+        "cacheReadTokens": null,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 2732316
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 639835
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 15809
+          },
+          "cacheReadTokens": {
+            "knownCount": 7,
+            "totalCount": 10,
+            "partialSum": 896000
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": null
+      }
+    },
+    "pathway_network": {
+      "native": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 0.9,
+        "execSuccessRate": 0.8,
+        "answerCorrectRate": 0.9,
+        "answerPartialRate": 0.1,
+        "taskSuccessRate": 0.9,
+        "evidenceRate": 1,
+        "medianSeconds": 21.5,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0.2,
+        "totalCalls": 55,
+        "scientificExecutionCalls": 16,
+        "successfulScientificCalls": 11,
+        "totalTokens": 1511636,
+        "meanTokens": 151164,
+        "inputTokens": 234367,
+        "outputTokens": 10581,
+        "cacheReadTokens": 1266688,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1511636
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 234367
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 10581
+          },
+          "cacheReadTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1266688
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": 0
+      },
+      "bioworkbench": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 0.8,
+        "answerCorrectRate": 0.8,
+        "answerPartialRate": 0.1,
+        "taskSuccessRate": 0.8,
+        "evidenceRate": 0.9,
+        "medianSeconds": 24.5,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0.1,
+        "totalCalls": 79,
+        "scientificExecutionCalls": 25,
+        "successfulScientificCalls": 21,
+        "totalTokens": 1765235,
+        "meanTokens": 176524,
+        "inputTokens": 411064,
+        "outputTokens": 10683,
+        "cacheReadTokens": null,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1765235
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 411064
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 10683
+          },
+          "cacheReadTokens": {
+            "knownCount": 7,
+            "totalCount": 10,
+            "partialSum": 749568
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": null
+      }
+    },
+    "literature_evidence": {
+      "native": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 1,
+        "answerPartialRate": 0,
+        "taskSuccessRate": 1,
+        "evidenceRate": 1,
+        "medianSeconds": 17,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0,
+        "totalCalls": 37,
+        "scientificExecutionCalls": 18,
+        "successfulScientificCalls": 18,
+        "totalTokens": 1118643,
+        "meanTokens": 111864,
+        "inputTokens": 169768,
+        "outputTokens": 4747,
+        "cacheReadTokens": 944128,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1118643
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 169768
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 4747
+          },
+          "cacheReadTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 944128
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": 0
+      },
+      "bioworkbench": {
+        "tasks": 10,
+        "completedAnswerRate": 1,
+        "anyToolCallRate": 1,
+        "retrievalSuccessRate": 1,
+        "relevantToolHitRate": 1,
+        "scientificExecutionRate": 1,
+        "execSuccessRate": 1,
+        "answerCorrectRate": 1,
+        "answerPartialRate": 0,
+        "taskSuccessRate": 1,
+        "evidenceRate": 1,
+        "medianSeconds": 22.5,
+        "over180Count": 0,
+        "webSearchQuotaRate": 0,
+        "totalCalls": 64,
+        "scientificExecutionCalls": 17,
+        "successfulScientificCalls": 17,
+        "totalTokens": 1576331,
+        "meanTokens": 157633,
+        "inputTokens": 316657,
+        "outputTokens": 5274,
+        "cacheReadTokens": null,
+        "cacheWriteTokens": null,
+        "tokenCoverage": {
+          "totalTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 1576331
+          },
+          "inputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 316657
+          },
+          "outputTokens": {
+            "knownCount": 10,
+            "totalCount": 10,
+            "partialSum": 5274
+          },
+          "cacheReadTokens": {
+            "knownCount": 9,
+            "totalCount": 10,
+            "partialSum": 1115136
+          },
+          "cacheWriteTokens": {
+            "knownCount": 0,
+            "totalCount": 10,
+            "partialSum": 0
+          }
+        },
+        "totalMinusInputOutputCacheRead": null
+      }
+    }
+  }
+}
