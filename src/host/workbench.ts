@@ -48,7 +48,7 @@ export function createWorkbenchRoutes(
   route: (path: string, handler: (request: Request, url: URL) => any, methods?: string[]) => FetchRoute,
   readBody: (request: Request) => Promise<any>,
 ): FetchRoute[] {
-  const { catalog, engine, adapter, loader, activity, store, settings, resolveAgent, sessionOf } = deps
+  const { catalog, engine, adapter, activity, store, settings } = deps
   const templates = readData('task-templates.json', [])
   const backendNames: Set<string> = new Set<string>(readData('../artifacts/backend-tools.json', { names: [] }).names ?? [])
   const verifiedNames = new Set(store.readJsonl<any>('execution-log.jsonl', 5000).filter(e => e.status === 'ok').map(e => e.originalName))
