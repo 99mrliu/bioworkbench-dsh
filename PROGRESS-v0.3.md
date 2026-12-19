@@ -149,5 +149,32 @@
 1. 若 BGE E 模式 frozen R10 明显超 e5（0.651）且内存/延迟可接受 → 泛化 semantic.ts 支持 pooling/rolePrefix/dimensions（向后兼容 e5），BGE 转正为默认，重建生产索引，重跑七模式，repack+干净重装+九视图复验，更新 acceptance。
 2. 若提升不足 → 如实记录 BGE 实测值，尝试 BGE+e5 双通道 RRF（互补召回），或承认 0.75 在本机资源/模型约束下不可达并写明原因。
 
+### BGE-M3 实测结果（scripts/bge-eval.mjs，后台完成）
+- 3179×1024 索引构建 709s（约 12min，比 e5 慢 ~3×；峰值 RSS ~2.3GB）。
+- frozen 可回答 Recall@10：D(纯向量)=0.621、**E(BM25+BGE)=0.679**（e5 E=0.651）。中文分组 E=**0.604**（e5=0.514，+0.09）。R10_all（含负样本）E=0.625。
+- 结论：BGE-M3 真实更优（尤其中文 +9 点），但 0.679 仍未达 0.75。**本轮不转正**，默认仍 e5-small；BGE 作为可选升级路径（脚本已提交，Provider 已泛化支持）。
+
+---
+
+## 2026-12-19 — 收尾：Agent/UI 检索分层架构调整
+
+> 用户架构调整：严格区分 Agent 侧工具发现（英文优先）与人类用户侧工具检索（中文）。本轮收尾落实。
+
+### 改动
+- `skills/bioworkbench/SKILL.md` 重写：Agent 经 Skill 引导把任何语言科研需求**归一化为简洁英文科研查询**再调 find_tools；多步子任务同样归一化。明确中文检索是 UI 人类用户能力。
+- `src/host/index.ts` find_tools description/参数改为英文优先（与 SKILL 一致）。find_tools 返回本就只含英文字段（原始 ID + nameEn + 英文摘要），中文元数据不进 Agent 上下文。
+- 新增 `docs/architecture-agent-ui-split.md`：权威数据源不改造、Agent 英文优先、UI 中文跨语言、中文元数据仅 UI 展示层、Benchmark 以 Agent 英文+E2E 为核心。
+- 新增 `scripts/verify-split-paths.mjs` 验证两条路径。
+
+### 验证（真实）
+- Agent 英文发现：EGFR→PharmacoDB/GtoPdb/GPCRdb；CRISPR cancer→文献+CRISPR 设计；TP53→蛋白功能。全英文字段。
+- UI 中文检索：查找文献→PubTator3/OpenAlex；TP53 结构→PDBe/UniProt；EGFR 药物靶点→PharmacoDB/KEGG。中文名简洁准确。
+- `npm run verify` 76/76 通过（无回归）。
+
+### 收尾动作
+- 更新 known-limitations（分层说明 + BGE 可选）、acceptance 注记（Benchmark 重心调整）。
+- repack 0.3.0 + 干净安装复验；本地 Git 提交（不 push）。
+- 结论仍为 INCOMPLETE（Gate 4 frozen≥0.75 未达），如实标注，不宣称完全通过。
+
 
 

@@ -13,4 +13,9 @@ artifacts/tmp/
 benchmark/results/raw-large/
 *.log
 # embedding 模型缓存与向量索引（体积大、可由 scripts/embedding-build.mjs 重建；经 tgz 分发）
-data/embeddings/
+data/embeddings/model-cache/
+data/embeddings/index.json
+data/embeddings/index.bin
+data/embeddings/bge-index.json
+data/embeddings/bge-index.bin
+data/embeddings/*.partial.*

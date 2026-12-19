@@ -1,0 +1,7 @@
+# 实验性 BGE-M3 索引与断点（未转正，不进正式制品；可由 scripts/bge-eval.mjs 重建）
+bge-index.json
+bge-index.bin
+bge-index.partial.bin
+bge-index.partial.json
+# 模型缓存（运行期按需下载，不进制品）
+model-cache/

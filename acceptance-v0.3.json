@@ -7,6 +7,7 @@
   "generatedAt": "2026-12-19T05:00:00Z",
   "hostVerifiedAgainst": "DeepSeek Harness Desktop 0.3.0-rc.4",
   "conclusion": "INCOMPLETE",
+  "architectureAdjustment": "收尾架构调整：严格区分 Agent 侧工具发现（英文优先，经 SKILL 引导归一化为英文科研查询，find_tools 仅返回英文字段）与人类用户侧工具检索（UI 中文跨语言，多语言 Embedding+查询归一化+中文别名，无独立中文目录）。中文名/简介仅 UI 展示层元数据，不污染原始工具定义、不进 Agent 上下文。原始 ID/英文描述/Schema/执行接口为权威数据源。Benchmark 重心：Agent 英文发现 + 30 真实 E2E 为核心；中文 UI 检索为独立产品可用性测试。详见 docs/architecture-agent-ui-split.md。",
   "conclusionNote": "功能层面的 7 类用户实测缺陷均已系统性修复并通过真实安装+走查+真实 Agent E2E 验证；但验收 Gate 4（冻结集 Recall@10≥0.75）与 Gate 5（误推荐不恶化）未完全达标。按'不为达标而改标签/硬编码/伪造数据'的原则，如实提交当前结果、差距与下一步建议，不宣布完全通过。",
   "gates": [
     { "id": 1, "name": "全量工具可追溯规范化元数据 + 未知项显式标记", "status": "pass", "evidence": "data/metadata/tools.json（3179 条，含 nameZh/nameEn/中英摘要/双语关键词/别名/来源/子领域/意图/实体/物种/可用性/上游版本/生成来源/uncertain）；可复用管线 scripts/metadata-{rules,dictionaries,llm,qc,validate}.mjs（确定性规则+批量LLM+人工校验，增量/断点续跑/重试）；320 分层 QC（artifacts/metadata-qc.md）。注：人工逐条证据复核未全部标记完成，已在文档注明。" },
@@ -31,6 +32,7 @@
       "unsuitableInTopK": { "B-v0.2": 0.204, "E-bm25-vector": 0.308 },
       "bilingualIndexDevPureVector": { "beforeOverall": 0.421, "afterOverall": 0.502, "beforeZh": 0.264, "afterZh": 0.455 }
     },
+    "bgeM3Evaluation": { "status": "measured-not-adopted", "note": "BGE-M3(q8,1024维,CLS) 经 hf-mirror 实测更优但本轮未转正，默认仍 e5-small；Provider 已泛化支持（向后兼容）。索引构建 709s，峰值RSS~2.3GB。", "frozenAnswerableRecall10": { "E-bm25-bge": 0.679, "E-bm25-e5": 0.651, "D-pure-bge": 0.621 }, "zhAnswerableRecall10": { "E-bm25-bge": 0.604, "E-bm25-e5": 0.514 }, "scripts": "scripts/bge-probe.mjs / scripts/bge-eval.mjs" },
     "tests": { "total": 76, "pass": 76, "fail": 0 },
     "cleanInstall": { "profile": "bw-clean2", "installExit": 0, "uninstallReinstallExit": 0 },
     "e2eRealAgent": { "total": 30, "confirmedOk": 30, "batchOk": 29, "isolatedRerunOk": 1, "pluginUseRateBatch": 0.967, "note": "e2e-20 批量中的 no-evidence 为驱动器会话时序竞态，隔离复跑即 ok（真实执行 6 个跨库工具，13 成功 0 失败）；30/30 均经会话日志地面真相确认。" }

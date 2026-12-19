@@ -116,11 +116,11 @@ export function apply(ctx: HostContext): void {
     },
     {
       name: 'bioworkbench_find_tools',
-      description: 'Discover candidate ToolUniverse tools for a natural-language research task. Routes the task to relevant biomedical domains, searches and ranks candidates, falls back to global search if no domain match. Returns tool names, descriptions, domains and whether an API key is required. Then call bioworkbench_load_tools to activate chosen tools.',
+      description: 'Discover candidate ToolUniverse tools for a research task. Agent-side discovery is English-first: normalize the user\'s request into a concise ENGLISH scientific query before calling (the agent does this translation itself). Searches the authoritative English catalog (original IDs, English descriptions, schemas), ranks candidates, falls back to global search if no domain match. Returns tool names, English summaries, domains and whether an API key is required. Then call bioworkbench_load_tools to activate chosen tools.',
       parameters: {
         type: 'object',
         properties: {
-          task: { type: 'string', description: 'Natural-language research task, e.g. "find protein structures and drug targets for human EGFR".' },
+          task: { type: 'string', description: 'Concise ENGLISH scientific research query (normalized by the agent from the user request), e.g. "find protein structures and drug targets for human EGFR".' },
           domains: { type: 'array', items: { type: 'string' }, description: 'Optional explicit domain ids to restrict search.' },
           limit: { type: 'number', description: `Max candidates (default ${settings.candidateLimit}).` },
         },
