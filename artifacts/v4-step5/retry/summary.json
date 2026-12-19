@@ -4,7 +4,7 @@
     "stepfun/step-5"
   ],
   "reasoningEffort": "high",
-  "turnScope": "first completed turn only",
+  "turnScope": "first turn; completed required",
   "tasksPerGroup": 6,
   "totalTasks": 12,
   "stableSuccess": 11,

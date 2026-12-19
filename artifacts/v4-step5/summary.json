@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T12:54:32.233Z",
+  "generatedAt": "2026-12-19T13:26:11.930Z",
   "models": [
     "stepfun/step-5"
   ],
   "reasoningEffort": "high",
-  "turnScope": "first completed turn only",
+  "turnScope": "first turn; completed required",
   "reviewFiles": [
     "review-drug-target.json",
     "review-gene-variant.json",

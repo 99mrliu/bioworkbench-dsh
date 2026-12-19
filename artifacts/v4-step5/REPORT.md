@@ -34,7 +34,7 @@
 - 每组 60 个独立会话，任务输入相同；原始日志确认主模型均为 `stepfun/step-5`、High。
 - `execSuccessRate` 只表示至少一个专用数据库工具正常返回，不代表科研答案正确。
 - `taskSuccessRate` 来自逐题科研评审，要求 `answerStatus=correct` 且证据完整；部分正确不计成功。
-- 每个 session ID/path 均唯一，且原始首条问题、Step-5 High 请求、assistant 模型、完成状态与任务逐条匹配；只统计与答案对应的首个 completed turn，首 turn 后的消息不纳入。
+- 每个 session ID/path 均唯一，且原始首条问题、Step-5 High 请求、assistant 模型、完成状态与任务逐条匹配；只统计首个 turn 并要求其 completed，首 turn 后的消息不纳入。
 - Token 全部从同一原始 turn 的 assistant usage 重算，并与 verified 总量逐条核对。任一必要字段缺失时完整总量为 null，同时给出 knownCount/partialSum；真实 0 与未上报严格区分。字段完整时校验 total=input+output+cacheRead，勾稽差异单列。
 - `web_search` 的 DeepSeek 402 单独记录，主模型并未因此中断；不得将其误判为主模型配额失败。
 - 本轮每组首轮全量一次，代表性重复实验单独报告；不能据此声称统计显著或因果优势。

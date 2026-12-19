@@ -6,14 +6,14 @@ function redactString(value) {
     .replace(/([?&](?:token|api[_-]?key|apikey|key|access[_-]?token|authorization)=)[^\s&]+/gi, '$1[redacted]')
     .replace(/\bBearer\s+(?!\[redacted\])[A-Za-z0-9._~+\/-]{6,}/gi, 'Bearer [redacted]')
     .replace(/\bsk-[A-Za-z0-9_-]{6,}/g, '[redacted]')
-    .replace(/("(?:token|api[_-]?key|authorization|secret|password)"\s*:\s*")[^"]*/gi, '$1[redacted]')
+    .replace(/("(?:token|api[_-]?key|apikey|x-api-key|authorization|secret|password|credentials?|sessionToken|accessToken|refreshToken|idToken|authToken|access_token|refresh_token|id_token|clientSecret|client_secret)"\s*:\s*")[^"]*/gi, '$1[redacted]')
     .replace(/(\b(?:api[_-]?key|access[_-]?token|authorization|secret|password)\s*[=:]\s*)(?!\[redacted\])[^\s,;&]+/gi, '$1[redacted]')
 }
 
 export function redact(value) {
   if (typeof value === 'string') return redactString(value)
   if (Array.isArray(value)) return value.map(redact)
-  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, /^(?:token|api[_-]?key|apikey|authorization|secret|password|credentials?|sessionToken|accessToken|refreshToken|idToken|authToken|.*_(?:token|key|secret|password))$/i.test(key) ? '[redacted]' : redact(item)]))
+  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, /^(?:token|api[_-]?key|apikey|x-api-key|authorization|secret|password|credentials?|sessionToken|accessToken|refreshToken|idToken|authToken|access_token|refresh_token|id_token|clientSecret|client_secret|.*_(?:token|key|secret|password))$/i.test(key) ? '[redacted]' : redact(item)]))
   return value
 }
 
@@ -21,12 +21,21 @@ export function safeError(error) {
   return redactString(String(error)).slice(0, 300)
 }
 
+function structuredFailureValue(value, depth = 0) {
+  if (depth > 8 || value == null) return false
+  if (Array.isArray(value)) return value.some(item => structuredFailureValue(item, depth + 1))
+  if (typeof value !== 'object') return false
+  const status = Number(value.http_status ?? value.status_code ?? value.statusCode ?? value.status)
+  const falseFlag = flag => flag === false || (typeof flag === 'string' && flag.toLowerCase() === 'false')
+  if (value.error || (Array.isArray(value.errors) ? value.errors.length : value.errors)) return true
+  if (falseFlag(value.success) || falseFlag(value.ok)) return true
+  if (typeof value.status === 'string' && ['error', 'failed', 'failure'].includes(value.status.toLowerCase())) return true
+  if (Number.isFinite(status) && status >= 400) return true
+  return ['data', 'result', 'response', 'payload', 'body'].some(key => structuredFailureValue(value[key], depth + 1))
+}
+
 function structuredFailure(raw) {
-  try {
-    const value = JSON.parse(raw)
-    const status = Number(value?.http_status ?? value?.status_code ?? value?.statusCode ?? value?.status)
-    return Boolean(value?.error || value?.errors?.length || value?.success === false || ['error', 'failed', 'failure'].includes(value?.status) || (Number.isFinite(status) && status >= 400))
-  } catch {}
+  try { return structuredFailureValue(JSON.parse(raw)) } catch {}
   return /^(Error:|Error executing|Tool execution failed)|HTTP\s+(?:4\d\d|5\d\d)|Insufficient Balance/i.test(raw)
 }
 
@@ -61,6 +70,7 @@ export function inspectEvents(allEvents, expectedQuestion) {
     const matchStatus = !callId ? 'missing-call-id' : callIdCounts.get(callId) > 1 ? 'duplicate-call-id' : matches.length === 1 ? 'matched' : matches.length ? 'duplicate-result' : 'missing-result'
     const result = matchStatus === 'matched' ? matches[0] : null
     const raw = result ? textContent(result.data?.message?.content) : ''
+    const safeRaw = redactString(raw)
     let args = data.arguments ?? data.call?.arguments ?? ''
     try { args = typeof args === 'string' ? JSON.parse(args) : args } catch {}
     const scientific = scientificName(name)
@@ -76,8 +86,8 @@ export function inspectEvents(allEvents, expectedQuestion) {
       matchStatus,
       isError: result ? Boolean(result.data?.message?.isError) : null,
       success,
-      result: raw.length > 250000 ? raw.slice(0, 250000) : raw,
-      resultTruncated: raw.length > 250000,
+      result: safeRaw.length > 250000 ? safeRaw.slice(0, 250000) : safeRaw,
+      resultTruncated: safeRaw.length > 250000,
     }
   })
   const messages = events.filter(e => e.type === 'assistant/message')

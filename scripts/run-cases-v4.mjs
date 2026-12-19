@@ -121,6 +121,7 @@ const sessionPaths = summary.results.map(r => r.sessionPath).filter(Boolean)
 if (sessionPaths.length !== summary.results.length || new Set(sessionPaths).size !== sessionPaths.length) throw new Error('case sessions are missing or not unique')
 summary.models = [...new Set(summary.results.flatMap(r => r.models ?? []))]
 summary.reasoningEffort = summary.results.every(r => r.reasoningHigh) ? 'high' : null
+summary.turnScope = 'first turn; completed required'
 summary.tokenCoverage = Object.fromEntries(['totalTokens', 'inputTokens', 'outputTokens', 'cacheReadTokens', 'cacheWriteTokens'].map(key => {
   const knownCount = summary.results.filter(r => r[key] != null).length
   const partialSum = summary.results.reduce((sum, r) => sum + (Number(r[key]) || 0), 0)

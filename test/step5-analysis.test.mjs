@@ -3,11 +3,11 @@ import assert from 'node:assert/strict'
 import { mergeRecords, summarizeGroup, sessionUsage } from '../scripts/analyze-step5-v4.mjs'
 
 const tasks = [
-  { task_id: 'v4-gv-01', domain: 'gene_variant', difficulty: 'easy' },
+  { task_id: 'v4-gv-01', domain: 'gene_variant', difficulty: 'easy', question: 'task question', completion_criteria: 'task criteria' },
 ]
 const verified = [
-  { id: 'v4-gv-01', group: 'native', session: 'a', models: 'stepfun/step-5', high: true, complete: true, seconds: 10, calls: 3, search: true, exec: 2, ok: 1, tools: 'HGNC_fetch_gene_by_symbol', quota: '', tokens: 100, answer: 'answer A' },
-  { id: 'v4-gv-01', group: 'bioworkbench', session: 'b', models: 'stepfun/step-5', high: true, complete: true, seconds: 20, calls: 4, search: true, exec: 1, ok: 1, tools: 'HGNC_fetch_gene_by_symbol', quota: 'web_search', tokens: 50, answer: 'answer B' },
+  { id: 'v4-gv-01', group: 'native', session: 'a', models: 'stepfun/step-5', high: true, complete: true, seconds: 10, calls: 3, search: true, exec: 2, ok: 1, tools: 'HGNC_fetch_gene_by_symbol', quota: '', tokens: 100, question: 'task question', criteria: 'task criteria', answer: 'answer A' },
+  { id: 'v4-gv-01', group: 'bioworkbench', session: 'b', models: 'stepfun/step-5', high: true, complete: true, seconds: 20, calls: 4, search: true, exec: 1, ok: 1, tools: 'HGNC_fetch_gene_by_symbol', quota: 'web_search', tokens: 50, question: 'task question', criteria: 'task criteria', answer: 'answer B' },
 ]
 const reviews = [
   { task_id: 'v4-gv-01', group: 'native', relevantToolHit: true, answerStatus: 'partial', taskSuccess: false, evidenceComplete: true, failureType: 'missing_required_result' },
@@ -81,4 +81,21 @@ test('keeps missing cache fields null while preserving real zero', () => {
   const zero = usageEvents().slice(0, 4)
   zero[2].data.usage.cacheReadTokens = 0
   assert.equal(sessionUsage(zero, question).cacheReadTokens, 0)
+})
+
+test('binds verified questions and criteria to the benchmark task', () => {
+  assert.throws(() => mergeRecords([verified[0], { ...verified[1], question: 'wrong' }], reviews, tasks), /question/i)
+  assert.throws(() => mergeRecords([verified[0], { ...verified[1], criteria: 'wrong' }], reviews, tasks), /criteria/i)
+  assert.equal(mergeRecords(verified, reviews, tasks)[0].question, tasks[0].question)
+})
+
+test('rejects non-boolean review fields and invalid answer status', () => {
+  const stringFalse = [{ ...reviews[0], taskSuccess: 'false', evidenceComplete: 'false' }, reviews[1]]
+  assert.throws(() => mergeRecords(verified, stringFalse, tasks), /boolean/i)
+  const invalidStatus = [{ ...reviews[0], answerStatus: 'yes' }, reviews[1]]
+  assert.throws(() => mergeRecords(verified, invalidStatus, tasks), /answerStatus/i)
+})
+
+test('returns the exact original answer for review binding', () => {
+  assert.equal(sessionUsage(usageEvents(), question).answer, 'answer')
 })

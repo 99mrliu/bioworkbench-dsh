@@ -6,7 +6,7 @@
   "install": { "exitCode": 0, "packagesAdded": 93, "runtimeDependencyNote": "正式包运行时依赖仅 @modelcontextprotocol/sdk；未启用 BIOWB_SEMANTIC" },
   "startup": { "host": "127.0.0.1", "port": 3111, "readinessProbe": "passed", "serverLog": "artifacts/v4-final/server.log（会话 token 已脱敏）" },
   "ui": { "workbenchOpened": true, "hasRealStats": true, "views": 9, "allViewsClicked": true, "zeroOverflow": true, "consoleErrors": 0, "pageErrors": 0, "benchmarkLabRealData": true, "report": "artifacts/v4-final/ui-verify.json" },
-  "automatedTests": { "total": 88, "passed": 88, "failed": 0, "command": "pnpm verify（typecheck、lint、build、test）", "lintWarnings": 2, "lintErrors": 0 },
+  "automatedTests": { "total": 93, "passed": 93, "failed": 0, "command": "pnpm verify（typecheck、lint、build、test）", "lintWarnings": 2, "lintErrors": 0 },
   "realExecutionEvidence": "真实数据库执行在 bw-v4 实验 profile 的 60 个 B 组任务及三个案例中验证；本 fresh profile 验收覆盖安装、启动和九视图。",
   "cleanup": "3111 验收服务在完成后已停止；未触碰其他项目进程或公共模型缓存。"
 }

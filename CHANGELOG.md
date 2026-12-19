@@ -19,9 +19,9 @@
 - 每案均交付 case.json、records.csv、report.md、evidence.json、execution-trace.json/.csv、quality.json；Schema、完整性、去重、跨库一致性、来源、第二来源和不确定性检查见 docs/data-quality-v04.md。
 
 ### 审计与复跑可靠性
-- 分析器强制唯一 session/path、原始问题绑定、主模型 High、首个 completed turn 和 Token 同源核对；缺失 Token 为 null，并输出 knownCount/partialSum 与勾稽差异。
+- 分析器强制唯一 session/path、原始问题绑定、主模型 High、首个 turn 并要求 completed 和 Token 同源核对；缺失 Token 为 null，并输出 knownCount/partialSum 与勾稽差异。
 - 案例驱动器按 callId 唯一匹配结果，结构化错误 fail-closed，参数/结果/错误递归脱敏；三案例补充完整 Token coverage。
-- 新增 scripts/analyze-step5-v4.mjs、scripts/case-session.mjs、scripts/run-cases-v4.mjs 及 12 项审计测试；完整 `pnpm verify` 通过，88/88 测试成功，lint 0 错误（2 个既有警告）。
+- 新增 scripts/analyze-step5-v4.mjs、scripts/case-session.mjs、scripts/run-cases-v4.mjs 及 17 项审计测试；完整 `pnpm verify` 通过，93/93 测试成功，lint 0 错误（2 个既有警告）。
 
 ### 安装与展示
 - 全新 bw-v4-final profile 安装正式 v0.3.0 tgz（93 包）并启动；九视图、真实目录统计和 Benchmark Lab 验收通过，零横向溢出、零控制台/页面错误。

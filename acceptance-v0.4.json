@@ -18,13 +18,13 @@
     { "id": 8, "name": "结构化科研数据与质量核验", "status": "pass", "evidence": "24+15+17 条记录均有非空证据 callId；unsupported_record_ids 均为空。质量 TP53 partial、EGFR partial、肺数据 pass。docs/data-quality-v04.md。" },
     { "id": 9, "name": "正式插件安装验证", "status": "pass", "evidence": "全新 bw-v4-final 安装 v0.3.0 tgz exit 0（93 包），启动与九视图验收通过。artifacts/v4-final/acceptance.json。" },
     { "id": 10, "name": "工作台与参赛演示", "status": "pass", "evidence": "九视图全点、真实目录统计与 Benchmark Lab、零横向溢出、零控制台/页面错误；docs/demo-v04.md。" },
-    { "id": 11, "name": "自动化回归与敏感信息检查", "status": "pass", "evidence": "pnpm verify exit 0，88/88 测试通过，lint 0 错误（2 个既有警告）；337 个实验文本产物未发现未脱敏凭据，server.log token 已脱敏。" },
+    { "id": 11, "name": "自动化回归与敏感信息检查", "status": "pass", "evidence": "pnpm verify exit 0，93/93 测试通过，lint 0 错误（2 个既有警告）；337 个实验文本产物未发现未脱敏凭据，server.log token 已脱敏。" },
     { "id": 12, "name": "完整版本说明与本地 Git 收尾", "status": "pass", "evidence": "CHANGELOG.md、PROGRESS-v0.4.md、acceptance-v0.4.json；仅本地提交，不 push。" }
   ],
   "realMetrics": {
     "model": "stepfun/step-5",
     "reasoningEffort": "high",
-    "turnScope": "first completed turn only",
+    "turnScope": "first turn; completed required",
     "native": {
       "tasks": 60,
       "anyToolCallRate": 1,
@@ -63,7 +63,7 @@
       "humanLungSingleCell": { "records": 17, "traceCalls": 31, "scientificSuccess": 11, "scientificFailure": 6, "qualifiedDatasets": 3, "quality": "pass" },
       "tokenTotals": { "totalTokens": 2846504, "inputTokens": 832911, "outputTokens": 51609, "cacheReadTokens": null, "cacheWriteTokens": null }
     },
-    "tests": { "total": 88, "passed": 88, "failed": 0, "lintErrors": 0, "lintWarnings": 2 },
+    "tests": { "total": 93, "passed": 93, "failed": 0, "lintErrors": 0, "lintWarnings": 2 },
     "cleanInstall": { "profile": "bw-v4-final", "installExit": 0, "packages": 93, "views": 9, "consoleErrors": 0, "pageErrors": 0 }
   },
   "artifacts": {

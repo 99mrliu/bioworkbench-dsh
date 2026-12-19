@@ -21,9 +21,13 @@ export function mergeRecords(verified, reviews, tasks) {
     const key = `${v.group}:${v.id}`
     const review = reviewMap.get(key)
     if (!review) throw new Error(`missing review: ${key}`)
-    if (review.taskSuccess !== (review.answerStatus === 'correct' && review.evidenceComplete)) throw new Error(`invalid taskSuccess: ${key}`)
+    for (const field of ['taskSuccess', 'evidenceComplete', 'relevantToolHit']) if (typeof review[field] !== 'boolean') throw new Error(`review field must be boolean: ${key}:${field}`)
+    if (!['correct', 'partial', 'incorrect', 'unverifiable'].includes(review.answerStatus)) throw new Error(`invalid answerStatus: ${key}`)
+    if (review.taskSuccess !== (review.answerStatus === 'correct' && review.evidenceComplete === true)) throw new Error(`invalid taskSuccess: ${key}`)
     const task = taskMap.get(v.id)
     if (!task) throw new Error(`unknown task: ${v.id}`)
+    if (v.question !== task.question) throw new Error(`benchmark question mismatch: ${key}`)
+    if (v.criteria !== task.completion_criteria) throw new Error(`benchmark criteria mismatch: ${key}`)
     return {
       task_id: v.id, group: v.group, domain: task.domain, difficulty: task.difficulty,
       session: v.session, models: v.models, high: v.high, complete: v.complete,
@@ -32,7 +36,7 @@ export function mergeRecords(verified, reviews, tasks) {
       executedTools: v.tools ? v.tools.split('|') : [], webSearchQuota: v.quota === 'web_search',
       totalTokens: v.tokens, inputTokens: v.inputTokens ?? null, outputTokens: v.outputTokens ?? null,
       cacheReadTokens: v.cacheReadTokens ?? null, cacheWriteTokens: v.cacheWriteTokens ?? null,
-      question: v.question, completionCriteria: v.criteria, answer: v.answer,
+      question: task.question, completionCriteria: task.completion_criteria, answer: v.answer,
       relevantToolHit: review.relevantToolHit, answerStatus: review.answerStatus,
       taskSuccess: review.taskSuccess, evidenceComplete: review.evidenceComplete,
       accuracyNotes: review.accuracyNotes, evidenceNotes: review.evidenceNotes,
@@ -58,13 +62,13 @@ export function summarizeGroup(rows) {
     completedAnswerRate: rate(rows, r => r.complete && r.models === 'stepfun/step-5' && r.high),
     anyToolCallRate: rate(rows, r => r.calls > 0),
     retrievalSuccessRate: rate(rows, r => r.retrievalSuccess),
-    relevantToolHitRate: rate(rows, r => r.relevantToolHit),
+    relevantToolHitRate: rate(rows, r => r.relevantToolHit === true),
     scientificExecutionRate: rate(rows, r => r.scientificExecutionCalls > 0),
     execSuccessRate: rate(rows, r => r.successfulScientificCalls > 0),
     answerCorrectRate: rate(rows, r => r.answerStatus === 'correct'),
     answerPartialRate: rate(rows, r => r.answerStatus === 'partial'),
-    taskSuccessRate: rate(rows, r => r.taskSuccess),
-    evidenceRate: rate(rows, r => r.evidenceComplete),
+    taskSuccessRate: rate(rows, r => r.taskSuccess === true),
+    evidenceRate: rate(rows, r => r.evidenceComplete === true),
     medianSeconds: median(rows.map(r => r.seconds)),
     over180Count: rows.filter(r => r.seconds > 180).length,
     webSearchQuotaRate: rate(rows, r => r.webSearchQuota),
@@ -125,6 +129,7 @@ export function sessionUsage(allEvents, expectedQuestion) {
   if (!answer.trim()) throw new Error('empty final answer')
   const sum = key => messages.every(e => e.data?.usage?.[key] != null) ? messages.reduce((total, e) => total + Number(e.data.usage[key]), 0) : null
   return {
+    answer,
     inputTokens: sum('inputTokens'),
     outputTokens: sum('outputTokens'),
     cacheReadTokens: sum('cacheReadTokens'),
@@ -158,6 +163,7 @@ async function main() {
     if (sessionPaths.has(path)) throw new Error(`reused session path: ${path}`)
     sessionPaths.add(path)
     const facts = usage(path, row.question)
+    if (facts.answer !== row.answer) throw new Error(`audited answer mismatch: ${row.group}:${row.task_id}`)
     if (facts.totalTokens !== row.totalTokens) throw new Error(`audited token total mismatch: ${row.group}:${row.task_id}`)
     Object.assign(row, facts)
     row.cacheReadTokensKnown = row.cacheReadTokens != null
@@ -166,7 +172,7 @@ async function main() {
   const groups = Object.fromEntries(['native', 'bioworkbench'].map(group => [group, summarizeGroup(rows.filter(r => r.group === group))]))
   const byDomain = {}
   for (const domain of [...new Set(rows.map(r => r.domain))]) byDomain[domain] = Object.fromEntries(['native', 'bioworkbench'].map(group => [group, summarizeGroup(rows.filter(r => r.group === group && r.domain === domain))]))
-  const summary = { generatedAt: new Date().toISOString(), models: [...new Set(rows.map(r => r.models))], reasoningEffort: 'high', turnScope: 'first completed turn only', reviewFiles, groups, byDomain }
+  const summary = { generatedAt: new Date().toISOString(), models: [...new Set(rows.map(r => r.models))], reasoningEffort: 'high', turnScope: 'first turn; completed required', reviewFiles, groups, byDomain }
   writeFileSync(outDir + 'results.jsonl', rows.map(r => JSON.stringify(r)).join('\n') + '\n')
   const columns = ['task_id','group','domain','difficulty','session','seconds','calls','retrievalSuccess','scientificExecutionCalls','successfulScientificCalls','executedTools','relevantToolHit','answerStatus','taskSuccess','evidenceComplete','failureType','inputTokens','outputTokens','cacheReadTokens','cacheReadTokensKnown','cacheWriteTokens','totalTokens','postFirstTurnAssistantMessages','webSearchQuota','accuracyNotes','evidenceNotes']
   writeFileSync(outDir + 'results.csv', columns.join(',') + '\n' + rows.map(r => columns.map(c => csvCell(r[c])).join(',')).join('\n') + '\n')
@@ -176,7 +182,7 @@ async function main() {
   for (const [key, label] of Object.entries(metricLabels)) report += `| ${label} | ${groups.native[key]} | ${groups.bioworkbench[key]} |\n`
   report += `| 缓存读取部分和（已知会话） | ${groups.native.tokenCoverage.cacheReadTokens.partialSum} | ${groups.bioworkbench.tokenCoverage.cacheReadTokens.partialSum} |\n`
   report += `| 缓存读取完整会话数 | ${groups.native.tokenCoverage.cacheReadTokens.knownCount}/60 | ${groups.bioworkbench.tokenCoverage.cacheReadTokens.knownCount}/60 |\n`
-  report += '\n## 口径与限制\n\n- 每组 60 个独立会话，任务输入相同；原始日志确认主模型均为 `stepfun/step-5`、High。\n- `execSuccessRate` 只表示至少一个专用数据库工具正常返回，不代表科研答案正确。\n- `taskSuccessRate` 来自逐题科研评审，要求 `answerStatus=correct` 且证据完整；部分正确不计成功。\n- 每个 session ID/path 均唯一，且原始首条问题、Step-5 High 请求、assistant 模型、完成状态与任务逐条匹配；只统计与答案对应的首个 completed turn，首 turn 后的消息不纳入。\n- Token 全部从同一原始 turn 的 assistant usage 重算，并与 verified 总量逐条核对。任一必要字段缺失时完整总量为 null，同时给出 knownCount/partialSum；真实 0 与未上报严格区分。字段完整时校验 total=input+output+cacheRead，勾稽差异单列。\n- `web_search` 的 DeepSeek 402 单独记录，主模型并未因此中断；不得将其误判为主模型配额失败。\n- 本轮每组首轮全量一次，代表性重复实验单独报告；不能据此声称统计显著或因果优势。\n- 六领域评审为基于任务标准、实际工具结果和公开来源的结构化复核，低置信度或无法核验项不计完全正确。\n'
+  report += '\n## 口径与限制\n\n- 每组 60 个独立会话，任务输入相同；原始日志确认主模型均为 `stepfun/step-5`、High。\n- `execSuccessRate` 只表示至少一个专用数据库工具正常返回，不代表科研答案正确。\n- `taskSuccessRate` 来自逐题科研评审，要求 `answerStatus=correct` 且证据完整；部分正确不计成功。\n- 每个 session ID/path 均唯一，且原始首条问题、Step-5 High 请求、assistant 模型、完成状态与任务逐条匹配；只统计首个 turn 并要求其 completed，首 turn 后的消息不纳入。\n- Token 全部从同一原始 turn 的 assistant usage 重算，并与 verified 总量逐条核对。任一必要字段缺失时完整总量为 null，同时给出 knownCount/partialSum；真实 0 与未上报严格区分。字段完整时校验 total=input+output+cacheRead，勾稽差异单列。\n- `web_search` 的 DeepSeek 402 单独记录，主模型并未因此中断；不得将其误判为主模型配额失败。\n- 本轮每组首轮全量一次，代表性重复实验单独报告；不能据此声称统计显著或因果优势。\n- 六领域评审为基于任务标准、实际工具结果和公开来源的结构化复核，低置信度或无法核验项不计完全正确。\n'
   writeFileSync(outDir + 'REPORT.md', report)
   console.log(JSON.stringify(groups, null, 2))
 }

@@ -54,3 +54,29 @@ test('redacts credentials in URLs, objects, errors and tool output', () => {
   assert.equal(safe.text.includes('abcdefghijk'), false)
   assert.equal(safeError(new Error('failed http://host/?token=secret')).includes('secret'), false)
 })
+
+test('redacts stringified JSON credential variants inside tool results before truncation', () => {
+  const secrets = { access_token: 'access-secret', refresh_token: 'refresh-secret', sessionToken: 'session-secret', 'x-api-key': 'x-secret', clientSecret: 'client-secret' }
+  const raw = JSON.stringify({ ...secrets, prefix: 'x'.repeat(249990) })
+  const events = [base()[0], header,
+    { type: 'tool/call', data: { callId: 'secret', name: 'HGNC_fetch_gene_by_symbol', arguments: '{}' } },
+    { type: 'tool/result', data: { message: { toolCallId: 'secret', isError: false, content: [{ text: raw }] } } },
+    message(), end]
+  const result = inspectEvents(events, question).trace[0].result
+  assert.equal(result.length <= 250000, true)
+  for (const secret of Object.values(secrets)) assert.equal(result.includes(secret), false)
+})
+
+test('fails closed for nested and non-boolean structured error forms', () => {
+  const payloads = ['{"status":"ERROR"}', '{"success":"false"}', '{"ok":false}', '{"data":{"success":false}}', '[{"error":"bad"}]', '{"data":{"success":true}}']
+  const events = [base()[0], header]
+  payloads.forEach((payload, index) => {
+    events.push({ type: 'tool/call', data: { callId: `c${index}`, name: 'HGNC_fetch_gene_by_symbol', arguments: '{}' } })
+    events.push({ type: 'tool/result', data: { message: { toolCallId: `c${index}`, isError: false, content: [{ text: payload }] } } })
+  })
+  events.push(message(), end)
+  const result = inspectEvents(events, question)
+  assert.equal(result.failedScientificCalls, 5)
+  assert.equal(result.successfulScientificCalls, 1)
+  assert.deepEqual(result.trace.map(t => t.success), [false, false, false, false, false, true])
+})

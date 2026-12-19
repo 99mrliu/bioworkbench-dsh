@@ -1,6 +1,6 @@
 # Step-5 High 代表性重复实验
 
-从六个领域各选一题，两组使用相同任务进行第二轮独立会话。成功口径与首轮相同：回答完全正确且证据完整。时长只取与答案对应的首个 completed turn；任一 Token 字段缺失时完整值为 `null`，并在 summary.json 给出 knownCount/partialSum。
+从六个领域各选一题，两组使用相同任务进行第二轮独立会话。成功口径与首轮相同：回答完全正确且证据完整。时长只取首个 turn 并要求其 completed；任一 Token 字段缺失时完整值为 `null`，并在 summary.json 给出 knownCount/partialSum。
 
 | 组别 | 任务 | 首轮成功 | 第二轮成功 | 变化 | 首轮秒 | 第二轮秒 | 第二轮说明 |
 |---|---|---:|---:|---|---:|---:|---|

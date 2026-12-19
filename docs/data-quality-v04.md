@@ -10,7 +10,7 @@
 | EGFR/NSCLC 证据整合 | 15 | 42 | 14 | 8 / 6 / 0 | partial | 0 |
 | 人肺单细胞数据调查 | 17 | 31 | 17 | 11 / 6 / 0 | pass | 0 |
 
-成功/失败由 `scripts/case-session.mjs` 对首个 completed turn 重新判定：要求 callId 和结果唯一匹配，并检查结果体中的 `error`、失败状态及 HTTP 错误。它修正了旧驱动器仅看传输层 `isError` 而高估成功数的问题；科学回答和任务标签没有被修改。
+成功/失败由 `scripts/case-session.mjs` 对首个 turn 并要求 completed 重新判定：要求 callId 和结果唯一匹配，并检查结果体中的 `error`、失败状态及 HTTP 错误。它修正了旧驱动器仅看传输层 `isError` 而高估成功数的问题；科学回答和任务标签没有被修改。
 
 ## 已执行检查
 
@@ -23,7 +23,7 @@
 - **第二来源**：TP53 仅 8/24 记录完成跨库确认，16 条仍为单数据库来源；EGFR 多项只有同库双端点或单一来源；人肺 `GSE227136` 已完成 CELLxGENE 与 GEO 交叉核验，其余两个数据集不宣称均已第二来源确认。
 - **缺失与不确定性**：null 表示本次响应未返回，不代表现实中不存在；失败、截断、非直接查询、全文未读和样本级重叠未知均保留。
 - **敏感信息**：对案例 JSON/CSV/Markdown 与 raw 派生产物执行 token/API key/Authorization/Bearer 模式扫描，未发现未脱敏匹配。驱动器对参数、结果和错误递归脱敏。
-- **会话与 Token**：三个 session 均唯一，原始问题、`stepfun/step-5`、主请求 High、完成状态均已核对；Token 只统计与答案对应的首个 completed turn。
+- **会话与 Token**：三个 session 均唯一，原始问题、`stepfun/step-5`、主请求 High、完成状态均已核对；Token 只统计与答案对应的首个 turn 并要求 completed。
 
 ## 案例 Token 汇总
 

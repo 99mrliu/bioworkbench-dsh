@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T13:01:01.766Z",
+  "generatedAt": "2026-12-19T13:26:35.044Z",
   "total": 3,
   "results": [
     {
       "case_id": "tp53-dossier",
       "title": "TP53 基因与蛋白质多维度知识档案",
       "sessionPath": "<DSH_SESSIONS_ROOT>/session-5f37330a-397d-4dab-9c88-9005a1c3fd47/session.v4.jsonl.zstd",
-      "observedAt": "2026-12-19T13:01:01.745Z",
+      "observedAt": "2026-12-19T13:26:35.011Z",
       "durationSec": 212,
       "end": "completed",
       "models": [
@@ -45,7 +45,7 @@
       "case_id": "egfr-nsclc-evidence",
       "title": "EGFR 与非小细胞肺癌药靶、通路及研究证据整合",
       "sessionPath": "<DSH_SESSIONS_ROOT>/session-940c900b-fe8a-43a9-88a4-b52c7e5ceac3/session.v4.jsonl.zstd",
-      "observedAt": "2026-12-19T13:01:01.754Z",
+      "observedAt": "2026-12-19T13:26:35.032Z",
       "durationSec": 234,
       "end": "completed",
       "models": [
@@ -86,7 +86,7 @@
       "case_id": "human-lung-single-cell-survey",
       "title": "人类肺组织公开单细胞转录组数据集调查",
       "sessionPath": "<DSH_SESSIONS_ROOT>/session-7536b905-c51b-43fd-9b06-6b0a0f6642e0/session.v4.jsonl.zstd",
-      "observedAt": "2026-12-19T13:01:01.764Z",
+      "observedAt": "2026-12-19T13:26:35.042Z",
       "durationSec": 234,
       "end": "completed",
       "models": [
@@ -122,7 +122,7 @@
     "stepfun/step-5"
   ],
   "reasoningEffort": "high",
-  "turnScope": "first completed turn only",
+  "turnScope": "first turn; completed required",
   "tokenCoverage": {
     "totalTokens": {
       "knownCount": 3,
