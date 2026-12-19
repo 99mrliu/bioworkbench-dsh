@@ -11,12 +11,20 @@ BioWorkbench 把 ToolUniverse 的 3000+ 生物医学科研工具组织成 12 个
 2. **候选发现**：`bioworkbench_find_tools` 将自然语言任务路由到相关领域，检索排序候选工具，无匹配时全局回退。
 3. **动态加载**：`bioworkbench_load_tools` 获取工具完整 Schema，经 `agent.ctx.tools.register` 注册到**当前 Agent 的 scope**，下一步模型请求即可按原生名调用；执行代理到 ToolUniverse MCP。会话级隔离、预算控制、幂等、可卸载。
 
-## 功能
+## 功能（v0.2 Research Edition 九视图工作台）
 
-- **Host 插件**：入口工具（status/domains/find_tools/load_tools/unload_tools）、HTTP API、入口 Skill `bioworkbench`、系统提示词。
-- **ToolUniverse 适配层**：本地 stdio MCP（`uvx tooluniverse`，Compact Mode），连接/健康/Schema 规范化/代理执行/超时取消。
-- **工具注册表**：3179 工具目录（后端 v4.2.10 对齐 2818 可用），12 领域多标签分类（84.2% 覆盖），关键词搜索。
-- **Web 操作台**（右侧边栏）：概览 / 领域浏览 / Agent 工具箱 / 执行活动 / 设置，中英文、深浅主题自适应。
+工作台嵌入 Harness（中央 main 面板 + 右侧栏标签）：
+1. **Dashboard 科研工作台**：研究问题入口、任务模板、领域概览、真实状态、近期研究、当前会话激活能力、异常提示。
+2. **Capabilities 能力生态**：领域卡片、289 数据源入口、多维筛选、中英搜索、排序、工具详情抽屉、收藏/加入会话、分页。
+3. **Graph 能力图谱**：领域/资源/工具/任务模板节点 + 真实边，搜索定位/展开/筛选/邻居/加入会话/缩放平移（聚合按需展开）。
+4. **Toolbox 会话工具箱**：当前会话/Agent、候选/已加载/已固定、预算、状态、最近调用；单个/批量加载、移除、固定、清空、发现更多（真实 agent 作用域，无跨会话泄漏）。
+5. **Playground 工具实验台**：Schema→表单（字符串/数字/布尔/枚举/数组/对象/必填/默认/校验/高级JSON），真实执行、结构化结果、耗时、复制参数、导出JSON、加入任务。
+6. **Studio 研究任务**：8 真实任务模板、任务创建/编辑/持久化、能力组合保存/导入导出、计划提交当前 Agent。
+7. **Evidence 证据与活动**：执行链路时间轴、证据浏览器（PMID/accession/ChEMBL/Reactome ID/来源/日期）、证据包导出。
+8. **Benchmark Lab**：实验配置、数据集、模式对比、检索指标、token 消耗、失败案例、原始结果。
+9. **Settings 后端与目录**：后端连接/诊断/依赖/认证、候选数/预算/日志、目录版本/同步/对齐。
+
+核心机制（三级渐进式加载、混合检索、会话隔离）同 v0.1，但检索升级为 BM25+意图/物种/实体+可用性+可解释，且手动/自动加载统一为真实 agent 作用域。
 
 ## 环境要求
 
@@ -65,12 +73,16 @@ pnpm pack                                   # 生成 bioworkbench-dsh-0.1.0.tgz
 ## 验证与证据
 
 ```bash
-pnpm verify                       # 34 项单元/集成/异常测试
-node scripts/probe-stdio.mjs      # 真实 stdio 连接 + TP53 查询
-node scripts/run-cases.mjs        # 7 领域真实执行案例
-node benchmark/run.mjs            # 24 任务四模式 benchmark
-node scripts/ui-test.mjs "<url>"  # 无头 Chrome UI 测试 + 截图
-node scripts/e2e-model.mjs "<url>"# 真实模型全链路 E2E
+pnpm verify                            # 56 项单元/集成/异常/工作台/检索/契约测试（统一验收入口）
+node scripts/probe-stdio.mjs           # 真实 stdio 连接 + TP53 查询
+node scripts/run-cases.mjs             # 7 领域真实执行案例
+node scripts/run-research-cases.mjs    # 4 个多步骤科研案例 + 证据包
+node scripts/test-isolation.mjs <url>  # 真实两会话隔离验证
+node scripts/measure-tokens.mjs        # 真实会话 token 测量（多帧 zstd）
+node benchmark/run-v2.mjs              # 120 任务三引擎检索对照
+node scripts/model-compare.mjs <url> E-v0.2   # 真实模型对照实验
+node scripts/ui-v2.mjs <url>           # 九视图 UI 测试 + 67 截图
+node scripts/verify-v02.mjs <url>      # 独立 UI 复核（零溢出/零错误）
 ```
 
 证据见 `artifacts/`（截图、案例、E2E、目录统计）与 `benchmark/results/`。验收见 `acceptance.json`。

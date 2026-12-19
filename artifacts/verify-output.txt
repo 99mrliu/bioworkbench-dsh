@@ -1,65 +1,87 @@
 
-> bioworkbench-dsh@0.1.0 verify <BIOWORKBENCH_ROOT>
+> bioworkbench-dsh@0.2.0 verify <BIOWORKBENCH_ROOT>
 > pnpm typecheck && pnpm lint && pnpm build && pnpm test
 
 
-> bioworkbench-dsh@0.1.0 typecheck <BIOWORKBENCH_ROOT>
+> bioworkbench-dsh@0.2.0 typecheck <BIOWORKBENCH_ROOT>
 > tsc -p tsconfig.json --noEmit
 
 
-> bioworkbench-dsh@0.1.0 lint <BIOWORKBENCH_ROOT>
+> bioworkbench-dsh@0.2.0 lint <BIOWORKBENCH_ROOT>
 > oxlint src
 
 Found 0 warnings and 0 errors.
-Finished in 9ms on 8 files with 99 rules using 10 threads.
+Finished in 16ms on 13 files with 99 rules using 10 threads.
 
-> bioworkbench-dsh@0.1.0 build <BIOWORKBENCH_ROOT>
+> bioworkbench-dsh@0.2.0 build <BIOWORKBENCH_ROOT>
 > tsc -p tsconfig.json && node scripts/copy-client.mjs
 
 client copied to lib/client/index.js
 
-> bioworkbench-dsh@0.1.0 test <BIOWORKBENCH_ROOT>
+> bioworkbench-dsh@0.2.0 test <BIOWORKBENCH_ROOT>
 > node --test test/*.test.mjs
 
-✔ MCP unavailable: execute fails gracefully and records error (1.613458ms)
-✔ upstream error result is surfaced, not thrown (0.2325ms)
-✔ no matching tool: discover falls back, search returns zero (5.748416ms)
-✔ invalid parameter schema is normalized to valid JSON Schema (0.414458ms)
-✔ duplicate load is idempotent (no throw) (0.1875ms)
-✔ session isolation: tools do not leak across sessions (0.148417ms)
-✔ unload and cleanup release registrations (0.185666ms)
-✔ restart recovery: catalog rebuilds identically from bundled index (38.86ms)
-✔ load budget enforced (0.224834ms)
-✔ unknown tool fails gracefully without crashing (0.103042ms)
-✔ catalog loads full ToolUniverse directory (0.974292ms)
-✔ tool lookup and multi-label domains (0.091ms)
-✔ keyword search ranks relevant tools (8.691333ms)
-✔ domain filter restricts results (0.137042ms)
-✔ stats report real coverage and gated counts (0.577ms)
-✔ search pagination and limit bounds (0.721333ms)
-✔ routeTask identifies multiple domains for EGFR task (0.551875ms)
-✔ routeTask identifies genomics for variant task (0.113834ms)
-✔ discover returns candidates within routed domains (10.829792ms)
-✔ discover falls back to global search when no domain match (2.635333ms)
-✔ discover respects explicit domain override (0.549917ms)
-✔ load registers agent-scoped proxy tools (2.374166ms)
-✔ load is idempotent (0.320959ms)
-✔ load respects per-session budget (0.160625ms)
-✔ sessions are isolated (0.169625ms)
-✔ unload removes registration and calls disposer (0.194167ms)
-✔ proxy execute calls backend and records activity (0.271583ms)
-✔ schema falls back to bundled catalog when backend offline (0.316542ms)
-✔ unknown tool fails gracefully (0.16025ms)
-✔ cleanupSession releases all disposers (0.304208ms)
-✔ promotes per-property required boolean to top-level array (2.309292ms)
-✔ real UniProt schema becomes valid JSON Schema (82.287792ms)
-✔ handles missing/invalid input gracefully (0.081917ms)
-✔ preserves existing top-level required array and nested objects (0.103ms)
-ℹ tests 34
+✔ MCP unavailable: execute fails gracefully and records error (12.728833ms)
+✔ upstream error result is surfaced, not thrown (0.999042ms)
+✔ no matching tool: discover falls back, search returns zero (15.215584ms)
+✔ invalid parameter schema is normalized to valid JSON Schema (0.531791ms)
+✔ duplicate load is idempotent (no throw) (0.197583ms)
+✔ session isolation: tools do not leak across sessions (0.173625ms)
+✔ unload and cleanup release registrations (0.1865ms)
+✔ restart recovery: catalog rebuilds identically from bundled index (47.525708ms)
+✔ load budget enforced (0.214ms)
+✔ unknown tool fails gracefully without crashing (0.098833ms)
+✔ catalog loads full ToolUniverse directory (0.529625ms)
+✔ tool lookup and multi-label domains (0.608125ms)
+✔ keyword search ranks relevant tools (30.733ms)
+✔ domain filter restricts results (0.340875ms)
+✔ stats report real coverage and gated counts (1.205ms)
+✔ search pagination and limit bounds (3.554833ms)
+✔ routeTask identifies multiple domains for EGFR task (1.405125ms)
+✔ routeTask identifies genomics for variant task (0.23725ms)
+✔ discover returns candidates within routed domains (21.6395ms)
+✔ discover falls back to global search when no domain match (7.475292ms)
+✔ discover respects explicit domain override (2.088958ms)
+✔ load registers agent-scoped proxy tools (4.908083ms)
+✔ load is idempotent (0.304333ms)
+✔ load respects per-session budget (1.88375ms)
+✔ sessions are isolated (0.409667ms)
+✔ unload removes registration and calls disposer (0.602833ms)
+✔ proxy execute calls backend and records activity (0.966625ms)
+✔ schema falls back to bundled catalog when backend offline (0.422708ms)
+✔ unknown tool fails gracefully (0.215625ms)
+✔ cleanupSession releases all disposers (0.448458ms)
+✔ remote backend 401 → authRequired (no auto OAuth) (26.681542ms)
+✔ remote config is discriminated and secret-free (0.098459ms)
+✔ run_code reserved name is guarded to tu_run_code (21.381083ms)
+✔ promotes per-property required boolean to top-level array (1.719416ms)
+✔ real UniProt schema becomes valid JSON Schema (166.92225ms)
+✔ handles missing/invalid input gracefully (0.216083ms)
+✔ preserves existing top-level required array and nested objects (0.488541ms)
+✔ intent detection: structure retrieval vs prediction (1.129291ms)
+✔ species extraction (0.1685ms)
+✔ entity expansion recognizes TP53 synonyms (0.107834ms)
+✔ TP53 structure query does not top-rank pathogen tools (81.849375ms)
+✔ known-structure retrieval boosts structure databases over prediction (16.800125ms)
+✔ structure prediction intent boosts prediction tools (13.037041ms)
+✔ unavailable tools are deprioritized (2.682ms)
+✔ gated tools carry credential risk note (2.085542ms)
+✔ every candidate has an explanation (4.411959ms)
+✔ explainIntent returns intent/species/entities (0.501875ms)
+✔ search2 returns intent and explained candidates (100.211709ms)
+✔ graph builds domain/resource/tool nodes with real edges (4.055334ms)
+✔ task create/read/update/delete lifecycle with persistence (3.750334ms)
+✔ capability combo save/export/import (1.619792ms)
+✔ playground executes real tool and records activity (1.3785ms)
+✔ playground rejects unknown tool with 404 (2.991875ms)
+✔ evidence export produces a bundle with required files (1.3155ms)
+✔ evidence route reads persisted execution log (0.981584ms)
+✔ PluginStore atomic write and read (1.327583ms)
+ℹ tests 56
 ℹ suites 0
-ℹ pass 34
+ℹ pass 56
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 213.68275
+ℹ duration_ms 435.443542

@@ -10,11 +10,11 @@
  },
  "backendVersion": "4.2.10",
  "status": "success",
- "durationMs": 4535,
+ "durationMs": 2405,
  "resultPreview": "[release-removed: third-party response payload omitted; sha256=2f801d3702bcbb3524afe580ab433f8902a0c99d9edfb0bd552a2a0c9eeb2568]",
  "resultChars": 798,
  "_releaseSanitization": {
-  "originalSHA256": "8ad5ec29f7a901005396cfd684faaee3f5f951df6f1456dd4ea0ea973be82f4d",
+  "originalSHA256": "f707ec3a3a7181943538ff96b4b4f60143f2dc149fe17d1c135cd89bb9d7f1a2",
   "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
  }
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:05:54.046Z",
+ "generatedAt": "2026-12-18T23:43:36.530Z",
  "backendVersion": "4.2.10",
  "total": 7,
  "success": 7,
@@ -23,11 +23,11 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 2531,
-   "resultPreview": "[release-removed: third-party response payload omitted; sha256=083d667101271704427e19652d3065cafa92f3a65e369cfc224c758c849693a4]",
+   "durationMs": 3099,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=b00b4587604dc189a8d4b7f47c0061791c91652b1cb2540720058189f399f6f5]",
    "resultChars": 100000,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   },
@@ -42,11 +42,11 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 2003,
-   "resultPreview": "[release-removed: third-party response payload omitted; sha256=3eb8234f64c9803c00400d929f3bf54928ec82a2c9468248b8f23719a06dfe94]",
-   "resultChars": 1274,
+   "durationMs": 811,
+   "resultPreview": "[release-removed: third-party response payload omitted; sha256=60bb6639c7db373a4cdde1d5c6ba4c5244fdca3e247e7c7e67e7c0b80c0bc72a]",
+   "resultChars": 1241,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   },
@@ -62,11 +62,11 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 4535,
+   "durationMs": 2405,
    "resultPreview": "[release-removed: third-party response payload omitted; sha256=2f801d3702bcbb3524afe580ab433f8902a0c99d9edfb0bd552a2a0c9eeb2568]",
    "resultChars": 798,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   },
@@ -81,11 +81,11 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 2208,
+   "durationMs": 4819,
    "resultPreview": "[release-removed: third-party response payload omitted; sha256=04b0323049b2759aab1f1bc3b1f0b234f6b714f88ac2c5310a272c0710e0fcaf]",
    "resultChars": 1928,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   },
@@ -99,11 +99,11 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 1351,
+   "durationMs": 1608,
    "resultPreview": "[release-removed: third-party response payload omitted; sha256=e01fca06041eb8010445a1494f945328e3166becad052af08dd0110fe6374a95]",
    "resultChars": 11647,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   },
@@ -117,11 +117,11 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 599,
+   "durationMs": 891,
    "resultPreview": "[release-removed: third-party response payload omitted; sha256=2059d64dc2d9c7050bb9040a01ead825d4eccd003942fd771871f06b18ee5237]",
    "resultChars": 3864,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   },
@@ -136,17 +136,17 @@
    },
    "backendVersion": "4.2.10",
    "status": "success",
-   "durationMs": 1288,
+   "durationMs": 953,
    "resultPreview": "[release-removed: third-party response payload omitted; sha256=1f730b45e84d6e7ad7ca5444abb61d613bf1996d36574b2048b72aefa4551837]",
    "resultChars": 5799,
    "_releaseSanitization": {
-    "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+    "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
    }
   }
  ],
  "_releaseSanitization": {
-  "originalSHA256": "b51025aedc43e6978c86f48e943d944d26dad589bd09f35c4fbf08a1586e5c09",
+  "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
   "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
  }
 }

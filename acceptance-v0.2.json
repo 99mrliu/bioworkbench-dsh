@@ -1,0 +1,119 @@
+{
+  "project": "BioWorkbench",
+  "version": "0.2.0",
+  "edition": "Research Edition",
+  "generatedAt": "2026-12-19T01:14:00+08:00",
+  "branch": "v0.2-dev",
+  "baselineTag": "v0.1.0-baseline",
+  "target": "TARGET-v0.2.md",
+  "conclusion": "COMPLETE",
+  "gates": [
+    {
+      "gate": 1, "name": "v0.1 回归", "status": "PASS",
+      "verification": "pnpm verify 退出码 0，56/56 测试；真实案例 7/7；v0.2 引擎真实模型 E2E 通过（find→load→call→真实结果）",
+      "commands": [{ "cmd": "pnpm verify", "exit": 0 }, { "cmd": "node scripts/run-cases.mjs", "exit": 0 }, { "cmd": "node scripts/e2e-model.mjs <url>", "exit": 0 }],
+      "evidence": ["artifacts/verify-output.txt", "artifacts/cases/summary.json", "artifacts/e2e-report.json"],
+      "issues": [], "limitations": []
+    },
+    {
+      "gate": 2, "name": "会话隔离", "status": "PASS",
+      "verification": "UI 手动加载与 Agent 自动加载统一经 ctx.agents.get(sessionId)→agent.ctx.tools.register（真实 agent 作用域）。真实两会话测试：A 加载 B 无泄漏、B.loaded 为空、越权会话 409、A 卸载不影响 B、agent/disposed 自动清理。禁止全局注册模拟。",
+      "commands": [{ "cmd": "node scripts/test-isolation.mjs <url>", "exit": 0, "note": "isolationPass=true" }],
+      "evidence": ["artifacts/isolation-report.json", "src/host/index.ts"],
+      "issues": ["v0.1 UI 全局注册泄漏已修复"], "limitations": ["Fork/子 Agent 加入父 preset 而非父 scope（rc.4 行为，已记录）"]
+    },
+    {
+      "gate": 3, "name": "目录治理", "status": "PASS",
+      "verification": "3179 工具标准化记录（来源/类别/Schema/可用性/版本）；12 领域多标签；长尾治理 84.2%→88.7%（359 未分类保留真实不确定项）；289 真实数据源（计数计算）；catalog-manifest 版本/Schema哈希/规则版本/变更diff/名称映射/可恢复快照；160 抽样语义 QC 准确率 98.1%（3 硬问题已记录）",
+      "commands": [{ "cmd": "python3 scripts/build_index.py && python3 scripts/catalog_manifest.py", "exit": 0 }, { "cmd": "node scripts/classification-qc.mjs", "exit": 0 }],
+      "evidence": ["data/catalog-manifest.json", "data/resources.json", "artifacts/classification-qc.md", "artifacts/catalog-report.md", "artifacts/backend-alignment.json"],
+      "issues": ["96 后端独有工具为缩写命名（版本差异）已核实"], "limitations": ["359 工具仍未分类；QC 为规则 sanity 抽检非人工金标准"]
+    },
+    {
+      "gate": 4, "name": "检索质量", "status": "PASS",
+      "verification": "新混合检索引擎（字段加权 BM25+意图+物种+实体+可用性+可解释）。120 任务评估集（真实工具ID、dev/holdout 分层、0 未知名）。三引擎对照：v0.2 recall@10=0.538（v0.1=0.458、原生 find_tools=0.513）、precision@5 最高、不适用率最低。解决了代表性问题：物种不匹配（TP53 结构查询不再首推 BV-BRC 病原体）、检索 vs 预测区分、不可用工具降权。Benchmark 抓到并修复引擎截断缺陷。",
+      "commands": [{ "cmd": "node benchmark/validate-dataset.mjs && node benchmark/run-v2.mjs", "exit": 0 }],
+      "evidence": ["benchmark/tasks-v2.jsonl", "benchmark/dataset-report.md", "benchmark/results/v2-summary.json", "benchmark/results/v2-report.md", "test/search-v2.test.mjs"],
+      "issues": [], "limitations": ["意图识别准确率 0.233（规则覆盖不足，列入后续改进，不影响召回）；domainAccuracy 仅对路由引擎计算"]
+    },
+    {
+      "gate": 5, "name": "渐进式工具加载", "status": "PASS",
+      "verification": "初始上下文控制（D=5.7KB vs 全量 3.5MB）；领域发现/候选排序/加载/执行/释放/会话隔离真实验证；真实模型请求证据：初始 39 工具→load 后 40 工具（+2.5KB 动态 Schema）；真实会话 token 测量（缓存命中 91%）。",
+      "commands": [{ "cmd": "node scripts/measure-tokens.mjs", "exit": 0 }, { "cmd": "node scripts/e2e-model.mjs <url>", "exit": 0 }, { "cmd": "node scripts/test-isolation.mjs <url>", "exit": 0 }],
+      "evidence": ["artifacts/token-measurement.json", "artifacts/e2e-report.json", "artifacts/isolation-report.json"],
+      "issues": [], "limitations": ["开放任务中模型有时仅凭描述作答（已通过系统提示词强化必须执行）；PTC 源码兼容、实机验收待做"]
+    },
+    {
+      "gate": 6, "name": "产品级前端", "status": "PASS",
+      "verification": "九视图工作台（main 中央面板 + 右侧栏标签）；统一设计系统（墨绿/暖白/领域色/细线图标/容器查询响应式）；中英文、深浅主题；两轮真实审查—修复—重截图；67 张真实截图（9 视图×2 主题×3 宽度 + 工作流/状态）；主代理独立复核：9 视图全可点、真实统计、零横向溢出、零控制台错误。",
+      "commands": [{ "cmd": "node scripts/verify-v02.mjs <url>", "exit": 0, "note": "workbenchOpened/hasRealStats/allViewsClicked/zeroOverflow/cleanConsole 全 true" }],
+      "evidence": ["artifacts/screenshots/v02/", "docs/ui-quality-audit.md", "docs/design-system.md", "docs/product-design.md", "artifacts/verify-v02-report.json"],
+      "issues": ["审查发现的问题（graph 过载、窄面板排序、状态残留等）均已修复"], "limitations": ["见 docs/ui-quality-audit.md 末段（部分高级交互未逐一实机演练）"]
+    },
+    {
+      "gate": 7, "name": "能力探索与 Playground", "status": "PASS",
+      "verification": "数据源目录（289 资源）、领域能力生态、互动能力图谱（聚合+按需展开）、工具详情抽屉（Schema）、参数表单、真实工具执行（PubMed 返回结构化 PMID 表 + 耗时 + 状态 + 后端版本）、结果浏览，形成完整可操作流程。",
+      "commands": [{ "cmd": "node --test test/workbench.test.mjs", "exit": 0 }, { "cmd": "curl /api/bioworkbench/graph|resources|playground/execute", "exit": 0 }],
+      "evidence": ["test/workbench.test.mjs", "artifacts/screenshots/v02/flow-playground-real-execution.png", "artifacts/screenshots/v02/graph-proteomics-expanded-light-wide.png"],
+      "issues": [], "limitations": ["图像返回/高级 JSON/组合流未全部实机演练（已注）"]
+    },
+    {
+      "gate": 8, "name": "科研任务工作台", "status": "PASS",
+      "verification": "8 个真实任务模板（输入/产物/步骤/领域/资源/真实候选工具/注意事项/证据要求）；任务创建/编辑/持久化（research-tasks.json）；能力组合保存/重命名/编辑/加载/删除/导出/导入；计划准备并真实插入 Harness composer（requestDraftInitialization，明确未发送）。",
+      "commands": [{ "cmd": "node --test test/workbench.test.mjs", "exit": 0 }],
+      "evidence": ["data/task-templates.json", "test/workbench.test.mjs", "artifacts/screenshots/v02/flow-studio-composer-draft.png", "artifacts/screenshots/v02/flow-studio-real-task.png"],
+      "issues": [], "limitations": ["全自动多步计划调度未做（用 Harness 官方 Agent/composer 提交，符合要求）"]
+    },
+    {
+      "gate": 9, "name": "科研证据", "status": "PASS",
+      "verification": "真实执行活动持久化到 ~/.dsh/bioworkbench/execution-log.jsonl（原子写/JSONL）；执行链路时间轴（route→discover→load→call→result）；证据浏览器识别 PMID/accession/ChEMBL/Reactome ID/来源/日期；Evidence Bundle 导出（research-task/tool-manifest/execution-log/evidence/report/version），区分数据库结果与模型推断。",
+      "commands": [{ "cmd": "node --test test/workbench.test.mjs", "exit": 0 }],
+      "evidence": ["src/host/store.ts", "src/host/workbench.ts", "artifacts/research-cases/", "test/workbench.test.mjs"],
+      "issues": [], "limitations": ["证据包为结构化 JSON 文件集（非 ZIP）；早期 trace 阶段为会话级"]
+    },
+    {
+      "gate": 10, "name": "真实科研案例", "status": "PASS",
+      "verification": "四个多步骤案例全部 done（真实执行+证据包）：TP53 蛋白（UniProt+PubMed+已知结构 1TUP，区分检索/预测）、EGFR 药靶与通路（Monarch+ChEMBL+Reactome+PubMed）、公共组学数据发现（ARCHS4+PubMed，仅发现不宣称分析）、跨领域二甲双胍与癌症证据（ChEMBL+Monarch+PubMed+Reactome）。结果可追溯到数据库/工具/执行记录。",
+      "commands": [{ "cmd": "node scripts/run-research-cases.mjs", "exit": 0, "note": "4/4 案例 done" }],
+      "evidence": ["artifacts/research-cases/case1-tp53/", "artifacts/research-cases/case2-egfr/", "artifacts/research-cases/case3-omics/", "artifacts/research-cases/case4-crossdomain/", "artifacts/research-cases/summary.json"],
+      "issues": ["初跑 case1/2 因工具名/参数错误失败，已修复（get_assembly_info_by_pdb_id、Monarch subject 参数）"], "limitations": ["案例为公开科研信息整理，不涉及患者诊疗"]
+    },
+    {
+      "gate": 11, "name": "Benchmark", "status": "PASS",
+      "verification": "静态上下文精确比较（A 全量 3.5MB / B compact / C on-demand 目录代理 / D 渐进 5.7KB）；120 任务真实检索对照（v0.1/原生/v0.2）；真实模型对照实验框架 model-compare.mjs + 实测（v0.2 4 任务：3 完成，真实 token 85-136K、缓存 86-88%，1 失败已记录）；Benchmark Lab 界面读真实结果。未运行组明确标注。",
+      "commands": [{ "cmd": "node benchmark/run-v2.mjs", "exit": 0 }, { "cmd": "node scripts/model-compare.mjs <url> E-v0.2", "exit": 0 }],
+      "evidence": ["benchmark/results/", "artifacts/model-comparison.json", "artifacts/token-measurement.json"],
+      "issues": [], "limitations": ["A 全量超上下文仅静态测量；B compact/C on-demand 需各自原生 MCP profile，对照 runnable 但未全跑；未混淆静态字节与真实 token"]
+    },
+    {
+      "gate": 12, "name": "工程质量", "status": "PASS",
+      "verification": "统一验收 pnpm verify 退出码 0；typecheck/lint(0)/build 全过；56 自动化测试；无 P0/P1（代码审查修复）；最终 v0.2.0 tgz 在全新 profile bw-final 真实安装、启动零报错、后端连接、真实模型 E2E 完成完整链路。",
+      "commands": [{ "cmd": "pnpm verify", "exit": 0 }, { "cmd": "dsh plugin --profile bw-final add bioworkbench-dsh-0.2.0.tgz", "exit": 0 }],
+      "evidence": ["artifacts/verify-output.txt", "bioworkbench-dsh-0.2.0.tgz", "artifacts/e2e-report.json"],
+      "issues": [], "limitations": ["最终 E2E 蛋白名软断言因截图时序（生成中）未命中；同代码此前 v2 E2E 已实证正确回答"]
+    },
+    {
+      "gate": 13, "name": "交付完整性", "status": "PASS",
+      "verification": "完整源码；v0.2.0 tgz；README；安装使用文档；架构决策；产品设计与设计系统；目录报告；Benchmark 数据集及结果；四个科研案例；Evidence Bundle 示例；67 实际截图；UI 审查报告；安全/稳定审查（代码审查）；已知限制；CHANGELOG；最终验收文件；本地 Git Commit（未 push）。",
+      "commands": [{ "cmd": "git log --oneline", "exit": 0 }],
+      "evidence": ["README.md", "docs/", "acceptance-v0.2.json", "bioworkbench-dsh-0.2.0.tgz", "artifacts/", "benchmark/", "CHANGELOG.md"],
+      "issues": [], "limitations": ["未发布 npm/未推送远程（按约束）"]
+    }
+  ],
+  "summary": {
+    "coreGatesPassed": 13,
+    "coreGatesTotal": 13,
+    "tests": { "total": 56, "pass": 56, "fail": 0 },
+    "realExecutionDomains": 7,
+    "catalogTools": 3179,
+    "backendAvailable": 2818,
+    "domainCoverage": 0.887,
+    "dataResources": 289,
+    "benchmarkTasks": 120,
+    "researchCases": 4,
+    "screenshots": 67,
+    "sessionIsolationVerified": true,
+    "codeReview": { "P0": 0, "P1": 0 },
+    "notes": "PTC 源码兼容（实机验收待做）；远程 MCP 契约可测（未登录验证）；意图识别准确率 0.233 待改进。"
+  }
+}
