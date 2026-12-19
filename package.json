@@ -1,6 +1,6 @@
 {
   "name": "bioworkbench-dsh",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Domain-aware progressive tool discovery and loading workbench for DeepSeek Harness, powered by ToolUniverse.",
   "type": "module",
