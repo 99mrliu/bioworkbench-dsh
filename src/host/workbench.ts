@@ -238,11 +238,21 @@ export function createWorkbenchRoutes(
       }
       return { bundle, files: Object.keys(bundle) }
     }),
-    // Benchmark Lab：读真实实验结果（不硬编码）
+    // Benchmark Lab：读真实实验结果（优先 v3 七模式消融；保留 v2 回退）。不硬编码。
     route('benchmark', () => {
+      const v3 = readData('../benchmark/results/v3-summary.json', null)
       const summary = readData('../benchmark/results/summary.json', null)
-      const reportMd = existsSync(fileURLToPath(new URL('../../benchmark/results/report.md', import.meta.url))) ? readFileSync(fileURLToPath(new URL('../../benchmark/results/report.md', import.meta.url)), 'utf8') : null
-      return { summary, report: reportMd, note: '读取 benchmark/results 真实结果；未执行的实验在报告中标记。' }
+      const readReport = (f: string) => { try { return readFileSync(fileURLToPath(new URL(`../../benchmark/results/${f}`, import.meta.url)), 'utf8') } catch { return null } }
+      const reportMd = readReport('v3-report.md') ?? readReport('report.md')
+      return { summary, report: reportMd, v3, note: '读取 benchmark/results 真实结果（v3 七模式消融优先，v2 回退）；未执行的实验在报告中标记。' }
+    }),
+    // 逐任务原始记录：某模式下每题的检索指标（用于失败案例下钻）。
+    route('benchmark/mode', (_req, url) => {
+      const mode = url.searchParams.get('mode') ?? ''
+      if (!/^[A-Za-z0-9._-]+$/.test(mode)) throw Object.assign(new Error('bad mode'), { status: 400 })
+      const data = readData(`../benchmark/results/v3-${mode}.json`, null)
+      if (!data) throw Object.assign(new Error('mode result not found'), { status: 404 })
+      return data
     }),
   ]
 }

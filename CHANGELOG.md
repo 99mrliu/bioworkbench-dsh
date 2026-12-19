@@ -1,5 +1,35 @@
 # Changelog
 
+## v0.3.0 — Intelligent Discovery Edition (2026-12-19)
+
+针对 v0.2 实测缺陷做检索引擎重构、元数据治理与产品体验修复。分支 v0.3-dev，基线 v0.2.1-baseline。
+
+### 统一混合检索引擎（Discovery Engine）
+- 所有 UI 与 Agent 检索入口（find_tools / search2 / 旧 search）统一走同一核心，消除多实现分叉。
+- 关键词：多字段 BM25（名称4/关键词3/类目2/描述1）+ 中文词典最长匹配 + CJK bigram 兜底 + 标识符边界（EGFR≠eGFR；UniProt/PMID/GSE/ChEMBL/PDB/HGNC 保留）。
+- 语义：本地 transformers.js multilingual-e5-small(q8)，可降级；**索引用中英双语增强文本重建**，dev 纯向量 Recall@10 overall 0.421→0.502、中文 0.264→0.455。BGE-M3 有 q8 ONNX(569.7MB) 但需 CLS pooling，本机网速下暂不切换（结论见 artifacts/embedding-eval-v2.md）。
+- 领域软路由（结合关键词分数、有区分度、非硬过滤）+ RRF 融合(k=60) + 温和重排（意图/实体/物种/可用性/显式库名命中）。修复重排曾帮倒忙的问题。
+- 每个候选带 channels/reasons/risks/confidence；debug 含各通道计数与降级标志。
+
+### 全量元数据治理
+- data/metadata/tools.json：3179 工具的可追溯增强元数据（中英名/中英摘要/双语关键词/别名/来源/子领域/意图/实体类型/物种/可用性/上游版本/生成来源/不确定项）。
+- 可复用管线 scripts/metadata-{rules,dictionaries,llm,qc,validate}.mjs：确定性规则 + 批量 LLM + 人工校验，支持增量/断点续跑/重试；320 个分层 QC 抽查。修复 PubMed/ChEMBL 等品牌被 camel 拆分的缺陷。
+
+### Agent 渐进加载与成本
+- 数量预算之外新增 **Schema Token 预算**（默认 30000，可配），schemaTokensUsed() 可视化；新增单测，loader 11/11。
+- find_tools 候选用简洁英文摘要替代冗长描述，降低候选 token；SKILL 强化"优先使用 + 必须真执行 + 多步再发现"。
+
+### 产品体验
+- 前端本地化：工具主标题用中文名/英文名（不再把英文描述首句当名称），摘要按语言显示，原始 ID 次级可复制；目录/详情/实验台/图谱全面接入。
+- 图谱：节点放大、标签按缩放/选中显隐防重叠、支持中文名搜索定位与加入会话。
+- Benchmark Lab：真实展示 v3 七模式消融（Recall/MRR/nDCG/零召回/误推荐/延迟、中英分组、失败案例下钻、原始报告），修复安装后读不到结果的问题。
+
+### Benchmark 3.0（真实，500 任务，dev/frozen 分层）
+- frozen Recall@10：A 原生 0.483 / B v0.2 0.431 / C 元数据+BM25 0.583 / D 纯向量 0.541 / E 混合 0.599 / F 混合+重排 0.584 / G 领域感知 0.584。
+- 中文 Recall@10：B 0.253 → E 0.514（翻倍以上）；零召回率 E 0.104（v0.2 为 0.318）。
+- **诚实说明**：frozen Recall@10 目标 0.75 未达（最好 0.599），但相对 v0.2 提升约 39% 且超过原生检索；差距主因是 e5-small 跨语言语义上限，建议下一步升级 BGE-M3/e5-base。
+- 74 项自动化测试全过（typecheck+lint+build+test）。
+
 ## v0.2.0 — Research Edition (2026-12-19)
 
 从可用 Demo 升级为产品级生物医学科研工作台。分支 v0.2-dev，基线 v0.1.0-baseline。

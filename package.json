@@ -1,8 +1,8 @@
 {
   "name": "bioworkbench-dsh",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "private": true,
-  "description": "Domain-aware progressive tool discovery and loading workbench for DeepSeek Harness, powered by ToolUniverse.",
+  "description": "Intelligent bilingual (CN/EN) hybrid tool discovery and progressive loading workbench for DeepSeek Harness, powered by ToolUniverse. Unified Discovery Engine: BM25 + local semantic vectors + domain/intent routing + RRF + rerank, with enriched bilingual metadata for 3000+ biomedical tools.",
   "type": "module",
   "packageManager": "pnpm@10.33.0",
   "engines": {
@@ -17,6 +17,11 @@
     "lib",
     "skills",
     "data",
+    "benchmark/results",
+    "benchmark/tasks.jsonl",
+    "benchmark/tasks-v2.jsonl",
+    "benchmark/v3/tasks.jsonl",
+    "benchmark/e2e-tasks.json",
     "cordis.patch.yml",
     "icon.svg",
     "README.md",
@@ -47,6 +52,7 @@
     }
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "@modelcontextprotocol/sdk": "^1.30.0"
   },
   "devDependencies": {
