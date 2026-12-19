@@ -77,3 +77,24 @@
 2. 收前端改动，build + 真实浏览器走查九页 + 截图。
 3. Phase 6 ≥30 真实 Agent E2E；Phase 7 干净安装 + acceptance-v0.3.json（12 Gate，如实标注未达指标）。
 
+---
+
+## 2026-12-19 04:58 — 真实安装 + 走查 + E2E 地面真相
+
+### 已验证（真实环境）
+- **干净安装绿（Gate 10）**：修好 v0.3 引入的安装阻断——@huggingface/transformers 移到 devDependencies，避免受管 pnpm 把 onnxruntime-node 原生构建当错误。全新 bw-clean2 profile 安装 0.3.0 tgz exit 0（93 包）。dsh CLI 真实路径 = `/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh`（非 asar 内 cli.js）。
+- **九视图走查绿（Gate 11）**：对干净安装的 3102 实例跑 scripts/verify-v02.mjs，九视图全点、零横向溢出、零控制台/页面错误、真实统计 3179/2818。Benchmark Lab 真实渲染七模式消融表（截图 verify-benchmark.png），"读不到结果"已修复。图谱节点大、中文标签可读、图例+下钻齐全（verify-graph.png）。
+- **真实 Agent E2E（Phase 6）**：修正驱动器为读会话日志地面真相（多帧 zstd + tool/call）。e2e-01 真实通过：skill(bioworkbench)→status→find_tools→load_tools([PubMed_search_articles,PubMed_get_article])→真实 PubMed 执行，12 成功 0 失败，真实 PMID 证据。30 任务后台运行中（分离常驻服务器 3102，token 已存 /tmp/bw-token.txt）。
+- **关键更正**：初版 E2E 靠 UI 文本判"未用插件"是**假阴性**（DSH 折叠工具卡片）；读会话日志证明插件其实完整工作。避免了误报不存在缺陷。
+
+### 文档交付
+- docs/failure-analysis-v03.md：7 类用户缺陷的根因/修复/验证 + 开发期缺陷（重排帮倒忙/品牌 camel 拆分/安装阻断/E2E 假阴性）+ 未达标项如实。
+- docs/known-limitations.md 重写为 v0.3 当前真实限制（修正过时的"UI 加载全局可见"=v0.1 已修）。
+- CHANGELOG v0.3.0 + README（特性/76 测试/语义可选）+ 版本一致性（客户端标头 Discovery·v0.3）。
+
+### 待办（E2E 完成后）
+1. 收 30 任务 E2E 汇总（byStatus/okCount/pluginUseRate），写进 acceptance。
+2. 最终 rebuild+repack 0.3.0（含版本标头修复），对 bw-clean2 做最终干净重装复验。
+3. 写 acceptance-v0.3.json（12 Gate，frozen Recall@10 0.599<0.75 如实标注 INCOMPLETE 项）。
+
+
