@@ -44,3 +44,36 @@
 
 ### 阻塞
 - Embedding 模型体积与内存（本机内存有限）：先用 multilingual-e5-small q8（Xenova，3179×384 索引已建 data/embeddings/）；不可行则降级关键词+领域，如实记录。
+
+---
+
+## 2026-12-19 04:23 — 元数据接入检索 + 重排修复 + Schema Token 预算
+
+### 真实消融（benchmark/results/v3-summary.json，500 任务）
+| 模式 | frozen R10 | ZH R10 | 备注 |
+|---|---|---|---|
+| A 原生 find_tools | 0.483 | 0.282 | 真实 MCP |
+| B v0.2 | 0.431 | 0.253 | 基线 |
+| C 元数据+BM25 | **0.583** | **0.485** | 接入增强元数据后大幅提升 |
+| D 纯向量(e5-small) | 0.454 | 0.243 | e5-small 中文弱=瓶颈 |
+| E BM25+向量(不重排) | 0.598 | 0.452 | 最高 |
+| F 混合+重排 | 0.516→温和后~0.56 | | 重排曾帮倒忙 |
+| G 领域感知 | 同 F | | 领域通道对 recall 中性 |
+
+**诚实结论**：frozen Recall@10 目标 0.75，当前最好 0.598(E)，未达标。已超 v0.2（+39%），但仍需提升。主要瓶颈是 e5-small 语义弱 → 双语索引重建中。
+
+### 本轮改动（已提交）
+- 元数据接入检索：enrichIndex 并入 tools.json；对称中文 bigram 索引；新增 keywords 字段；显式数据库/工具名命中信号。中文零候选消除，"搜索 PubMed" 首位即 PubMed 工具。
+- dev 消融定位（benchmark/tune-dev.mjs）：领域通道中性(+0.001)，重排曾致 -0.043 → 调温和后 F 净效应收窄至约 -0.01。
+- 元数据规则修复：PubMed/ChEMBL 等品牌不再被 camel 拆成 "Pub Med"（SPECIAL_TOKENS 共享保护表），规则测试 6/6。
+- Schema Token 预算：loader 新增 maxSchemaTokensPerSession(默认30000)，schemaTokensUsed() 可视化；find_tools 候选用简洁摘要替代长描述降 token。loader 11/11、全套件 72 通过。
+
+### 进行中（两个后台子代理）
+- a6587c0b95fad62e7：双语语义索引重建 + BGE-M3 可行性（只读 dev 集；own semantic.ts/embedding-build.mjs/data/embeddings/）。
+- a81bea8539d6ccff4：前端本地化 + 图谱节点/标签修复（只改 src/client/index.js）。
+
+### 下一步
+1. 收双语索引结果，重跑全量七模式看 frozen 是否逼近 0.75。
+2. 收前端改动，build + 真实浏览器走查九页 + 截图。
+3. Phase 6 ≥30 真实 Agent E2E；Phase 7 干净安装 + acceptance-v0.3.json（12 Gate，如实标注未达指标）。
+
