@@ -1,0 +1,54 @@
+{
+  "intent": {
+    "intent": "pathway_retrieval",
+    "label": {
+      "zh": "通路检索",
+      "en": "Pathway retrieval"
+    },
+    "species": [],
+    "entities": [
+      "EGFR",
+      "erbb1",
+      "epidermal growth factor receptor",
+      "her1"
+    ]
+  },
+  "candidates": [
+    {
+      "name": "BindingDB_get_targets_by_compound",
+      "availability": true,
+      "reasons": [
+        "matched:targets"
+      ]
+    },
+    {
+      "name": "ADMETAI_predict_nuclear_receptor_activity",
+      "availability": true,
+      "reasons": [
+        "matched:receptor"
+      ]
+    },
+    {
+      "name": "BindingDB_get_ligands_by_uniprot",
+      "availability": true,
+      "reasons": [
+        "entity-match",
+        "matched:egfr/drug"
+      ]
+    },
+    {
+      "name": "BioPortal_annotate_text",
+      "availability": true,
+      "reasons": [
+        "matched:drug/cancer"
+      ]
+    },
+    {
+      "name": "ADA_search_standards",
+      "availability": true,
+      "reasons": [
+        "matched:targets/receptor"
+      ]
+    }
+  ]
+}

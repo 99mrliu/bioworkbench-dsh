@@ -1,0 +1,51 @@
+{
+  "intent": {
+    "intent": "dataset_discovery",
+    "label": {
+      "zh": "组学数据集发现",
+      "en": "Omics dataset discovery"
+    },
+    "species": [
+      "human"
+    ],
+    "entities": []
+  },
+  "candidates": [
+    {
+      "name": "AllenBrain_get_expression_datasets",
+      "availability": true,
+      "reasons": [
+        "matched:datasets"
+      ]
+    },
+    {
+      "name": "BAR_get_rnaseq_expression",
+      "availability": true,
+      "reasons": [
+        "matched:single/cell"
+      ]
+    },
+    {
+      "name": "ARCHS4_get_gene_expression",
+      "availability": true,
+      "reasons": [
+        "species-human",
+        "matched:cell/human"
+      ]
+    },
+    {
+      "name": "biostudies_search_by_collection",
+      "availability": true,
+      "reasons": [
+        "matched:datasets"
+      ]
+    },
+    {
+      "name": "biostudies_search",
+      "availability": true,
+      "reasons": [
+        "matched:datasets"
+      ]
+    }
+  ]
+}

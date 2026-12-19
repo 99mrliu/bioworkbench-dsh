@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "UniProt_get_entry_by_accession",
+    "source": "uniprot",
+    "purpose": "UniProt 功能与注释",
+    "resultPreview": "{\"_truncated\": true, \"_total_chars\": 541698, \"_note\": \"Response truncated: 541,698 chars exceeded the 100,000 character limit, and its shape offered no list to trim. `_preview` holds the head of the JSON response as text.\", \"_full_result_file\": \"/var/folders/7r/mnfbx0px1j14kpqsr2bp7nyc0000gn/T/tooluniverse_result_o5zsc8va.json\", \"_full_result_note\": \"Full response (541,698 chars) saved to: /var/folders/7r/mnfbx0px1j14kpqsr2bp7nyc0000gn/T/tooluniverse_result_o5zsc8va.json\", \"_preview\": \"{\\\"status",
+    "queryDate": "2026-12-19T00:14:14.632Z"
+  },
+  {
+    "tool": "PubMed_search_articles",
+    "source": "pubmed",
+    "purpose": "相关文献",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"pmid\": \"43208807\", \"title\": \"Immunohistochemical and gene-expression profiling of viral E5 and E7 and host p53 and Rb1 in naturally occurring bovine cutaneous papillomatosis.\", \"authors\": [\"Al Katy SHM\", \"Al-Jameel W\", \"Ismail HK\", \"Al-Mahmood S\"], \"author_count\": 4, \"authors_truncated\": false, \"journal\": \"Veterinary world\", \"pub_date\": \"2026 Nov 30\", \"pub_year\": \"2026\", \"doi\": \"10.14202/vetworld.2026.5350-5366\", \"pmcid\": \"PMC13881055\", \"article_type\": \"Journal A",
+    "queryDate": "2026-12-19T00:14:15.445Z"
+  },
+  {
+    "tool": "get_assembly_info_by_pdb_id",
+    "source": "rcsb_pdb",
+    "purpose": "已知结构检索（1TUP p53-DNA 复合物）",
+    "resultPreview": "{\"data\": {\"entries\": [{\"rcsb_id\": \"1TUP\", \"assemblies\": [{\"rcsb_assembly_info\": {\"assembly_id\": \"1\"}, \"pdbx_struct_assembly\": {\"method_details\": null, \"details\": \"author_defined_assembly\"}}]}]}}",
+    "queryDate": "2026-12-19T00:14:19.322Z"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "case3-omics",
+  "title": "公共组学数据发现",
+  "question": "single-cell and transcriptome datasets for human lung",
+  "domains": [],
+  "intent": "dataset_discovery",
+  "steps": [
+    "转录组共表达",
+    "数据集相关文献"
+  ],
+  "status": "done",
+  "backendVersion": "4.2.10",
+  "createdAt": "2026-12-19T00:14:25.911Z"
+}

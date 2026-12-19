@@ -1,0 +1,30 @@
+[
+  {
+    "tool": "Monarch_get_associations",
+    "source": "monarch_new",
+    "purpose": "EGFR 基因-疾病关联（HGNC:3236）",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"subject\": \"HGNC:3236\", \"subject_label\": \"EGFR\", \"object\": \"HGNC:9644\", \"object_label\": \"PTPN11\", \"category\": \"biolink:PairwiseGeneToGeneInteraction\", \"predicate\": \"biolink:interacts_with\", \"negated\": null, \"provided_by\": \"biogrid_gene_to_gene_edges\", \"primary_knowledge_source\": \"infores:biogrid\", \"knowledge_level\": \"knowledge_assertion\", \"agent_type\": \"not_provided\", \"aggregator_knowledge_source\": [\"infores:monarchinitiative\"], \"publications\": [\"PMID:8959326\"], \"",
+    "queryDate": "2026-12-19T00:14:20.074Z"
+  },
+  {
+    "tool": "ChEMBL_get_drug_mechanisms",
+    "source": "ChEMBL",
+    "purpose": "药物-靶点机制（吉非替尼）",
+    "resultPreview": "{\"status\": \"success\", \"data\": {\"mechanisms\": [{\"action_type\": \"INHIBITOR\", \"binding_site_comment\": null, \"direct_interaction\": 1, \"disease_efficacy\": 1, \"max_phase\": 4, \"mec_id\": 180, \"mechanism_comment\": null, \"mechanism_of_action\": \"TNF-alpha inhibitor\", \"mechanism_refs\": [{\"ref_id\": \"setid=a0a046c1-056d-45a9-bfd9-13b47c24f257\", \"ref_type\": \"DailyMed\", \"ref_url\": \"http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257\"}], \"molecular_mechanism\": 1, \"molecule_",
+    "queryDate": "2026-12-19T00:14:21.217Z"
+  },
+  {
+    "tool": "Reactome_get_complex",
+    "source": "reactome",
+    "purpose": "通路/复合物",
+    "resultPreview": "{\"status\": \"success\", \"data\": {\"dbId\": 3209194, \"displayName\": \"TP53 Tetramer [nucleoplasm]\", \"stId\": \"R-HSA-3209194\", \"stIdVersion\": \"R-HSA-3209194.1\", \"maxDepth\": 2, \"name\": [\"TP53 Tetramer\"], \"speciesName\": \"Homo sapiens\", \"compartment\": [{\"dbId\": 7660, \"displayName\": \"nucleoplasm\", \"accession\": \"0005654\", \"databaseName\": \"GO\", \"definition\": \"\\\"That part of the nuclear content other than the chromosomes or the nucleolus.\\\" [GOC:ma, ISBN:0124325653]\", \"name\": \"nucleoplasm\", \"url\": \"https://www",
+    "queryDate": "2026-12-19T00:14:21.750Z"
+  },
+  {
+    "tool": "PubMed_search_articles",
+    "source": "pubmed",
+    "purpose": "文献证据",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"pmid\": \"43205834\", \"title\": \"Consensus Recommendations from the First Bridging the Gaps in Global Lung Cancer: Recent Evidence and Expert Perspectives on the Management of Lung Cancer.\", \"authors\": [\"Mok TSK\", \"Cappuzzo F\", \"Cascone T\", \"Dingemans AC\", \"Faivre-Finn C\"], \"author_count\": 26, \"authors_truncated\": true, \"journal\": \"Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer\", \"pub_date\": \"2026 Dec",
+    "queryDate": "2026-12-19T00:14:22.467Z"
+  }
+]

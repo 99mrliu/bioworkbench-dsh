@@ -1,0 +1,53 @@
+{
+  "intent": {
+    "intent": "drug_target_association",
+    "label": {
+      "zh": "药物靶点关联",
+      "en": "Drug-target association"
+    },
+    "species": [],
+    "entities": [
+      "metformin",
+      "二甲双胍",
+      "glucophage"
+    ]
+  },
+  "candidates": [
+    {
+      "name": "BindingDB_get_targets_by_compound",
+      "availability": true,
+      "reasons": [
+        "drug-target-source",
+        "matched:targets"
+      ]
+    },
+    {
+      "name": "Alliance_get_disease",
+      "availability": true,
+      "reasons": [
+        "matched:disease/cancer"
+      ]
+    },
+    {
+      "name": "Alliance_get_disease_genes",
+      "availability": true,
+      "reasons": [
+        "matched:disease"
+      ]
+    },
+    {
+      "name": "BGPT_search_paper_evidence",
+      "availability": true,
+      "reasons": [
+        "matched:evidence"
+      ]
+    },
+    {
+      "name": "BioPortal_annotate_text",
+      "availability": true,
+      "reasons": [
+        "matched:drug/disease/cancer"
+      ]
+    }
+  ]
+}

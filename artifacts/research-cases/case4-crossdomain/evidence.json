@@ -1,0 +1,30 @@
+[
+  {
+    "tool": "ChEMBL_get_molecule",
+    "source": "ChEMBL",
+    "purpose": "二甲双胍化合物（CHEMBL1431）",
+    "resultPreview": "{\"status\": \"success\", \"data\": {\"atc_classifications\": [\"A10BA02\"], \"availability_type\": 1, \"biotherapeutic\": null, \"black_box_warning\": 1, \"chemical_probe\": 0, \"chirality\": 2, \"cross_references\": [], \"dosed_ingredient\": false, \"first_approval\": 1995, \"first_in_class\": 0, \"helm_notation\": null, \"inorganic_flag\": 0, \"max_phase\": \"4.0\", \"molecule_chembl_id\": \"CHEMBL1431\", \"molecule_hierarchy\": {\"active_chembl_id\": \"CHEMBL1431\", \"molecule_chembl_id\": \"CHEMBL1431\", \"parent_chembl_id\": \"CHEMBL1431\"}, ",
+    "queryDate": "2026-12-19T00:14:27.325Z"
+  },
+  {
+    "tool": "Monarch_get_associations",
+    "source": "monarch_new",
+    "purpose": "疾病/表型关联",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"subject\": \"HGNC:11998\", \"subject_label\": \"TP53\", \"object\": \"HGNC:12003\", \"object_label\": \"TP73\", \"category\": \"biolink:PairwiseGeneToGeneInteraction\", \"predicate\": \"biolink:interacts_with\", \"negated\": null, \"provided_by\": \"biogrid_gene_to_gene_edges\", \"primary_knowledge_source\": \"infores:biogrid\", \"knowledge_level\": \"knowledge_assertion\", \"agent_type\": \"not_provided\", \"aggregator_knowledge_source\": [\"infores:monarchinitiative\"], \"publications\": [\"PMID:9891077\"], \"",
+    "queryDate": "2026-12-19T00:14:28.206Z"
+  },
+  {
+    "tool": "PubMed_search_articles",
+    "source": "pubmed",
+    "purpose": "文献证据",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"pmid\": \"43207962\", \"title\": \"The association between co-medication and severe diarrhea in cancer patients treated with irinotecan-containing chemotherapy: A retrospective, multicenter study.\", \"authors\": [\"Böhm D\", \"Peeters SLJ\", \"Heersche N\", \"Böhringer S\", \"Oomens G\"], \"author_count\": 20, \"authors_truncated\": true, \"journal\": \"Therapeutic advances in medical oncology\", \"pub_date\": \"2026\", \"pub_year\": \"2026\", \"doi\": \"10.1177/17588359261500097\", \"pmcid\": \"PMC1387",
+    "queryDate": "2026-12-19T00:14:28.851Z"
+  },
+  {
+    "tool": "Reactome_get_complex",
+    "source": "reactome",
+    "purpose": "相关通路",
+    "resultPreview": "{\"status\": \"success\", \"data\": {\"dbId\": 3209194, \"displayName\": \"TP53 Tetramer [nucleoplasm]\", \"stId\": \"R-HSA-3209194\", \"stIdVersion\": \"R-HSA-3209194.1\", \"maxDepth\": 2, \"name\": [\"TP53 Tetramer\"], \"speciesName\": \"Homo sapiens\", \"compartment\": [{\"dbId\": 7660, \"displayName\": \"nucleoplasm\", \"accession\": \"0005654\", \"databaseName\": \"GO\", \"definition\": \"\\\"That part of the nuclear content other than the chromosomes or the nucleolus.\\\" [GOC:ma, ISBN:0124325653]\", \"name\": \"nucleoplasm\", \"url\": \"https://www",
+    "queryDate": "2026-12-19T00:14:29.438Z"
+  }
+]

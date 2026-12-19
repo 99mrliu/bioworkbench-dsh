@@ -1,0 +1,16 @@
+{
+  "id": "case4-crossdomain",
+  "title": "跨领域生物医学证据调查（二甲双胍与癌症）",
+  "question": "metformin drug targets, disease associations and cancer evidence",
+  "domains": [],
+  "intent": "drug_target_association",
+  "steps": [
+    "二甲双胍化合物（CHEMBL1431）",
+    "疾病/表型关联",
+    "文献证据",
+    "相关通路"
+  ],
+  "status": "done",
+  "backendVersion": "4.2.10",
+  "createdAt": "2026-12-19T00:14:29.438Z"
+}

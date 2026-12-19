@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-19T00:14:12.259Z",
+  "backendVersion": "4.2.10",
+  "cases": [
+    {
+      "id": "case1-tp53",
+      "title": "TP53 蛋白质研究",
+      "steps": 3,
+      "success": 3,
+      "status": "done",
+      "evidenceCount": 3
+    },
+    {
+      "id": "case2-egfr",
+      "title": "EGFR 药靶与通路研究",
+      "steps": 4,
+      "success": 4,
+      "status": "done",
+      "evidenceCount": 4
+    },
+    {
+      "id": "case3-omics",
+      "title": "公共组学数据发现",
+      "steps": 2,
+      "success": 2,
+      "status": "done",
+      "evidenceCount": 2
+    },
+    {
+      "id": "case4-crossdomain",
+      "title": "跨领域生物医学证据调查（二甲双胍与癌症）",
+      "steps": 4,
+      "success": 4,
+      "status": "done",
+      "evidenceCount": 4
+    }
+  ]
+}

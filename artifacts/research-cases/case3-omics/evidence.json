@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "ARCHS4_get_gene_correlations",
+    "source": "archs4",
+    "purpose": "转录组共表达",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"gene\": \"PTBP1\", \"pearson_correlation\": 0.480848, \"rank\": 1}, {\"gene\": \"MCM5\", \"pearson_correlation\": 0.478363, \"rank\": 2}, {\"gene\": \"MYBL2\", \"pearson_correlation\": 0.471881, \"rank\": 3}, {\"gene\": \"ASF1B\", \"pearson_correlation\": 0.468429, \"rank\": 4}, {\"gene\": \"RCC1\", \"pearson_correlation\": 0.457031, \"rank\": 5}], \"metadata\": {\"query_gene\": \"TP53\", \"returned\": 5, \"note\": \"Pearson correlation computed across 300K+ uniformly processed RNA-seq samples\"}}",
+    "queryDate": "2026-12-19T00:14:24.895Z"
+  },
+  {
+    "tool": "PubMed_search_articles",
+    "source": "pubmed",
+    "purpose": "数据集相关文献",
+    "resultPreview": "{\"status\": \"success\", \"data\": [{\"pmid\": \"43176521\", \"title\": \"Sex-And Ovariectomy-Associated Lung Transcriptomic Responses in a Murine Model of Cigarette Smoke-Induced Emphysema.\", \"authors\": [\"Shin J\", \"Czarnota P\", \"Huang Y\", \"Balraj P\", \"Burdick M\"], \"author_count\": 15, \"authors_truncated\": true, \"journal\": \"International journal of molecular sciences\", \"pub_date\": \"2026 Dec 7\", \"pub_year\": \"2026\", \"doi\": \"10.3390/ijms272311083\", \"pmcid\": \"PMC13859879\", \"article_type\": \"Journal Article\", \"url",
+    "queryDate": "2026-12-19T00:14:25.911Z"
+  }
+]

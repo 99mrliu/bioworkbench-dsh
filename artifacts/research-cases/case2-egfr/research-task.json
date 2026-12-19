@@ -1,0 +1,16 @@
+{
+  "id": "case2-egfr",
+  "title": "EGFR 药靶与通路研究",
+  "question": "EGFR drug targets and pathways in cancer",
+  "domains": [],
+  "intent": "pathway_retrieval",
+  "steps": [
+    "EGFR 基因-疾病关联（HGNC:3236）",
+    "药物-靶点机制（吉非替尼）",
+    "通路/复合物",
+    "文献证据"
+  ],
+  "status": "done",
+  "backendVersion": "4.2.10",
+  "createdAt": "2026-12-19T00:14:22.467Z"
+}

@@ -1,0 +1,62 @@
+{
+  "intent": {
+    "intent": "known_structure_retrieval",
+    "label": {
+      "zh": "已知结构检索",
+      "en": "Known structure retrieval"
+    },
+    "species": [
+      "human"
+    ],
+    "entities": [
+      "TP53",
+      "p53",
+      "tumor protein p53",
+      "cellular tumor antigen p53",
+      "P53_HUMAN"
+    ]
+  },
+  "candidates": [
+    {
+      "name": "Bgee_search_genes",
+      "availability": true,
+      "reasons": [
+        "species-human",
+        "entity-match",
+        "matched:protein/human/tp53/p53/tumor"
+      ]
+    },
+    {
+      "name": "BindingDB_get_ligands_by_pdb",
+      "availability": true,
+      "reasons": [
+        "known-structure-db",
+        "matched:protein/structure"
+      ]
+    },
+    {
+      "name": "BMRB_get_entries_by_pdb_id",
+      "availability": true,
+      "reasons": [
+        "known-structure-db",
+        "matched:protein/structure"
+      ]
+    },
+    {
+      "name": "BLAST_protein_search",
+      "availability": true,
+      "reasons": [
+        "matched:protein"
+      ]
+    },
+    {
+      "name": "Alliance_search_genes",
+      "availability": true,
+      "reasons": [
+        "species-human",
+        "entity-match",
+        "matched:human/tp53"
+      ]
+    }
+  ]
+}

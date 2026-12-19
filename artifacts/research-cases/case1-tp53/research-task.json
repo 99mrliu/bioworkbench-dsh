@@ -1,0 +1,15 @@
+{
+  "id": "case1-tp53",
+  "title": "TP53 蛋白质研究",
+  "question": "protein structure and function of human TP53",
+  "domains": [],
+  "intent": "known_structure_retrieval",
+  "steps": [
+    "UniProt 功能与注释",
+    "相关文献",
+    "已知结构检索（1TUP p53-DNA 复合物）"
+  ],
+  "status": "done",
+  "backendVersion": "4.2.10",
+  "createdAt": "2026-12-19T00:14:19.322Z"
+}
