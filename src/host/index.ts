@@ -37,6 +37,7 @@ interface Settings {
   backend: AdapterConfig
   candidateLimit: number
   loadBudget: number
+  schemaTokenBudget: number
   logging: boolean
   autoConnect: boolean
 }
@@ -48,6 +49,7 @@ export function apply(ctx: HostContext): void {
     backend: { ...defaultAdapterConfig },
     candidateLimit: 10,
     loadBudget: defaultLoaderConfig.maxLoadedPerSession,
+    schemaTokenBudget: defaultLoaderConfig.maxSchemaTokensPerSession,
     logging: true,
     autoConnect: false,
   }
@@ -73,7 +75,7 @@ export function apply(ctx: HostContext): void {
   const discovery = new DiscoveryEngine(catalog, semanticProvider)
 
   const rebuildAdapter = () => {
-    loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
+    loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, maxSchemaTokensPerSession: settings.schemaTokenBudget, logging: settings.logging })
     adapter.reconfigure(settings.backend).catch(() => {})
   }
 
@@ -95,6 +97,7 @@ export function apply(ctx: HostContext): void {
           catalog: catalog.stats(),
           loadedInSession: loader.listLoaded(sessionId).map(t => t.originalName),
           loadBudget: settings.loadBudget,
+          schemaTokens: { used: loader.schemaTokensUsed(sessionId), budget: settings.schemaTokenBudget },
         })
       },
     },
@@ -133,7 +136,11 @@ export function apply(ctx: HostContext): void {
           total: result.candidates.length,
           debug: result.debug,
           candidates: result.candidates.map(c => ({
-            name: c.tool.name, description: c.tool.description.slice(0, 300), domains: c.tool.domains,
+            name: c.tool.name,
+            // 用简洁英文显示名+摘要替代冗长原始描述，降低候选 token 成本
+            nameEn: c.tool.nameEn ?? undefined,
+            description: (c.tool.summaryEn ?? c.tool.nameEn ?? c.tool.description).slice(0, 200),
+            domains: c.tool.domains,
             category: c.tool.category, gated: c.tool.gated, available: c.tool.available,
             channels: c.channels, reasons: c.reasons, risks: c.risks, confidence: c.confidence,
           })),
@@ -292,7 +299,7 @@ export function apply(ctx: HostContext): void {
       if (typeof body.loadBudget === 'number') settings.loadBudget = Math.min(Math.max(body.loadBudget, 1), 200)
       if (typeof body.logging === 'boolean') settings.logging = body.logging
       if (typeof body.autoConnect === 'boolean') settings.autoConnect = body.autoConnect
-      loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
+      loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, maxSchemaTokensPerSession: settings.schemaTokenBudget, logging: settings.logging })
       return { candidateLimit: settings.candidateLimit, loadBudget: settings.loadBudget, logging: settings.logging, autoConnect: settings.autoConnect }
     }, ['GET', 'POST']),
     route('route', (_req, url) => ({ routed: routeTask(url.searchParams.get('task') ?? '') })),

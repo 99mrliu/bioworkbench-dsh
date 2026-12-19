@@ -64,6 +64,25 @@ test('load respects per-session budget', async () => {
   assert.match(outcome.failed[0].reason, /budget/)
 })
 
+test('load respects per-session schema token budget', async () => {
+  // 把 token 预算压到仅够一个工具，第二个应被 schema token 预算拒绝
+  const loader = new ToolLoader(mockAdapter(), catalog, schemas, new ActivityLog(), { maxLoadedPerSession: 40, maxSchemaTokensPerSession: 1, maxResultChars: 40000 })
+  const { agent } = fakeAgent()
+  const outcome = await loader.load(agent, ['UniProt_get_entry_by_accession', 'PubMed_search_articles'])
+  assert.equal(outcome.loaded.length, 0)
+  assert.ok(outcome.failed.every(f => /schema token budget/.test(f.reason)))
+  assert.equal(loader.schemaTokensUsed('s1'), 0)
+})
+
+test('schema token usage accumulates per loaded tool', async () => {
+  const loader = new ToolLoader(mockAdapter(), catalog, schemas, new ActivityLog())
+  const { agent } = fakeAgent()
+  await loader.load(agent, ['UniProt_get_entry_by_accession'])
+  const used = loader.schemaTokensUsed('s1')
+  assert.ok(used > 0)
+  assert.equal(loader.schemaTokensUsed('sB'), 0)
+})
+
 test('sessions are isolated', async () => {
   const loader = new ToolLoader(mockAdapter(), catalog, schemas, new ActivityLog())
   const a = fakeAgent('sA')

@@ -15,6 +15,7 @@ export interface LoadedTool {
   domains: string[]
   category: string | null
   loadedAt: string
+  schemaTokens: number
   disposer: Disposable
 }
 
@@ -40,11 +41,17 @@ export interface LoadOutcome {
 
 export interface LoaderConfig {
   maxLoadedPerSession: number
+  maxSchemaTokensPerSession: number
   maxResultChars: number
   logging: boolean
 }
 
-export const defaultLoaderConfig: LoaderConfig = { maxLoadedPerSession: 40, maxResultChars: 40_000, logging: true }
+export const defaultLoaderConfig: LoaderConfig = { maxLoadedPerSession: 40, maxSchemaTokensPerSession: 30_000, maxResultChars: 40_000, logging: true }
+
+/** 估算单个工具 schema 注入模型上下文所耗 token（与 tokenMeter 启发式一致：≈字符数/4 + 常数）。 */
+function estimateSchemaTokens(tool: { name: string; description: string; parameters: unknown }): number {
+  return Math.ceil(JSON.stringify({ name: tool.name, description: tool.description, parameters: tool.parameters }).length / 4) + 8
+}
 
 const NAME_RE = /^[A-Za-z0-9_-]{1,64}$/
 
@@ -95,6 +102,11 @@ export class ToolLoader {
   }
 
   loadedCount(sessionId: string): number { return this.sessions.get(sessionId)?.size ?? 0 }
+
+  /** 当前会话已加载工具占用的 schema token 累计（用于预算可视化与上限）。 */
+  schemaTokensUsed(sessionId: string): number {
+    return [...(this.sessions.get(sessionId)?.values() ?? [])].reduce((a, t) => a + t.schemaTokens, 0)
+  }
 
   updateConfig(partial: Partial<LoaderConfig>): void {
     Object.assign(this.config, partial)
@@ -188,8 +200,15 @@ export class ToolLoader {
       if (!schema?.parameter) { outcome.failed.push({ name: originalName, reason: 'schema unavailable (backend offline and no bundled schema)' }); continue }
       try {
         const tool = this.buildTool(originalName, registeredName, schema)
+        const schemaTokens = estimateSchemaTokens(tool)
+        // Schema Token 预算：超出则拒绝加载（数量预算之外的第二道约束）。并发/累加均安全。
+        const usedTokens = this.schemaTokensUsed(sessionId)
+        if (usedTokens + schemaTokens > this.config.maxSchemaTokensPerSession) {
+          outcome.failed.push({ name: originalName, reason: `schema token budget reached (${usedTokens + schemaTokens}>${this.config.maxSchemaTokensPerSession})` })
+          continue
+        }
         const disposer = toolsService.register(tool)
-        map.set(registeredName, { registeredName, originalName, domains: meta.domains, category: meta.category, loadedAt: new Date().toISOString(), disposer })
+        map.set(registeredName, { registeredName, originalName, domains: meta.domains, category: meta.category, loadedAt: new Date().toISOString(), schemaTokens, disposer })
         outcome.loaded.push(originalName)
       } catch (error) {
         outcome.failed.push({ name: originalName, reason: error instanceof Error ? error.message : String(error) })
