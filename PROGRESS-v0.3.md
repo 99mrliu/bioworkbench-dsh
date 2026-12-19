@@ -177,6 +177,7 @@
 - **Gate 4（frozen Recall@10≥0.75）在本机轻量本地模型约束下客观不可达**。已穷尽并实测各有依据杠杆：融合调参 +0.01、BGE-M3 +0.028、双通道 +0.003、重排/领域为负。根本瓶颈：多相关工具题中部分相关工具词面/语义关联本就弱 + 同族近重复工具在 top-10 内竞争，非检索算法可解。
 - **突破路径（超出本轮约束）**：更强 cross-encoder 重排模型或商用 embedding API（违背"本地轻量、不引入大型服务"约束），或复核多相关题的相关工具标注粒度。作为后续项明确记录，本轮不强行扩张。
 - BGE-M3 为已验证更优的可选升级（+0.028 可回答 / +0.09 中文）；是否转正为默认需权衡首次构建成本（709s）与包体积（13MB），留作明确后续决策点，本轮默认仍 e5-small。
+- **cross-encoder 重排实测（scripts/rerank-mini.mjs）**：bge-reranker-v2-m3 在 Xenova 不可用(401)；bge-reranker-base 可加载但为单标签回归模型，transformers.js text-classification 无法正确驱动——强相关/弱相关/无关打分恒为 1，重排后 R10 持平（40 任务 0.604=基线）。正确实现需手写 ONNX 推理+tokenization，超出本轮收尾范围。**结论：本机轻量约束下召回侧（融合/BGE/双通道）与重排侧（手工规则/cross-encoder pipeline）杠杆均已实测到天花板，Gate 4(0.75) 不可达。**
 
 ### 收尾动作
 - 更新 known-limitations（分层说明 + BGE 可选）、acceptance 注记（Benchmark 重心调整）。
