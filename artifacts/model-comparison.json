@@ -1,0 +1,78 @@
+{
+  "mode": "E-v0.2",
+  "results": [
+    {
+      "mode": "E-v0.2",
+      "taskIndex": 0,
+      "task": "Find the UniProt entry and recommended protein name for human TP53 (P04637).",
+      "completed": false,
+      "hasError": true,
+      "durationMs": 5009,
+      "realTokenUsage": null,
+      "toolCallCount": 0,
+      "bioworkbenchTools": []
+    },
+    {
+      "mode": "E-v0.2",
+      "taskIndex": 1,
+      "task": "Search PubMed for 2 recent papers on CRISPR in cancer and give their PMIDs.",
+      "sessionId": "session-630d04d7-5da3-4e62-8b63-50c83efd53bc",
+      "completed": true,
+      "hasError": false,
+      "durationMs": 2526,
+      "realTokenUsage": {
+        "inputTokens": 14588,
+        "outputTokens": 1175,
+        "totalTokens": 135955,
+        "cacheReadTokens": 120192
+      },
+      "toolCallCount": 9,
+      "bioworkbenchTools": [
+        "bioworkbench_status",
+        "bioworkbench_find_tools"
+      ]
+    },
+    {
+      "mode": "E-v0.2",
+      "taskIndex": 2,
+      "task": "Get the ChEMBL compound record for aspirin (CHEMBL25) and its molecular formula.",
+      "sessionId": "session-4b2c9a46-4347-4b08-9931-98d9e46c82e2",
+      "completed": true,
+      "hasError": false,
+      "durationMs": 2505,
+      "realTokenUsage": {
+        "inputTokens": 11401,
+        "outputTokens": 831,
+        "totalTokens": 131912,
+        "cacheReadTokens": 119680
+      },
+      "toolCallCount": 9,
+      "bioworkbenchTools": [
+        "bioworkbench_status",
+        "bioworkbench_find_tools",
+        "bioworkbench_domains"
+      ]
+    },
+    {
+      "mode": "E-v0.2",
+      "taskIndex": 3,
+      "task": "Retrieve the known PDB assembly info for structure 1TUP (p53-DNA complex).",
+      "sessionId": "session-a73ca49a-496b-4e81-ba6d-4de8b4b1d0e7",
+      "completed": true,
+      "hasError": false,
+      "durationMs": 2505,
+      "realTokenUsage": {
+        "inputTokens": 11363,
+        "outputTokens": 588,
+        "totalTokens": 85167,
+        "cacheReadTokens": 73216
+      },
+      "toolCallCount": 7,
+      "bioworkbenchTools": [
+        "bioworkbench_status",
+        "bioworkbench_find_tools"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-19T00:22:21.796Z"
+}

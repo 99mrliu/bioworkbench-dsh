@@ -1,0 +1,6891 @@
+[
+  {
+    "id": "4dnucleome",
+    "name": "4D Nucleome",
+    "name_zh": "四维细胞核组学数据平台",
+    "description": "Nuclear organization experiments, genomics datasets and standardized metadata from the 4DN Network.",
+    "description_zh": "提供四维细胞核组学网络的核组织实验、基因组数据集和标准化元数据。",
+    "officialUrl": "https://www.4dnucleome.org",
+    "categories": [
+      "fourdn"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "nuclear_organization",
+      "chromatin",
+      "genomics",
+      "experiments"
+    ]
+  },
+  {
+    "id": "addgene",
+    "name": "Addgene",
+    "name_zh": "Addgene 质粒资源库",
+    "description": "Deposited plasmids, sequences, depositor information and research reagent metadata.",
+    "description_zh": "提供存放的质粒、序列、提交者信息和科研试剂元数据。",
+    "officialUrl": "https://www.addgene.org",
+    "categories": [
+      "addgene"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "plasmids",
+      "sequences",
+      "research_reagents"
+    ]
+  },
+  {
+    "id": "airr-data-commons",
+    "name": "AIRR Data Commons",
+    "name_zh": "AIRR 免疫受体组库数据共享平台",
+    "description": "Federated adaptive immune receptor repertoire studies and rearrangement-level records.",
+    "description_zh": "提供联合式适应性免疫受体组库研究和重排水平记录。",
+    "officialUrl": "https://www.airr-community.org/data-commons",
+    "categories": [
+      "airr_adc"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "immune_repertoires",
+      "rearrangements",
+      "studies"
+    ]
+  },
+  {
+    "id": "afnd",
+    "name": "Allele Frequency Net Database",
+    "name_zh": "等位基因频率网络数据库",
+    "description": "Population frequencies for HLA, KIR and other immune-genetic polymorphisms.",
+    "description_zh": "提供 HLA、KIR 及其他免疫遗传多态性的群体频率。",
+    "officialUrl": "https://www.allelefrequencies.net",
+    "categories": [
+      "afnd"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "allele_frequencies",
+      "hla",
+      "population_genetics"
+    ]
+  },
+  {
+    "id": "allen-brain-map",
+    "name": "Allen Brain Map",
+    "name_zh": "Allen 脑图谱",
+    "description": "Brain gene expression, neuroanatomy and cell-type reference data from the Allen Institute.",
+    "description_zh": "提供 Allen Institute 的脑基因表达、神经解剖和细胞类型参考数据。",
+    "officialUrl": "https://portal.brain-map.org",
+    "categories": [
+      "allen_brain",
+      "allen_cell_types"
+    ],
+    "domains": [
+      "general_scientific",
+      "single_cell"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "neuroscience",
+      "expression",
+      "cell_types",
+      "anatomy"
+    ]
+  },
+  {
+    "id": "alliance-genome",
+    "name": "Alliance of Genome Resources",
+    "name_zh": "基因组资源联盟",
+    "description": "Harmonized gene, disease, phenotype, expression and orthology data from major model-organism databases.",
+    "description_zh": "统一整合主要模式生物数据库的基因、疾病、表型、表达和同源关系数据。",
+    "officialUrl": "https://www.alliancegenome.org",
+    "categories": [
+      "alliance_genome"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "diseases",
+      "phenotypes",
+      "orthology",
+      "expression"
+    ]
+  },
+  {
+    "id": "alphafill",
+    "name": "AlphaFill",
+    "name_zh": "AlphaFill 蛋白质模型配体注释库",
+    "description": "AlphaFold models enriched with experimentally observed ligands and cofactors transplanted from PDB structures.",
+    "description_zh": "提供从 PDB 结构移植实验配体和辅因子的 AlphaFold 富集模型。",
+    "officialUrl": "https://alphafill.eu",
+    "categories": [
+      "alphafill"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structure_models",
+      "ligands",
+      "cofactors"
+    ]
+  },
+  {
+    "id": "alphafold-db",
+    "name": "AlphaFold Protein Structure Database",
+    "name_zh": "AlphaFold 蛋白质结构数据库",
+    "description": "Predicted protein structures and associated confidence and annotation data from AlphaFold DB.",
+    "description_zh": "提供 AlphaFold 数据库的蛋白质预测结构及相关置信度和注释数据。",
+    "officialUrl": "https://alphafold.ebi.ac.uk",
+    "categories": [
+      "alphafold"
+    ],
+    "domains": [
+      "genomics",
+      "proteomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structures",
+      "proteins",
+      "structure_predictions"
+    ]
+  },
+  {
+    "id": "alphamissense",
+    "name": "AlphaMissense",
+    "name_zh": "AlphaMissense 错义变异效应资源",
+    "description": "Predicted pathogenicity scores and classifications for human missense variants.",
+    "description_zh": "提供人类错义变异的预测致病性评分和分类。",
+    "officialUrl": "https://alphamissense.hegelab.org",
+    "categories": [
+      "alphamissense"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "missense_variants",
+      "pathogenicity_predictions"
+    ]
+  },
+  {
+    "id": "ampsphere",
+    "name": "AMPSphere",
+    "name_zh": "AMPSphere 抗菌肽资源库",
+    "description": "Predicted antimicrobial peptides discovered across global microbial genomes and metagenomes.",
+    "description_zh": "提供从全球微生物基因组和宏基因组中发现的预测抗菌肽。",
+    "officialUrl": "https://ampsphere.big-data-biology.org",
+    "categories": [
+      "ampsphere",
+      "ampsphere_record"
+    ],
+    "domains": [
+      "genomics",
+      "proteomics"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "antimicrobial_peptides",
+      "metagenomics",
+      "sequences"
+    ]
+  },
+  {
+    "id": "antibody-registry",
+    "name": "Antibody Registry",
+    "name_zh": "抗体注册库",
+    "description": "Persistent antibody identifiers and supplier/catalog metadata supporting research reproducibility.",
+    "description_zh": "提供持久抗体标识符及供应商和目录元数据，支持研究可重复性。",
+    "officialUrl": "https://antibodyregistry.org",
+    "categories": [
+      "antibody_registry"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "antibodies",
+      "identifiers",
+      "reagents"
+    ]
+  },
+  {
+    "id": "archs4",
+    "name": "ARCHS4",
+    "name_zh": "ARCHS4 转录组表达资源",
+    "description": "Uniformly processed human and mouse RNA-seq expression matrices and sample metadata.",
+    "description_zh": "提供统一处理的人类和小鼠 RNA-seq 表达矩阵及样本元数据。",
+    "officialUrl": "https://maayanlab.cloud/archs4",
+    "categories": [
+      "archs4"
+    ],
+    "domains": [
+      "transcriptomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "rna_seq",
+      "samples"
+    ]
+  },
+  {
+    "id": "arrayexpress",
+    "name": "ArrayExpress",
+    "name_zh": "ArrayExpress 功能基因组学数据档案",
+    "description": "Functional-genomics experiments, sample annotations and experiment files preserved within BioStudies.",
+    "description_zh": "提供保存在 BioStudies 中的功能基因组实验、样本注释和实验文件。",
+    "officialUrl": "https://www.ebi.ac.uk/biostudies/arrayexpress",
+    "categories": [
+      "arrayexpress"
+    ],
+    "domains": [
+      "literature_evidence",
+      "transcriptomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "microarrays",
+      "sequencing",
+      "samples"
+    ]
+  },
+  {
+    "id": "arxiv",
+    "name": "arXiv",
+    "name_zh": "arXiv 开放预印本平台",
+    "description": "Open scholarly preprints in quantitative biology and other scientific disciplines.",
+    "description_zh": "提供定量生物学及其他科学学科的开放学术预印本。",
+    "officialUrl": "https://arxiv.org",
+    "categories": [
+      "arxiv"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "preprints",
+      "literature",
+      "quantitative_biology"
+    ]
+  },
+  {
+    "id": "bacdive",
+    "name": "BacDive",
+    "name_zh": "BacDive 细菌多样性数据库",
+    "description": "Curated strain-level bacterial and archaeal phenotypes, physiology, culture and taxonomy data.",
+    "description_zh": "提供经整理的细菌和古菌菌株水平表型、生理、培养和分类数据。",
+    "officialUrl": "https://bacdive.dsmz.de",
+    "categories": [
+      "bacdive"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "microbial_strains",
+      "phenotypes",
+      "taxonomy",
+      "culture_data"
+    ]
+  },
+  {
+    "id": "bgee",
+    "name": "Bgee",
+    "name_zh": "Bgee 基因表达数据库",
+    "description": "Curated healthy baseline gene-expression calls and anatomical annotations across animal species.",
+    "description_zh": "提供多种动物健康基线基因表达判定及解剖注释。",
+    "officialUrl": "https://www.bgee.org",
+    "categories": [
+      "bgee"
+    ],
+    "domains": [
+      "genomics",
+      "transcriptomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "anatomy",
+      "species_comparisons"
+    ]
+  },
+  {
+    "id": "bigg-models",
+    "name": "BiGG Models",
+    "name_zh": "BiGG 基因组尺度代谢模型库",
+    "description": "Genome-scale metabolic network reconstructions with standardized metabolites, reactions and genes.",
+    "description_zh": "提供具有标准化代谢物、反应和基因的基因组尺度代谢网络重建模型。",
+    "officialUrl": "https://bigg.ucsd.edu",
+    "categories": [
+      "bigg_models"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "metabolic_models",
+      "reactions",
+      "metabolites",
+      "genes"
+    ]
+  },
+  {
+    "id": "bindingdb",
+    "name": "BindingDB",
+    "name_zh": "BindingDB 分子结合数据库",
+    "description": "Experimentally measured binding affinities between small molecules and biological targets.",
+    "description_zh": "提供小分子与生物靶点之间实验测定的结合亲和力。",
+    "officialUrl": "https://www.bindingdb.org",
+    "categories": [
+      "bindingdb"
+    ],
+    "domains": [
+      "drug_target",
+      "proteomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "binding_affinities",
+      "ligands",
+      "targets",
+      "bioactivities"
+    ]
+  },
+  {
+    "id": "biotools",
+    "name": "bio.tools",
+    "name_zh": "bio.tools 生物信息工具注册库",
+    "description": "Curated descriptions and identifiers for bioinformatics software, databases and services.",
+    "description_zh": "提供经整理的生物信息软件、数据库和服务描述及标识符。",
+    "officialUrl": "https://bio.tools",
+    "categories": [
+      "biotools_registry"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "proteomics",
+      "transcriptomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "software_registry",
+      "bioinformatics_tools",
+      "services"
+    ]
+  },
+  {
+    "id": "biogrid",
+    "name": "BioGRID",
+    "name_zh": "BioGRID 分子相互作用数据库",
+    "description": "Curated protein, genetic and chemical interactions, including BioGRID ORCS CRISPR screen records.",
+    "description_zh": "提供经整理的蛋白质、遗传和化学相互作用，以及 BioGRID ORCS 的 CRISPR 筛选记录。",
+    "officialUrl": "https://thebiogrid.org",
+    "categories": [
+      "biogrid",
+      "biogridorcs"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 7,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "interactions",
+      "protein_interactions",
+      "genetic_interactions",
+      "crispr_screens"
+    ]
+  },
+  {
+    "id": "bioimage-archive",
+    "name": "BioImage Archive",
+    "name_zh": "生物图像档案库",
+    "description": "Open biological imaging datasets with study descriptions, files and structured metadata.",
+    "description_zh": "提供开放的生物成像数据集及研究描述、文件和结构化元数据。",
+    "officialUrl": "https://www.ebi.ac.uk/bioimage-archive",
+    "categories": [
+      "bioimage_archive"
+    ],
+    "domains": [
+      "general_scientific"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "biological_images",
+      "microscopy",
+      "datasets"
+    ]
+  },
+  {
+    "id": "bmrb",
+    "name": "Biological Magnetic Resonance Data Bank",
+    "name_zh": "生物磁共振数据库",
+    "description": "NMR-derived molecular structure, dynamics, chemical-shift and metabolomics data.",
+    "description_zh": "提供核磁共振解析的分子结构、动力学、化学位移及代谢组学数据。",
+    "officialUrl": "https://bmrb.io",
+    "categories": [
+      "bmrb"
+    ],
+    "domains": [
+      "literature_evidence",
+      "metabolomics",
+      "proteomics"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "nmr",
+      "structures",
+      "chemical_shifts",
+      "metabolomics"
+    ]
+  },
+  {
+    "id": "biomodels",
+    "name": "BioModels",
+    "name_zh": "BioModels 计算生物模型库",
+    "description": "Curated mathematical models of biological systems with model metadata and simulation-ready records.",
+    "description_zh": "提供经整理的生物系统数学模型及模型元数据和可模拟记录。",
+    "officialUrl": "https://www.ebi.ac.uk/biomodels",
+    "categories": [
+      "biomodels_tools"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "computational_models",
+      "systems_biology",
+      "model_metadata"
+    ]
+  },
+  {
+    "id": "bioportal",
+    "name": "BioPortal",
+    "name_zh": "BioPortal 生物医学本体平台",
+    "description": "Biomedical ontology terms, mappings and annotations hosted by the National Center for Biomedical Ontology.",
+    "description_zh": "提供美国国家生物医学本体中心托管的生物医学本体术语、映射和注释。",
+    "officialUrl": "https://bioportal.bioontology.org",
+    "categories": [
+      "bioportal"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "ontologies",
+      "mappings",
+      "annotations"
+    ]
+  },
+  {
+    "id": "bioregistry",
+    "name": "Bioregistry",
+    "name_zh": "Bioregistry 生物医学标识符注册库",
+    "description": "Integrated registry metadata and prefixes for biomedical databases and identifier systems.",
+    "description_zh": "整合生物医学数据库和标识符系统的注册元数据与前缀。",
+    "officialUrl": "https://bioregistry.io",
+    "categories": [
+      "bioregistry"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "identifier_registries",
+      "prefixes",
+      "metadata"
+    ]
+  },
+  {
+    "id": "biorxiv",
+    "name": "bioRxiv",
+    "name_zh": "bioRxiv 生物学预印本平台",
+    "description": "Biological-science preprints and publication-status metadata before or alongside journal publication.",
+    "description_zh": "提供生物学预印本及其在期刊发表前后的状态元数据。",
+    "officialUrl": "https://www.biorxiv.org",
+    "categories": [
+      "biorxiv",
+      "biorxiv_ext"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "preprints",
+      "literature",
+      "metadata"
+    ]
+  },
+  {
+    "id": "biosamples",
+    "name": "BioSamples",
+    "name_zh": "BioSamples 生物样本数据库",
+    "description": "Standardized biological sample metadata and cross-resource sample relationships at EMBL-EBI.",
+    "description_zh": "提供 EMBL-EBI 标准化的生物样本元数据及跨资源样本关系。",
+    "officialUrl": "https://www.ebi.ac.uk/biosamples",
+    "categories": [
+      "biosamples"
+    ],
+    "domains": [
+      "genomics",
+      "multi_omics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "samples",
+      "metadata",
+      "specimens"
+    ]
+  },
+  {
+    "id": "biostudies",
+    "name": "BioStudies",
+    "name_zh": "BioStudies 生物学研究数据库",
+    "description": "Study descriptions, structured metadata and files for biological research datasets and collections.",
+    "description_zh": "提供生物学研究数据集和合集的研究描述、结构化元数据及文件。",
+    "officialUrl": "https://www.ebi.ac.uk/biostudies",
+    "categories": [
+      "biostudies"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "datasets",
+      "study_metadata",
+      "files"
+    ]
+  },
+  {
+    "id": "brca-exchange",
+    "name": "BRCA Exchange",
+    "name_zh": "BRCA 变异交换平台",
+    "description": "Aggregated expert-reviewed variant evidence for BRCA1 and BRCA2.",
+    "description_zh": "提供汇总并专家审核的 BRCA1 和 BRCA2 变异证据。",
+    "officialUrl": "https://brcaexchange.org",
+    "categories": [
+      "brca_exchange"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "brca",
+      "clinical_evidence"
+    ]
+  },
+  {
+    "id": "brenda",
+    "name": "BRENDA",
+    "name_zh": "BRENDA 酶数据库",
+    "description": "Curated enzyme classification, substrates, reactions, kinetics and organism-specific functional data.",
+    "description_zh": "提供经整理的酶分类、底物、反应、动力学及物种特异性功能数据。",
+    "officialUrl": "https://www.brenda-enzymes.org",
+    "categories": [
+      "brenda"
+    ],
+    "domains": [
+      "metabolomics",
+      "proteomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 1,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "enzymes",
+      "reactions",
+      "kinetics",
+      "substrates"
+    ]
+  },
+  {
+    "id": "bridgedb",
+    "name": "BridgeDb",
+    "name_zh": "BridgeDb 生物标识符映射平台",
+    "description": "Identifier mappings across genes, proteins, metabolites and other biological entities.",
+    "description_zh": "提供基因、蛋白质、代谢物及其他生物实体的跨库标识符映射。",
+    "officialUrl": "https://www.bridgedb.org",
+    "categories": [
+      "bridgedb"
+    ],
+    "domains": [
+      "genomics",
+      "metabolomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "identifier_mappings",
+      "genes",
+      "proteins",
+      "metabolites"
+    ]
+  },
+  {
+    "id": "bugsigdb",
+    "name": "BugSigDB",
+    "name_zh": "BugSigDB 微生物组特征数据库",
+    "description": "Curated microbial signatures extracted from differential-abundance studies.",
+    "description_zh": "提供从差异丰度研究中提取并整理的微生物特征。",
+    "officialUrl": "https://bugsigdb.org",
+    "categories": [
+      "bugsigdb"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "microbiome",
+      "microbial_signatures",
+      "differential_abundance"
+    ]
+  },
+  {
+    "id": "bvbrc",
+    "name": "BV-BRC",
+    "name_zh": "细菌与病毒生物信息资源中心",
+    "description": "Integrated bacterial and viral genomes, annotations and comparative genomic services.",
+    "description_zh": "整合细菌和病毒基因组、注释及比较基因组服务。",
+    "officialUrl": "https://www.bv-brc.org",
+    "categories": [
+      "bvbrc"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "metabolomics",
+      "pathways_networks",
+      "proteomics"
+    ],
+    "toolCount": 13,
+    "availableCount": 13,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "bacterial_genomes",
+      "viral_genomes",
+      "annotations"
+    ]
+  },
+  {
+    "id": "cadd",
+    "name": "CADD",
+    "name_zh": "CADD 变异致病性评分库",
+    "description": "Combined Annotation Dependent Depletion scores for prioritizing human genetic variants.",
+    "description_zh": "提供用于人类遗传变异优先级排序的 CADD 综合注释评分。",
+    "officialUrl": "https://cadd.gs.washington.edu",
+    "categories": [
+      "cadd"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "pathogenicity_scores",
+      "annotations"
+    ]
+  },
+  {
+    "id": "cath",
+    "name": "CATH",
+    "name_zh": "CATH 蛋白质结构分类数据库",
+    "description": "Hierarchical classification of protein structural domains by class, architecture, topology and homologous superfamily.",
+    "description_zh": "按类别、架构、拓扑和同源超家族对蛋白质结构域进行层级分类。",
+    "officialUrl": "https://www.cathdb.info",
+    "categories": [
+      "cath"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_domains",
+      "structures",
+      "structural_classification"
+    ]
+  },
+  {
+    "id": "cbioportal",
+    "name": "cBioPortal",
+    "name_zh": "cBioPortal 癌症基因组平台",
+    "description": "Cancer genomics studies with mutations, copy-number changes, expression and clinical annotations.",
+    "description_zh": "提供癌症基因组研究中的突变、拷贝数变化、表达及临床注释。",
+    "officialUrl": "https://www.cbioportal.org",
+    "categories": [
+      "cbioportal"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "multi_omics"
+    ],
+    "toolCount": 14,
+    "availableCount": 14,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_genomics",
+      "mutations",
+      "copy_number",
+      "expression",
+      "clinical_data"
+    ]
+  },
+  {
+    "id": "cdc-data",
+    "name": "CDC Data",
+    "name_zh": "美国疾控中心开放数据平台",
+    "description": "Public-health datasets and surveillance records published by US Centers for Disease Control and Prevention programs.",
+    "description_zh": "提供美国疾控中心各项目发布的公共卫生数据集和监测记录。",
+    "officialUrl": "https://data.cdc.gov",
+    "categories": [
+      "cdc"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "public_health",
+      "surveillance",
+      "datasets"
+    ]
+  },
+  {
+    "id": "cell-model-passports",
+    "name": "Cell Model Passports",
+    "name_zh": "细胞模型护照数据库",
+    "description": "Annotations and genomic characterization for cancer cell lines and organoid models.",
+    "description_zh": "提供癌细胞系和类器官模型的注释及基因组特征。",
+    "officialUrl": "https://cellmodelpassports.sanger.ac.uk",
+    "categories": [
+      "cell_model_passports"
+    ],
+    "domains": [
+      "epigenomics",
+      "transcriptomics",
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cell_lines",
+      "organoids",
+      "cancer_genomics"
+    ]
+  },
+  {
+    "id": "cellmarker",
+    "name": "CellMarker",
+    "name_zh": "CellMarker 细胞标志物数据库",
+    "description": "Manually curated cell markers for human and mouse cell types and tissues.",
+    "description_zh": "提供人工整理的人和小鼠细胞类型与组织标志物。",
+    "officialUrl": "https://bio-bigdata.hrbmu.edu.cn/CellMarker/",
+    "categories": [
+      "cellmarker"
+    ],
+    "domains": [
+      "single_cell"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cell_markers",
+      "single_cell",
+      "tissues"
+    ]
+  },
+  {
+    "id": "chebi",
+    "name": "ChEBI",
+    "name_zh": "ChEBI 化学实体数据库",
+    "description": "Curated small chemical entities with structures, names, roles and ontology relationships.",
+    "description_zh": "提供经整理的小分子化学实体及其结构、名称、角色和本体关系。",
+    "officialUrl": "https://www.ebi.ac.uk/chebi",
+    "categories": [
+      "chebi"
+    ],
+    "domains": [
+      "metabolomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "compounds",
+      "structures",
+      "chemical_ontology"
+    ]
+  },
+  {
+    "id": "chembl",
+    "name": "ChEMBL",
+    "name_zh": "ChEMBL 生物活性分子数据库",
+    "description": "Curated bioactive molecules, assays, targets and drug-like compound activity data.",
+    "description_zh": "提供经整理的生物活性分子、实验测定、靶点及类药化合物活性数据。",
+    "officialUrl": "https://www.ebi.ac.uk/chembl",
+    "categories": [
+      "ChEMBL"
+    ],
+    "domains": [
+      "drug_target",
+      "literature_evidence"
+    ],
+    "toolCount": 29,
+    "availableCount": 29,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "compounds",
+      "bioactivities",
+      "assays",
+      "targets",
+      "drugs"
+    ]
+  },
+  {
+    "id": "chip-atlas",
+    "name": "ChIP-Atlas",
+    "name_zh": "ChIP-Atlas 表观组学数据平台",
+    "description": "Reanalyzed public ChIP-seq, ATAC-seq and related chromatin data with peak and enrichment queries.",
+    "description_zh": "提供重分析的公共 ChIP-seq、ATAC-seq 等染色质数据，并支持峰值和富集查询。",
+    "officialUrl": "https://chip-atlas.org",
+    "categories": [
+      "chipatlas"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "chip_seq",
+      "atac_seq",
+      "peaks",
+      "chromatin"
+    ]
+  },
+  {
+    "id": "civic",
+    "name": "CIViC",
+    "name_zh": "CIViC 癌症变异临床解读库",
+    "description": "Community-curated clinical evidence linking cancer variants to diagnoses, prognoses and therapies.",
+    "description_zh": "提供社区整理的癌症变异与诊断、预后和治疗之间关系的临床证据。",
+    "officialUrl": "https://civicdb.org",
+    "categories": [
+      "civic"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 12,
+    "availableCount": 12,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_variants",
+      "clinical_evidence",
+      "therapies"
+    ]
+  },
+  {
+    "id": "clingen",
+    "name": "ClinGen",
+    "name_zh": "ClinGen 临床基因组资源",
+    "description": "Curated gene–disease validity, dosage sensitivity, allele and actionability evidence.",
+    "description_zh": "提供经整理的基因—疾病有效性、剂量敏感性、等位基因和临床可操作性证据。",
+    "officialUrl": "https://clinicalgenome.org",
+    "categories": [
+      "clingen",
+      "clingen_ar",
+      "clingen_dosage",
+      "clingen_allele"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 15,
+    "availableCount": 15,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "variants",
+      "clinical_validity",
+      "dosage_sensitivity"
+    ]
+  },
+  {
+    "id": "ctis",
+    "name": "Clinical Trials Information System",
+    "name_zh": "欧盟临床试验信息系统",
+    "description": "EU/EEA clinical-trial submissions and public study records under the Clinical Trials Regulation.",
+    "description_zh": "提供欧盟临床试验法规下的欧盟/欧洲经济区临床试验提交和公开研究记录。",
+    "officialUrl": "https://euclinicaltrials.eu",
+    "categories": [
+      "ctis"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "clinical_trials",
+      "regulatory_records",
+      "studies"
+    ]
+  },
+  {
+    "id": "clinicaltrials-gov",
+    "name": "ClinicalTrials.gov",
+    "name_zh": "ClinicalTrials.gov 临床试验注册库",
+    "description": "Clinical study registrations, protocols, eligibility, locations, interventions, outcomes and results.",
+    "description_zh": "提供临床研究注册、方案、入排标准、研究地点、干预、结局和结果数据。",
+    "officialUrl": "https://clinicaltrials.gov",
+    "categories": [
+      "clinical_trials"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target"
+    ],
+    "toolCount": 16,
+    "availableCount": 15,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "clinical_trials",
+      "interventions",
+      "outcomes",
+      "eligibility"
+    ]
+  },
+  {
+    "id": "clinvar",
+    "name": "ClinVar",
+    "name_zh": "ClinVar 临床变异数据库",
+    "description": "Human genomic variants with submitted interpretations of their relationships to diseases and clinical conditions.",
+    "description_zh": "提供人类基因组变异及其与疾病和临床状况关系的提交解读。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/clinvar",
+    "categories": [
+      "clinvar",
+      "clinvar_submitted"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "clinical_significance",
+      "diseases",
+      "submissions"
+    ]
+  },
+  {
+    "id": "coconut",
+    "name": "COCONUT",
+    "name_zh": "COCONUT 天然产物数据库",
+    "description": "Collected natural-product structures, names, organisms and literature references.",
+    "description_zh": "汇集天然产物结构、名称、来源生物和文献参考。",
+    "officialUrl": "https://coconut.naturalproducts.net",
+    "categories": [
+      "coconut"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "natural_products",
+      "compounds",
+      "structures"
+    ]
+  },
+  {
+    "id": "ctd",
+    "name": "Comparative Toxicogenomics Database",
+    "name_zh": "比较毒理基因组学数据库",
+    "description": "Curated chemical–gene–disease relationships and toxicogenomic evidence.",
+    "description_zh": "提供经整理的化学物质—基因—疾病关系和毒理基因组学证据。",
+    "officialUrl": "https://ctdbase.org",
+    "categories": [
+      "ctd"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "chemicals",
+      "genes",
+      "diseases",
+      "toxicogenomics"
+    ]
+  },
+  {
+    "id": "complex-portal",
+    "name": "Complex Portal",
+    "name_zh": "Complex Portal 蛋白质复合物数据库",
+    "description": "Manually curated macromolecular complexes with composition, topology and experimental evidence.",
+    "description_zh": "提供人工整理的大分子复合物及其组成、拓扑和实验证据。",
+    "officialUrl": "https://www.ebi.ac.uk/complexportal",
+    "categories": [
+      "complex_portal"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_complexes",
+      "interactions",
+      "experimental_evidence"
+    ]
+  },
+  {
+    "id": "core",
+    "name": "CORE",
+    "name_zh": "CORE 开放论文聚合平台",
+    "description": "Aggregated open-access research papers, repository metadata and full-text snippets.",
+    "description_zh": "提供聚合的开放获取研究论文、仓储元数据和全文片段。",
+    "officialUrl": "https://core.ac.uk",
+    "categories": [
+      "core"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "open_access",
+      "literature",
+      "full_text"
+    ]
+  },
+  {
+    "id": "corum",
+    "name": "CORUM",
+    "name_zh": "CORUM 蛋白质复合物数据库",
+    "description": "Experimentally verified mammalian protein complexes with subunit and functional annotations.",
+    "description_zh": "提供经实验验证的哺乳动物蛋白质复合物及其亚基和功能注释。",
+    "officialUrl": "https://mips.helmholtz-muenchen.de/corum/",
+    "categories": [
+      "corum"
+    ],
+    "domains": [
+      "pathways_networks",
+      "proteomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_complexes",
+      "proteins",
+      "functional_annotations"
+    ]
+  },
+  {
+    "id": "cosmic",
+    "name": "COSMIC",
+    "name_zh": "COSMIC 癌症体细胞突变目录",
+    "description": "Curated somatic mutations and related genomic evidence across human cancers.",
+    "description_zh": "提供经整理的人类癌症体细胞突变及相关基因组证据。",
+    "officialUrl": "https://cancer.sanger.ac.uk/cosmic",
+    "categories": [
+      "cosmic"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_genomics",
+      "somatic_mutations",
+      "variants"
+    ]
+  },
+  {
+    "id": "cov-spectrum",
+    "name": "CoV-Spectrum",
+    "name_zh": "CoV-Spectrum 冠状病毒变异监测平台",
+    "description": "SARS-CoV-2 sequence prevalence, lineage distributions and mutation analyses.",
+    "description_zh": "提供 SARS-CoV-2 序列流行度、谱系分布和突变分析。",
+    "officialUrl": "https://cov-spectrum.org",
+    "categories": [
+      "cov_spectrum"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "viral_variants",
+      "lineages",
+      "genomic_epidemiology"
+    ]
+  },
+  {
+    "id": "cpic",
+    "name": "CPIC",
+    "name_zh": "CPIC 临床药物基因组学实施联盟",
+    "description": "Clinical guidelines that translate pharmacogenomic test results into actionable prescribing recommendations.",
+    "description_zh": "提供将药物基因组检测结果转化为可执行用药建议的临床指南。",
+    "officialUrl": "https://cpicpgx.org",
+    "categories": [
+      "cpic"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "genomics"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pharmacogenomics",
+      "clinical_guidelines",
+      "drugs"
+    ]
+  },
+  {
+    "id": "crossref",
+    "name": "Crossref",
+    "name_zh": "Crossref 学术元数据平台",
+    "description": "DOI registration records and citation metadata for scholarly publications and related research outputs.",
+    "description_zh": "提供学术论文及相关研究成果的 DOI 注册记录和引文元数据。",
+    "officialUrl": "https://www.crossref.org",
+    "categories": [
+      "crossref"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "dois",
+      "citations",
+      "metadata"
+    ]
+  },
+  {
+    "id": "cryoet-data-portal",
+    "name": "CryoET Data Portal",
+    "name_zh": "CryoET 冷冻电镜断层数据门户",
+    "description": "Standardized cryo-electron tomography datasets, tomograms, annotations and related metadata.",
+    "description_zh": "提供标准化的冷冻电镜断层数据集、断层图、注释及相关元数据。",
+    "officialUrl": "https://cryoetdataportal.czscience.com",
+    "categories": [
+      "cryoet"
+    ],
+    "domains": [
+      "literature_evidence",
+      "proteomics"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cryo_et",
+      "tomograms",
+      "annotations",
+      "datasets"
+    ]
+  },
+  {
+    "id": "cellxgene",
+    "name": "CZ CELLxGENE",
+    "name_zh": "CZ CELLxGENE 单细胞数据平台",
+    "description": "Curated single-cell datasets, collections and Census slices for standardized cell-level exploration.",
+    "description_zh": "提供经整理的单细胞数据集、合集及 Census 标准化细胞数据切片。",
+    "officialUrl": "https://cellxgene.cziscience.com",
+    "categories": [
+      "cellxgene_census",
+      "cellxgene_discovery"
+    ],
+    "domains": [
+      "genomics",
+      "single_cell",
+      "transcriptomics"
+    ],
+    "toolCount": 10,
+    "availableCount": 3,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "single_cell",
+      "expression",
+      "cell_metadata",
+      "datasets"
+    ]
+  },
+  {
+    "id": "dailymed",
+    "name": "DailyMed",
+    "name_zh": "DailyMed 药品标签库",
+    "description": "Current FDA-submitted Structured Product Labeling for prescription and over-the-counter medicines.",
+    "description_zh": "提供处方药和非处方药提交给 FDA 的最新结构化产品标签。",
+    "officialUrl": "https://dailymed.nlm.nih.gov/dailymed/",
+    "categories": [
+      "dailymed"
+    ],
+    "domains": [
+      "drug_target",
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "labels",
+      "ingredients",
+      "safety_information"
+    ]
+  },
+  {
+    "id": "dandi",
+    "name": "DANDI Archive",
+    "name_zh": "DANDI 神经生理数据档案库",
+    "description": "Cloud-based neurophysiology datasets organized with NWB and other community standards.",
+    "description_zh": "提供采用 NWB 等社区标准组织的云端神经生理数据集。",
+    "officialUrl": "https://dandiarchive.org",
+    "categories": [
+      "dandi"
+    ],
+    "domains": [
+      "general_scientific"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "neurophysiology",
+      "nwb",
+      "datasets"
+    ]
+  },
+  {
+    "id": "datacite",
+    "name": "DataCite",
+    "name_zh": "DataCite 研究标识符与元数据平台",
+    "description": "DOI metadata and repository records for datasets and other research outputs.",
+    "description_zh": "提供数据集及其他研究成果的 DOI 元数据和仓储记录。",
+    "officialUrl": "https://datacite.org",
+    "categories": [
+      "datacite"
+    ],
+    "domains": [
+      "epigenomics",
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "dois",
+      "datasets",
+      "metadata"
+    ]
+  },
+  {
+    "id": "dbptm",
+    "name": "dbPTM",
+    "name_zh": "dbPTM 蛋白质翻译后修饰数据库",
+    "description": "Experimentally verified and predicted protein post-translational modification sites and annotations.",
+    "description_zh": "提供实验验证和预测的蛋白质翻译后修饰位点及注释。",
+    "officialUrl": "https://awi.cuhk.edu.cn/dbPTM",
+    "categories": [
+      "dbptm"
+    ],
+    "domains": [
+      "epigenomics",
+      "literature_evidence"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "post_translational_modifications",
+      "protein_sites",
+      "annotations"
+    ]
+  },
+  {
+    "id": "dbsnp",
+    "name": "dbSNP",
+    "name_zh": "dbSNP 单核苷酸多态性数据库",
+    "description": "Reference identifiers and genomic annotations for human short genetic variations.",
+    "description_zh": "提供人类短遗传变异的参考标识符和基因组注释。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/snp",
+    "categories": [
+      "dbsnp"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "snps",
+      "identifiers"
+    ]
+  },
+  {
+    "id": "depmap",
+    "name": "DepMap",
+    "name_zh": "DepMap 癌症依赖性图谱",
+    "description": "Cancer cell-line dependencies, molecular characterizations and large-scale functional screens.",
+    "description_zh": "提供癌细胞系依赖性、分子特征及大规模功能筛选数据。",
+    "officialUrl": "https://depmap.org/portal",
+    "categories": [
+      "depmap"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_dependencies",
+      "cell_lines",
+      "functional_screens",
+      "molecular_profiles"
+    ]
+  },
+  {
+    "id": "dfam",
+    "name": "Dfam",
+    "name_zh": "Dfam 重复序列家族数据库",
+    "description": "Repetitive DNA families represented by curated profiles, consensus sequences and classifications.",
+    "description_zh": "提供以整理谱、共有序列和分类表示的重复 DNA 家族。",
+    "officialUrl": "https://www.dfam.org",
+    "categories": [
+      "dfam"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "repetitive_sequences",
+      "transposable_elements",
+      "sequence_profiles"
+    ]
+  },
+  {
+    "id": "dgidb",
+    "name": "DGIdb",
+    "name_zh": "DGIdb 药物—基因相互作用数据库",
+    "description": "Aggregated drug–gene interactions and druggable-gene annotations from multiple sources.",
+    "description_zh": "汇总多个来源的药物—基因相互作用和可成药基因注释。",
+    "officialUrl": "https://www.dgidb.org",
+    "categories": [
+      "dgidb"
+    ],
+    "domains": [
+      "drug_target",
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "genes",
+      "interactions",
+      "druggability"
+    ]
+  },
+  {
+    "id": "doaj",
+    "name": "Directory of Open Access Journals",
+    "name_zh": "开放获取期刊目录",
+    "description": "Metadata for peer-reviewed open-access journals and their published articles.",
+    "description_zh": "提供同行评审开放获取期刊及其论文的元数据。",
+    "officialUrl": "https://doaj.org",
+    "categories": [
+      "doaj"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "open_access",
+      "journals",
+      "literature"
+    ]
+  },
+  {
+    "id": "disbiome",
+    "name": "DisBiome",
+    "name_zh": "DisBiome 微生物—疾病数据库",
+    "description": "Curated associations between microorganisms and human diseases from published studies.",
+    "description_zh": "提供来自已发表研究的微生物与人类疾病关联。",
+    "officialUrl": "https://disbiome.ugent.be",
+    "categories": [
+      "disbiome"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "microbiome",
+      "diseases",
+      "associations"
+    ]
+  },
+  {
+    "id": "disease-ontology",
+    "name": "Disease Ontology",
+    "name_zh": "疾病本体",
+    "description": "Standardized disease classifications and semantic mappings for biomedical data integration.",
+    "description_zh": "提供用于生物医学数据整合的标准化疾病分类和语义映射。",
+    "officialUrl": "https://disease-ontology.org",
+    "categories": [
+      "disease_ontology"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "diseases",
+      "ontologies",
+      "semantic_mappings"
+    ]
+  },
+  {
+    "id": "disease-sh",
+    "name": "disease.sh",
+    "name_zh": "disease.sh 疾病统计开放平台",
+    "description": "Open disease-surveillance statistics and historical country-level time series.",
+    "description_zh": "提供开放的疾病监测统计和国家层面历史时间序列。",
+    "officialUrl": "https://disease.sh",
+    "categories": [
+      "diseasesh",
+      "disease_sh_ext"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "epidemiology",
+      "surveillance",
+      "time_series"
+    ]
+  },
+  {
+    "id": "disgenet",
+    "name": "DisGeNET",
+    "name_zh": "DisGeNET 基因—疾病知识库",
+    "description": "Integrated gene–disease and variant–disease associations from curated and text-mined evidence.",
+    "description_zh": "整合来自人工整理与文本挖掘证据的基因—疾病和变异—疾病关联。",
+    "officialUrl": "https://www.disgenet.org",
+    "categories": [
+      "disgenet"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 5,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "genes",
+      "variants",
+      "diseases",
+      "associations"
+    ]
+  },
+  {
+    "id": "disprot",
+    "name": "DisProt",
+    "name_zh": "DisProt 内在无序蛋白质数据库",
+    "description": "Experimentally supported intrinsically disordered proteins and regions with functional annotations.",
+    "description_zh": "提供有实验证据支持的内在无序蛋白质和区域及功能注释。",
+    "officialUrl": "https://disprot.org",
+    "categories": [
+      "disprot"
+    ],
+    "domains": [
+      "literature_evidence",
+      "pathways_networks",
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "intrinsically_disordered_proteins",
+      "protein_regions",
+      "experimental_evidence"
+    ]
+  },
+  {
+    "id": "ddbj",
+    "name": "DNA Data Bank of Japan",
+    "name_zh": "日本 DNA 数据库",
+    "description": "Nucleotide sequence records and associated annotations maintained by Japan’s national database.",
+    "description_zh": "提供日本国家数据库维护的核酸序列记录及相关注释。",
+    "officialUrl": "https://www.ddbj.nig.ac.jp",
+    "categories": [
+      "ddbj"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "sequences",
+      "nucleotides",
+      "annotations"
+    ]
+  },
+  {
+    "id": "drugbank",
+    "name": "DrugBank",
+    "name_zh": "DrugBank 药物知识库",
+    "description": "Drug, target, pathway, interaction and vocabulary records exposed through the catalog’s legacy local-dataset categories.",
+    "description_zh": "通过目录中的旧版本地数据集分类提供药物、靶点、通路、相互作用和词表记录。",
+    "officialUrl": "https://go.drugbank.com",
+    "categories": [
+      "xml",
+      "dataset"
+    ],
+    "domains": [
+      "drug_target",
+      "general_scientific",
+      "literature_evidence",
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 26,
+    "availableCount": 13,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "targets",
+      "interactions",
+      "pathways",
+      "pharmacology"
+    ]
+  },
+  {
+    "id": "drugcentral",
+    "name": "DrugCentral",
+    "name_zh": "DrugCentral 药物信息数据库",
+    "description": "Approved drug ingredients, indications, targets, mechanisms and related bioactivity information.",
+    "description_zh": "提供获批药物成分、适应症、靶点、作用机制及相关生物活性信息。",
+    "officialUrl": "https://drugcentral.org",
+    "categories": [
+      "drugcentral"
+    ],
+    "domains": [
+      "drug_target"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "indications",
+      "targets",
+      "bioactivities"
+    ]
+  },
+  {
+    "id": "dryad",
+    "name": "Dryad",
+    "name_zh": "Dryad 科研数据仓储",
+    "description": "Curated research datasets associated with scholarly publications across scientific disciplines.",
+    "description_zh": "提供与各学科论文关联的经整理科研数据集。",
+    "officialUrl": "https://datadryad.org",
+    "categories": [
+      "dryad"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "datasets",
+      "publication_data",
+      "repository_metadata"
+    ]
+  },
+  {
+    "id": "eggnog",
+    "name": "eggNOG",
+    "name_zh": "eggNOG 直系同源与功能注释库",
+    "description": "Precomputed orthologous groups, phylogenies and functional annotations across the tree of life.",
+    "description_zh": "提供跨生命树预计算的直系同源组、系统发育树和功能注释。",
+    "officialUrl": "https://eggnog5.embl.de",
+    "categories": [
+      "eggnog"
+    ],
+    "domains": [
+      "genomics",
+      "pathways_networks"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "orthology",
+      "phylogeny",
+      "functional_annotations"
+    ]
+  },
+  {
+    "id": "emdb",
+    "name": "Electron Microscopy Data Bank",
+    "name_zh": "电子显微镜数据库",
+    "description": "Three-dimensional electron microscopy density maps and associated experimental metadata.",
+    "description_zh": "提供三维电子显微镜密度图及相关实验元数据。",
+    "officialUrl": "https://www.ebi.ac.uk/emdb",
+    "categories": [
+      "emdb"
+    ],
+    "domains": [
+      "literature_evidence",
+      "proteomics"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "electron_microscopy",
+      "density_maps",
+      "structures"
+    ]
+  },
+  {
+    "id": "empiar",
+    "name": "EMPIAR",
+    "name_zh": "EMPIAR 电子显微镜原始图像档案",
+    "description": "Raw electron microscopy image datasets supporting deposited 3D reconstructions.",
+    "description_zh": "提供支持已存三维重建的电子显微镜原始图像数据集。",
+    "officialUrl": "https://www.ebi.ac.uk/empiar",
+    "categories": [
+      "empiar"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "electron_microscopy",
+      "raw_images",
+      "datasets"
+    ]
+  },
+  {
+    "id": "encode",
+    "name": "ENCODE",
+    "name_zh": "ENCODE 功能基因组学项目",
+    "description": "Functional-genomics experiments and candidate cis-regulatory elements from ENCODE and SCREEN.",
+    "description_zh": "提供 ENCODE 与 SCREEN 的功能基因组实验和候选顺式调控元件数据。",
+    "officialUrl": "https://www.encodeproject.org",
+    "categories": [
+      "encode",
+      "screen",
+      "screen_ccre"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics",
+      "literature_evidence",
+      "transcriptomics",
+      "unclassified"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "epigenomics",
+      "expression",
+      "chromatin",
+      "regulatory_elements",
+      "experiments"
+    ]
+  },
+  {
+    "id": "enrichr",
+    "name": "Enrichr",
+    "name_zh": "Enrichr 基因集富集平台",
+    "description": "Gene-set libraries and enrichment results across pathways, transcription factors, diseases and other annotations.",
+    "description_zh": "提供通路、转录因子、疾病等注释的基因集库和富集结果。",
+    "officialUrl": "https://maayanlab.cloud/Enrichr",
+    "categories": [
+      "Enrichr",
+      "enrichr_ext"
+    ],
+    "domains": [
+      "epigenomics",
+      "literature_evidence",
+      "pathways_networks",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gene_sets",
+      "enrichment",
+      "functional_annotations"
+    ]
+  },
+  {
+    "id": "ensembl",
+    "name": "Ensembl",
+    "name_zh": "Ensembl 基因组数据库",
+    "description": "Genome annotations, genes, transcripts, variants, comparative genomics and regulatory data across vertebrate and model species.",
+    "description_zh": "提供脊椎动物和模式物种的基因组注释、基因、转录本、变异、比较基因组及调控数据。",
+    "officialUrl": "https://www.ensembl.org",
+    "categories": [
+      "ensembl",
+      "ensembl_phenotype",
+      "ensembl_compara",
+      "ensembl_vep",
+      "ensembl_ld",
+      "ensembl_regulation",
+      "ensembl_info",
+      "ensembl_sequence",
+      "ensembl_archive",
+      "ensembl_map",
+      "ensembl_overlap",
+      "ensembl_xrefs",
+      "ensembl_variation_ext"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "epigenomics",
+      "genomics",
+      "literature_evidence",
+      "proteomics",
+      "transcriptomics"
+    ],
+    "toolCount": 53,
+    "availableCount": 53,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genomes",
+      "genes",
+      "transcripts",
+      "variants",
+      "regulatory_annotations"
+    ]
+  },
+  {
+    "id": "tark",
+    "name": "Ensembl Tark",
+    "name_zh": "Ensembl 转录本档案",
+    "description": "Timestamped transcript sets and transcript-version history for reference genome assemblies.",
+    "description_zh": "提供参考基因组组装的时间标记转录本集合及版本历史。",
+    "officialUrl": "https://tark.ensembl.org",
+    "categories": [
+      "tark"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "transcripts",
+      "transcript_archives",
+      "genomes"
+    ]
+  },
+  {
+    "id": "comptox",
+    "name": "EPA CompTox Chemicals Dashboard",
+    "name_zh": "EPA CompTox 化学物质平台",
+    "description": "Chemical identities, properties, exposures, hazards and toxicology data from the US EPA.",
+    "description_zh": "提供美国环保署的化学物质身份、性质、暴露、危害和毒理数据。",
+    "officialUrl": "https://comptox.epa.gov/dashboard",
+    "categories": [
+      "comptox"
+    ],
+    "domains": [
+      "drug_target",
+      "pathways_networks"
+    ],
+    "toolCount": 5,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "chemicals",
+      "toxicology",
+      "exposure",
+      "properties"
+    ]
+  },
+  {
+    "id": "elm",
+    "name": "Eukaryotic Linear Motif Resource",
+    "name_zh": "真核线性基序资源",
+    "description": "Curated short linear motifs, motif classes and experimentally supported interaction sites.",
+    "description_zh": "提供经整理的短线性基序、基序类别及实验支持的相互作用位点。",
+    "officialUrl": "https://elm.eu.org",
+    "categories": [
+      "elm"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "linear_motifs",
+      "protein_interactions",
+      "functional_sites"
+    ]
+  },
+  {
+    "id": "europe-pmc",
+    "name": "Europe PMC",
+    "name_zh": "Europe PMC 生命科学文献库",
+    "description": "Life-science full text, abstracts, citations and text-mined biological entity annotations.",
+    "description_zh": "提供生命科学全文、摘要、引文及文本挖掘获得的生物实体注释。",
+    "officialUrl": "https://europepmc.org",
+    "categories": [
+      "EuropePMC",
+      "epmc_annotations",
+      "europepmc_annotations",
+      "europepmc_citations"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence"
+    ],
+    "toolCount": 18,
+    "availableCount": 18,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "full_text",
+      "citations",
+      "entity_annotations"
+    ]
+  },
+  {
+    "id": "ema-medicines",
+    "name": "European Medicines Agency Medicines",
+    "name_zh": "欧洲药品管理局药品信息库",
+    "description": "European public assessment and regulatory information for human and veterinary medicines.",
+    "description_zh": "提供人用和兽用药品的欧洲公共评估及监管信息。",
+    "officialUrl": "https://www.ema.europa.eu/en/medicines",
+    "categories": [
+      "ema_medicines"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "medicines",
+      "regulatory_data",
+      "assessments"
+    ]
+  },
+  {
+    "id": "ena",
+    "name": "European Nucleotide Archive",
+    "name_zh": "欧洲核酸档案库",
+    "description": "Raw sequencing reads, assemblies and annotated nucleotide records with sample and study metadata.",
+    "description_zh": "提供原始测序读段、组装、注释核酸记录及样本和研究元数据。",
+    "officialUrl": "https://www.ebi.ac.uk/ena/browser",
+    "categories": [
+      "ena_browser",
+      "ena_portal"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "sequences",
+      "sequencing_reads",
+      "assemblies",
+      "samples"
+    ]
+  },
+  {
+    "id": "eva",
+    "name": "European Variation Archive",
+    "name_zh": "欧洲变异档案库",
+    "description": "Open archiving of genetic variation, submissions and study-level annotations across species.",
+    "description_zh": "提供跨物种遗传变异、提交记录和研究水平注释的开放归档。",
+    "officialUrl": "https://www.ebi.ac.uk/eva",
+    "categories": [
+      "eva"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "genotypes",
+      "studies"
+    ]
+  },
+  {
+    "id": "eve",
+    "name": "EVE",
+    "name_zh": "EVE 进化变异效应模型",
+    "description": "Evolutionary-model predictions of variant effects across human genes and proteins.",
+    "description_zh": "提供基于进化模型的人类基因和蛋白质变异效应预测。",
+    "officialUrl": "https://evemodel.org",
+    "categories": [
+      "eve"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "variant_effect_predictions",
+      "proteins"
+    ]
+  },
+  {
+    "id": "ewas-atlas",
+    "name": "EWAS Atlas",
+    "name_zh": "EWAS Atlas 表观基因组关联数据库",
+    "description": "Curated epigenome-wide associations between DNA methylation and traits or diseases.",
+    "description_zh": "提供经整理的 DNA 甲基化与性状或疾病之间的表观基因组关联。",
+    "officialUrl": "https://ngdc.cncb.ac.cn/ewas",
+    "categories": [
+      "ewas_atlas"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "methylation",
+      "ewas",
+      "traits",
+      "associations"
+    ]
+  },
+  {
+    "id": "ewas-catalog",
+    "name": "EWAS Catalog",
+    "name_zh": "EWAS 关联研究目录",
+    "description": "A manually curated catalog of published epigenome-wide association study results.",
+    "description_zh": "提供人工整理的已发表表观基因组关联研究结果目录。",
+    "officialUrl": "https://www.ewascatalog.org",
+    "categories": [
+      "ewas_catalog"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics",
+      "literature_evidence",
+      "metabolomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "methylation",
+      "ewas",
+      "associations"
+    ]
+  },
+  {
+    "id": "efo",
+    "name": "Experimental Factor Ontology",
+    "name_zh": "实验因子本体",
+    "description": "A curated ontology for experimental variables, diseases, traits and other biomedical annotation terms.",
+    "description_zh": "提供用于实验变量、疾病、性状及其他生物医学注释的整理本体。",
+    "officialUrl": "https://www.ebi.ac.uk/efo",
+    "categories": [
+      "EFO"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "ontologies",
+      "diseases",
+      "traits",
+      "experimental_factors"
+    ]
+  },
+  {
+    "id": "expression-atlas",
+    "name": "Expression Atlas",
+    "name_zh": "Expression Atlas 基因表达数据库",
+    "description": "Baseline and differential expression experiments, including the Single Cell Expression Atlas.",
+    "description_zh": "提供基线和差异表达实验数据，包括单细胞表达图谱。",
+    "officialUrl": "https://www.ebi.ac.uk/gxa",
+    "categories": [
+      "expression_atlas",
+      "gxa",
+      "scxa"
+    ],
+    "domains": [
+      "single_cell",
+      "transcriptomics"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "transcriptomics",
+      "single_cell",
+      "differential_expression"
+    ]
+  },
+  {
+    "id": "factorbook",
+    "name": "FactorBook",
+    "name_zh": "FactorBook 转录因子知识库",
+    "description": "Integrated transcription-factor binding, motifs and regulatory evidence derived from ENCODE data.",
+    "description_zh": "整合来自 ENCODE 数据的转录因子结合、基序和调控证据。",
+    "officialUrl": "https://factorbook.org",
+    "categories": [
+      "factorbook"
+    ],
+    "domains": [
+      "epigenomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "transcription_factors",
+      "binding_motifs",
+      "regulatory_evidence"
+    ]
+  },
+  {
+    "id": "favor",
+    "name": "FAVOR",
+    "name_zh": "FAVOR 功能变异注释资源",
+    "description": "Functional annotations and prioritization scores for large collections of human variants.",
+    "description_zh": "提供大规模人类变异集合的功能注释和优先级评分。",
+    "officialUrl": "https://favor.genohub.org",
+    "categories": [
+      "favor"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "functional_annotations",
+      "prioritization"
+    ]
+  },
+  {
+    "id": "fda-openfda",
+    "name": "FDA / openFDA",
+    "name_zh": "美国 FDA / openFDA 数据平台",
+    "description": "FDA drug labels, approvals, adverse events, devices, substances and regulatory reference datasets through openFDA and related services.",
+    "description_zh": "通过 openFDA 及相关服务提供 FDA 药品标签、批准、不良事件、器械、物质和监管参考数据。",
+    "officialUrl": "https://open.fda.gov",
+    "categories": [
+      "fda_drug_label",
+      "fda_drug_adverse_event",
+      "fda_drug_adverse_event_detail",
+      "fda_orange_book",
+      "fda_gsrs",
+      "openfda",
+      "openfda_device",
+      "openfda_labels",
+      "openfda_approvals",
+      "faers_analytics",
+      "fda_pharmacogenomic_biomarkers",
+      "fda_purple_book"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "metabolomics",
+      "pathways_networks",
+      "unclassified"
+    ],
+    "toolCount": 224,
+    "availableCount": 192,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "labels",
+      "adverse_events",
+      "devices",
+      "approvals",
+      "regulatory_data"
+    ]
+  },
+  {
+    "id": "figshare",
+    "name": "Figshare",
+    "name_zh": "Figshare 科研成果仓储",
+    "description": "Research datasets, figures, software and other outputs with public metadata and files.",
+    "description_zh": "提供科研数据集、图件、软件及其他成果的公开元数据和文件。",
+    "officialUrl": "https://figshare.com",
+    "categories": [
+      "figshare"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "datasets",
+      "figures",
+      "software",
+      "research_outputs"
+    ]
+  },
+  {
+    "id": "finngen",
+    "name": "FinnGen",
+    "name_zh": "FinnGen 芬兰基因组研究",
+    "description": "Finnish population genotype–phenotype associations derived from linked health and genomic data.",
+    "description_zh": "提供由健康与基因组数据关联得到的芬兰人群基因型—表型关联。",
+    "officialUrl": "https://www.finngen.fi",
+    "categories": [
+      "finngen"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gwas",
+      "phenotypes",
+      "population_genetics"
+    ]
+  },
+  {
+    "id": "flybase",
+    "name": "FlyBase",
+    "name_zh": "FlyBase 果蝇数据库",
+    "description": "Drosophila genes, alleles, phenotypes, expression and curated genome annotations.",
+    "description_zh": "提供果蝇基因、等位基因、表型、表达和经整理的基因组注释。",
+    "officialUrl": "https://flybase.org",
+    "categories": [
+      "flybase"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "pathways_networks"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drosophila_genes",
+      "alleles",
+      "phenotypes",
+      "expression"
+    ]
+  },
+  {
+    "id": "foodb",
+    "name": "FooDB",
+    "name_zh": "FooDB 食物成分数据库",
+    "description": "Chemical constituents of foods with concentrations, sources and compound annotations.",
+    "description_zh": "提供食物中的化学成分及其含量、来源和化合物注释。",
+    "officialUrl": "https://foodb.ca",
+    "categories": [
+      "foodb"
+    ],
+    "domains": [
+      "metabolomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "foods",
+      "compounds",
+      "concentrations"
+    ]
+  },
+  {
+    "id": "gprofiler",
+    "name": "g:Profiler",
+    "name_zh": "g:Profiler 功能富集平台",
+    "description": "Functional enrichment and identifier-conversion services across GO, pathways and regulatory annotations.",
+    "description_zh": "提供跨基因本体、通路和调控注释的功能富集及标识符转换服务。",
+    "officialUrl": "https://biit.cs.ut.ee/gprofiler",
+    "categories": [
+      "gprofiler"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "epigenomics",
+      "genomics",
+      "pathways_networks",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "enrichment",
+      "functional_annotations",
+      "identifier_mappings"
+    ]
+  },
+  {
+    "id": "gencc",
+    "name": "GenCC",
+    "name_zh": "GenCC 基因—疾病有效性联盟",
+    "description": "Harmonized gene–disease validity classifications submitted by multiple clinical-genomics groups.",
+    "description_zh": "提供多个临床基因组团队提交并统一协调的基因—疾病有效性分类。",
+    "officialUrl": "https://search.thegencc.org",
+    "categories": [
+      "gencc"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "diseases",
+      "clinical_validity"
+    ]
+  },
+  {
+    "id": "gene-ontology",
+    "name": "Gene Ontology Resource",
+    "name_zh": "基因本体资源",
+    "description": "Standardized molecular-function, biological-process and cellular-component terms with gene annotations.",
+    "description_zh": "提供标准化的分子功能、生物过程和细胞组分术语及基因注释。",
+    "officialUrl": "https://geneontology.org",
+    "categories": [
+      "go",
+      "go_api"
+    ],
+    "domains": [
+      "pathways_networks"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "ontologies",
+      "functional_annotations",
+      "genes"
+    ]
+  },
+  {
+    "id": "gene2phenotype",
+    "name": "Gene2Phenotype",
+    "name_zh": "Gene2Phenotype 基因—疾病数据库",
+    "description": "Expert-curated gene–disease associations with allelic requirement and mutation-consequence evidence.",
+    "description_zh": "提供专家整理的基因—疾病关联及等位基因要求和突变后果证据。",
+    "officialUrl": "https://www.ebi.ac.uk/gene2phenotype",
+    "categories": [
+      "gene2phenotype"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "diseases",
+      "inheritance",
+      "variants"
+    ]
+  },
+  {
+    "id": "genebe",
+    "name": "GeneBe",
+    "name_zh": "GeneBe 变异注释平台",
+    "description": "Integrated gene and variant annotations for clinical interpretation and prioritization.",
+    "description_zh": "提供用于临床解读和优先级排序的整合基因与变异注释。",
+    "officialUrl": "https://genebe.net",
+    "categories": [
+      "genebe"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "variants",
+      "clinical_annotations"
+    ]
+  },
+  {
+    "id": "genenetwork",
+    "name": "GeneNetwork",
+    "name_zh": "GeneNetwork 遗传与表达分析平台",
+    "description": "Genetic mapping, expression QTL and systems-genetics datasets for human and model organisms.",
+    "description_zh": "提供人类和模式生物的遗传定位、表达 QTL 和系统遗传学数据集。",
+    "officialUrl": "https://genenetwork.org",
+    "categories": [
+      "genenetwork",
+      "genenetwork_ext"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "metabolomics",
+      "pathways_networks",
+      "transcriptomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genetics",
+      "eqtls",
+      "expression",
+      "traits"
+    ]
+  },
+  {
+    "id": "giab",
+    "name": "Genome in a Bottle",
+    "name_zh": "Genome in a Bottle 参考材料计划",
+    "description": "Benchmark human genome reference materials, variants and evaluation data from NIST-led collaboration.",
+    "description_zh": "提供 NIST 牵头合作的人类基因组参考材料、变异基准和评估数据。",
+    "officialUrl": "https://www.nist.gov/programs-projects/genome-bottle",
+    "categories": [
+      "giab"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "reference_genomes",
+      "benchmark_variants",
+      "validation"
+    ]
+  },
+  {
+    "id": "genome-nexus",
+    "name": "Genome Nexus",
+    "name_zh": "Genome Nexus 癌症变异注释平台",
+    "description": "Aggregated cancer variant annotations and mappings across genes, transcripts and clinical resources.",
+    "description_zh": "汇总癌症变异注释及其与基因、转录本和临床资源的映射。",
+    "officialUrl": "https://www.genomenexus.org",
+    "categories": [
+      "genome_nexus"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_variants",
+      "annotations",
+      "transcripts"
+    ]
+  },
+  {
+    "id": "gtdb",
+    "name": "Genome Taxonomy Database",
+    "name_zh": "基因组分类数据库",
+    "description": "Standardized bacterial and archaeal taxonomy inferred from genome phylogeny.",
+    "description_zh": "提供基于基因组系统发育推断的标准化细菌和古菌分类。",
+    "officialUrl": "https://gtdb.ecogenomic.org",
+    "categories": [
+      "gtdb"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "microbial_taxonomy",
+      "phylogeny",
+      "genomes"
+    ]
+  },
+  {
+    "id": "glygen",
+    "name": "GlyGen",
+    "name_zh": "GlyGen 糖组学与糖蛋白知识库",
+    "description": "Integrated glycan, glycoprotein and related genomic and proteomic annotations.",
+    "description_zh": "整合聚糖、糖蛋白及相关基因组和蛋白质组注释。",
+    "officialUrl": "https://www.glygen.org",
+    "categories": [
+      "glygen"
+    ],
+    "domains": [
+      "literature_evidence",
+      "pathways_networks",
+      "proteomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "glycans",
+      "glycoproteins",
+      "proteins"
+    ]
+  },
+  {
+    "id": "gmrepo",
+    "name": "GMrepo",
+    "name_zh": "GMrepo 肠道微生物组数据库",
+    "description": "Curated human gut metagenomic samples, taxonomic abundances and disease annotations.",
+    "description_zh": "提供经整理的人类肠道宏基因组样本、分类丰度和疾病注释。",
+    "officialUrl": "https://gmrepo.humangut.info",
+    "categories": [
+      "gmrepo"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gut_microbiome",
+      "metagenomics",
+      "abundances",
+      "diseases"
+    ]
+  },
+  {
+    "id": "gnomad",
+    "name": "gnomAD",
+    "name_zh": "gnomAD 群体遗传变异数据库",
+    "description": "Population allele frequencies and constraint metrics from large-scale exome and genome sequencing.",
+    "description_zh": "提供大规模外显子组和基因组测序的群体等位基因频率及约束指标。",
+    "officialUrl": "https://gnomad.broadinstitute.org",
+    "categories": [
+      "gnomad",
+      "gnomad_constraint"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 12,
+    "availableCount": 12,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "allele_frequencies",
+      "population_genetics",
+      "gene_constraint"
+    ]
+  },
+  {
+    "id": "gnps",
+    "name": "GNPS",
+    "name_zh": "GNPS 质谱分子网络平台",
+    "description": "Mass spectrometry datasets, spectral libraries and molecular-network analyses for metabolomics and natural products.",
+    "description_zh": "提供用于代谢组学和天然产物研究的质谱数据集、谱库及分子网络分析。",
+    "officialUrl": "https://gnps.ucsd.edu",
+    "categories": [
+      "gnps"
+    ],
+    "domains": [
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mass_spectrometry",
+      "spectra",
+      "molecular_networks",
+      "metabolomics"
+    ]
+  },
+  {
+    "id": "gpcrdb",
+    "name": "GPCRdb",
+    "name_zh": "GPCRdb G 蛋白偶联受体数据库",
+    "description": "G protein-coupled receptor sequences, structures, ligands, interactions and signaling data.",
+    "description_zh": "提供 G 蛋白偶联受体的序列、结构、配体、相互作用及信号数据。",
+    "officialUrl": "https://gpcrdb.org",
+    "categories": [
+      "gpcrdb"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics",
+      "proteomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "receptors",
+      "structures",
+      "ligands",
+      "signaling"
+    ]
+  },
+  {
+    "id": "gramene",
+    "name": "Gramene",
+    "name_zh": "Gramene 植物比较基因组平台",
+    "description": "Plant reference genomes, pathways, variation and cross-species comparative annotations.",
+    "description_zh": "提供植物参考基因组、通路、变异及跨物种比较注释。",
+    "officialUrl": "https://www.gramene.org",
+    "categories": [
+      "gramene"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "plant_genomes",
+      "pathways",
+      "variation",
+      "comparative_genomics"
+    ]
+  },
+  {
+    "id": "gtex",
+    "name": "GTEx Portal",
+    "name_zh": "GTEx 基因型—组织表达项目",
+    "description": "Human tissue-specific gene expression, transcript expression and molecular QTL data from the Genotype-Tissue Expression project.",
+    "description_zh": "提供基因型—组织表达项目的人体组织特异性基因与转录本表达及分子 QTL 数据。",
+    "officialUrl": "https://gtexportal.org",
+    "categories": [
+      "gtex",
+      "gtex_v2"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "transcriptomics"
+    ],
+    "toolCount": 16,
+    "availableCount": 16,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "eqtls",
+      "sqtl",
+      "tissues",
+      "transcripts"
+    ]
+  },
+  {
+    "id": "gwas-catalog",
+    "name": "GWAS Catalog",
+    "name_zh": "GWAS 全基因组关联研究目录",
+    "description": "Curated genome-wide association studies, variant–trait associations and summary-statistics records.",
+    "description_zh": "提供经整理的全基因组关联研究、变异—性状关联和汇总统计数据记录。",
+    "officialUrl": "https://www.ebi.ac.uk/gwas",
+    "categories": [
+      "gwas",
+      "gwas_sumstats"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 16,
+    "availableCount": 16,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gwas",
+      "variants",
+      "traits",
+      "associations",
+      "summary_statistics"
+    ]
+  },
+  {
+    "id": "hal",
+    "name": "HAL",
+    "name_zh": "HAL 开放科学档案库",
+    "description": "French open research archive containing scholarly deposits, metadata and full-text documents.",
+    "description_zh": "提供法国开放科研档案中的学术提交、元数据和全文文档。",
+    "officialUrl": "https://hal.science",
+    "categories": [
+      "hal"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "open_access",
+      "literature",
+      "repository_records"
+    ]
+  },
+  {
+    "id": "harmonizome",
+    "name": "Harmonizome",
+    "name_zh": "Harmonizome 生物医学数据集成平台",
+    "description": "Integrated gene, protein and functional associations collected from many public biomedical datasets.",
+    "description_zh": "整合多种公共生物医学数据集中的基因、蛋白质及功能关联。",
+    "officialUrl": "https://maayanlab.cloud/Harmonizome",
+    "categories": [
+      "harmonizome"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "multi_omics",
+      "pathways_networks",
+      "transcriptomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "proteins",
+      "associations",
+      "integrated_datasets"
+    ]
+  },
+  {
+    "id": "hgnc",
+    "name": "HGNC",
+    "name_zh": "HGNC 人类基因命名委员会",
+    "description": "Approved human gene symbols, names and stable identifiers from the HUGO Gene Nomenclature Committee.",
+    "description_zh": "提供 HUGO 基因命名委员会批准的人类基因符号、名称和稳定标识符。",
+    "officialUrl": "https://www.genenames.org",
+    "categories": [
+      "hgnc"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "gene_symbols",
+      "identifiers"
+    ]
+  },
+  {
+    "id": "hocomoco",
+    "name": "HOCOMOCO",
+    "name_zh": "HOCOMOCO 转录因子结合模型库",
+    "description": "Curated transcription-factor binding motif models for human and other animals.",
+    "description_zh": "提供经整理的人及其他动物转录因子结合基序模型。",
+    "officialUrl": "https://hocomoco11.autosome.org",
+    "categories": [
+      "hocomoco"
+    ],
+    "domains": [
+      "epigenomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "transcription_factors",
+      "binding_motifs",
+      "sequence_models"
+    ]
+  },
+  {
+    "id": "hubmap",
+    "name": "HuBMAP",
+    "name_zh": "HuBMAP 人体生物分子图谱",
+    "description": "Spatially resolved human tissue datasets, donor and sample metadata from the Human Biomolecular Atlas Program.",
+    "description_zh": "提供人体生物分子图谱计划的空间分辨组织数据集、供体和样本元数据。",
+    "officialUrl": "https://portal.hubmapconsortium.org",
+    "categories": [
+      "hubmap",
+      "hubmap_sample"
+    ],
+    "domains": [
+      "multi_omics",
+      "single_cell"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "spatial_omics",
+      "tissues",
+      "samples",
+      "donors"
+    ]
+  },
+  {
+    "id": "human-cell-atlas",
+    "name": "Human Cell Atlas",
+    "name_zh": "人类细胞图谱",
+    "description": "Human cell atlas datasets and coordinated single-cell data-portal records.",
+    "description_zh": "提供人类细胞图谱数据集及协调的单细胞数据门户记录。",
+    "officialUrl": "https://data.humancellatlas.org",
+    "categories": [
+      "hca_tools"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "single_cell"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "single_cell",
+      "expression",
+      "cell_atlases"
+    ]
+  },
+  {
+    "id": "hmdb",
+    "name": "Human Metabolome Database",
+    "name_zh": "人类代谢组数据库",
+    "description": "Detailed small-molecule metabolite records linked to chemical, clinical and biological information.",
+    "description_zh": "提供小分子代谢物的详细记录及其化学、临床和生物学关联信息。",
+    "officialUrl": "https://hmdb.ca",
+    "categories": [
+      "metabolite"
+    ],
+    "domains": [
+      "metabolomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "metabolites",
+      "compounds",
+      "diseases",
+      "concentrations"
+    ]
+  },
+  {
+    "id": "hpo",
+    "name": "Human Phenotype Ontology",
+    "name_zh": "人类表型本体",
+    "description": "Standardized phenotypic abnormality terms and disease phenotype annotations.",
+    "description_zh": "提供标准化的表型异常术语及疾病表型注释。",
+    "officialUrl": "https://hpo.jax.org",
+    "categories": [
+      "hpo"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "ontologies",
+      "phenotypes",
+      "diseases"
+    ]
+  },
+  {
+    "id": "human-protein-atlas",
+    "name": "Human Protein Atlas",
+    "name_zh": "人类蛋白质图谱",
+    "description": "Protein and RNA expression across human tissues, cells and pathology specimens.",
+    "description_zh": "提供人体组织、细胞及病理样本中的蛋白质和 RNA 表达数据。",
+    "officialUrl": "https://www.proteinatlas.org",
+    "categories": [
+      "hpa"
+    ],
+    "domains": [
+      "pathways_networks",
+      "proteomics",
+      "transcriptomics"
+    ],
+    "toolCount": 14,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "proteins",
+      "expression",
+      "tissues",
+      "pathology"
+    ]
+  },
+  {
+    "id": "humanbase",
+    "name": "HumanBase",
+    "name_zh": "HumanBase 人类功能基因组平台",
+    "description": "Tissue-specific functional networks and integrative human gene and disease predictions.",
+    "description_zh": "提供组织特异性功能网络及整合的人类基因与疾病预测。",
+    "officialUrl": "https://hb.flatironinstitute.org",
+    "categories": [
+      "HumanBase"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gene_networks",
+      "tissue_networks",
+      "disease_predictions"
+    ]
+  },
+  {
+    "id": "icite",
+    "name": "iCite",
+    "name_zh": "iCite 论文影响力分析平台",
+    "description": "NIH citation metrics and influence indicators for publications indexed in PubMed.",
+    "description_zh": "提供 NIH 针对 PubMed 收录论文的引文指标和影响力指标。",
+    "officialUrl": "https://icite.od.nih.gov",
+    "categories": [
+      "icite"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "citations",
+      "publication_metrics",
+      "literature"
+    ]
+  },
+  {
+    "id": "identifiers-org",
+    "name": "Identifiers.org",
+    "name_zh": "Identifiers.org 持久标识符解析服务",
+    "description": "Resolvable URI patterns and namespace metadata for life-science identifiers.",
+    "description_zh": "提供生命科学标识符的可解析 URI 模式和命名空间元数据。",
+    "officialUrl": "https://identifiers.org",
+    "categories": [
+      "identifiers_org"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "identifiers",
+      "namespaces",
+      "uri_resolution"
+    ]
+  },
+  {
+    "id": "idr",
+    "name": "Image Data Resource",
+    "name_zh": "图像数据资源库",
+    "description": "Published biological image datasets linked to phenotypes, genes and experimental metadata.",
+    "description_zh": "提供已发表的生物图像数据集及其表型、基因和实验元数据关联。",
+    "officialUrl": "https://idr.openmicroscopy.org",
+    "categories": [
+      "idr",
+      "idr_searchengine"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "general_scientific"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "biological_images",
+      "microscopy",
+      "phenotypes",
+      "datasets"
+    ]
+  },
+  {
+    "id": "idc",
+    "name": "Imaging Data Commons",
+    "name_zh": "影像数据共享平台",
+    "description": "Cloud-accessible cancer imaging collections and standardized DICOM metadata from NCI.",
+    "description_zh": "提供 NCI 可云端访问的癌症影像合集和标准化 DICOM 元数据。",
+    "officialUrl": "https://imaging.datacommons.cancer.gov",
+    "categories": [
+      "idc"
+    ],
+    "domains": [
+      "general_scientific"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "medical_images",
+      "dicom",
+      "cancer_imaging"
+    ]
+  },
+  {
+    "id": "imgt",
+    "name": "IMGT",
+    "name_zh": "IMGT 免疫遗传学与免疫信息学数据库",
+    "description": "Specialized immunoglobulin, T-cell receptor and MHC sequences, structures and standardized annotations.",
+    "description_zh": "提供免疫球蛋白、T 细胞受体和 MHC 的专业序列、结构和标准化注释。",
+    "officialUrl": "https://www.imgt.org",
+    "categories": [
+      "imgt"
+    ],
+    "domains": [
+      "genomics",
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "immunogenetics",
+      "antibodies",
+      "tcr",
+      "mhc"
+    ]
+  },
+  {
+    "id": "immport",
+    "name": "ImmPort",
+    "name_zh": "ImmPort 免疫学研究数据平台",
+    "description": "Clinical and mechanistic immunology studies with curated phenotypic and experimental datasets.",
+    "description_zh": "提供临床与机制免疫学研究及整理的表型和实验数据集。",
+    "officialUrl": "https://www.immport.org",
+    "categories": [
+      "immport"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "immunology",
+      "clinical_studies",
+      "datasets"
+    ]
+  },
+  {
+    "id": "iedb",
+    "name": "Immune Epitope Database",
+    "name_zh": "免疫表位数据库",
+    "description": "Experimentally characterized antibody and T-cell epitopes, assays and prediction resources.",
+    "description_zh": "提供实验表征的抗体和 T 细胞表位、实验测定及预测资源。",
+    "officialUrl": "https://www.iedb.org",
+    "categories": [
+      "iedb_tools",
+      "iedb_ext",
+      "iedb_prediction"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "proteomics"
+    ],
+    "toolCount": 16,
+    "availableCount": 16,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "epitopes",
+      "immunology",
+      "assays",
+      "predictions"
+    ]
+  },
+  {
+    "id": "intact",
+    "name": "IntAct",
+    "name_zh": "IntAct 分子相互作用数据库",
+    "description": "Experimentally supported molecular interactions with rich evidence and participant annotations.",
+    "description_zh": "提供有实验证据支持的分子相互作用及详细的证据和参与者注释。",
+    "officialUrl": "https://www.ebi.ac.uk/intact",
+    "categories": [
+      "intact"
+    ],
+    "domains": [
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "interactions",
+      "protein_interactions",
+      "experimental_evidence"
+    ]
+  },
+  {
+    "id": "igsr",
+    "name": "International Genome Sample Resource",
+    "name_zh": "国际基因组样本资源",
+    "description": "Open human genomic variation datasets, sample metadata and population reference resources.",
+    "description_zh": "提供开放的人类基因组变异数据集、样本元数据和群体参考资源。",
+    "officialUrl": "https://www.internationalgenome.org",
+    "categories": [
+      "igsr"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genomes",
+      "variants",
+      "populations",
+      "samples"
+    ]
+  },
+  {
+    "id": "impc",
+    "name": "International Mouse Phenotyping Consortium",
+    "name_zh": "国际小鼠表型分析联盟",
+    "description": "Systematic mouse knockout phenotypes, genes and standardized phenotyping procedures.",
+    "description_zh": "提供系统化的小鼠基因敲除表型、基因和标准化表型分析流程数据。",
+    "officialUrl": "https://www.mousephenotype.org",
+    "categories": [
+      "impc"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mouse_phenotypes",
+      "genes",
+      "phenotyping"
+    ]
+  },
+  {
+    "id": "interpro",
+    "name": "InterPro",
+    "name_zh": "InterPro 蛋白质家族与结构域数据库",
+    "description": "Protein families, domains and functional sites integrated from member databases, with InterProScan annotation jobs.",
+    "description_zh": "整合成员数据库的蛋白质家族、结构域和功能位点，并支持 InterProScan 注释任务。",
+    "officialUrl": "https://www.ebi.ac.uk/interpro",
+    "categories": [
+      "interpro",
+      "interpro_member_db",
+      "interpro_domain_arch",
+      "interpro_entry",
+      "interpro_ext",
+      "interproscan"
+    ],
+    "domains": [
+      "genomics",
+      "pathways_networks",
+      "proteomics"
+    ],
+    "toolCount": 17,
+    "availableCount": 17,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_families",
+      "domains",
+      "functional_sites",
+      "sequence_annotations"
+    ]
+  },
+  {
+    "id": "intogen",
+    "name": "IntOGen",
+    "name_zh": "IntOGen 癌症驱动基因平台",
+    "description": "Integrated cancer-driver genes and somatic-mutation analyses across tumor cohorts.",
+    "description_zh": "整合跨肿瘤队列的癌症驱动基因和体细胞突变分析。",
+    "officialUrl": "https://www.intogen.org",
+    "categories": [
+      "intogen"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_drivers",
+      "somatic_mutations",
+      "tumor_cohorts"
+    ]
+  },
+  {
+    "id": "ipd-imgt-hla",
+    "name": "IPD-IMGT/HLA",
+    "name_zh": "IPD-IMGT/HLA 人类白细胞抗原数据库",
+    "description": "Official HLA allele sequences and nomenclature for human major histocompatibility complex genes.",
+    "description_zh": "提供人类主要组织相容性复合体基因的官方 HLA 等位基因序列和命名。",
+    "officialUrl": "https://www.ebi.ac.uk/ipd/imgt/hla",
+    "categories": [
+      "ipd_imgt_hla"
+    ],
+    "domains": [
+      "genomics",
+      "proteomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "hla",
+      "alleles",
+      "sequences"
+    ]
+  },
+  {
+    "id": "iptmnet",
+    "name": "iPTMnet",
+    "name_zh": "iPTMnet 翻译后修饰知识库",
+    "description": "Integrated protein post-translational modifications, enzymes and substrate relationships.",
+    "description_zh": "整合蛋白质翻译后修饰、相关酶和底物关系。",
+    "officialUrl": "https://research.bioinformatics.udel.edu/iptmnet",
+    "categories": [
+      "iptmnet"
+    ],
+    "domains": [
+      "epigenomics",
+      "pathways_networks",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "post_translational_modifications",
+      "proteins",
+      "enzymes"
+    ]
+  },
+  {
+    "id": "isrctn",
+    "name": "ISRCTN Registry",
+    "name_zh": "ISRCTN 临床研究注册库",
+    "description": "International clinical studies and controlled-trial registrations with protocols and results links.",
+    "description_zh": "提供国际临床研究和对照试验注册及方案与结果链接。",
+    "officialUrl": "https://www.isrctn.com",
+    "categories": [
+      "isrctn"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "clinical_trials",
+      "registrations",
+      "protocols"
+    ]
+  },
+  {
+    "id": "guidetopharmacology",
+    "name": "IUPHAR/BPS Guide to Pharmacology",
+    "name_zh": "IUPHAR/BPS 药理学指南",
+    "description": "Curated pharmacological targets, ligands, interactions and nomenclature from expert subcommittees.",
+    "description_zh": "提供专家委员会整理的 药理学靶点、配体、相互作用和规范命名。",
+    "officialUrl": "https://www.guidetopharmacology.org",
+    "categories": [
+      "gtopdb"
+    ],
+    "domains": [
+      "drug_target",
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "targets",
+      "ligands",
+      "receptors",
+      "pharmacology"
+    ]
+  },
+  {
+    "id": "jaspar",
+    "name": "JASPAR",
+    "name_zh": "JASPAR 转录因子结合数据库",
+    "description": "Curated transcription-factor binding profiles and DNA-binding motif models.",
+    "description_zh": "提供经整理的转录因子结合谱和 DNA 结合基序模型。",
+    "officialUrl": "https://jaspar.elixir.no",
+    "categories": [
+      "jaspar"
+    ],
+    "domains": [
+      "epigenomics"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "transcription_factors",
+      "binding_motifs",
+      "regulatory_sequences"
+    ]
+  },
+  {
+    "id": "kegg",
+    "name": "KEGG",
+    "name_zh": "KEGG 生物系统知识库",
+    "description": "Pathways, reactions, compounds, enzymes, diseases, drugs and genome-linked biological modules.",
+    "description_zh": "提供通路、反应、化合物、酶、疾病、药物及与基因组关联的生物模块。",
+    "officialUrl": "https://www.kegg.jp",
+    "categories": [
+      "kegg",
+      "kegg_ext",
+      "kegg_disease_drug",
+      "kegg_network_variant",
+      "kegg_brite",
+      "kegg_conv_link"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "epigenomics",
+      "genomics",
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 26,
+    "availableCount": 26,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pathways",
+      "reactions",
+      "compounds",
+      "enzymes",
+      "diseases",
+      "drugs"
+    ]
+  },
+  {
+    "id": "klifs",
+    "name": "KLIFS",
+    "name_zh": "KLIFS 激酶—配体相互作用数据库",
+    "description": "Structural kinase–ligand interaction fingerprints and aligned kinase binding-site annotations.",
+    "description_zh": "提供结构化激酶—配体相互作用指纹和比对后的激酶结合位点注释。",
+    "officialUrl": "https://klifs.net",
+    "categories": [
+      "klifs"
+    ],
+    "domains": [
+      "drug_target"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "kinases",
+      "ligands",
+      "structures",
+      "interactions"
+    ]
+  },
+  {
+    "id": "ldlink",
+    "name": "LDlink",
+    "name_zh": "LDlink 连锁不平衡分析平台",
+    "description": "Population-specific linkage-disequilibrium statistics and related genomic annotations from NCI.",
+    "description_zh": "提供 NCI 的群体特异性连锁不平衡统计和相关基因组注释。",
+    "officialUrl": "https://ldlink.nih.gov",
+    "categories": [
+      "ldlink"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "linkage_disequilibrium",
+      "variants",
+      "population_genetics"
+    ]
+  },
+  {
+    "id": "lovd",
+    "name": "Leiden Open Variation Database",
+    "name_zh": "莱顿开放变异数据库",
+    "description": "Open locus-specific variant records and submitted variant–disease observations.",
+    "description_zh": "提供开放的基因座特异性变异记录及提交的变异—疾病观察。",
+    "officialUrl": "https://www.lovd.nl",
+    "categories": [
+      "lovd"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "diseases",
+      "submissions"
+    ]
+  },
+  {
+    "id": "lipidmaps",
+    "name": "LIPID MAPS",
+    "name_zh": "LIPID MAPS 脂质组学资源",
+    "description": "Lipid structures, classifications, standards and gene/protein associations for lipid biology.",
+    "description_zh": "提供脂质结构、分类、标准品及脂质生物学相关的基因和蛋白质关联。",
+    "officialUrl": "https://www.lipidmaps.org",
+    "categories": [
+      "lipidmaps",
+      "lipidmaps_gene"
+    ],
+    "domains": [
+      "genomics",
+      "metabolomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "lipids",
+      "structures",
+      "genes",
+      "proteins"
+    ]
+  },
+  {
+    "id": "litvar",
+    "name": "LitVar",
+    "name_zh": "LitVar 变异文献知识库",
+    "description": "Links genetic variants to publications and extracted relationships with diseases and phenotypes.",
+    "description_zh": "关联遗传变异与文献，并提取其与疾病和表型的关系。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/research/litvar2",
+    "categories": [
+      "litvar"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "literature",
+      "diseases"
+    ]
+  },
+  {
+    "id": "lncbook",
+    "name": "LncBook",
+    "name_zh": "LncBook 长链非编码 RNA 知识库",
+    "description": "Curated human long non-coding RNAs with expression, variation, function and disease associations.",
+    "description_zh": "提供经整理的人类长链非编码 RNA 及其表达、变异、功能和疾病关联。",
+    "officialUrl": "https://ngdc.cncb.ac.cn/lncbook",
+    "categories": [
+      "lncbook"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "lncrna",
+      "expression",
+      "variants",
+      "diseases"
+    ]
+  },
+  {
+    "id": "lncipedia",
+    "name": "LNCipedia",
+    "name_zh": "LNCipedia 长链非编码 RNA 数据库",
+    "description": "Human long non-coding RNA transcripts, sequences, structures and publication annotations.",
+    "description_zh": "提供人类长链非编码 RNA 转录本、序列、结构和文献注释。",
+    "officialUrl": "https://lncipedia.org",
+    "categories": [
+      "lncrna"
+    ],
+    "domains": [
+      "literature_evidence",
+      "transcriptomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "lncrna",
+      "transcripts",
+      "sequences"
+    ]
+  },
+  {
+    "id": "loinc",
+    "name": "LOINC",
+    "name_zh": "LOINC 医学检验与观察标识系统",
+    "description": "Standard identifiers and names for laboratory tests, clinical observations and health measurements.",
+    "description_zh": "提供医学检验、临床观察和健康测量的标准标识符与名称。",
+    "officialUrl": "https://loinc.org",
+    "categories": [
+      "loinc"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "metabolomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "terminologies",
+      "laboratory_tests",
+      "clinical_observations"
+    ]
+  },
+  {
+    "id": "lotus",
+    "name": "LOTUS",
+    "name_zh": "LOTUS 天然产物知识库",
+    "description": "Harmonized natural-product occurrences linking chemical structures, organisms and references.",
+    "description_zh": "提供协调统一的天然产物记录，关联化学结构、生物来源和参考文献。",
+    "officialUrl": "https://lotus.naturalproducts.net",
+    "categories": [
+      "lotus"
+    ],
+    "domains": [
+      "metabolomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "natural_products",
+      "compounds",
+      "organisms",
+      "occurrences"
+    ]
+  },
+  {
+    "id": "marrvel",
+    "name": "MARRVEL",
+    "name_zh": "MARRVEL 罕见病变异解释平台",
+    "description": "Integrated human and model-organism evidence for interpreting genes and variants in rare disease.",
+    "description_zh": "整合人类和模式生物证据，用于罕见病基因与变异解释。",
+    "officialUrl": "https://marrvel.org",
+    "categories": [
+      "marrvel"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rare_diseases",
+      "genes",
+      "variants",
+      "model_organisms"
+    ]
+  },
+  {
+    "id": "massbank",
+    "name": "MassBank",
+    "name_zh": "MassBank 质谱谱库",
+    "description": "Reference mass spectra and compound annotations contributed by an international consortium.",
+    "description_zh": "提供国际联盟贡献的参考质谱谱图和化合物注释。",
+    "officialUrl": "https://massbank.eu",
+    "categories": [
+      "massbank"
+    ],
+    "domains": [
+      "metabolomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mass_spectrometry",
+      "spectra",
+      "compounds"
+    ]
+  },
+  {
+    "id": "mona",
+    "name": "MassBank of North America",
+    "name_zh": "北美质谱数据库",
+    "description": "Open experimental and predicted mass spectra with rich compound and instrument metadata.",
+    "description_zh": "提供开放的实验与预测质谱谱图及详细的化合物和仪器元数据。",
+    "officialUrl": "https://mona.fiehnlab.ucdavis.edu",
+    "categories": [
+      "mona"
+    ],
+    "domains": [
+      "metabolomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mass_spectrometry",
+      "spectra",
+      "compounds"
+    ]
+  },
+  {
+    "id": "massive",
+    "name": "MassIVE",
+    "name_zh": "MassIVE 质谱数据仓库",
+    "description": "Community mass-spectrometry datasets with study metadata and quantitative result files.",
+    "description_zh": "提供社区质谱数据集及研究元数据和定量结果文件。",
+    "officialUrl": "https://massive.ucsd.edu",
+    "categories": [
+      "massive"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mass_spectrometry",
+      "proteomics",
+      "datasets"
+    ]
+  },
+  {
+    "id": "mavedb",
+    "name": "MaveDB",
+    "name_zh": "MaveDB 多重变异效应数据库",
+    "description": "Published multiplexed assays of variant effect with score sets, targets and experimental metadata.",
+    "description_zh": "提供已发表的多重变异效应实验及其评分集、靶标和实验元数据。",
+    "officialUrl": "https://www.mavedb.org",
+    "categories": [
+      "mavedb"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "functional_assays",
+      "variant_effect_scores"
+    ]
+  },
+  {
+    "id": "medlineplus",
+    "name": "MedlinePlus",
+    "name_zh": "MedlinePlus 公共健康信息库",
+    "description": "Consumer-oriented information on diseases, drugs, genetics and health topics curated by NLM.",
+    "description_zh": "提供 NLM 整理的面向公众的疾病、药物、遗传和健康主题信息。",
+    "officialUrl": "https://medlineplus.gov",
+    "categories": [
+      "medlineplus"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "health_information",
+      "diseases",
+      "drugs",
+      "genetics"
+    ]
+  },
+  {
+    "id": "medrxiv",
+    "name": "medRxiv",
+    "name_zh": "medRxiv 医学预印本平台",
+    "description": "Health-science preprints and article metadata for research not yet certified by peer review.",
+    "description_zh": "提供尚未经同行评审认证的健康科学预印本和文章元数据。",
+    "officialUrl": "https://www.medrxiv.org",
+    "categories": [
+      "medrxiv"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "preprints",
+      "health_research",
+      "literature"
+    ]
+  },
+  {
+    "id": "mesh",
+    "name": "MeSH",
+    "name_zh": "医学主题词表",
+    "description": "The National Library of Medicine’s controlled vocabulary for indexing and searching biomedical literature.",
+    "description_zh": "提供美国国家医学图书馆用于生物医学文献标引和检索的受控词表。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/mesh",
+    "categories": [
+      "mesh"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "terminologies",
+      "subject_headings",
+      "literature_indexing"
+    ]
+  },
+  {
+    "id": "metabolights",
+    "name": "MetaboLights",
+    "name_zh": "MetaboLights 代谢组学数据库",
+    "description": "Open metabolomics studies, experimental metadata, identified metabolites and associated raw data.",
+    "description_zh": "提供开放代谢组学研究、实验元数据、已鉴定代谢物及关联原始数据。",
+    "officialUrl": "https://www.ebi.ac.uk/metabolights",
+    "categories": [
+      "metabolights"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "metabolomics",
+      "metabolites",
+      "studies",
+      "spectra"
+    ]
+  },
+  {
+    "id": "metabolomics-workbench",
+    "name": "Metabolomics Workbench",
+    "name_zh": "Metabolomics Workbench 代谢组学平台",
+    "description": "Metabolomics studies, metabolite records, experimental data and analysis resources from the US national repository.",
+    "description_zh": "提供美国国家代谢组学资源库的研究、代谢物记录、实验数据和分析资源。",
+    "officialUrl": "https://www.metabolomicsworkbench.org",
+    "categories": [
+      "metabolomics_workbench"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "metabolomics"
+    ],
+    "toolCount": 8,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "metabolomics",
+      "metabolites",
+      "studies",
+      "spectra"
+    ]
+  },
+  {
+    "id": "metacyc",
+    "name": "MetaCyc",
+    "name_zh": "MetaCyc 代谢通路数据库",
+    "description": "Experimentally supported metabolic pathways, reactions, enzymes and metabolites across organisms.",
+    "description_zh": "提供跨物种有实验支持的代谢通路、反应、酶和代谢物。",
+    "officialUrl": "https://metacyc.org",
+    "categories": [
+      "metacyc"
+    ],
+    "domains": [
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 4,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "metabolism",
+      "pathways",
+      "reactions",
+      "enzymes"
+    ]
+  },
+  {
+    "id": "metanetx",
+    "name": "MetaNetX",
+    "name_zh": "MetaNetX 代谢网络整合平台",
+    "description": "Reconciled biochemical reactions, metabolites and genome-scale metabolic models across namespaces.",
+    "description_zh": "提供跨命名空间协调的生化反应、代谢物和基因组尺度代谢模型。",
+    "officialUrl": "https://www.metanetx.org",
+    "categories": [
+      "metanetx"
+    ],
+    "domains": [
+      "genomics",
+      "metabolomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "metabolic_models",
+      "reactions",
+      "metabolites",
+      "identifier_mappings"
+    ]
+  },
+  {
+    "id": "mibig",
+    "name": "MIBiG",
+    "name_zh": "MIBiG 生物合成基因簇数据库",
+    "description": "Experimentally characterized biosynthetic gene clusters and their secondary metabolites.",
+    "description_zh": "提供实验表征的生物合成基因簇及其次级代谢产物。",
+    "officialUrl": "https://mibig.secondarymetabolites.org",
+    "categories": [
+      "mibig"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "biosynthetic_gene_clusters",
+      "secondary_metabolites",
+      "genomes"
+    ]
+  },
+  {
+    "id": "mirbase",
+    "name": "miRBase",
+    "name_zh": "miRBase 微小 RNA 数据库",
+    "description": "Published microRNA hairpins and mature sequences with nomenclature and cross-references.",
+    "description_zh": "提供已发表的 microRNA 前体和成熟序列及命名和交叉引用。",
+    "officialUrl": "https://www.mirbase.org",
+    "categories": [
+      "mirna"
+    ],
+    "domains": [
+      "literature_evidence",
+      "transcriptomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mirna",
+      "sequences",
+      "nomenclature"
+    ]
+  },
+  {
+    "id": "mobidb",
+    "name": "MobiDB",
+    "name_zh": "MobiDB 蛋白质无序区域数据库",
+    "description": "Intrinsic-disorder annotations and predictions integrated across protein sequences.",
+    "description_zh": "整合蛋白质序列的内在无序区域注释和预测。",
+    "officialUrl": "https://mobidb.org",
+    "categories": [
+      "mobidb"
+    ],
+    "domains": [
+      "pathways_networks",
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_disorder",
+      "protein_regions",
+      "annotations"
+    ]
+  },
+  {
+    "id": "modelarchive",
+    "name": "ModelArchive",
+    "name_zh": "ModelArchive 计算结构模型库",
+    "description": "Archived computational macromolecular models with methods, targets and quality metadata.",
+    "description_zh": "提供归档的计算大分子模型及其方法、靶标和质量元数据。",
+    "officialUrl": "https://www.modelarchive.org",
+    "categories": [
+      "modelarchive"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structure_models",
+      "proteins",
+      "model_metadata"
+    ]
+  },
+  {
+    "id": "modeldb",
+    "name": "ModelDB",
+    "name_zh": "ModelDB 计算神经科学模型库",
+    "description": "Published computational neuroscience models with code, metadata and citation links.",
+    "description_zh": "提供已发表计算神经科学模型及其代码、元数据和引文链接。",
+    "officialUrl": "https://modeldb.science",
+    "categories": [
+      "modeldb"
+    ],
+    "domains": [
+      "general_scientific",
+      "literature_evidence"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "neuroscience_models",
+      "model_code",
+      "publications"
+    ]
+  },
+  {
+    "id": "modomics",
+    "name": "MODOMICS",
+    "name_zh": "MODOMICS RNA 修饰数据库",
+    "description": "Biochemical RNA modification pathways, modifying enzymes and modified nucleosides.",
+    "description_zh": "提供 RNA 修饰的生化通路、修饰酶和修饰核苷。",
+    "officialUrl": "https://iimcb.genesilico.pl/modomics",
+    "categories": [
+      "modomics"
+    ],
+    "domains": [
+      "transcriptomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rna_modifications",
+      "enzymes",
+      "nucleosides"
+    ]
+  },
+  {
+    "id": "monarch",
+    "name": "Monarch Initiative",
+    "name_zh": "Monarch 疾病与表型知识平台",
+    "description": "Integrated genotype–phenotype and disease knowledge connecting genes, variants, anatomy and model organisms.",
+    "description_zh": "整合基因型—表型与疾病知识，关联基因、变异、解剖结构和模式生物。",
+    "officialUrl": "https://monarchinitiative.org",
+    "categories": [
+      "monarch",
+      "monarch_v3",
+      "monarch_new"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "pathways_networks"
+    ],
+    "toolCount": 16,
+    "availableCount": 16,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "diseases",
+      "phenotypes",
+      "genes",
+      "genotype_phenotype"
+    ]
+  },
+  {
+    "id": "mondo",
+    "name": "Mondo Disease Ontology",
+    "name_zh": "Mondo 疾病本体",
+    "description": "Harmonized disease concepts and cross-references integrating multiple disease classification systems.",
+    "description_zh": "提供整合多种疾病分类系统的协调疾病概念和交叉引用。",
+    "officialUrl": "https://mondo.monarchinitiative.org",
+    "categories": [
+      "mondo"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "diseases",
+      "ontologies",
+      "cross_references"
+    ]
+  },
+  {
+    "id": "mgi",
+    "name": "Mouse Genome Informatics",
+    "name_zh": "小鼠基因组信息学数据库",
+    "description": "Mouse genes, alleles, phenotypes, expression and disease models from MGI.",
+    "description_zh": "提供 MGI 的小鼠基因、等位基因、表型、表达和疾病模型数据。",
+    "officialUrl": "https://www.informatics.jax.org",
+    "categories": [
+      "mgi"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "mouse_genes",
+      "alleles",
+      "phenotypes",
+      "disease_models"
+    ]
+  },
+  {
+    "id": "msigdb",
+    "name": "MSigDB",
+    "name_zh": "MSigDB 分子特征数据库",
+    "description": "Annotated gene sets representing pathways, cell states, perturbations and other biological signatures.",
+    "description_zh": "提供表示通路、细胞状态、扰动及其他生物特征的注释基因集。",
+    "officialUrl": "https://www.gsea-msigdb.org/gsea/msigdb",
+    "categories": [
+      "msigdb"
+    ],
+    "domains": [
+      "epigenomics",
+      "pathways_networks"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gene_sets",
+      "signatures",
+      "pathways"
+    ]
+  },
+  {
+    "id": "mutalyzer",
+    "name": "Mutalyzer",
+    "name_zh": "Mutalyzer 变异命名工具平台",
+    "description": "Variant nomenclature checking, normalization and conversion between sequence descriptions.",
+    "description_zh": "提供变异命名检查、标准化及不同序列描述之间的转换。",
+    "officialUrl": "https://mutalyzer.nl",
+    "categories": [
+      "mutalyzer"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "hgvs",
+      "sequence_mappings"
+    ]
+  },
+  {
+    "id": "nasa-osdr",
+    "name": "NASA Open Science Data Repository",
+    "name_zh": "NASA 开放科学数据仓库",
+    "description": "Spaceflight and space-analog biological studies, omics datasets and experimental metadata.",
+    "description_zh": "提供航天及地面模拟生物学研究、组学数据集和实验元数据。",
+    "officialUrl": "https://osdr.nasa.gov/bio",
+    "categories": [
+      "nasa_osdr"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "space_biology",
+      "omics",
+      "experiments"
+    ]
+  },
+  {
+    "id": "npatlas",
+    "name": "Natural Products Atlas",
+    "name_zh": "天然产物图谱",
+    "description": "Experimentally characterized microbial natural products with structures and source organisms.",
+    "description_zh": "提供实验表征的微生物天然产物及其结构和来源生物。",
+    "officialUrl": "https://www.npatlas.org",
+    "categories": [
+      "npatlas"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "natural_products",
+      "compounds",
+      "microorganisms"
+    ]
+  },
+  {
+    "id": "ncbi",
+    "name": "NCBI",
+    "name_zh": "美国国家生物技术信息中心",
+    "description": "Core NCBI services for genes, nucleotide records, genome datasets, sequence variation and Sequence Read Archive runs.",
+    "description_zh": "NCBI 核心服务涵盖基因、核酸记录、基因组数据集、序列变异和 SRA 测序运行数据。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov",
+    "categories": [
+      "ncbi_gene",
+      "ncbi_variation",
+      "ncbi_nucleotide",
+      "ncbi_datasets",
+      "ncbi_sra",
+      "sra"
+    ],
+    "domains": [
+      "general_scientific",
+      "genomics",
+      "transcriptomics",
+      "unclassified"
+    ],
+    "toolCount": 29,
+    "availableCount": 29,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genes",
+      "genomes",
+      "sequences",
+      "variants",
+      "sequencing_reads"
+    ]
+  },
+  {
+    "id": "ncbi-bookshelf",
+    "name": "NCBI Bookshelf",
+    "name_zh": "NCBI 生物医学书架",
+    "description": "Free online biomedical books, reports and reference documents from NCBI.",
+    "description_zh": "提供 NCBI 的免费在线生物医学图书、报告和参考文档。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/books",
+    "categories": [
+      "ncbi_bookshelf_reference"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "books",
+      "reference_documents",
+      "biomedical_literature"
+    ]
+  },
+  {
+    "id": "geo",
+    "name": "NCBI GEO",
+    "name_zh": "NCBI 基因表达综合数据库",
+    "description": "Gene Expression Omnibus studies, samples and functional-genomics datasets, especially expression and epigenomic experiments.",
+    "description_zh": "收录基因表达综合数据库的研究、样本和功能基因组数据集，重点包括表达与表观组实验。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/geo",
+    "categories": [
+      "geo"
+    ],
+    "domains": [
+      "transcriptomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "transcriptomics",
+      "epigenomics",
+      "datasets",
+      "samples"
+    ]
+  },
+  {
+    "id": "medgen",
+    "name": "NCBI MedGen",
+    "name_zh": "NCBI 医学遗传知识库",
+    "description": "Medical-genetics concepts linking disorders, phenotypes, genes and clinical testing resources.",
+    "description_zh": "提供关联疾病、表型、基因和临床检测资源的医学遗传概念。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/medgen",
+    "categories": [
+      "medgen"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genetic_diseases",
+      "phenotypes",
+      "genes",
+      "clinical_tests"
+    ]
+  },
+  {
+    "id": "nci-drug-dictionary",
+    "name": "NCI Drug Dictionary",
+    "name_zh": "NCI 药物词典",
+    "description": "Standardized names and descriptions for anticancer drugs, investigational agents and related compounds.",
+    "description_zh": "提供抗癌药物、研究用药物及相关化合物的标准名称和描述。",
+    "officialUrl": "https://www.cancer.gov/publications/dictionaries/cancer-drug",
+    "categories": [
+      "nci_drugdict"
+    ],
+    "domains": [
+      "drug_target"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "terminologies",
+      "cancer_agents"
+    ]
+  },
+  {
+    "id": "nci-evs",
+    "name": "NCI Enterprise Vocabulary Services",
+    "name_zh": "NCI 企业词汇服务",
+    "description": "NCI Thesaurus and related biomedical terminology content, mappings and coding services.",
+    "description_zh": "提供 NCI 词表及相关生物医学术语内容、映射和编码服务。",
+    "officialUrl": "https://evs.nci.nih.gov",
+    "categories": [
+      "nci_thesaurus",
+      "nci_evs"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "unclassified"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "terminologies",
+      "ontologies",
+      "cancer_concepts"
+    ]
+  },
+  {
+    "id": "gdc",
+    "name": "NCI Genomic Data Commons",
+    "name_zh": "NCI 基因组数据共享平台",
+    "description": "Harmonized cancer genomic, transcriptomic and clinical data from NCI research programs.",
+    "description_zh": "提供 NCI 研究项目经统一处理的癌症基因组、转录组和临床数据。",
+    "officialUrl": "https://gdc.cancer.gov",
+    "categories": [
+      "gdc"
+    ],
+    "domains": [
+      "genomics",
+      "multi_omics",
+      "transcriptomics"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_genomics",
+      "transcriptomics",
+      "clinical_data",
+      "sequencing_files"
+    ]
+  },
+  {
+    "id": "ndex",
+    "name": "NDEx",
+    "name_zh": "NDEx 生物网络数据交换平台",
+    "description": "Shared biological networks, provenance and network-analysis records from an open repository.",
+    "description_zh": "提供开放仓库中的共享生物网络、来源信息和网络分析记录。",
+    "officialUrl": "https://www.ndexbio.org",
+    "categories": [
+      "ndex"
+    ],
+    "domains": [
+      "pathways_networks"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "biological_networks",
+      "provenance",
+      "network_datasets"
+    ]
+  },
+  {
+    "id": "neuromorpho",
+    "name": "NeuroMorpho.Org",
+    "name_zh": "NeuroMorpho 神经元形态数据库",
+    "description": "Digitally reconstructed neuronal morphologies with anatomical and experimental metadata.",
+    "description_zh": "提供数字重建的神经元形态及解剖和实验元数据。",
+    "officialUrl": "https://neuromorpho.org",
+    "categories": [
+      "neuromorpho"
+    ],
+    "domains": [
+      "general_scientific",
+      "literature_evidence"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "neuron_morphology",
+      "neuroscience",
+      "reconstructions"
+    ]
+  },
+  {
+    "id": "neurovault",
+    "name": "NeuroVault",
+    "name_zh": "NeuroVault 脑统计图谱库",
+    "description": "Shared unthresholded statistical maps and parcellations from human neuroimaging studies.",
+    "description_zh": "提供共享的人类神经影像研究未阈值化统计图和分区图。",
+    "officialUrl": "https://neurovault.org",
+    "categories": [
+      "neurovault"
+    ],
+    "domains": [
+      "general_scientific"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "neuroimaging",
+      "statistical_maps",
+      "atlases"
+    ]
+  },
+  {
+    "id": "nextstrain",
+    "name": "Nextstrain",
+    "name_zh": "Nextstrain 病原体进化追踪平台",
+    "description": "Interactive pathogen phylogenies, genomic epidemiology datasets and outbreak narratives.",
+    "description_zh": "提供交互式病原体系统发育树、基因组流行病学数据集和疫情叙事。",
+    "officialUrl": "https://nextstrain.org",
+    "categories": [
+      "nextstrain"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pathogen_phylogeny",
+      "genomic_epidemiology",
+      "outbreaks"
+    ]
+  },
+  {
+    "id": "nhanes",
+    "name": "NHANES",
+    "name_zh": "美国国家健康与营养检查调查",
+    "description": "US population health examinations, laboratory measurements, nutrition and questionnaire data.",
+    "description_zh": "提供美国人群健康检查、实验室测量、营养和问卷数据。",
+    "officialUrl": "https://www.cdc.gov/nchs/nhanes",
+    "categories": [
+      "nhanes"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "population_health",
+      "laboratory_measurements",
+      "nutrition",
+      "surveys"
+    ]
+  },
+  {
+    "id": "nih-dsld",
+    "name": "NIH Dietary Supplement Label Database",
+    "name_zh": "NIH 膳食补充剂标签数据库",
+    "description": "Labels and ingredient information for dietary supplements marketed in the United States.",
+    "description_zh": "提供美国市场膳食补充剂的标签和成分信息。",
+    "officialUrl": "https://dsld.od.nih.gov",
+    "categories": [
+      "nih_dsld"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "dietary_supplements",
+      "labels",
+      "ingredients"
+    ]
+  },
+  {
+    "id": "nih-reporter",
+    "name": "NIH RePORTER",
+    "name_zh": "NIH 研究项目与资助报告平台",
+    "description": "NIH-funded research projects, grants, investigators, organizations and funding statistics.",
+    "description_zh": "提供 NIH 资助研究项目、基金、研究者、机构和资助统计。",
+    "officialUrl": "https://reporter.nih.gov",
+    "categories": [
+      "opennih",
+      "nih_reporter"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 16,
+    "availableCount": 16,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "research_grants",
+      "funding",
+      "investigators",
+      "organizations"
+    ]
+  },
+  {
+    "id": "nlm-clinical-tables",
+    "name": "NLM Clinical Table Search Service",
+    "name_zh": "NLM 临床表检索服务",
+    "description": "Clinical terminology and reference-table lookups for diseases, drugs, providers and billing codes.",
+    "description_zh": "提供疾病、药物、医疗服务提供者和计费编码的临床术语与参考表检索。",
+    "officialUrl": "https://clinicaltables.nlm.nih.gov",
+    "categories": [
+      "clinical_tables"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "clinical_terminologies",
+      "drugs",
+      "providers",
+      "reference_tables"
+    ]
+  },
+  {
+    "id": "oma",
+    "name": "OMA Browser",
+    "name_zh": "OMA 同源基因浏览器",
+    "description": "Orthology relationships and protein-family information inferred across complete genomes.",
+    "description_zh": "提供由完整基因组推断的同源关系和蛋白质家族信息。",
+    "officialUrl": "https://omabrowser.org",
+    "categories": [
+      "oma"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "orthology",
+      "protein_families",
+      "comparative_genomics"
+    ]
+  },
+  {
+    "id": "omim",
+    "name": "OMIM",
+    "name_zh": "OMIM 人类孟德尔遗传数据库",
+    "description": "Curated human genes and genetic disorders, including molecular mechanisms and inheritance patterns.",
+    "description_zh": "提供经整理的人类基因、遗传疾病、分子机制及遗传模式知识。",
+    "officialUrl": "https://omim.org",
+    "categories": [
+      "omim"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 4,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "genes",
+      "genetic_diseases",
+      "phenotypes",
+      "inheritance"
+    ]
+  },
+  {
+    "id": "omnipath",
+    "name": "OmniPath",
+    "name_zh": "OmniPath 分子信号整合资源",
+    "description": "Combined signaling, regulatory and molecular-interaction knowledge from many curated resources.",
+    "description_zh": "整合多种整理资源中的信号、调控和分子相互作用知识。",
+    "officialUrl": "https://omnipathdb.org",
+    "categories": [
+      "omnipath"
+    ],
+    "domains": [
+      "epigenomics",
+      "literature_evidence",
+      "pathways_networks",
+      "single_cell"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "interactions",
+      "signaling",
+      "regulatory_networks"
+    ]
+  },
+  {
+    "id": "oncokb",
+    "name": "OncoKB",
+    "name_zh": "OncoKB 肿瘤精准医学知识库",
+    "description": "Curated oncogenic effects and clinical actionability of cancer gene alterations.",
+    "description_zh": "提供经整理的癌症基因变异致癌效应及临床可操作性知识。",
+    "officialUrl": "https://www.oncokb.org",
+    "categories": [
+      "oncokb"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_genomics",
+      "variants",
+      "therapies",
+      "clinical_evidence"
+    ]
+  },
+  {
+    "id": "oncotree",
+    "name": "OncoTree",
+    "name_zh": "OncoTree 肿瘤分类本体",
+    "description": "A structured cancer-type taxonomy used to standardize tumor diagnoses across research systems.",
+    "description_zh": "提供用于跨研究系统标准化肿瘤诊断的结构化癌症类型分类。",
+    "officialUrl": "https://oncotree.info",
+    "categories": [
+      "oncotree"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_taxonomy",
+      "diagnoses",
+      "ontologies"
+    ]
+  },
+  {
+    "id": "ols",
+    "name": "Ontology Lookup Service",
+    "name_zh": "本体检索服务",
+    "description": "Searchable ontology terms, hierarchies and cross-references across biomedical ontologies.",
+    "description_zh": "提供跨生物医学本体的术语、层级和交叉引用检索。",
+    "officialUrl": "https://www.ebi.ac.uk/ols4",
+    "categories": [
+      "ols"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "ontologies",
+      "terms",
+      "hierarchies"
+    ]
+  },
+  {
+    "id": "open-targets",
+    "name": "Open Targets",
+    "name_zh": "Open Targets 靶点发现平台",
+    "description": "Target–disease evidence, drug annotations and human-genetics analyses from the Open Targets Platform and Open Targets Genetics.",
+    "description_zh": "整合 Open Targets 平台与遗传学平台的靶点—疾病证据、药物注释和人类遗传学分析。",
+    "officialUrl": "https://www.opentargets.org",
+    "categories": [
+      "opentarget",
+      "opentarget_genetics",
+      "opentargets_graphql"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "pathways_networks",
+      "single_cell"
+    ],
+    "toolCount": 72,
+    "availableCount": 37,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "targets",
+      "diseases",
+      "drugs",
+      "genetic_evidence",
+      "associations"
+    ]
+  },
+  {
+    "id": "openaire",
+    "name": "OpenAIRE",
+    "name_zh": "OpenAIRE 开放科研图谱",
+    "description": "Open scholarly works, datasets, projects and links across the European research ecosystem.",
+    "description_zh": "提供欧洲科研生态系统中的开放论文、数据集、项目及关联关系。",
+    "officialUrl": "https://explore.openaire.eu",
+    "categories": [
+      "openaire",
+      "openaire_dataset"
+    ],
+    "domains": [
+      "general_scientific",
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "datasets",
+      "projects",
+      "scholarly_graph"
+    ]
+  },
+  {
+    "id": "openalex",
+    "name": "OpenAlex",
+    "name_zh": "OpenAlex 开放学术图谱",
+    "description": "Open scholarly metadata linking works, authors, institutions, sources, topics and citations.",
+    "description_zh": "提供关联论文、作者、机构、来源、主题与引文的开放学术元数据。",
+    "officialUrl": "https://openalex.org",
+    "categories": [
+      "OpenAlex"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "citations",
+      "authors",
+      "institutions",
+      "scholarly_graph"
+    ]
+  },
+  {
+    "id": "opencell",
+    "name": "OpenCell",
+    "name_zh": "OpenCell 细胞内蛋白质定位图谱",
+    "description": "Human protein localization and interaction maps derived from endogenously tagged cell lines.",
+    "description_zh": "提供由内源标记细胞系构建的人类蛋白质定位和相互作用图谱。",
+    "officialUrl": "https://opencell.czbiohub.org",
+    "categories": [
+      "opencell"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_localization",
+      "interactions",
+      "cell_lines"
+    ]
+  },
+  {
+    "id": "opencitations",
+    "name": "OpenCitations",
+    "name_zh": "OpenCitations 开放引文平台",
+    "description": "Open bibliographic and citation data linking scholarly works through persistent identifiers.",
+    "description_zh": "提供通过持久标识符关联学术成果的开放书目和引文数据。",
+    "officialUrl": "https://opencitations.net",
+    "categories": [
+      "opencitations"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "citations",
+      "bibliographic_data",
+      "scholarly_graph"
+    ]
+  },
+  {
+    "id": "opengwas",
+    "name": "OpenGWAS",
+    "name_zh": "OpenGWAS 遗传关联数据平台",
+    "description": "Open GWAS summary datasets and variant-level association records for genetic epidemiology.",
+    "description_zh": "提供用于遗传流行病学的开放 GWAS 汇总数据集和变异水平关联记录。",
+    "officialUrl": "https://opengwas.io",
+    "categories": [
+      "opengwas"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "gwas",
+      "summary_statistics",
+      "associations"
+    ]
+  },
+  {
+    "id": "openneuro",
+    "name": "OpenNeuro",
+    "name_zh": "OpenNeuro 神经影像数据平台",
+    "description": "Open human neuroimaging datasets using standardized BIDS organization and metadata.",
+    "description_zh": "提供采用标准化 BIDS 结构和元数据的开放人类神经影像数据集。",
+    "officialUrl": "https://openneuro.org",
+    "categories": [
+      "openneuro"
+    ],
+    "domains": [
+      "general_scientific"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "neuroimaging",
+      "bids",
+      "datasets"
+    ]
+  },
+  {
+    "id": "orcid",
+    "name": "ORCID",
+    "name_zh": "ORCID 研究者身份平台",
+    "description": "Persistent researcher identifiers and public profile, employment and research-output metadata.",
+    "description_zh": "提供持久研究者标识符及公开个人、任职和研究成果元数据。",
+    "officialUrl": "https://orcid.org",
+    "categories": [
+      "orcid"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "researchers",
+      "identifiers",
+      "profiles"
+    ]
+  },
+  {
+    "id": "orphanet",
+    "name": "Orphanet",
+    "name_zh": "Orphanet 罕见病知识库",
+    "description": "Rare-disease classifications, clinical descriptions, genes, epidemiology and Orphadata annotations.",
+    "description_zh": "提供罕见病分类、临床描述、相关基因、流行病学及 Orphadata 注释。",
+    "officialUrl": "https://www.orpha.net",
+    "categories": [
+      "orphanet",
+      "orphadata"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 14,
+    "availableCount": 14,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rare_diseases",
+      "phenotypes",
+      "genes",
+      "epidemiology"
+    ]
+  },
+  {
+    "id": "orthodb",
+    "name": "OrthoDB",
+    "name_zh": "OrthoDB 同源基因数据库",
+    "description": "Hierarchical orthologous gene groups and comparative annotations across diverse species.",
+    "description_zh": "提供跨多样物种的层级直系同源基因组和比较注释。",
+    "officialUrl": "https://www.orthodb.org",
+    "categories": [
+      "orthodb"
+    ],
+    "domains": [
+      "proteomics",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "orthology",
+      "genes",
+      "comparative_genomics"
+    ]
+  },
+  {
+    "id": "panelapp",
+    "name": "PanelApp",
+    "name_zh": "PanelApp 临床基因面板平台",
+    "description": "Expert-reviewed diagnostic gene panels and gene-level evidence from PanelApp instances.",
+    "description_zh": "提供 PanelApp 实例中专家评审的诊断基因面板和基因水平证据。",
+    "officialUrl": "https://panelapp.genomicsengland.co.uk",
+    "categories": [
+      "panelapp",
+      "panelapp_australia"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "gene_panels",
+      "genes",
+      "diseases",
+      "clinical_evidence"
+    ]
+  },
+  {
+    "id": "panglaodb",
+    "name": "PanglaoDB",
+    "name_zh": "PanglaoDB 单细胞标志物数据库",
+    "description": "Curated cell-type markers and processed single-cell RNA-seq datasets across human and mouse tissues.",
+    "description_zh": "提供经整理的细胞类型标志物及人和小鼠组织的处理后单细胞 RNA-seq 数据。",
+    "officialUrl": "https://panglaodb.se",
+    "categories": [
+      "panglaodb"
+    ],
+    "domains": [
+      "single_cell",
+      "transcriptomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "single_cell",
+      "cell_markers",
+      "expression"
+    ]
+  },
+  {
+    "id": "panther",
+    "name": "PANTHER",
+    "name_zh": "PANTHER 蛋白质分类与通路资源",
+    "description": "Protein family classifications, evolutionary relationships, functional annotations and pathways.",
+    "description_zh": "提供蛋白质家族分类、进化关系、功能注释和通路。",
+    "officialUrl": "https://www.pantherdb.org",
+    "categories": [
+      "panther"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics",
+      "pathways_networks"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_families",
+      "phylogeny",
+      "functional_annotations",
+      "pathways"
+    ]
+  },
+  {
+    "id": "pathway-commons",
+    "name": "Pathway Commons",
+    "name_zh": "Pathway Commons 通路整合平台",
+    "description": "Integrated molecular pathways and interactions collected from public biological databases.",
+    "description_zh": "整合公共生物数据库中的分子通路和相互作用。",
+    "officialUrl": "https://www.pathwaycommons.org",
+    "categories": [
+      "pathwaycommons"
+    ],
+    "domains": [
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pathways",
+      "interactions",
+      "integrated_networks"
+    ]
+  },
+  {
+    "id": "pdb-redo",
+    "name": "PDB-REDO",
+    "name_zh": "PDB-REDO 结构优化数据库",
+    "description": "Re-refined and rebuilt PDB structure models with validation and fit-to-data improvements.",
+    "description_zh": "提供重新精修和重建的 PDB 结构模型及验证和数据拟合改进。",
+    "officialUrl": "https://pdb-redo.eu",
+    "categories": [
+      "pdb_redo"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structures",
+      "structure_refinement",
+      "validation"
+    ]
+  },
+  {
+    "id": "pdbtm",
+    "name": "PDBTM",
+    "name_zh": "PDBTM 跨膜蛋白结构数据库",
+    "description": "Transmembrane protein structures with membrane orientation and topology annotations.",
+    "description_zh": "提供跨膜蛋白结构及膜取向和拓扑注释。",
+    "officialUrl": "https://pdbtm.enzim.hu",
+    "categories": [
+      "pdbtm"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "membrane_proteins",
+      "structures",
+      "topology"
+    ]
+  },
+  {
+    "id": "peptideatlas",
+    "name": "PeptideAtlas",
+    "name_zh": "PeptideAtlas 肽段与蛋白质图谱",
+    "description": "Uniformly reprocessed proteomics observations supporting peptide and protein identifications.",
+    "description_zh": "提供统一重处理的蛋白质组学观测，支持肽段和蛋白质鉴定。",
+    "officialUrl": "https://peptideatlas.org",
+    "categories": [
+      "peptideatlas"
+    ],
+    "domains": [
+      "genomics",
+      "proteomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "peptides",
+      "proteins",
+      "proteomics"
+    ]
+  },
+  {
+    "id": "pfam",
+    "name": "Pfam",
+    "name_zh": "Pfam 蛋白质家族数据库",
+    "description": "Protein family profiles and sequence annotations represented by curated hidden Markov models.",
+    "description_zh": "提供以人工整理的隐马尔可夫模型表示的蛋白质家族谱和序列注释。",
+    "officialUrl": "https://www.ebi.ac.uk/interpro/entry/pfam/",
+    "categories": [
+      "pfam"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_families",
+      "domains",
+      "sequence_profiles"
+    ]
+  },
+  {
+    "id": "pharmacodb",
+    "name": "PharmacoDB",
+    "name_zh": "PharmacoDB 药物反应数据库",
+    "description": "Integrated pharmacogenomic datasets linking compounds, cell lines, molecular profiles and drug response.",
+    "description_zh": "整合药物基因组数据集，关联化合物、细胞系、分子谱和药物反应。",
+    "officialUrl": "https://pharmacodb.ca",
+    "categories": [
+      "pharmacodb"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics",
+      "transcriptomics"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pharmacogenomics",
+      "drug_response",
+      "cell_lines",
+      "compounds"
+    ]
+  },
+  {
+    "id": "pharmgkb",
+    "name": "PharmGKB",
+    "name_zh": "PharmGKB 药物基因组学知识库",
+    "description": "Curated pharmacogenomic relationships among variants, genes, drugs and clinical annotations.",
+    "description_zh": "提供经整理的变异、基因、药物及临床注释之间的药物基因组学关系。",
+    "officialUrl": "https://www.pharmgkb.org",
+    "categories": [
+      "pharmgkb"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pharmacogenomics",
+      "variants",
+      "drugs",
+      "clinical_annotations"
+    ]
+  },
+  {
+    "id": "pharmvar",
+    "name": "PharmVar",
+    "name_zh": "PharmVar 药物基因变异数据库",
+    "description": "Standardized pharmacogene allele definitions, haplotypes and star-allele nomenclature.",
+    "description_zh": "提供标准化的药物基因等位基因定义、单倍型和星号等位基因命名。",
+    "officialUrl": "https://www.pharmvar.org",
+    "categories": [
+      "pharmvar"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "pharmacogenes",
+      "variants",
+      "haplotypes",
+      "alleles"
+    ]
+  },
+  {
+    "id": "pharos",
+    "name": "Pharos",
+    "name_zh": "Pharos 靶点知识平台",
+    "description": "Integrated target, disease and ligand information supporting illumination of understudied proteins.",
+    "description_zh": "整合靶点、疾病和配体信息，支持研究不足蛋白质的探索。",
+    "officialUrl": "https://pharos.nih.gov",
+    "categories": [
+      "pharos"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "targets",
+      "proteins",
+      "diseases",
+      "ligands"
+    ]
+  },
+  {
+    "id": "phi-base",
+    "name": "PHI-base",
+    "name_zh": "PHI-base 病原体—宿主互作数据库",
+    "description": "Curated pathogen–host interaction phenotypes linked to genes and infection experiments.",
+    "description_zh": "提供经整理的病原体—宿主互作表型及其基因和感染实验关联。",
+    "officialUrl": "https://www.phi-base.org",
+    "categories": [
+      "phibase"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pathogen_host_interactions",
+      "phenotypes",
+      "infection_genes"
+    ]
+  },
+  {
+    "id": "plant-reactome",
+    "name": "Plant Reactome",
+    "name_zh": "植物 Reactome 通路数据库",
+    "description": "Curated plant metabolic and signaling pathways linked to genes and species-specific annotations.",
+    "description_zh": "提供经整理的植物代谢与信号通路及其基因和物种特异性注释。",
+    "officialUrl": "https://plantreactome.gramene.org",
+    "categories": [
+      "plant_reactome"
+    ],
+    "domains": [
+      "pathways_networks"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "plant_pathways",
+      "reactions",
+      "genes"
+    ]
+  },
+  {
+    "id": "pgs-catalog",
+    "name": "Polygenic Score Catalog",
+    "name_zh": "多基因评分目录",
+    "description": "Published polygenic scores, scoring files, target traits and performance evaluations.",
+    "description_zh": "提供已发表的多基因评分、评分文件、目标性状和性能评估。",
+    "officialUrl": "https://www.pgscatalog.org",
+    "categories": [
+      "pgs_catalog"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "polygenic_scores",
+      "traits",
+      "variants",
+      "performance_metrics"
+    ]
+  },
+  {
+    "id": "pombase",
+    "name": "PomBase",
+    "name_zh": "PomBase 裂殖酵母数据库",
+    "description": "Fission-yeast genes, genomes, phenotypes and manually curated functional annotations.",
+    "description_zh": "提供裂殖酵母基因、基因组、表型和人工整理的功能注释。",
+    "officialUrl": "https://www.pombase.org",
+    "categories": [
+      "pombase"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "yeast_genes",
+      "genomes",
+      "phenotypes",
+      "functional_annotations"
+    ]
+  },
+  {
+    "id": "pride",
+    "name": "PRIDE",
+    "name_zh": "PRIDE 蛋白质组学数据档案",
+    "description": "Mass-spectrometry proteomics datasets, identifications, quantification and experimental metadata.",
+    "description_zh": "提供质谱蛋白质组学数据集、鉴定、定量和实验元数据。",
+    "officialUrl": "https://www.ebi.ac.uk/pride",
+    "categories": [
+      "pride"
+    ],
+    "domains": [
+      "literature_evidence",
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "proteomics",
+      "mass_spectrometry",
+      "peptides",
+      "datasets"
+    ]
+  },
+  {
+    "id": "progenetix",
+    "name": "ProGenetix",
+    "name_zh": "ProGenetix 癌症拷贝数变异数据库",
+    "description": "Cancer genome copy-number profiles and associated sample and diagnosis metadata.",
+    "description_zh": "提供癌症基因组拷贝数谱及相关样本和诊断元数据。",
+    "officialUrl": "https://progenetix.org",
+    "categories": [
+      "progenetix"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "copy_number",
+      "cancer_genomics",
+      "samples"
+    ]
+  },
+  {
+    "id": "prosite",
+    "name": "PROSITE",
+    "name_zh": "PROSITE 蛋白质结构域与功能位点库",
+    "description": "Protein domains, families and functional sites represented by patterns and profiles.",
+    "description_zh": "提供以模式和谱表示的蛋白质结构域、家族和功能位点。",
+    "officialUrl": "https://prosite.expasy.org",
+    "categories": [
+      "prosite",
+      "scanprosite"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_domains",
+      "functional_sites",
+      "sequence_profiles"
+    ]
+  },
+  {
+    "id": "pdbe",
+    "name": "Protein Data Bank in Europe",
+    "name_zh": "欧洲蛋白质结构数据库",
+    "description": "European PDB entries, ligands, validation, assemblies, annotations and macromolecular interaction analyses.",
+    "description_zh": "提供欧洲 PDB 的结构条目、配体、验证、组装体、注释及大分子相互作用分析。",
+    "officialUrl": "https://www.ebi.ac.uk/pdbe",
+    "categories": [
+      "pdbe_api",
+      "pdbe_graph",
+      "pdbe_kb",
+      "pdbe_sifts",
+      "pdbe_search",
+      "pdbe_compound",
+      "pdbe_ligands",
+      "pdbe_validation",
+      "pdbepisa"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "pathways_networks",
+      "proteomics"
+    ],
+    "toolCount": 35,
+    "availableCount": 35,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structures",
+      "ligands",
+      "assemblies",
+      "validation",
+      "annotations"
+    ]
+  },
+  {
+    "id": "ped",
+    "name": "Protein Ensemble Database",
+    "name_zh": "蛋白质构象集合数据库",
+    "description": "Experimentally informed conformational ensembles of intrinsically disordered proteins.",
+    "description_zh": "提供有实验信息支持的内在无序蛋白质构象集合。",
+    "officialUrl": "https://proteinensemble.org",
+    "categories": [
+      "ped"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "proteomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "protein_ensembles",
+      "conformations",
+      "protein_disorder"
+    ]
+  },
+  {
+    "id": "proteomexchange",
+    "name": "ProteomeXchange",
+    "name_zh": "ProteomeXchange 蛋白质组学数据交换联盟",
+    "description": "Coordinated access to proteomics datasets deposited across participating public repositories.",
+    "description_zh": "提供对成员单位公共仓库中蛋白质组学数据集的协调访问。",
+    "officialUrl": "https://www.proteomexchange.org",
+    "categories": [
+      "proteomexchange"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "proteomics",
+      "datasets",
+      "repository_metadata"
+    ]
+  },
+  {
+    "id": "pdc",
+    "name": "Proteomic Data Commons",
+    "name_zh": "蛋白质组数据共享平台",
+    "description": "Harmonized cancer proteomic studies, quantitative matrices and clinical annotations from NCI.",
+    "description_zh": "提供 NCI 统一处理的癌症蛋白质组研究、定量矩阵和临床注释。",
+    "officialUrl": "https://proteomic.datacommons.cancer.gov/pdc",
+    "categories": [
+      "pdc"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "cancer_proteomics",
+      "quantification",
+      "clinical_data"
+    ]
+  },
+  {
+    "id": "proteomicsdb",
+    "name": "ProteomicsDB",
+    "name_zh": "ProteomicsDB 蛋白质组学数据库",
+    "description": "Integrated protein expression, quantification and thermal-stability data across human tissues and experiments.",
+    "description_zh": "整合人体组织和实验中的蛋白质表达、定量及热稳定性数据。",
+    "officialUrl": "https://www.proteomicsdb.org",
+    "categories": [
+      "proteomicsdb",
+      "proteomicsdb_meltome"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "proteomics",
+      "protein_expression",
+      "quantification",
+      "thermal_stability"
+    ]
+  },
+  {
+    "id": "protocols-io",
+    "name": "Protocols.io",
+    "name_zh": "Protocols.io 实验方案平台",
+    "description": "Research protocols, procedural steps and associated publication metadata.",
+    "description_zh": "提供科研实验方案、操作步骤及相关出版元数据。",
+    "officialUrl": "https://www.protocols.io",
+    "categories": [
+      "protocolsio"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence"
+    ],
+    "toolCount": 3,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "protocols",
+      "methods",
+      "publications"
+    ]
+  },
+  {
+    "id": "pubchem",
+    "name": "PubChem",
+    "name_zh": "PubChem 化学物质与生物活性数据库",
+    "description": "Chemical structures, substance records, bioassays, biological activities and toxicity annotations.",
+    "description_zh": "提供化学结构、物质记录、生物测定、生物活性及毒性注释。",
+    "officialUrl": "https://pubchem.ncbi.nlm.nih.gov",
+    "categories": [
+      "pubchem",
+      "pubchem_tox",
+      "pubchem_bioassay"
+    ],
+    "domains": [
+      "drug_target",
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 33,
+    "availableCount": 33,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "compounds",
+      "structures",
+      "bioassays",
+      "bioactivities",
+      "toxicity"
+    ]
+  },
+  {
+    "id": "pubmed",
+    "name": "PubMed",
+    "name_zh": "PubMed 生物医学文献库",
+    "description": "Biomedical and life-science citations, abstracts and related publication metadata from NCBI.",
+    "description_zh": "提供 NCBI 生物医学与生命科学文献的引文、摘要及相关出版元数据。",
+    "officialUrl": "https://pubmed.ncbi.nlm.nih.gov",
+    "categories": [
+      "pubmed",
+      "pubmed_utils"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "literature_evidence"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "citations",
+      "abstracts"
+    ]
+  },
+  {
+    "id": "pubmed-central",
+    "name": "PubMed Central",
+    "name_zh": "PubMed Central 免费全文库",
+    "description": "Free full-text biomedical and life-science journal articles archived by NCBI.",
+    "description_zh": "提供 NCBI 归档的免费生物医学与生命科学期刊全文。",
+    "officialUrl": "https://pmc.ncbi.nlm.nih.gov",
+    "categories": [
+      "pmc"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "full_text"
+    ]
+  },
+  {
+    "id": "pubmlst",
+    "name": "PubMLST",
+    "name_zh": "PubMLST 微生物分型数据库",
+    "description": "Microbial sequence types, allele definitions, isolate records and genomic nomenclature.",
+    "description_zh": "提供微生物序列型、等位基因定义、分离株记录和基因组命名。",
+    "officialUrl": "https://pubmlst.org",
+    "categories": [
+      "pubmlst"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 3,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "sequence_types",
+      "alleles",
+      "microbial_isolates"
+    ]
+  },
+  {
+    "id": "pubtator",
+    "name": "PubTator",
+    "name_zh": "PubTator 生物医学实体注释平台",
+    "description": "Text-mined gene, disease, chemical, species and variant annotations for biomedical publications.",
+    "description_zh": "提供生物医学文献中经文本挖掘的基因、疾病、化学物质、物种和变异注释。",
+    "officialUrl": "https://www.ncbi.nlm.nih.gov/research/pubtator",
+    "categories": [
+      "pubtator",
+      "pubtator3_ext"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "entity_annotations",
+      "text_mining"
+    ]
+  },
+  {
+    "id": "quickgo",
+    "name": "QuickGO",
+    "name_zh": "QuickGO 基因本体检索平台",
+    "description": "Fast browsing and retrieval of Gene Ontology terms and protein/gene annotations at EMBL-EBI.",
+    "description_zh": "提供 EMBL-EBI 的基因本体术语和蛋白质/基因注释快速浏览与检索。",
+    "officialUrl": "https://www.ebi.ac.uk/QuickGO",
+    "categories": [
+      "quickgo"
+    ],
+    "domains": [
+      "pathways_networks"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "ontologies",
+      "functional_annotations",
+      "proteins"
+    ]
+  },
+  {
+    "id": "rgd",
+    "name": "Rat Genome Database",
+    "name_zh": "大鼠基因组数据库",
+    "description": "Rat genes, strains, variants, phenotypes and disease annotations.",
+    "description_zh": "提供大鼠基因、品系、变异、表型和疾病注释。",
+    "officialUrl": "https://rgd.mcw.edu",
+    "categories": [
+      "rgd",
+      "rgd_strain"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "pathways_networks"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rat_genes",
+      "strains",
+      "variants",
+      "phenotypes"
+    ]
+  },
+  {
+    "id": "ratgtex",
+    "name": "RatGTEx",
+    "name_zh": "大鼠基因型—组织表达图谱",
+    "description": "Rat tissue expression and genetic regulatory effects across multiple strains and tissues.",
+    "description_zh": "提供多个大鼠品系和组织的表达及遗传调控效应数据。",
+    "officialUrl": "https://ratgtex.org",
+    "categories": [
+      "ratgtex"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics",
+      "transcriptomics"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "expression",
+      "eqtls",
+      "tissues",
+      "rat_genomics"
+    ]
+  },
+  {
+    "id": "rcsb-pdb",
+    "name": "RCSB Protein Data Bank",
+    "name_zh": "RCSB 蛋白质结构数据库",
+    "description": "Experimentally determined 3D macromolecular structures, chemical components and structure-search services from RCSB PDB.",
+    "description_zh": "提供 RCSB PDB 的实验解析大分子三维结构、化学组分和结构检索服务。",
+    "officialUrl": "https://www.rcsb.org",
+    "categories": [
+      "rcsb_pdb",
+      "rcsb_data",
+      "rcsb_graphql",
+      "rcsb_advanced_search",
+      "rcsb_search",
+      "rcsb_chemcomp"
+    ],
+    "domains": [
+      "drug_target",
+      "genomics",
+      "literature_evidence",
+      "proteomics"
+    ],
+    "toolCount": 49,
+    "availableCount": 47,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structures",
+      "proteins",
+      "nucleic_acids",
+      "ligands",
+      "chemical_components"
+    ]
+  },
+  {
+    "id": "reactome",
+    "name": "Reactome",
+    "name_zh": "Reactome 通路数据库",
+    "description": "Curated human biological pathways, reactions, molecular interactions and pathway-analysis results.",
+    "description_zh": "提供经人工整理的人类生物通路、反应、分子相互作用和通路分析结果。",
+    "officialUrl": "https://reactome.org",
+    "categories": [
+      "reactome",
+      "reactome_analysis",
+      "reactome_content",
+      "reactome_interactors"
+    ],
+    "domains": [
+      "literature_evidence",
+      "pathways_networks"
+    ],
+    "toolCount": 33,
+    "availableCount": 33,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pathways",
+      "reactions",
+      "interactions",
+      "enrichment"
+    ]
+  },
+  {
+    "id": "regulomedb",
+    "name": "RegulomeDB",
+    "name_zh": "RegulomeDB 非编码变异调控注释库",
+    "description": "Regulatory evidence and functional scores for noncoding human genetic variants.",
+    "description_zh": "提供人类非编码遗传变异的调控证据和功能评分。",
+    "officialUrl": "https://regulomedb.org",
+    "categories": [
+      "regulomedb"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "noncoding_variants",
+      "regulatory_annotations",
+      "functional_scores"
+    ]
+  },
+  {
+    "id": "remap",
+    "name": "ReMap",
+    "name_zh": "ReMap 转录调控元件图谱",
+    "description": "Large-scale catalog of transcriptional regulator binding regions from reanalyzed ChIP-seq experiments.",
+    "description_zh": "提供由重分析 ChIP-seq 实验构建的大规模转录调控因子结合区域目录。",
+    "officialUrl": "https://remap.univ-amu.fr",
+    "categories": [
+      "remap"
+    ],
+    "domains": [
+      "epigenomics",
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "transcription_factors",
+      "binding_regions",
+      "chip_seq"
+    ]
+  },
+  {
+    "id": "ror",
+    "name": "Research Organization Registry",
+    "name_zh": "科研机构注册库",
+    "description": "Persistent identifiers and canonical metadata for research organizations worldwide.",
+    "description_zh": "提供全球科研机构的持久标识符和规范元数据。",
+    "officialUrl": "https://ror.org",
+    "categories": [
+      "ror"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "organizations",
+      "identifiers",
+      "institution_metadata"
+    ]
+  },
+  {
+    "id": "rfam",
+    "name": "Rfam",
+    "name_zh": "Rfam RNA 家族数据库",
+    "description": "Non-coding RNA families represented by covariance models, alignments and consensus structures.",
+    "description_zh": "提供以协方差模型、比对和共有结构表示的非编码 RNA 家族。",
+    "officialUrl": "https://rfam.org",
+    "categories": [
+      "rfam"
+    ],
+    "domains": [
+      "genomics",
+      "transcriptomics"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rna_families",
+      "alignments",
+      "rna_structures"
+    ]
+  },
+  {
+    "id": "rhea",
+    "name": "Rhea",
+    "name_zh": "Rhea 生化反应知识库",
+    "description": "Expert-curated biochemical reactions using ChEBI chemical entities and balanced equations.",
+    "description_zh": "提供使用 ChEBI 化学实体和配平方程式表示的专家整理生化反应。",
+    "officialUrl": "https://www.rhea-db.org",
+    "categories": [
+      "rhea",
+      "rhea_reaction"
+    ],
+    "domains": [
+      "metabolomics",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "reactions",
+      "enzymes",
+      "compounds"
+    ]
+  },
+  {
+    "id": "rna3dhub",
+    "name": "RNA 3D Hub",
+    "name_zh": "RNA 三维结构资源中心",
+    "description": "Clustered RNA 3D structures, motifs and non-redundant structure datasets.",
+    "description_zh": "提供聚类的 RNA 三维结构、基序和非冗余结构数据集。",
+    "officialUrl": "https://rna.bgsu.edu/rna3dhub",
+    "categories": [
+      "rna3dhub"
+    ],
+    "domains": [
+      "transcriptomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rna_structures",
+      "motifs",
+      "structure_datasets"
+    ]
+  },
+  {
+    "id": "rnacentral",
+    "name": "RNAcentral",
+    "name_zh": "RNAcentral 非编码 RNA 序列数据库",
+    "description": "Integrated non-coding RNA sequences and genome mappings from expert RNA resources.",
+    "description_zh": "整合专业 RNA 资源的非编码 RNA 序列和基因组映射。",
+    "officialUrl": "https://rnacentral.org",
+    "categories": [
+      "rnacentral",
+      "rnacentral_genome"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "transcriptomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "rna",
+      "noncoding_rna",
+      "sequences",
+      "genome_mappings"
+    ]
+  },
+  {
+    "id": "rxnav-rxnorm",
+    "name": "RxNav / RxNorm",
+    "name_zh": "RxNav / RxNorm 药物命名平台",
+    "description": "Normalized clinical drug names, ingredients, relationships and drug-class navigation from NLM.",
+    "description_zh": "提供 NLM 标准化临床药物名称、成分、关系和药物分类导航。",
+    "officialUrl": "https://lhncbc.nlm.nih.gov/RxNav",
+    "categories": [
+      "rxnorm",
+      "rxnorm_extended",
+      "rxnav_nomenclature",
+      "rxclass"
+    ],
+    "domains": [
+      "drug_target",
+      "unclassified"
+    ],
+    "toolCount": 14,
+    "availableCount": 14,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "ingredients",
+      "terminologies",
+      "drug_classes"
+    ]
+  },
+  {
+    "id": "sabdab",
+    "name": "SAbDab",
+    "name_zh": "SAbDab 抗体结构数据库",
+    "description": "Consistently annotated antibody structures with sequence and numbering information.",
+    "description_zh": "提供一致注释的抗体结构及其序列和编号信息。",
+    "officialUrl": "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabdab",
+    "categories": [
+      "sabdab"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "antibodies",
+      "structures",
+      "sequences"
+    ]
+  },
+  {
+    "id": "sabio-rk",
+    "name": "SABIO-RK",
+    "name_zh": "SABIO-RK 生化反应动力学数据库",
+    "description": "Experimentally measured biochemical reaction kinetics and associated conditions.",
+    "description_zh": "提供实验测定的生化反应动力学及相关实验条件。",
+    "officialUrl": "https://sabiork.h-its.org",
+    "categories": [
+      "sabiork"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "enzyme_kinetics",
+      "reactions",
+      "experimental_conditions"
+    ]
+  },
+  {
+    "id": "sgd",
+    "name": "Saccharomyces Genome Database",
+    "name_zh": "酿酒酵母基因组数据库",
+    "description": "Budding-yeast genes, proteins, phenotypes, interactions and functional annotations.",
+    "description_zh": "提供酿酒酵母基因、蛋白质、表型、相互作用和功能注释。",
+    "officialUrl": "https://www.yeastgenome.org",
+    "categories": [
+      "sgd",
+      "sgd_protein"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "epigenomics",
+      "genomics",
+      "literature_evidence",
+      "pathways_networks",
+      "proteomics"
+    ],
+    "toolCount": 11,
+    "availableCount": 11,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "yeast_genes",
+      "proteins",
+      "phenotypes",
+      "interactions"
+    ]
+  },
+  {
+    "id": "sasbdb",
+    "name": "SASBDB",
+    "name_zh": "小角散射生物结构数据库",
+    "description": "Experimentally derived small-angle scattering curves and biomolecular structural models.",
+    "description_zh": "提供实验获得的小角散射曲线和生物分子结构模型。",
+    "officialUrl": "https://www.sasbdb.org",
+    "categories": [
+      "sasbdb"
+    ],
+    "domains": [
+      "literature_evidence",
+      "proteomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "small_angle_scattering",
+      "structures",
+      "experimental_data"
+    ]
+  },
+  {
+    "id": "scite",
+    "name": "scite",
+    "name_zh": "scite 智能引文平台",
+    "description": "Citation contexts and supporting, mentioning or contrasting classifications for scholarly publications.",
+    "description_zh": "提供学术出版物的引文上下文及支持、提及或反驳分类。",
+    "officialUrl": "https://scite.ai",
+    "categories": [
+      "scite"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 1,
+    "availableCount": 1,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "citations",
+      "citation_contexts",
+      "literature"
+    ]
+  },
+  {
+    "id": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "name_zh": "Semantic Scholar 学术搜索引擎",
+    "description": "AI-assisted scholarly search with paper metadata, citations and author information.",
+    "description_zh": "提供人工智能辅助的学术检索，以及论文元数据、引文和作者信息。",
+    "officialUrl": "https://www.semanticscholar.org",
+    "categories": [
+      "semantic_scholar",
+      "semantic_scholar_ext"
+    ],
+    "domains": [
+      "literature_evidence"
+    ],
+    "toolCount": 9,
+    "availableCount": 9,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "literature",
+      "citations",
+      "authors"
+    ]
+  },
+  {
+    "id": "sider",
+    "name": "SIDER",
+    "name_zh": "SIDER 药物副作用数据库",
+    "description": "Medicines, indications and side-effect associations extracted from drug-label information.",
+    "description_zh": "提供从药品标签信息提取的药物、适应症和副作用关联。",
+    "officialUrl": "https://sideeffects.embl.de",
+    "categories": [
+      "sider"
+    ],
+    "domains": [
+      "drug_target"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "drugs",
+      "side_effects",
+      "indications"
+    ]
+  },
+  {
+    "id": "signor",
+    "name": "SIGNOR",
+    "name_zh": "SIGNOR 信号网络资源",
+    "description": "Curated causal relationships and signaling interactions among biological entities.",
+    "description_zh": "提供经整理的生物实体之间因果关系和信号相互作用。",
+    "officialUrl": "https://signor.uniroma2.it",
+    "categories": [
+      "signor"
+    ],
+    "domains": [
+      "pathways_networks"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "signaling",
+      "causal_interactions",
+      "pathways"
+    ]
+  },
+  {
+    "id": "single-cell-portal",
+    "name": "Single Cell Portal",
+    "name_zh": "Single Cell Portal 单细胞数据平台",
+    "description": "Broad Institute studies, expression matrices and annotations for interactive single-cell exploration.",
+    "description_zh": "提供 Broad Institute 的单细胞研究、表达矩阵和交互探索注释。",
+    "officialUrl": "https://singlecell.broadinstitute.org/single_cell",
+    "categories": [
+      "single_cell_portal"
+    ],
+    "domains": [
+      "single_cell"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "single_cell",
+      "expression",
+      "studies"
+    ]
+  },
+  {
+    "id": "skempi",
+    "name": "SKEMPI",
+    "name_zh": "SKEMPI 蛋白互作突变能量数据库",
+    "description": "Experimentally measured thermodynamic effects of mutations on protein–protein interactions.",
+    "description_zh": "提供突变对蛋白质—蛋白质相互作用热力学效应的实验测量。",
+    "officialUrl": "https://life.bsc.es/pid/skempi2",
+    "categories": [
+      "skempi"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "binding_energetics",
+      "protein_interactions",
+      "mutations"
+    ]
+  },
+  {
+    "id": "stitch",
+    "name": "STITCH",
+    "name_zh": "STITCH 化学—蛋白质互作数据库",
+    "description": "Integrated chemical–protein interactions from experiments, databases and literature evidence.",
+    "description_zh": "整合实验、数据库和文献证据中的化学物质—蛋白质相互作用。",
+    "officialUrl": "https://stitch.embl.de",
+    "categories": [
+      "stitch"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "chemical_protein_interactions",
+      "compounds",
+      "proteins"
+    ]
+  },
+  {
+    "id": "string",
+    "name": "STRING",
+    "name_zh": "STRING 蛋白质互作数据库",
+    "description": "Known and predicted protein associations, functional enrichment and network annotations.",
+    "description_zh": "提供已知和预测的蛋白质关联、功能富集及网络注释。",
+    "officialUrl": "https://string-db.org",
+    "categories": [
+      "string_ext",
+      "string_network",
+      "ppi"
+    ],
+    "domains": [
+      "pathways_networks",
+      "transcriptomics",
+      "unclassified"
+    ],
+    "toolCount": 8,
+    "availableCount": 8,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "interactions",
+      "protein_networks",
+      "functional_annotations",
+      "enrichment"
+    ]
+  },
+  {
+    "id": "swiss-model",
+    "name": "SWISS-MODEL",
+    "name_zh": "SWISS-MODEL 蛋白质结构建模平台",
+    "description": "Protein structure models and template-based modeling resources with quality assessments.",
+    "description_zh": "提供蛋白质结构模型、基于模板的建模资源和质量评估。",
+    "officialUrl": "https://swissmodel.expasy.org",
+    "categories": [
+      "swissmodel"
+    ],
+    "domains": [
+      "proteomics",
+      "unclassified"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "structure_models",
+      "templates",
+      "quality_assessments"
+    ]
+  },
+  {
+    "id": "swisslipids",
+    "name": "SwissLipids",
+    "name_zh": "SwissLipids 脂质知识库",
+    "description": "Curated lipid structures, nomenclature and relationships to enzymes and biological processes.",
+    "description_zh": "提供经整理的脂质结构、命名及其与酶和生物过程的关系。",
+    "officialUrl": "https://www.swisslipids.org",
+    "categories": [
+      "swisslipids"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "lipids",
+      "structures",
+      "enzymes"
+    ]
+  },
+  {
+    "id": "tcia",
+    "name": "The Cancer Imaging Archive",
+    "name_zh": "癌症影像档案库",
+    "description": "Public cancer imaging collections linked to clinical and genomic context where available.",
+    "description_zh": "提供公共癌症影像合集，并在可用时关联临床和基因组背景。",
+    "officialUrl": "https://www.cancerimagingarchive.net",
+    "categories": [
+      "tcia"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 10,
+    "availableCount": 10,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "medical_images",
+      "cancer_imaging",
+      "collections"
+    ]
+  },
+  {
+    "id": "therasabdab",
+    "name": "Thera-SAbDab",
+    "name_zh": "Thera-SAbDab 治疗性抗体结构数据库",
+    "description": "Therapeutic antibodies linked to sequence, structural coverage and clinical development information.",
+    "description_zh": "提供治疗性抗体及其序列、结构覆盖和临床开发信息。",
+    "officialUrl": "https://opig.stats.ox.ac.uk/webapps/therasabdab",
+    "categories": [
+      "therasabdab"
+    ],
+    "domains": [
+      "proteomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "therapeutic_antibodies",
+      "structures",
+      "sequences"
+    ]
+  },
+  {
+    "id": "togoid",
+    "name": "TogoID",
+    "name_zh": "TogoID 生物数据库标识符转换平台",
+    "description": "Identifier relationships and conversion paths among life-science databases.",
+    "description_zh": "提供生命科学数据库之间的标识符关系和转换路径。",
+    "officialUrl": "https://togoid.dbcls.jp",
+    "categories": [
+      "togoid"
+    ],
+    "domains": [
+      "pathways_networks"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "identifier_mappings",
+      "cross_references",
+      "database_links"
+    ]
+  },
+  {
+    "id": "t3db",
+    "name": "Toxin and Toxin Target Database",
+    "name_zh": "毒素与毒素靶标数据库",
+    "description": "Detailed toxin records, targets, mechanisms and associated biological effects.",
+    "description_zh": "提供详细的毒素记录、靶标、作用机制和相关生物效应。",
+    "officialUrl": "https://www.t3db.org",
+    "categories": [
+      "t3db"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "toxins",
+      "targets",
+      "mechanisms"
+    ]
+  },
+  {
+    "id": "ucsc-cell-browser",
+    "name": "UCSC Cell Browser",
+    "name_zh": "UCSC 细胞浏览器",
+    "description": "Browsable single-cell datasets, cell annotations, marker genes and expression distributions.",
+    "description_zh": "提供可浏览的单细胞数据集、细胞注释、标志基因和表达分布。",
+    "officialUrl": "https://cells.ucsc.edu",
+    "categories": [
+      "ucsc_cell_browser"
+    ],
+    "domains": [
+      "single_cell",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "single_cell",
+      "expression",
+      "cell_annotations"
+    ]
+  },
+  {
+    "id": "ucsc-genome-browser",
+    "name": "UCSC Genome Browser",
+    "name_zh": "UCSC 基因组浏览器",
+    "description": "Reference genome annotations and comparative, regulatory and variation tracks at UC Santa Cruz.",
+    "description_zh": "提供加州大学圣克鲁兹分校的参考基因组注释及比较、调控和变异轨道。",
+    "officialUrl": "https://genome.ucsc.edu",
+    "categories": [
+      "ucsc_genome"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 4,
+    "availableCount": 4,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "genomes",
+      "annotations",
+      "regulatory_tracks",
+      "variation"
+    ]
+  },
+  {
+    "id": "umls",
+    "name": "UMLS",
+    "name_zh": "统一医学语言系统",
+    "description": "Biomedical vocabularies, concept identifiers and cross-terminology mappings from the US National Library of Medicine.",
+    "description_zh": "提供美国国家医学图书馆的生物医学词表、概念标识符和跨术语映射。",
+    "officialUrl": "https://www.nlm.nih.gov/research/umls/index.html",
+    "categories": [
+      "umls"
+    ],
+    "domains": [
+      "disease_phenotype"
+    ],
+    "toolCount": 5,
+    "availableCount": 0,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "terminologies",
+      "concepts",
+      "identifier_mappings"
+    ]
+  },
+  {
+    "id": "unibind",
+    "name": "UniBIND",
+    "name_zh": "UniBIND 转录因子结合位点数据库",
+    "description": "High-confidence direct transcription-factor binding sites inferred from uniform ChIP-seq analyses.",
+    "description_zh": "提供由统一 ChIP-seq 分析推断的高置信度直接转录因子结合位点。",
+    "officialUrl": "https://unibind.uio.no",
+    "categories": [
+      "unibind"
+    ],
+    "domains": [
+      "epigenomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "transcription_factors",
+      "binding_sites",
+      "chip_seq"
+    ]
+  },
+  {
+    "id": "unichem",
+    "name": "UniChem",
+    "name_zh": "UniChem 化学标识符整合平台",
+    "description": "Cross-references among chemical structure identifiers from many chemistry databases.",
+    "description_zh": "提供多个化学数据库之间基于化学结构的标识符交叉引用。",
+    "officialUrl": "https://www.ebi.ac.uk/unichem",
+    "categories": [
+      "unichem"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "compounds",
+      "identifier_mappings",
+      "structures"
+    ]
+  },
+  {
+    "id": "uniprot",
+    "name": "UniProt",
+    "name_zh": "UniProt 蛋白质知识库",
+    "description": "Protein sequences and functional annotations, including UniProtKB, UniRef clusters, UniParc, proteomes and identifier mapping.",
+    "description_zh": "提供蛋白质序列与功能注释，包括 UniProtKB、UniRef 聚类、UniParc、蛋白质组和标识符映射。",
+    "officialUrl": "https://www.uniprot.org",
+    "categories": [
+      "uniprot",
+      "ebi_proteins_ext",
+      "proteins_api",
+      "uniprot_ref",
+      "uniprot_idmapping",
+      "ebi_proteins_features",
+      "ebi_proteins_coordinates",
+      "ebi_proteins_interactions",
+      "ebi_proteins_epitope",
+      "uniparc",
+      "uniprot_locations",
+      "uniprot_taxonomy",
+      "uniref",
+      "uniprot_proteomes"
+    ],
+    "domains": [
+      "genomics",
+      "literature_evidence",
+      "proteomics",
+      "unclassified"
+    ],
+    "toolCount": 67,
+    "availableCount": 67,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "proteins",
+      "sequences",
+      "functional_annotations",
+      "proteomes",
+      "variants"
+    ]
+  },
+  {
+    "id": "unpaywall",
+    "name": "Unpaywall",
+    "name_zh": "Unpaywall 开放获取链接服务",
+    "description": "Open-access locations and availability status for scholarly works identified by DOI.",
+    "description_zh": "提供通过 DOI 标识的学术成果的开放获取位置和可用状态。",
+    "officialUrl": "https://unpaywall.org",
+    "categories": [
+      "unpaywall"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "open_access",
+      "full_text_links",
+      "dois"
+    ]
+  },
+  {
+    "id": "variantvalidator",
+    "name": "VariantValidator",
+    "name_zh": "VariantValidator 变异描述验证平台",
+    "description": "Validated and normalized variant descriptions mapped across reference sequences and genome builds.",
+    "description_zh": "提供经验证和标准化的变异描述，并映射至不同参考序列和基因组版本。",
+    "officialUrl": "https://variantvalidator.org",
+    "categories": [
+      "variant_validator"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 3,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "variants",
+      "hgvs",
+      "reference_sequences"
+    ]
+  },
+  {
+    "id": "vdjdb",
+    "name": "VDJdb",
+    "name_zh": "VDJdb T 细胞受体特异性数据库",
+    "description": "Curated T-cell receptor sequences paired with known antigen specificities.",
+    "description_zh": "提供经整理的 T 细胞受体序列及其已知抗原特异性。",
+    "officialUrl": "https://vdjdb.cdr3.net",
+    "categories": [
+      "vdjdb"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "tcr",
+      "antigen_specificity",
+      "sequences"
+    ]
+  },
+  {
+    "id": "veupathdb",
+    "name": "VEuPathDB",
+    "name_zh": "VEuPathDB 真核病原体数据库",
+    "description": "Integrated genomics and functional data for eukaryotic pathogens and related organisms.",
+    "description_zh": "整合真核病原体及相关生物的基因组和功能数据。",
+    "officialUrl": "https://veupathdb.org",
+    "categories": [
+      "veupathdb"
+    ],
+    "domains": [
+      "genomics",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 1,
+    "requiresCredentials": true,
+    "dataTypes": [
+      "pathogen_genomes",
+      "genes",
+      "functional_annotations"
+    ]
+  },
+  {
+    "id": "who-gho",
+    "name": "WHO Global Health Observatory",
+    "name_zh": "世界卫生组织全球健康观察站",
+    "description": "Global health indicators and country-level public-health statistics from the World Health Organization.",
+    "description_zh": "提供世界卫生组织的全球健康指标和国家层面公共卫生统计。",
+    "officialUrl": "https://www.who.int/data/gho",
+    "categories": [
+      "who_gho"
+    ],
+    "domains": [
+      "unclassified"
+    ],
+    "toolCount": 3,
+    "availableCount": 3,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "health_indicators",
+      "public_health",
+      "country_statistics"
+    ]
+  },
+  {
+    "id": "wikipathways",
+    "name": "WikiPathways",
+    "name_zh": "WikiPathways 开放通路库",
+    "description": "Community-curated biological pathway diagrams and linked molecular annotations.",
+    "description_zh": "提供社区共同整理的生物通路图及关联的分子注释。",
+    "officialUrl": "https://www.wikipathways.org",
+    "categories": [
+      "wikipathways",
+      "wikipathways_ext"
+    ],
+    "domains": [
+      "metabolomics",
+      "pathways_networks"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "pathways",
+      "genes",
+      "molecular_annotations"
+    ]
+  },
+  {
+    "id": "wormbase",
+    "name": "WormBase",
+    "name_zh": "WormBase 线虫数据库",
+    "description": "Caenorhabditis and related nematode genes, genomes, phenotypes and expression data.",
+    "description_zh": "提供秀丽隐杆线虫及相关线虫的基因、基因组、表型和表达数据。",
+    "officialUrl": "https://wormbase.org",
+    "categories": [
+      "wormbase"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 6,
+    "availableCount": 6,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "nematode_genes",
+      "genomes",
+      "phenotypes",
+      "expression"
+    ]
+  },
+  {
+    "id": "xenbase",
+    "name": "Xenbase",
+    "name_zh": "Xenbase 非洲爪蟾资源库",
+    "description": "Xenopus genes, genomes, expression, phenotypes and developmental biology annotations.",
+    "description_zh": "提供非洲爪蟾基因、基因组、表达、表型和发育生物学注释。",
+    "officialUrl": "https://www.xenbase.org",
+    "categories": [
+      "xenbase"
+    ],
+    "domains": [
+      "genomics"
+    ],
+    "toolCount": 2,
+    "availableCount": 2,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "xenopus_genes",
+      "expression",
+      "phenotypes",
+      "development"
+    ]
+  },
+  {
+    "id": "zfin",
+    "name": "Zebrafish Information Network",
+    "name_zh": "斑马鱼信息网络",
+    "description": "Zebrafish genes, alleles, expression, phenotypes and orthology relationships.",
+    "description_zh": "提供斑马鱼基因、等位基因、表达、表型和同源关系。",
+    "officialUrl": "https://zfin.org",
+    "categories": [
+      "zfin"
+    ],
+    "domains": [
+      "disease_phenotype",
+      "genomics"
+    ],
+    "toolCount": 7,
+    "availableCount": 7,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "zebrafish_genes",
+      "alleles",
+      "expression",
+      "phenotypes"
+    ]
+  },
+  {
+    "id": "zenodo",
+    "name": "Zenodo",
+    "name_zh": "Zenodo 开放科研仓储",
+    "description": "Open research outputs including datasets, software, publications, files and license metadata.",
+    "description_zh": "提供开放研究成果，包括数据集、软件、论文、文件和许可证元数据。",
+    "officialUrl": "https://zenodo.org",
+    "categories": [
+      "zenodo"
+    ],
+    "domains": [
+      "literature_evidence",
+      "unclassified"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "datasets",
+      "software",
+      "publications",
+      "files"
+    ]
+  },
+  {
+    "id": "zinc",
+    "name": "ZINC",
+    "name_zh": "ZINC 可采购化合物数据库",
+    "description": "Commercially available compounds with structures and properties for virtual screening.",
+    "description_zh": "提供用于虚拟筛选的可采购化合物及其结构和性质。",
+    "officialUrl": "https://zinc.docking.org",
+    "categories": [
+      "zinc"
+    ],
+    "domains": [
+      "drug_target"
+    ],
+    "toolCount": 5,
+    "availableCount": 5,
+    "requiresCredentials": false,
+    "dataTypes": [
+      "compounds",
+      "structures",
+      "purchasability"
+    ]
+  }
+]
