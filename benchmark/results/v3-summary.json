@@ -1,0 +1,479 @@
+{
+  "generatedAt": "2026-12-19T04:13:34.836Z",
+  "taskCount": 500,
+  "splitCounts": {
+    "dev": 350,
+    "frozen": 150
+  },
+  "langCounts": {
+    "en": 250,
+    "zh": 250,
+    "mixed": 0
+  },
+  "semanticBuild": {
+    "indexPath": "<BIOWORKBENCH_ROOT>/data/embeddings/index.json",
+    "note": "e5-small q8，3179×384，持久化索引（构建/内存见 artifacts/embedding-eval.json）"
+  },
+  "modes": [
+    {
+      "mode": "A-native-find_tools",
+      "overall": {
+        "count": 500,
+        "recall5": 0.348,
+        "recall10": 0.417,
+        "precision5": 0.187,
+        "mrr": 0.462,
+        "ndcg": 0.379,
+        "unsuitableInTopK": 0.218,
+        "zeroRecallRate": 0.272,
+        "latencyP50": 4,
+        "latencyP95": 6
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.417,
+        "recall10": 0.483,
+        "precision5": 0.197,
+        "mrr": 0.53,
+        "ndcg": 0.445,
+        "unsuitableInTopK": 0.227,
+        "zeroRecallRate": 0.26,
+        "latencyP50": 4,
+        "latencyP95": 6
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.319,
+        "recall10": 0.388,
+        "precision5": 0.182,
+        "mrr": 0.433,
+        "ndcg": 0.351,
+        "unsuitableInTopK": 0.214,
+        "zeroRecallRate": 0.277,
+        "latencyP50": 4,
+        "latencyP95": 6
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.476,
+          "recall10": 0.552,
+          "precision5": 0.258,
+          "mrr": 0.629,
+          "ndcg": 0.523,
+          "unsuitableInTopK": 0.324,
+          "zeroRecallRate": 0.1,
+          "latencyP50": 5,
+          "latencyP95": 7
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.221,
+          "recall10": 0.282,
+          "precision5": 0.115,
+          "mrr": 0.294,
+          "ndcg": 0.236,
+          "unsuitableInTopK": 0.112,
+          "zeroRecallRate": 0.444,
+          "latencyP50": 3,
+          "latencyP95": 4
+        }
+      }
+    },
+    {
+      "mode": "B-v0.2",
+      "overall": {
+        "count": 500,
+        "recall5": 0.287,
+        "recall10": 0.363,
+        "precision5": 0.16,
+        "mrr": 0.379,
+        "ndcg": 0.32,
+        "unsuitableInTopK": 0.204,
+        "zeroRecallRate": 0.318,
+        "latencyP50": 4,
+        "latencyP95": 12
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.362,
+        "recall10": 0.431,
+        "precision5": 0.173,
+        "mrr": 0.455,
+        "ndcg": 0.382,
+        "unsuitableInTopK": 0.253,
+        "zeroRecallRate": 0.293,
+        "latencyP50": 4,
+        "latencyP95": 10
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.255,
+        "recall10": 0.334,
+        "precision5": 0.154,
+        "mrr": 0.346,
+        "ndcg": 0.293,
+        "unsuitableInTopK": 0.183,
+        "zeroRecallRate": 0.329,
+        "latencyP50": 4,
+        "latencyP95": 13
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.387,
+          "recall10": 0.474,
+          "precision5": 0.217,
+          "mrr": 0.537,
+          "ndcg": 0.443,
+          "unsuitableInTopK": 0.276,
+          "zeroRecallRate": 0.152,
+          "latencyP50": 6,
+          "latencyP95": 14
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.187,
+          "recall10": 0.253,
+          "precision5": 0.103,
+          "mrr": 0.221,
+          "ndcg": 0.197,
+          "unsuitableInTopK": 0.132,
+          "zeroRecallRate": 0.484,
+          "latencyP50": 3,
+          "latencyP95": 7
+        }
+      }
+    },
+    {
+      "mode": "C-metadata-bm25",
+      "overall": {
+        "count": 500,
+        "recall5": 0.417,
+        "recall10": 0.519,
+        "precision5": 0.232,
+        "mrr": 0.555,
+        "ndcg": 0.465,
+        "unsuitableInTopK": 0.298,
+        "zeroRecallRate": 0.134,
+        "latencyP50": 9,
+        "latencyP95": 17
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.486,
+        "recall10": 0.583,
+        "precision5": 0.239,
+        "mrr": 0.623,
+        "ndcg": 0.523,
+        "unsuitableInTopK": 0.347,
+        "zeroRecallRate": 0.107,
+        "latencyP50": 9,
+        "latencyP95": 17
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.388,
+        "recall10": 0.491,
+        "precision5": 0.229,
+        "mrr": 0.525,
+        "ndcg": 0.44,
+        "unsuitableInTopK": 0.277,
+        "zeroRecallRate": 0.146,
+        "latencyP50": 9,
+        "latencyP95": 17
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.453,
+          "recall10": 0.553,
+          "precision5": 0.253,
+          "mrr": 0.606,
+          "ndcg": 0.507,
+          "unsuitableInTopK": 0.284,
+          "zeroRecallRate": 0.112,
+          "latencyP50": 6,
+          "latencyP95": 7
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.381,
+          "recall10": 0.485,
+          "precision5": 0.21,
+          "mrr": 0.503,
+          "ndcg": 0.422,
+          "unsuitableInTopK": 0.312,
+          "zeroRecallRate": 0.156,
+          "latencyP50": 14,
+          "latencyP95": 18
+        }
+      }
+    },
+    {
+      "mode": "D-pure-vector",
+      "overall": {
+        "count": 500,
+        "recall5": 0.327,
+        "recall10": 0.391,
+        "precision5": 0.17,
+        "mrr": 0.448,
+        "ndcg": 0.368,
+        "unsuitableInTopK": 0.18,
+        "zeroRecallRate": 0.27,
+        "latencyP50": 6,
+        "latencyP95": 9
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.408,
+        "recall10": 0.454,
+        "precision5": 0.18,
+        "mrr": 0.496,
+        "ndcg": 0.424,
+        "unsuitableInTopK": 0.22,
+        "zeroRecallRate": 0.28,
+        "latencyP50": 6,
+        "latencyP95": 9
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.293,
+        "recall10": 0.363,
+        "precision5": 0.166,
+        "mrr": 0.428,
+        "ndcg": 0.344,
+        "unsuitableInTopK": 0.163,
+        "zeroRecallRate": 0.266,
+        "latencyP50": 6,
+        "latencyP95": 9
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.473,
+          "recall10": 0.538,
+          "precision5": 0.254,
+          "mrr": 0.648,
+          "ndcg": 0.528,
+          "unsuitableInTopK": 0.26,
+          "zeroRecallRate": 0.084,
+          "latencyP50": 6,
+          "latencyP95": 9
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.181,
+          "recall10": 0.243,
+          "precision5": 0.086,
+          "mrr": 0.248,
+          "ndcg": 0.208,
+          "unsuitableInTopK": 0.1,
+          "zeroRecallRate": 0.456,
+          "latencyP50": 6,
+          "latencyP95": 9
+        }
+      }
+    },
+    {
+      "mode": "E-bm25-vector",
+      "overall": {
+        "count": 500,
+        "recall5": 0.43,
+        "recall10": 0.526,
+        "precision5": 0.232,
+        "mrr": 0.574,
+        "ndcg": 0.482,
+        "unsuitableInTopK": 0.266,
+        "zeroRecallRate": 0.11,
+        "latencyP50": 17,
+        "latencyP95": 26
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.504,
+        "recall10": 0.598,
+        "precision5": 0.241,
+        "mrr": 0.637,
+        "ndcg": 0.547,
+        "unsuitableInTopK": 0.32,
+        "zeroRecallRate": 0.093,
+        "latencyP50": 17,
+        "latencyP95": 26
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.397,
+        "recall10": 0.495,
+        "precision5": 0.228,
+        "mrr": 0.547,
+        "ndcg": 0.454,
+        "unsuitableInTopK": 0.243,
+        "zeroRecallRate": 0.117,
+        "latencyP50": 18,
+        "latencyP95": 26
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.51,
+          "recall10": 0.599,
+          "precision5": 0.279,
+          "mrr": 0.677,
+          "ndcg": 0.568,
+          "unsuitableInTopK": 0.3,
+          "zeroRecallRate": 0.052,
+          "latencyP50": 13,
+          "latencyP95": 18
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.35,
+          "recall10": 0.452,
+          "precision5": 0.185,
+          "mrr": 0.471,
+          "ndcg": 0.396,
+          "unsuitableInTopK": 0.232,
+          "zeroRecallRate": 0.168,
+          "latencyP50": 21,
+          "latencyP95": 29
+        }
+      }
+    },
+    {
+      "mode": "F-hybrid-reranker",
+      "overall": {
+        "count": 500,
+        "recall5": 0.348,
+        "recall10": 0.468,
+        "precision5": 0.192,
+        "mrr": 0.435,
+        "ndcg": 0.383,
+        "unsuitableInTopK": 0.3,
+        "zeroRecallRate": 0.162,
+        "latencyP50": 17,
+        "latencyP95": 25
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.398,
+        "recall10": 0.516,
+        "precision5": 0.199,
+        "mrr": 0.449,
+        "ndcg": 0.409,
+        "unsuitableInTopK": 0.32,
+        "zeroRecallRate": 0.193,
+        "latencyP50": 17,
+        "latencyP95": 25
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.327,
+        "recall10": 0.448,
+        "precision5": 0.189,
+        "mrr": 0.428,
+        "ndcg": 0.372,
+        "unsuitableInTopK": 0.291,
+        "zeroRecallRate": 0.149,
+        "latencyP50": 18,
+        "latencyP95": 26
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.348,
+          "recall10": 0.483,
+          "precision5": 0.194,
+          "mrr": 0.407,
+          "ndcg": 0.378,
+          "unsuitableInTopK": 0.296,
+          "zeroRecallRate": 0.144,
+          "latencyP50": 13,
+          "latencyP95": 18
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.348,
+          "recall10": 0.453,
+          "precision5": 0.19,
+          "mrr": 0.462,
+          "ndcg": 0.387,
+          "unsuitableInTopK": 0.304,
+          "zeroRecallRate": 0.18,
+          "latencyP50": 21,
+          "latencyP95": 27
+        }
+      }
+    },
+    {
+      "mode": "G-domain-aware",
+      "overall": {
+        "count": 500,
+        "recall5": 0.348,
+        "recall10": 0.468,
+        "precision5": 0.192,
+        "mrr": 0.435,
+        "ndcg": 0.383,
+        "unsuitableInTopK": 0.3,
+        "zeroRecallRate": 0.162,
+        "latencyP50": 17,
+        "latencyP95": 26
+      },
+      "frozen": {
+        "count": 150,
+        "recall5": 0.398,
+        "recall10": 0.516,
+        "precision5": 0.199,
+        "mrr": 0.449,
+        "ndcg": 0.409,
+        "unsuitableInTopK": 0.32,
+        "zeroRecallRate": 0.193,
+        "latencyP50": 17,
+        "latencyP95": 25
+      },
+      "dev": {
+        "count": 350,
+        "recall5": 0.327,
+        "recall10": 0.448,
+        "precision5": 0.189,
+        "mrr": 0.428,
+        "ndcg": 0.372,
+        "unsuitableInTopK": 0.291,
+        "zeroRecallRate": 0.149,
+        "latencyP50": 17,
+        "latencyP95": 26
+      },
+      "byLang": {
+        "en": {
+          "count": 250,
+          "recall5": 0.348,
+          "recall10": 0.483,
+          "precision5": 0.194,
+          "mrr": 0.407,
+          "ndcg": 0.378,
+          "unsuitableInTopK": 0.296,
+          "zeroRecallRate": 0.144,
+          "latencyP50": 13,
+          "latencyP95": 18
+        },
+        "zh": {
+          "count": 250,
+          "recall5": 0.348,
+          "recall10": 0.453,
+          "precision5": 0.19,
+          "mrr": 0.462,
+          "ndcg": 0.387,
+          "unsuitableInTopK": 0.304,
+          "zeroRecallRate": 0.18,
+          "latencyP50": 21,
+          "latencyP95": 27
+        }
+      }
+    }
+  ],
+  "methodology": {
+    "relevance": "graded（relevance 2/1）；recall=topK 命中相关比例；nDCG 分级；zeroRecall=有相关但 top10 零命中；负样本 unsuitableInTopK。冻结集不用于调参。",
+    "realModel": "真实 Agent 对照见 artifacts/model-comparison.json",
+    "tokenCost": "见 artifacts/token-measurement.json（真实会话）"
+  }
+}

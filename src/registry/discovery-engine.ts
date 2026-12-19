@@ -26,7 +26,7 @@ export interface DiscoveryResult {
 
 interface SemanticProvider {
   available: () => boolean
-  search: (query: string, limit: number) => { name: string; score: number }[]
+  search: (query: string, limit: number) => Promise<{ name: string; score: number }[]>
 }
 
 const CN = JSON.parse(readFileSync(fileURLToPath(new URL('../../data/cn-concepts.json', import.meta.url)), 'utf8')) as Record<string, { en: string[]; domains: string[] }>
@@ -83,7 +83,7 @@ function segmentQuery(query: string): { cnTerms: string[]; enTerms: string[]; cn
 }
 
 export class DiscoveryEngine {
-  private docs = new Map<string, { name: Map<string, number>; desc: Map<string, number>; cat: Map<string, number>; len: number }>()
+  private docs = new Map<string, { name: Map<string, number>; kw: Map<string, number>; desc: Map<string, number>; cat: Map<string, number>; len: number }>()
   private df = new Map<string, number>()
   private N = 0
   private avgLen = 0
@@ -95,19 +95,35 @@ export class DiscoveryEngine {
     this.N = tools.length
     let totalLen = 0
     for (const tool of tools) {
-      const name = this.tf(this.tokenizeField(tool.name.replace(/_/g, ' ')))
-      const desc = this.tf(this.tokenizeField(tool.description))
-      const cat = this.tf(this.tokenizeField((tool.category ?? '') + ' ' + tool.domains.join(' ')))
-      const len = [...name.values()].reduce((a, b) => a + b, 0) + [...desc.values()].reduce((a, b) => a + b, 0)
-      this.docs.set(tool.name, { name, desc, cat, len })
+      // 名称：原始 ID + 英文显示名 + 别名（权威匹配，权重最高）
+      const name = this.tf(this.tokenizeField([tool.name.replace(/_/g, ' '), tool.nameEn, ...(tool.aliases ?? [])].filter(Boolean).join(' ')))
+      // 关键词：中英关键词 + 中文显示名（跨语言直接命中）
+      const kw = this.tf(this.tokenizeField([...(tool.keywordsEn ?? []), ...(tool.keywordsZh ?? []), tool.nameZh].filter(Boolean).join(' ')))
+      // 描述：原始英文描述 + 中英摘要
+      const desc = this.tf(this.tokenizeField([tool.description, tool.summaryEn, tool.summaryZh].filter(Boolean).join(' ')))
+      // 类目：category + 领域 + 子领域 + 数据源
+      const cat = this.tf(this.tokenizeField([tool.category, ...tool.domains, tool.subdomain, tool.source].filter(Boolean).join(' ')))
+      const len = [...name.values(), ...kw.values(), ...desc.values()].reduce((a, b) => a + b, 0)
+      this.docs.set(tool.name, { name, kw, desc, cat, len })
       totalLen += len
-      for (const term of new Set([...name.keys(), ...desc.keys(), ...cat.keys()])) this.df.set(term, (this.df.get(term) ?? 0) + 1)
+      for (const term of new Set([...name.keys(), ...kw.keys(), ...desc.keys(), ...cat.keys()])) this.df.set(term, (this.df.get(term) ?? 0) + 1)
     }
     this.avgLen = totalLen / Math.max(this.N, 1)
   }
 
+  /** 中英混合分词：英文/数字小写词 token；中文整词（2-6 字）+ bigram（保证查询 bigram 命中元数据整词）。 */
   private tokenizeField(text: string): string[] {
-    return text.toLowerCase().split(/[^a-z0-9_一-鿿]+/).filter(t => t.length >= 2 && !STOP.has(t))
+    const out: string[] = []
+    for (const raw of text.toLowerCase().split(/[^a-z0-9_一-鿿]+/)) {
+      if (!raw) continue
+      if (/^[一-鿿]+$/.test(raw)) {
+        if (raw.length >= 2 && raw.length <= 6 && !STOP.has(raw)) out.push(raw)
+        for (let i = 0; i + 2 <= raw.length; i++) out.push(raw.slice(i, i + 2))
+      } else if (raw.length >= 2 && !STOP.has(raw)) {
+        out.push(raw)
+      }
+    }
+    return out
   }
   private tf(tokens: string[]): Map<string, number> { const m = new Map<string, number>(); for (const t of tokens) m.set(t, (m.get(t) ?? 0) + 1); return m }
   private idf(term: string): number { const df = this.df.get(term) ?? 0; return Math.log(1 + (this.N - df + 0.5) / (df + 0.5)) }
@@ -121,7 +137,7 @@ export class DiscoveryEngine {
     for (const { term, weight } of terms) {
       const idf = this.idf(term)
       let fs = 0
-      for (const [fieldMap, fw] of [[doc.name, 4], [doc.cat, 2], [doc.desc, 1]] as [Map<string, number>, number][]) {
+      for (const [fieldMap, fw] of [[doc.name, 4], [doc.kw, 3], [doc.cat, 2], [doc.desc, 1]] as [Map<string, number>, number][]) {
         const tf = fieldMap.get(term) ?? 0
         if (tf > 0) fs += fw * idf * (tf * (this.k1 + 1)) / (tf + this.k1 * norm)
       }
@@ -130,8 +146,12 @@ export class DiscoveryEngine {
     return { score, matched }
   }
 
-  discover(query: string, options: { limit?: number; domains?: string[]; includeUnavailable?: boolean } = {}): DiscoveryResult {
+  async discover(query: string, options: { limit?: number; domains?: string[]; includeUnavailable?: boolean; channels?: { keyword?: boolean; domain?: boolean; semantic?: boolean }; rerank?: boolean } = {}): Promise<DiscoveryResult> {
     const limit = Math.min(Math.max(options.limit ?? 10, 1), 100)
+    const useKeyword = options.channels?.keyword !== false
+    const useDomain = options.channels?.domain !== false
+    const useSemantic = options.channels?.semantic !== false
+    const doRerank = options.rerank !== false
     const intent = detectIntent(query)
     const species = extractSpecies(query)
     const identifiers = extractIdentifiers(query)
@@ -144,6 +164,8 @@ export class DiscoveryEngine {
     for (const t of enTerms) push(t, 1)
     for (const t of cnTerms) push(t, 0.7)
     for (const id of identifiers) push(id, 1.5)
+    // 中文表层 token（整词 + bigram）：直接命中中文名/中文关键词/中文摘要，与英文扩展互补
+    for (const t of this.tokenizeField(query)) if (/[一-鿿]/.test(t)) push(t, 0.6)
 
     // 领域软路由（非硬过滤）：命中的领域
     const routedDomains = new Set<string>()
@@ -160,18 +182,21 @@ export class DiscoveryEngine {
 
     // 通道 A：关键词 BM25（全量）
     const keywordRanked: { name: string; score: number; matched: string[] }[] = []
-    for (const tool of this.catalog.all()) {
-      const { score, matched } = this.bm25(tool.name, terms)
-      if (score > 0) keywordRanked.push({ name: tool.name, score, matched })
+    if (useKeyword) {
+      for (const tool of this.catalog.all()) {
+        const { score, matched } = this.bm25(tool.name, terms)
+        if (score > 0) keywordRanked.push({ name: tool.name, score, matched })
+      }
+      keywordRanked.sort((a, b) => b.score - a.score)
     }
-    keywordRanked.sort((a, b) => b.score - a.score)
 
-    // 通道 B：领域（软）——路由领域内的工具按可用性+目录相关度排序
+    // 通道 B：领域（软）——路由领域内的工具，按"领域命中数 × 可用性 × 关键词相关度"排序（有区分度，非同分灌水）
+    const kwScoreOf = new Map<string, number>(keywordRanked.map(k => [k.name, k.score]))
     const domainRanked: { name: string; score: number }[] = []
-    if (routedDomains.size) {
+    if (useDomain && routedDomains.size) {
       for (const tool of this.catalog.all()) {
         const hit = tool.domains.filter(d => routedDomains.has(d)).length
-        if (hit > 0) domainRanked.push({ name: tool.name, score: hit * (tool.available ? 1 : 0.3) })
+        if (hit > 0) domainRanked.push({ name: tool.name, score: hit * (tool.available ? 1 : 0.3) * (1 + (kwScoreOf.get(tool.name) ?? 0)) })
       }
       domainRanked.sort((a, b) => b.score - a.score)
     }
@@ -179,8 +204,8 @@ export class DiscoveryEngine {
     // 通道 C：语义（可选，可降级）
     let semanticRanked: { name: string; score: number }[] = []
     const semanticAvailable = Boolean(this.semantic?.available?.())
-    if (semanticAvailable && this.semantic) {
-      try { semanticRanked = this.semantic.search(query, 50) } catch { semanticRanked = [] }
+    if (useSemantic && semanticAvailable && this.semantic) {
+      try { semanticRanked = await this.semantic.search(query, 50) } catch { semanticRanked = [] }
     }
 
     // RRF 融合
@@ -208,6 +233,10 @@ export class DiscoveryEngine {
     for (const [name, f] of fused) {
       const tool = this.catalog.get(name)
       if (!tool) continue
+      if (!doRerank) {
+        candidates.push({ tool, score: f.score, channels: [...f.channels], reasons: [...f.channels], risks: [], confidence: 'low' })
+        continue
+      }
       let score = f.score
       const reasons = [...f.channels]
       const risks: string[] = []
@@ -215,15 +244,26 @@ export class DiscoveryEngine {
       const nameLower = tool.name.toLowerCase()
       const descLower = (tool.description ?? '').toLowerCase()
 
-      if (intent === 'known_structure_retrieval') {
-        if (STRUCTURE_DB.some(s => catLower.includes(s)) || nameLower.includes('pdb') || nameLower.includes('rcsb')) { score *= 1.6; reasons.push('known-structure-db') }
-        if (NEURO.some(s => catLower.includes(s))) { score *= 0.2; risks.push('not-molecular-structure') }
-        if (STRUCTURE_PRED.some(s => catLower.includes(s) || nameLower.includes(s)) || descLower.includes('predict')) { score *= 0.5; risks.push('prediction-not-retrieval') }
-      } else if (intent === 'structure_prediction') {
-        if (STRUCTURE_PRED.some(s => catLower.includes(s) || nameLower.includes(s)) || descLower.includes('predict')) { score *= 1.5; reasons.push('prediction-capable') }
+      // 显式数据库/工具名命中：查询点名某数据库/工具时，其同族工具应显著靠前（通用规则）
+      const GENERIC_BRAND = new Set(['get', 'search', 'fetch', 'query', 'list', 'compute', 'find', 'retrieve', 'download', 'convert', 'predict', 'analyze'])
+      const brand = (tool.name.split('_')[0] ?? '').toLowerCase()
+      const sourceSegs = (tool.source ?? tool.category ?? '').toLowerCase().split(/[^a-z0-9]+/)
+      const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      if (lowerQuery.includes(nameLower)) { score *= 1.6; reasons.push('explicit-tool-name') }
+      else if ((brand.length >= 4 && !GENERIC_BRAND.has(brand) && new RegExp(`\\b${escapeRe(brand)}\\b`, 'i').test(query))
+        || sourceSegs.some(seg => seg.length >= 4 && !GENERIC_BRAND.has(seg) && lowerQuery.includes(seg))) {
+        score *= 1.18; reasons.push('explicit-db-match')
       }
-      if (species.includes('human') && PATHOGEN.some(s => catLower.includes(s) || descLower.includes(s))) { score *= 0.35; risks.push('pathogen-scope-mismatch') }
-      if (species.includes('human') && (descLower.includes('human') || descLower.includes('homo sapiens'))) { score *= 1.08; reasons.push('species-human') }
+
+      if (intent === 'known_structure_retrieval') {
+        if (STRUCTURE_DB.some(s => catLower.includes(s)) || nameLower.includes('pdb') || nameLower.includes('rcsb')) { score *= 1.2; reasons.push('known-structure-db') }
+        if (NEURO.some(s => catLower.includes(s))) { score *= 0.6; risks.push('not-molecular-structure') }
+        if (STRUCTURE_PRED.some(s => catLower.includes(s) || nameLower.includes(s)) || descLower.includes('predict')) { score *= 0.75; risks.push('prediction-not-retrieval') }
+      } else if (intent === 'structure_prediction') {
+        if (STRUCTURE_PRED.some(s => catLower.includes(s) || nameLower.includes(s)) || descLower.includes('predict')) { score *= 1.2; reasons.push('prediction-capable') }
+      }
+      if (species.includes('human') && PATHOGEN.some(s => catLower.includes(s) || descLower.includes(s))) { score *= 0.6; risks.push('pathogen-scope-mismatch') }
+      if (species.includes('human') && (descLower.includes('human') || descLower.includes('homo sapiens'))) { score *= 1.05; reasons.push('species-human') }
       if (identifiers.length && identifiers.some(g => nameLower.includes(g.toLowerCase()) || descLower.includes(g.toLowerCase()))) { score *= 1.2; reasons.push('entity-match') }
       if (!tool.available) { if (!options.includeUnavailable) { score *= 0.1; risks.push('unavailable-backend') } }
       if (tool.gated) { score *= 0.85; risks.push(`requires-credentials:${tool.required_api_keys.join(',')}`) }

@@ -1,0 +1,10 @@
+{
+  "status": "running",
+  "model": "deepseek-chat",
+  "total": 3179,
+  "llmRefined": 2700,
+  "ruleOnly": 479,
+  "failedTools": 120,
+  "lastError": null,
+  "note": "Unrefined records retain the complete deterministic baseline."
+}

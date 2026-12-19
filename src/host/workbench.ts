@@ -62,12 +62,12 @@ export function createWorkbenchRoutes(
 
   return [
     // 检索 2.0：意图/实体/物种 + 可解释候选 + 可用性
-    route('search2', (_req, url) => {
+    route('search2', async (_req, url) => {
       const task = url.searchParams.get('task') ?? ''
       const limit = Number(url.searchParams.get('limit') ?? settings.candidateLimit)
       const domains = url.searchParams.getAll('domain')
       // v0.3 统一走 Discovery Engine（中文/领域软路由/可降级语义/可解释）
-      const result = discovery.discover(task, { limit, domains: domains.length ? domains : undefined })
+      const result = await discovery.discover(task, { limit, domains: domains.length ? domains : undefined })
       return {
         intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
         total: result.candidates.length,
@@ -75,6 +75,10 @@ export function createWorkbenchRoutes(
         candidates: result.candidates.map(c => ({
           name: c.tool.name, description: c.tool.description.slice(0, 240), domains: c.tool.domains,
           category: c.tool.category, gated: c.tool.gated, available: c.tool.available,
+          // 本地化显示：中文名/英文名/中英摘要/别名/来源/子领域
+          nameZh: c.tool.nameZh ?? null, nameEn: c.tool.nameEn ?? null,
+          summaryZh: c.tool.summaryZh ?? null, summaryEn: c.tool.summaryEn ?? null,
+          aliases: c.tool.aliases ?? [], source: c.tool.source ?? c.tool.category, subdomain: c.tool.subdomain ?? null,
           availability: availabilityLabel(availOf(c.tool)),
           score: +c.score.toFixed(4), reasons: c.reasons, risks: c.risks, channels: c.channels, confidence: c.confidence,
         })),

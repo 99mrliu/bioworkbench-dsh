@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import type { HostContext, ToolDefinition, FetchRoute, ToolRunContext } from './dsh-host.js'
-import { Catalog, type CatalogIndex } from '../registry/catalog.js'
+import { Catalog, enrichIndex, type CatalogIndex, type ToolMetadata } from '../registry/catalog.js'
 import { ToolUniverseAdapter, defaultAdapterConfig, type AdapterConfig } from '../adapter/tooluniverse.js'
 import { ToolLoader, ActivityLog, defaultLoaderConfig, type SchemaRecord } from '../runtime/loader.js'
 import { discover, routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
@@ -18,6 +18,9 @@ const loopback = /^(?:127\.0\.0\.1|localhost|\[::1\])(?::\d+)?$/i
 
 const dataUrl = (file: string) => fileURLToPath(new URL(`../../data/${file}`, import.meta.url))
 const catalogIndex: CatalogIndex = JSON.parse(readFileSync(dataUrl('catalog-index.json'), 'utf8'))
+let toolMetadata: ToolMetadata[] | null = null
+try { toolMetadata = JSON.parse(readFileSync(dataUrl('metadata/tools.json'), 'utf8')) } catch { /* 无增强元数据时降级 */ }
+const enrichedIndex = enrichIndex(catalogIndex, toolMetadata)
 const schemas: Record<string, SchemaRecord> = JSON.parse(readFileSync(dataUrl('catalog-schemas.json'), 'utf8'))
 
 const textOutput = {
@@ -39,7 +42,7 @@ interface Settings {
 }
 
 export function apply(ctx: HostContext): void {
-  const catalog = new Catalog(catalogIndex)
+  const catalog = new Catalog(enrichedIndex)
   const activity = new ActivityLog()
   const settings: Settings = {
     backend: { ...defaultAdapterConfig },
@@ -52,8 +55,22 @@ export function apply(ctx: HostContext): void {
   const loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
   const store = new PluginStore()
   const engine = new SearchEngineV2(catalog)
+  // 语义通道：本地 e5-small 向量索引，首次语义查询才加载模型；索引/模型缺失自动降级为关键词+领域。
+  const semanticIndexPath = fileURLToPath(new URL('../../data/embeddings/index.json', import.meta.url))
+  let semanticRetrieverPromise: Promise<any> | null = null
+  const semanticProvider = {
+    available: () => { try { return readFileSync(semanticIndexPath).length > 0 } catch { return false } },
+    search: async (query: string, limit: number) => {
+      try {
+        semanticRetrieverPromise ??= import('../registry/semantic.js').then(m => new m.SemanticRetriever({ indexPath: semanticIndexPath }))
+        const retriever = await semanticRetrieverPromise
+        const hits = await retriever.search(query, { limit })
+        return (hits ?? []).map((h: any) => ({ name: h.name, score: h.score }))
+      } catch { return [] }
+    },
+  }
   // v0.3 统一 Discovery Engine：所有 UI/Agent 检索入口共用（含中文、领域软路由、可降级语义）。
-  const discovery = new DiscoveryEngine(catalog)
+  const discovery = new DiscoveryEngine(catalog, semanticProvider)
 
   const rebuildAdapter = () => {
     loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
@@ -110,7 +127,7 @@ export function apply(ctx: HostContext): void {
       output: textOutput,
       async execute(args: { task: string; domains?: string[]; limit?: number }) {
         const task = String(args.task ?? '')
-        const result = discovery.discover(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
+        const result = await discovery.discover(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
         return textResult({
           intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
           total: result.candidates.length,

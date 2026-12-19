@@ -10,6 +10,59 @@ export interface CatalogTool {
   timeout: number | null
   has_parameter: boolean
   available: boolean
+  // 增强元数据（可选，来自 data/metadata/tools.json，不可变原始 name 不变）
+  nameZh?: string
+  nameEn?: string
+  summaryZh?: string
+  summaryEn?: string
+  keywordsEn?: string[]
+  keywordsZh?: string[]
+  aliases?: string[]
+  subdomain?: string
+  source?: string
+  functionType?: string
+  intents?: string[]
+  entityTypes?: string[]
+  species?: string[]
+  generatedBy?: string
+}
+
+/** 全量增强元数据记录（data/metadata/tools.json 的单条）。 */
+export interface ToolMetadata {
+  id: string
+  nameZh?: string
+  nameEn?: string
+  summaryZh?: string
+  summaryEn?: string
+  keywordsEn?: string[]
+  keywordsZh?: string[]
+  aliases?: string[]
+  subdomain?: string
+  source?: string
+  functionType?: string
+  intents?: string[]
+  entityTypes?: string[]
+  species?: string[]
+  generatedBy?: string
+}
+
+/** 将增强元数据按不可变原始 id 并入目录索引；不改变原始 name/description/schema。 */
+export function enrichIndex(index: CatalogIndex, metadata: ToolMetadata[] | null | undefined): CatalogIndex {
+  if (!metadata?.length) return index
+  const byId = new Map(metadata.map(m => [m.id, m]))
+  const tools = index.tools.map(t => {
+    const m = byId.get(t.name)
+    if (!m) return t
+    return {
+      ...t,
+      nameZh: m.nameZh, nameEn: m.nameEn, summaryZh: m.summaryZh, summaryEn: m.summaryEn,
+      keywordsEn: m.keywordsEn, keywordsZh: m.keywordsZh, aliases: m.aliases,
+      subdomain: m.subdomain, source: m.source ?? t.category ?? undefined,
+      functionType: m.functionType, intents: m.intents, entityTypes: m.entityTypes,
+      species: m.species, generatedBy: m.generatedBy,
+    }
+  })
+  return { ...index, tools }
 }
 
 export interface DomainMeta { zh: string; en: string }
