@@ -106,13 +106,17 @@ export function apply(ctx: HostContext): void {
       },
       output: textOutput,
       async execute(args: { task: string; domains?: string[]; limit?: number }) {
-        const result = discover(catalog, String(args.task ?? ''), { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
+        const task = String(args.task ?? '')
+        const intent = engine.explainIntent(task)
+        const results = engine.search(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
         return textResult({
-          domains: result.domains,
-          routed: result.routed,
-          fallback: result.fallback,
-          total: result.total,
-          candidates: result.candidates.map(t => ({ name: t.name, description: t.description.slice(0, 300), domains: t.domains, category: t.category, gated: t.gated, required_api_keys: t.required_api_keys })),
+          intent: { id: intent.intent, label: intent.label, species: intent.species, entities: intent.entities },
+          total: results.length,
+          candidates: results.map(r => ({
+            name: r.tool.name, description: r.tool.description.slice(0, 300), domains: r.tool.domains,
+            category: r.tool.category, gated: r.tool.gated, available: r.tool.available,
+            reasons: r.explanation.reasons, risks: r.explanation.risks,
+          })),
         })
       },
     },
