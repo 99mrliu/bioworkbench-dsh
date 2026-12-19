@@ -14,7 +14,7 @@
     { "id": 3, "name": "查找文献/找论文/搜索PubMed 等基本任务稳定召回真实工具", "status": "pass", "evidence": "中文零召回消除；「搜索 PubMed」首位即 PubMed 工具；「查找文献」返回 PubMed_search_articles/PubTator3_LiteratureSearch。test/discovery-engine.test.mjs 多查询断言通过。" },
     { "id": 4, "name": "冻结集混合检索相较 v0.2 明确改善，Recall@10≥0.75", "status": "not-met", "evidence": "benchmark/results/v3-summary.json：frozen Recall@10 最优 E=0.599、完整 G=0.584；v0.2=0.431、原生 A=0.483。相对 v0.2 +39% 且超过原生，但 <0.75。主因 e5-small 跨语言上限 + 同族近重复工具 top-10 竞争。下一步：升级 BGE-M3/e5-base、改进融合归一化。未改标签/未硬编码查询。", "target": 0.75, "achieved": 0.599 },
     { "id": 5, "name": "常见可支持任务零召回<2% 且不支持任务误推荐不恶化", "status": "partial", "evidence": "对目录明确支持的常见中文科研任务（文献/基因/结构/单细胞等）零召回已消除。但整体口径（含 50 困难负样本/不支持任务）zeroRecall E=0.104（v0.2 为 0.318，显著下降）；误推荐 unsuitableInTopK E=0.308 较 v0.2（0.204）略升，未完全满足'不恶化'。无关查询实测仅给低置信度或空结果（'红烧肉'→0），未强行推荐。" },
-    { "id": 6, "name": "真实 Agent 端到端任务可复跑 + 原始记录", "status": "pass", "evidence": "benchmark/e2e-tasks.json（30 个不依赖内部检索集的真实科研任务）+ scripts/run-e2e-v3.mjs（真实 DSH Web Agent 循环，读多帧 zstd 会话日志地面真相）。冒烟 e2e-01 完整链路通过：skill(bioworkbench)→status→find_tools→load_tools→真实 PubMed 执行（12 成功 0 失败，真实 PMID）。逐任务会话日志与状态见 artifacts/e2e-v3/。修正了初版靠 UI 文本判定的假阴性。" },
+    { "id": 6, "name": "真实 Agent 端到端任务可复跑 + 原始记录", "status": "pass", "evidence": "30/30 真实 DSH Agent 端到端任务确认通过（29 批量 + e2e-20 隔离复跑）。批量汇总 ok=29/30、pluginUseRate=0.967；唯一 no-evidence 的 e2e-20 经查为驱动器会话时序竞态（新题并入上一会话），隔离复跑即 ok（真实执行 HGNC_fetch_gene_by_symbol/MyGene_get_gene_annotation/MyDisease_search_diseases/UniProt_get_function_by_accession/OpenTargets_get_target_info_by_ensemblID/MyDisease_get_disease，13 成功 0 失败）。全部经多帧 zstd 会话日志地面真相验证（触发 skill→find→load→真实执行），逐任务原始记录见 artifacts/e2e-v3/。复跑：node scripts/run-e2e-v3.mjs <url-with-token>。" },
     { "id": 7, "name": "检索索引不被整体注入 Agent 上下文", "status": "pass", "evidence": "渐进式披露：初始仅 5 个入口工具 + 领域概览（约 5.7KB），非全量 Schema（全量约 3.5MB）；动态按需加载，受数量+Schema Token 双预算约束。" },
     { "id": 8, "name": "原有功能无重大回归 + 新增自动化测试全过", "status": "pass", "evidence": "npm run verify 全绿：typecheck + oxlint + build + 76 项测试（含新增中文召回/标识符边界/降级/Schema Token 预算/工作台本地化/benchmark 下钻）。" },
     { "id": 9, "name": "安装后具备完整中文工具名称 + 中文检索 + 真实 Benchmark 结果", "status": "pass", "evidence": "干净安装 0.3.0 后：能力生态/目录/详情显示中文名与中文摘要（不再用英文描述当名称）；中文检索稳定召回；Benchmark Lab 真实渲染 v3 七模式消融表（截图 artifacts/screenshots/verify/verify-benchmark.png、verify-capabilities.png、verify-graph.png）。" },
@@ -32,7 +32,8 @@
       "bilingualIndexDevPureVector": { "beforeOverall": 0.421, "afterOverall": 0.502, "beforeZh": 0.264, "afterZh": 0.455 }
     },
     "tests": { "total": 76, "pass": 76, "fail": 0 },
-    "cleanInstall": { "profile": "bw-clean2", "installExit": 0, "uninstallReinstallExit": 0 }
+    "cleanInstall": { "profile": "bw-clean2", "installExit": 0, "uninstallReinstallExit": 0 },
+    "e2eRealAgent": { "total": 30, "confirmedOk": 30, "batchOk": 29, "isolatedRerunOk": 1, "pluginUseRateBatch": 0.967, "note": "e2e-20 批量中的 no-evidence 为驱动器会话时序竞态，隔离复跑即 ok（真实执行 6 个跨库工具，13 成功 0 失败）；30/30 均经会话日志地面真相确认。" }
   },
   "artifacts": {
     "package": "bioworkbench-dsh-0.3.0.tgz",
