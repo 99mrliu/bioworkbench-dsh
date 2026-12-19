@@ -1,17 +1,19 @@
 # BioWorkbench
 
-> 面向 DeepSeek Harness 的**领域感知型生物医学科研工具工作台**，基于 Harvard ToolUniverse。
-> Domain-aware progressive tool discovery and loading for DeepSeek Harness, powered by ToolUniverse.
+> 面向 DeepSeek Harness 的**智能发现型生物医学科研工具工作台**，基于 Harvard ToolUniverse。
+> Intelligent bilingual (CN/EN) hybrid tool discovery and progressive loading for DeepSeek Harness, powered by ToolUniverse.
 
-BioWorkbench 把 ToolUniverse 的 3000+ 生物医学科研工具组织成 12 个科研领域，让 Agent 用**极少的初始上下文**感知大量能力，按任务**渐进式发现并动态加载**所需工具，并提供可视化操作台。核心不是重新实现 ToolUniverse，而是为其加上领域路由、动态原生工具注入与操作界面。
+BioWorkbench 把 ToolUniverse 的 3000+ 生物医学科研工具组织成 12 个科研领域，让 Agent 用**极少的初始上下文**感知大量能力，按任务**渐进式发现并动态加载**所需工具，并提供可视化操作台。核心不是重新实现 ToolUniverse，而是为其加上**统一混合检索（BM25 + 本地语义向量 + 领域/意图软路由 + RRF + 重排）**、双语增强元数据、动态原生工具注入与操作界面。
 
 ## 核心机制（三级渐进式）
 
 1. **领域感知**：初始仅暴露 5 个入口工具 + 领域概览（约 5.7KB），而非全部工具 Schema（全量约 3.5MB，缩减 99.84%）。
-2. **候选发现**：`bioworkbench_find_tools` 将自然语言任务路由到相关领域，检索排序候选工具，无匹配时全局回退。
-3. **动态加载**：`bioworkbench_load_tools` 获取工具完整 Schema，经 `agent.ctx.tools.register` 注册到**当前 Agent 的 scope**，下一步模型请求即可按原生名调用；执行代理到 ToolUniverse MCP。会话级隔离、预算控制、幂等、可卸载。
+2. **候选发现**：`bioworkbench_find_tools` 走统一 Discovery Engine——中文分词/标识符边界 + 多字段 BM25 + 本地语义向量（可降级）+ 领域/意图软路由 + RRF 融合 + 温和重排，返回带通道/原因/置信度的候选。中英文任务均适用（"查找文献""搜索 PubMed"等稳定召回真实工具）。
+3. **动态加载**：`bioworkbench_load_tools` 获取工具完整 Schema，经 `agent.ctx.tools.register` 注册到**当前 Agent 的 scope**，下一步模型请求即可按原生名调用；执行代理到 ToolUniverse MCP。会话级隔离、**数量 + Schema Token 双预算**、幂等、可卸载。
 
-## 功能（v0.2 Research Edition 九视图工作台）
+> 语义检索为**可选增强**：`@huggingface/transformers` 仅作开发期依赖（避免受管 pnpm 下原生构建脚本阻断干净安装）。运行期动态 import——可解析到该包则启用本地 e5-small 向量召回，否则自动降级为关键词+领域。需要语义时在目标 profile 另行 `pnpm add @huggingface/transformers`。
+
+## 功能（v0.3 Intelligent Discovery Edition 九视图工作台）
 
 工作台嵌入 Harness（中央 main 面板 + 右侧栏标签）：
 1. **Dashboard 科研工作台**：研究问题入口、任务模板、领域概览、真实状态、近期研究、当前会话激活能力、异常提示。
@@ -24,7 +26,7 @@ BioWorkbench 把 ToolUniverse 的 3000+ 生物医学科研工具组织成 12 个
 8. **Benchmark Lab**：实验配置、数据集、模式对比、检索指标、token 消耗、失败案例、原始结果。
 9. **Settings 后端与目录**：后端连接/诊断/依赖/认证、候选数/预算/日志、目录版本/同步/对齐。
 
-核心机制（三级渐进式加载、混合检索、会话隔离）同 v0.1，但检索升级为 BM25+意图/物种/实体+可用性+可解释，且手动/自动加载统一为真实 agent 作用域。
+核心机制（三级渐进式加载、会话隔离）延续，检索升级为**中英混合 Discovery Engine**（BM25 + 本地语义 + 领域/意图软路由 + RRF + 重排 + 可解释），且手动/自动加载统一为真实 agent 作用域。全量工具拥有可追溯的双语增强元数据。
 
 ## 环境要求
 
@@ -73,7 +75,7 @@ pnpm pack                                   # 生成 bioworkbench-dsh-0.1.0.tgz
 ## 验证与证据
 
 ```bash
-pnpm verify                            # 56 项单元/集成/异常/工作台/检索/契约测试（统一验收入口）
+pnpm verify                            # 76 项单元/集成/异常/工作台/检索/契约测试（统一验收入口）
 node scripts/probe-stdio.mjs           # 真实 stdio 连接 + TP53 查询
 node scripts/run-cases.mjs             # 7 领域真实执行案例
 node scripts/run-research-cases.mjs    # 4 个多步骤科研案例 + 证据包
