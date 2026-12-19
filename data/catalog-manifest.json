@@ -1,0 +1,42 @@
+{
+  "catalogVersion": "2026-12-19T01:32:06.693249",
+  "schemaHash": "a52b2a313dbaac86",
+  "rulesVersion": "eb3ccb2325b663ba",
+  "backendVersion": "4.2.10",
+  "syncedAt": "2026-12-19T01:32:06.693249",
+  "total": 3179,
+  "availableTotal": 2818,
+  "domainCount": 12,
+  "coverage": 0.8871,
+  "changes": {
+    "added": 3179,
+    "removed": 0,
+    "changed": 0
+  },
+  "addedSample": [
+    "ACC_list_guidelines",
+    "Activity_infer_ulm",
+    "ADA_get_standards_section",
+    "ADA_list_standards_sections",
+    "ADA_search_standards",
+    "Addgene_get_plasmid",
+    "Addgene_search_depositors",
+    "Addgene_search_plasmids",
+    "ADMETAI_predict_BBB_penetrance",
+    "ADMETAI_predict_bioavailability",
+    "ADMETAI_predict_clearance_distribution",
+    "ADMETAI_predict_CYP_interactions",
+    "ADMETAI_predict_nuclear_receptor_activity",
+    "ADMETAI_predict_physicochemical_properties",
+    "ADMETAI_predict_solubility_lipophilicity_hydration",
+    "ADMETAI_predict_stress_response",
+    "ADMETAI_predict_toxicity",
+    "ADMETAnalyzerAgent",
+    "advanced_literature_search_agent",
+    "AdvancedCodeQualityAnalyzer"
+  ],
+  "removedSample": [],
+  "nameMappings": [],
+  "recoverableSnapshot": null,
+  "previousVersion": null
+}
