@@ -101,9 +101,9 @@ export class ToolLoader {
   }
 
   registeredNameFor(originalName: string): string {
-    if (NAME_RE.test(originalName)) return originalName
-    const cleaned = originalName.replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 56)
-    return `tu_${cleaned}`
+    const base = NAME_RE.test(originalName) ? originalName : `tu_${originalName.replace(/[^A-Za-z0-9_-]/g, '_').slice(0, 56)}`
+    // run_code 为 PTC 保留名，避免占用导致 UNKNOWN_TOOL 冲突。
+    return base === 'run_code' ? 'tu_run_code' : base
   }
 
   private async resolveSchema(originalName: string): Promise<SchemaRecord | null> {

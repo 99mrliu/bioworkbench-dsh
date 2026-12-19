@@ -122,7 +122,7 @@ export function apply(ctx: HostContext): void {
     },
     {
       name: 'bioworkbench_load_tools',
-      description: 'Dynamically load selected ToolUniverse tools into the CURRENT agent so they become directly callable by their native names in the next step. Fetches each tool schema and registers an agent-scoped proxy that executes via ToolUniverse. Idempotent; respects the per-session load budget. Requires the backend connected for execution.',
+      description: 'Dynamically load selected ToolUniverse tools into the CURRENT agent so they become callable in the next model step (native mode: by their native names; PTC mode: through the generated tools SDK inside run_code). Fetches each tool schema and registers an agent-scoped proxy that executes via ToolUniverse. Idempotent; respects the per-session load budget. Requires the backend connected for execution.',
       parameters: {
         type: 'object',
         properties: { tools: { type: 'array', items: { type: 'string' }, description: 'ToolUniverse tool names to load (from bioworkbench_find_tools).' } },

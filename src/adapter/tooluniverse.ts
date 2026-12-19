@@ -1,7 +1,8 @@
 import { Client } from '@modelcontextprotocol/sdk/client/index.js'
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
+import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js'
 
-export type BackendState = 'disconnected' | 'connecting' | 'connected' | 'error'
+export type BackendState = 'disconnected' | 'connecting' | 'connected' | 'error' | 'authRequired'
 
 export interface AdapterConfig {
   command: string
@@ -9,6 +10,8 @@ export interface AdapterConfig {
   env?: Record<string, string>
   connectTimeoutMs: number
   callTimeoutMs: number
+  kind?: 'stdio' | 'remote'
+  serverUrl?: string
 }
 
 export const defaultAdapterConfig: AdapterConfig = {
@@ -41,7 +44,7 @@ type Listener = (state: BackendState) => void
 /** L1：与 ToolUniverse 后端通信。v0.1 主后端为本地 stdio MCP（uvx tooluniverse，Compact Mode）。 */
 export class ToolUniverseAdapter {
   private client: Client | null = null
-  private transport: StdioClientTransport | null = null
+  private transport: StdioClientTransport | StreamableHTTPClientTransport | null = null
   private state: BackendState = 'disconnected'
   private lastError = ''
   private serverVersion: unknown = null
@@ -82,12 +85,14 @@ export class ToolUniverseAdapter {
 
   private async doConnect(): Promise<void> {
     this.setState('connecting')
-    const transport = new StdioClientTransport({
-      command: this.config.command,
-      args: this.config.args,
-      env: { ...process.env, ...this.config.env, PYTHONIOENCODING: 'utf-8' } as Record<string, string>,
-      stderr: 'pipe',
-    })
+    const transport = this.config.kind === 'remote'
+      ? new StreamableHTTPClientTransport(new URL(this.config.serverUrl ?? 'https://mcp.aiscientist.tools'))
+      : new StdioClientTransport({
+        command: this.config.command,
+        args: this.config.args,
+        env: { ...process.env, ...this.config.env, PYTHONIOENCODING: 'utf-8' } as Record<string, string>,
+        stderr: 'pipe',
+      })
     this.transport = transport
     const timer = setTimeout(() => { transport.close().catch(() => {}) }, this.config.connectTimeoutMs)
     try {
@@ -106,7 +111,10 @@ export class ToolUniverseAdapter {
       await transport.close().catch(() => {})
       this.client = null
       this.transport = null
-      this.setState('error', error instanceof Error ? error.message : String(error))
+      const message = error instanceof Error ? error.message : String(error)
+      // 远程后端 401/未授权：进入 authRequired（OAuth 登录为用户步骤，不擅自发起）。
+      if (this.config.kind === 'remote' && /401|unauthorized|auth/i.test(message)) this.setState('authRequired', '远程 ToolUniverse 需要 OAuth 登录，请在宿主中完成授权。')
+      else this.setState('error', message)
       throw error
     }
   }
