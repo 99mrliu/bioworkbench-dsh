@@ -13,20 +13,20 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 454
+      "latencyMs": 497
     },
     {
       "id": "bw3-0002",
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.103,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 8
     },
     {
@@ -38,7 +38,7 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.797,
+      "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -48,13 +48,13 @@
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.383,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 6
     },
     {
@@ -65,8 +65,8 @@
       "recall5": 0.667,
       "recall10": 0.667,
       "precision5": 0.4,
-      "mrr": 0.5,
-      "ndcg": 0.397,
+      "mrr": 0.333,
+      "ndcg": 0.495,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -76,14 +76,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0,
+      "recall5": 0.333,
       "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.08,
-      "unsuitableInTopK": 0,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.206,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 6
     },
     {
       "id": "bw3-0007",
@@ -97,7 +97,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0008",
@@ -139,7 +139,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 7
     },
     {
       "id": "bw3-0011",
@@ -150,7 +150,7 @@
       "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.837,
+      "ndcg": 0.902,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 8
@@ -160,11 +160,11 @@
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0.75,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.6,
+      "precision5": 0.8,
       "mrr": 1,
-      "ndcg": 0.823,
+      "ndcg": 0.939,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -179,22 +179,22 @@
       "precision5": 0.2,
       "mrr": 1,
       "ndcg": 0.266,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0014",
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.133,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -209,20 +209,20 @@
       "ndcg": 0.335,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0016",
       "lang": "zh",
       "split": "frozen",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.667,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.814,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -247,8 +247,8 @@
       "recall5": 0,
       "recall10": 0.25,
       "precision5": 0,
-      "mrr": 0.143,
-      "ndcg": 0.159,
+      "mrr": 0.167,
+      "ndcg": 0.17,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -258,14 +258,14 @@
       "lang": "en",
       "split": "frozen",
       "domain": "genomics",
-      "recall5": 0.333,
-      "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.283,
+      "recall5": 0,
+      "recall10": 0.333,
+      "precision5": 0,
+      "mrr": 0.1,
+      "ndcg": 0.154,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0020",
@@ -290,7 +290,7 @@
       "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.965,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -300,28 +300,28 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.667,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.867,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0023",
       "lang": "en",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0.667,
-      "recall10": 0.667,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.867,
+      "recall5": 0,
+      "recall10": 0.333,
+      "precision5": 0,
+      "mrr": 0.143,
+      "ndcg": 0.177,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0024",
@@ -335,7 +335,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0025",
@@ -343,55 +343,55 @@
       "split": "dev",
       "domain": "genomics",
       "recall5": 0.667,
-      "recall10": 1,
+      "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.819,
+      "ndcg": 0.798,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0026",
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.228,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.84,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0027",
       "lang": "en",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.4,
-      "mrr": 0.333,
-      "ndcg": 0.423,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0028",
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0.5,
+      "recall5": 0.25,
       "recall10": 0.5,
-      "precision5": 0.4,
-      "mrr": 0.25,
-      "ndcg": 0.39,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.445,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 8
     },
     {
       "id": "bw3-0029",
@@ -399,26 +399,26 @@
       "split": "frozen",
       "domain": "genomics",
       "recall5": 0.5,
-      "recall10": 0.75,
+      "recall10": 0.5,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.766,
+      "ndcg": 0.561,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0030",
       "lang": "zh",
       "split": "frozen",
       "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.4,
+      "mrr": 0.333,
+      "ndcg": 0.271,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -426,11 +426,11 @@
       "lang": "en",
       "split": "frozen",
       "domain": "genomics",
-      "recall5": 0.333,
+      "recall5": 0,
       "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.266,
+      "precision5": 0,
+      "mrr": 0.125,
+      "ndcg": 0.168,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -455,13 +455,13 @@
       "split": "frozen",
       "domain": "genomics",
       "recall5": 0.5,
-      "recall10": 1,
+      "recall10": 0.5,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.807,
+      "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0034",
@@ -475,7 +475,7 @@
       "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0035",
@@ -489,69 +489,27 @@
       "ndcg": 0.965,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0036",
       "lang": "zh",
       "split": "frozen",
       "domain": "genomics",
-      "recall5": 0.667,
-      "recall10": 0.667,
-      "precision5": 0.4,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.601,
+      "ndcg": 0.928,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0037",
       "lang": "en",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.269,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 8
-    },
-    {
-      "id": "bw3-0038",
-      "lang": "zh",
-      "split": "dev",
-      "domain": "genomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
-    },
-    {
-      "id": "bw3-0039",
-      "lang": "en",
-      "split": "frozen",
-      "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 1,
-      "latencyMs": 6
-    },
-    {
-      "id": "bw3-0040",
-      "lang": "zh",
-      "split": "frozen",
-      "domain": "transcriptomics",
       "recall5": 0,
       "recall10": 0,
       "precision5": 0,
@@ -560,6 +518,48 @@
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
       "latencyMs": 5
+    },
+    {
+      "id": "bw3-0038",
+      "lang": "zh",
+      "split": "dev",
+      "domain": "genomics",
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.213,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0039",
+      "lang": "en",
+      "split": "frozen",
+      "domain": "transcriptomics",
+      "recall5": 0,
+      "recall10": 0.333,
+      "precision5": 0,
+      "mrr": 0.125,
+      "ndcg": 0.084,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
+      "latencyMs": 7
+    },
+    {
+      "id": "bw3-0040",
+      "lang": "zh",
+      "split": "frozen",
+      "domain": "transcriptomics",
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.168,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
+      "latencyMs": 6
     },
     {
       "id": "bw3-0041",
@@ -573,20 +573,20 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0042",
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.76,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -608,28 +608,28 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.431,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 9
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0045",
       "lang": "en",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0.333,
+      "recall5": 0,
       "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.335,
-      "unsuitableInTopK": 1,
+      "precision5": 0,
+      "mrr": 0.1,
+      "ndcg": 0.154,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0046",
@@ -637,12 +637,12 @@
       "split": "dev",
       "domain": "transcriptomics",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.143,
+      "ndcg": 0.089,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -650,14 +650,14 @@
       "lang": "en",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.239,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0048",
@@ -671,21 +671,21 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0049",
       "lang": "en",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 1,
+      "recall5": 0.75,
       "recall10": 1,
-      "precision5": 0.8,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 1,
+      "ndcg": 0.955,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0050",
@@ -693,24 +693,24 @@
       "split": "dev",
       "domain": "transcriptomics",
       "recall5": 0.75,
-      "recall10": 1,
+      "recall10": 0.75,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.876,
+      "ndcg": 0.832,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0051",
       "lang": "en",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0.5,
+      "recall5": 0,
       "recall10": 0.5,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.778,
+      "precision5": 0,
+      "mrr": 0.167,
+      "ndcg": 0.314,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -721,12 +721,12 @@
       "split": "dev",
       "domain": "transcriptomics",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.25,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "mrr": 0.1,
+      "ndcg": 0.138,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
       "latencyMs": 4
     },
     {
@@ -741,7 +741,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0054",
@@ -752,7 +752,7 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.924,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -769,7 +769,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0056",
@@ -783,7 +783,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0057",
@@ -795,21 +795,21 @@
       "precision5": 0.2,
       "mrr": 1,
       "ndcg": 1,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0058",
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.289,
-      "unsuitableInTopK": 0,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 1,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -819,26 +819,26 @@
       "split": "dev",
       "domain": "transcriptomics",
       "recall5": 0.333,
-      "recall10": 0.667,
+      "recall10": 0.333,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.626,
+      "mrr": 0.5,
+      "ndcg": 0.335,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0060",
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.266,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -849,8 +849,8 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 1,
+      "mrr": 0.25,
+      "ndcg": 0.431,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -863,9 +863,9 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.631,
-      "unsuitableInTopK": 0,
+      "mrr": 1,
+      "ndcg": 1,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -891,11 +891,11 @@
       "recall5": 0.25,
       "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.205,
+      "mrr": 1,
+      "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0065",
@@ -906,24 +906,24 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.776,
+      "ndcg": 0.84,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 5
     },
     {
       "id": "bw3-0066",
       "lang": "zh",
       "split": "frozen",
       "domain": "transcriptomics",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.639,
+      "ndcg": 0.84,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0067",
@@ -931,13 +931,13 @@
       "split": "dev",
       "domain": "transcriptomics",
       "recall5": 0.333,
-      "recall10": 0.667,
+      "recall10": 0.333,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.455,
+      "ndcg": 0.266,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 8
     },
     {
       "id": "bw3-0068",
@@ -945,13 +945,13 @@
       "split": "dev",
       "domain": "transcriptomics",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.125,
+      "ndcg": 0.168,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0069",
@@ -972,14 +972,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0071",
@@ -993,18 +993,18 @@
       "ndcg": 0.544,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0072",
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0.2,
-      "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.109,
+      "recall5": 0.4,
+      "recall10": 0.4,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.592,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1017,8 +1017,8 @@
       "recall5": 0.25,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.398,
+      "mrr": 0.25,
+      "ndcg": 0.29,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1042,11 +1042,11 @@
       "lang": "en",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 1,
+      "recall5": 0.667,
       "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 0.333,
-      "ndcg": 0.618,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.687,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1057,13 +1057,13 @@
       "split": "dev",
       "domain": "single_cell",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.111,
+      "ndcg": 0.141,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0077",
@@ -1074,10 +1074,10 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.92,
+      "ndcg": 0.85,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0078",
@@ -1088,21 +1088,21 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 0.5,
-      "ndcg": 0.651,
-      "unsuitableInTopK": 0,
+      "ndcg": 0.693,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0079",
       "lang": "en",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.6,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.9,
+      "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1112,11 +1112,11 @@
       "lang": "zh",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0,
-      "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.168,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.443,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1133,7 +1133,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0082",
@@ -1145,7 +1145,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
       "latencyMs": 4
     },
@@ -1154,11 +1154,11 @@
       "lang": "en",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0.667,
+      "recall5": 0.333,
       "recall10": 0.667,
-      "precision5": 0.4,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.761,
+      "ndcg": 0.692,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1168,14 +1168,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 0.333,
+      "ndcg": 0.471,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 8
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0085",
@@ -1189,18 +1189,18 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0086",
       "lang": "zh",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0,
-      "recall10": 0.5,
-      "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.177,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 4
@@ -1210,13 +1210,13 @@
       "lang": "en",
       "split": "frozen",
       "domain": "single_cell",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.264,
+      "recall5": 0,
+      "recall10": 0,
+      "precision5": 0,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
+      "zeroRecall": 1,
       "latencyMs": 5
     },
     {
@@ -1241,25 +1241,25 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.631,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0090",
       "lang": "zh",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.356,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0091",
@@ -1273,7 +1273,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0092",
@@ -1285,23 +1285,23 @@
       "precision5": 0.4,
       "mrr": 1,
       "ndcg": 1,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0093",
       "lang": "en",
       "split": "frozen",
       "domain": "single_cell",
-      "recall5": 0.667,
+      "recall5": 0.333,
       "recall10": 0.667,
-      "precision5": 0.4,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.867,
+      "ndcg": 0.692,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0094",
@@ -1309,10 +1309,10 @@
       "split": "frozen",
       "domain": "single_cell",
       "recall5": 0.333,
-      "recall10": 0.333,
+      "recall10": 0.667,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.532,
+      "ndcg": 0.721,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 4
@@ -1323,41 +1323,41 @@
       "split": "frozen",
       "domain": "single_cell",
       "recall5": 0.333,
-      "recall10": 0.333,
+      "recall10": 0.667,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.133,
+      "mrr": 0.25,
+      "ndcg": 0.292,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0096",
       "lang": "zh",
       "split": "frozen",
       "domain": "single_cell",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.532,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0097",
       "lang": "en",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 1,
+      "recall5": 0.667,
       "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 1,
-      "ndcg": 0.97,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.69,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0098",
@@ -1365,27 +1365,27 @@
       "split": "dev",
       "domain": "single_cell",
       "recall5": 0,
-      "recall10": 0.667,
+      "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0.143,
-      "ndcg": 0.345,
+      "mrr": 0.125,
+      "ndcg": 0.168,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0099",
       "lang": "en",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0.333,
+      "recall5": 0,
       "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.639,
+      "precision5": 0,
+      "mrr": 0.111,
+      "ndcg": 0.192,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0100",
@@ -1397,37 +1397,37 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0101",
       "lang": "en",
       "split": "frozen",
       "domain": "single_cell",
-      "recall5": 0.5,
+      "recall5": 0,
       "recall10": 0.5,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.76,
+      "precision5": 0,
+      "mrr": 0.125,
+      "ndcg": 0.24,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 5
     },
     {
       "id": "bw3-0102",
       "lang": "zh",
       "split": "frozen",
       "domain": "single_cell",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.38,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 9
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0103",
@@ -1437,11 +1437,11 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.631,
+      "mrr": 0.333,
+      "ndcg": 0.5,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0104",
@@ -1455,7 +1455,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0105",
@@ -1463,13 +1463,13 @@
       "split": "dev",
       "domain": "single_cell",
       "recall5": 0.5,
-      "recall10": 1,
+      "recall10": 0.5,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.896,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.76,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0106",
@@ -1479,11 +1479,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.38,
+      "mrr": 1,
+      "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0107",
@@ -1497,7 +1497,7 @@
       "ndcg": 0.082,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0108",
@@ -1511,21 +1511,21 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0109",
       "lang": "en",
       "split": "frozen",
       "domain": "proteomics",
-      "recall5": 0.4,
-      "recall10": 0.6,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.502,
-      "unsuitableInTopK": 1,
+      "recall5": 0.2,
+      "recall10": 0.2,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.152,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0110",
@@ -1539,7 +1539,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0111",
@@ -1553,7 +1553,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0112",
@@ -1567,7 +1567,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0113",
@@ -1579,7 +1579,7 @@
       "precision5": 0.2,
       "mrr": 1,
       "ndcg": 1,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 6
     },
@@ -1593,9 +1593,9 @@
       "precision5": 0.2,
       "mrr": 1,
       "ndcg": 1,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0115",
@@ -1609,35 +1609,35 @@
       "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0116",
       "lang": "zh",
       "split": "dev",
       "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.301,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0117",
       "lang": "en",
       "split": "dev",
       "domain": "proteomics",
-      "recall5": 0,
+      "recall5": 0.333,
       "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.141,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.182,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 33
+      "latencyMs": 8
     },
     {
       "id": "bw3-0118",
@@ -1645,13 +1645,13 @@
       "split": "dev",
       "domain": "proteomics",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.125,
+      "ndcg": 0.148,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 14
+      "zeroRecall": 0,
+      "latencyMs": 6
     },
     {
       "id": "bw3-0119",
@@ -1659,27 +1659,27 @@
       "split": "frozen",
       "domain": "proteomics",
       "recall5": 0.333,
-      "recall10": 0.667,
+      "recall10": 0.333,
       "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.359,
+      "mrr": 1,
+      "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 5
     },
     {
       "id": "bw3-0120",
       "lang": "zh",
       "split": "frozen",
       "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.266,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0121",
@@ -1687,10 +1687,10 @@
       "split": "dev",
       "domain": "proteomics",
       "recall5": 0.5,
-      "recall10": 0.5,
+      "recall10": 1,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.76,
+      "mrr": 0.5,
+      "ndcg": 0.606,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -1707,178 +1707,10 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
-    },
-    {
-      "id": "bw3-0123",
-      "lang": "en",
-      "split": "frozen",
-      "domain": "proteomics",
-      "recall5": 0.75,
-      "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 1,
-      "ndcg": 0.92,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 6
-    },
-    {
-      "id": "bw3-0124",
-      "lang": "zh",
-      "split": "frozen",
-      "domain": "proteomics",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.213,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 6
-    },
-    {
-      "id": "bw3-0125",
-      "lang": "en",
-      "split": "frozen",
-      "domain": "proteomics",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 1,
-      "ndcg": 0.97,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 0,
-      "latencyMs": 5
-    },
-    {
-      "id": "bw3-0126",
-      "lang": "zh",
-      "split": "frozen",
-      "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
       "latencyMs": 4
     },
     {
-      "id": "bw3-0127",
-      "lang": "en",
-      "split": "frozen",
-      "domain": "proteomics",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.403,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
-    },
-    {
-      "id": "bw3-0128",
-      "lang": "zh",
-      "split": "frozen",
-      "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.185,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
-    },
-    {
-      "id": "bw3-0129",
-      "lang": "en",
-      "split": "dev",
-      "domain": "proteomics",
-      "recall5": 0.667,
-      "recall10": 0.667,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.798,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 5
-    },
-    {
-      "id": "bw3-0130",
-      "lang": "zh",
-      "split": "dev",
-      "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 9
-    },
-    {
-      "id": "bw3-0131",
-      "lang": "en",
-      "split": "dev",
-      "domain": "proteomics",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 1,
-      "ndcg": 0.965,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 5
-    },
-    {
-      "id": "bw3-0132",
-      "lang": "zh",
-      "split": "dev",
-      "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 1,
-      "latencyMs": 6
-    },
-    {
-      "id": "bw3-0133",
-      "lang": "en",
-      "split": "dev",
-      "domain": "proteomics",
-      "recall5": 0.333,
-      "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.414,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 0,
-      "latencyMs": 5
-    },
-    {
-      "id": "bw3-0134",
-      "lang": "zh",
-      "split": "dev",
-      "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 9
-    },
-    {
-      "id": "bw3-0135",
+      "id": "bw3-0123",
       "lang": "en",
       "split": "frozen",
       "domain": "proteomics",
@@ -1889,10 +1721,66 @@
       "ndcg": 0.568,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
-      "id": "bw3-0136",
+      "id": "bw3-0124",
+      "lang": "zh",
+      "split": "frozen",
+      "domain": "proteomics",
+      "recall5": 0.75,
+      "recall10": 0.75,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.802,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 4
+    },
+    {
+      "id": "bw3-0125",
+      "lang": "en",
+      "split": "frozen",
+      "domain": "proteomics",
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.863,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
+      "latencyMs": 4
+    },
+    {
+      "id": "bw3-0126",
+      "lang": "zh",
+      "split": "frozen",
+      "domain": "proteomics",
+      "recall5": 0.667,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.951,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 4
+    },
+    {
+      "id": "bw3-0127",
+      "lang": "en",
+      "split": "frozen",
+      "domain": "proteomics",
+      "recall5": 0,
+      "recall10": 0.333,
+      "precision5": 0,
+      "mrr": 0.143,
+      "ndcg": 0.213,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0128",
       "lang": "zh",
       "split": "frozen",
       "domain": "proteomics",
@@ -1903,7 +1791,119 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0129",
+      "lang": "en",
+      "split": "dev",
+      "domain": "proteomics",
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.745,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0130",
+      "lang": "zh",
+      "split": "dev",
+      "domain": "proteomics",
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.403,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0131",
+      "lang": "en",
+      "split": "dev",
+      "domain": "proteomics",
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.87,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0132",
+      "lang": "zh",
+      "split": "dev",
+      "domain": "proteomics",
+      "recall5": 0.667,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.661,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 4
+    },
+    {
+      "id": "bw3-0133",
+      "lang": "en",
+      "split": "dev",
+      "domain": "proteomics",
+      "recall5": 0.333,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.612,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
+      "latencyMs": 6
+    },
+    {
+      "id": "bw3-0134",
+      "lang": "zh",
+      "split": "dev",
+      "domain": "proteomics",
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.319,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 0,
       "latencyMs": 8
+    },
+    {
+      "id": "bw3-0135",
+      "lang": "en",
+      "split": "frozen",
+      "domain": "proteomics",
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.591,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0136",
+      "lang": "zh",
+      "split": "frozen",
+      "domain": "proteomics",
+      "recall5": 0,
+      "recall10": 0.5,
+      "precision5": 0,
+      "mrr": 0.167,
+      "ndcg": 0.286,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0137",
@@ -1911,13 +1911,13 @@
       "split": "dev",
       "domain": "proteomics",
       "recall5": 0,
-      "recall10": 0.25,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.144,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 6
+      "zeroRecall": 1,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0138",
@@ -1931,7 +1931,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0139",
@@ -1942,7 +1942,7 @@
       "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.85,
+      "ndcg": 0.897,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -1952,14 +1952,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0.25,
-      "recall10": 0.5,
-      "precision5": 0.2,
+      "recall5": 0.5,
+      "recall10": 1,
+      "precision5": 0.4,
       "mrr": 0.5,
-      "ndcg": 0.386,
+      "ndcg": 0.637,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0141",
@@ -1967,13 +1967,13 @@
       "split": "dev",
       "domain": "metabolomics",
       "recall5": 0.75,
-      "recall10": 1,
+      "recall10": 0.75,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.911,
+      "ndcg": 0.788,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 7
     },
     {
       "id": "bw3-0142",
@@ -1981,13 +1981,13 @@
       "split": "dev",
       "domain": "metabolomics",
       "recall5": 0.5,
-      "recall10": 0.75,
+      "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.767,
+      "ndcg": 0.899,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0143",
@@ -1998,24 +1998,24 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.895,
+      "ndcg": 0.658,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 9
     },
     {
       "id": "bw3-0144",
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.202,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.768,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0145",
@@ -2026,10 +2026,10 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.95,
+      "ndcg": 0.924,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0146",
@@ -2037,27 +2037,27 @@
       "split": "dev",
       "domain": "metabolomics",
       "recall5": 0.5,
-      "recall10": 0.5,
+      "recall10": 1,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.76,
+      "ndcg": 0.896,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 8
     },
     {
       "id": "bw3-0147",
       "lang": "en",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0.8,
-      "recall10": 0.8,
-      "precision5": 0.8,
+      "recall5": 0.6,
+      "recall10": 0.6,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.729,
+      "ndcg": 0.47,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0148",
@@ -2071,7 +2071,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0149",
@@ -2079,27 +2079,27 @@
       "split": "dev",
       "domain": "metabolomics",
       "recall5": 0.667,
-      "recall10": 0.667,
+      "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.867,
+      "ndcg": 0.956,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0150",
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0.667,
-      "recall10": 0.667,
-      "precision5": 0.4,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.797,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0151",
@@ -2109,24 +2109,24 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 1,
+      "mrr": 0.2,
+      "ndcg": 0.387,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0152",
       "lang": "zh",
       "split": "frozen",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -2138,24 +2138,24 @@
       "recall10": 1,
       "precision5": 0.8,
       "mrr": 1,
-      "ndcg": 1,
+      "ndcg": 0.991,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0154",
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.165,
+      "recall5": 0.75,
+      "recall10": 0.75,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.879,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0155",
@@ -2181,7 +2181,7 @@
       "precision5": 0.2,
       "mrr": 1,
       "ndcg": 1,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 2,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -2193,8 +2193,8 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 1,
+      "mrr": 0.5,
+      "ndcg": 0.631,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2218,28 +2218,28 @@
       "lang": "en",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0.75,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.6,
+      "precision5": 0.8,
       "mrr": 1,
-      "ndcg": 0.733,
+      "ndcg": 0.909,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 8
     },
     {
       "id": "bw3-0160",
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.8,
+      "mrr": 1,
+      "ndcg": 0.967,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 6
     },
     {
       "id": "bw3-0161",
@@ -2247,10 +2247,10 @@
       "split": "dev",
       "domain": "metabolomics",
       "recall5": 0.333,
-      "recall10": 0.333,
+      "recall10": 0.667,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.266,
+      "mrr": 1,
+      "ndcg": 0.699,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2260,11 +2260,11 @@
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.189,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2278,7 +2278,7 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.867,
+      "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2288,11 +2288,11 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "metabolomics",
-      "recall5": 0.333,
+      "recall5": 0.667,
       "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.373,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.541,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2303,10 +2303,10 @@
       "split": "frozen",
       "domain": "metabolomics",
       "recall5": 0.6,
-      "recall10": 0.8,
+      "recall10": 0.6,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.903,
+      "ndcg": 0.773,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2316,14 +2316,14 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "metabolomics",
-      "recall5": 0.2,
-      "recall10": 0.2,
-      "precision5": 0.2,
+      "recall5": 0.6,
+      "recall10": 0.6,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.363,
+      "ndcg": 0.685,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0167",
@@ -2333,8 +2333,8 @@
       "recall5": 0.333,
       "recall10": 0.333,
       "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.484,
+      "mrr": 0.5,
+      "ndcg": 0.311,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2344,13 +2344,13 @@
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.649,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -2358,28 +2358,28 @@
       "lang": "en",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.532,
+      "ndcg": 0.699,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 8
     },
     {
       "id": "bw3-0170",
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.532,
-      "unsuitableInTopK": 0,
+      "ndcg": 0.646,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 8
     },
     {
       "id": "bw3-0171",
@@ -2387,10 +2387,10 @@
       "split": "dev",
       "domain": "epigenomics",
       "recall5": 0.25,
-      "recall10": 0.25,
+      "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.426,
+      "mrr": 0.333,
+      "ndcg": 0.258,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2405,7 +2405,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
       "latencyMs": 5
     },
@@ -2414,12 +2414,12 @@
       "lang": "en",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.5,
+      "recall5": 0.25,
       "recall10": 0.5,
-      "precision5": 0.4,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.389,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.323,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -2428,14 +2428,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0,
-      "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.075,
+      "recall5": 0.25,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.161,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0175",
@@ -2443,27 +2443,27 @@
       "split": "frozen",
       "domain": "epigenomics",
       "recall5": 0.75,
-      "recall10": 0.75,
+      "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.628,
+      "ndcg": 0.869,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 9
     },
     {
       "id": "bw3-0176",
       "lang": "zh",
       "split": "frozen",
       "domain": "epigenomics",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.4,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.8,
       "mrr": 1,
-      "ndcg": 0.389,
-      "unsuitableInTopK": 0,
+      "ndcg": 0.779,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0177",
@@ -2484,11 +2484,11 @@
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0,
+      "recall5": 0.5,
       "recall10": 0.5,
-      "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.193,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2498,11 +2498,11 @@
       "lang": "en",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.75,
-      "recall10": 1,
-      "precision5": 0.6,
+      "recall5": 0.25,
+      "recall10": 0.5,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.887,
+      "ndcg": 0.636,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2512,11 +2512,11 @@
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.301,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.778,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2527,10 +2527,10 @@
       "split": "dev",
       "domain": "epigenomics",
       "recall5": 0.25,
-      "recall10": 0.75,
+      "recall10": 0.5,
       "precision5": 0.2,
       "mrr": 0.333,
-      "ndcg": 0.432,
+      "ndcg": 0.365,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2540,13 +2540,13 @@
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.299,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -2585,11 +2585,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.38,
+      "mrr": 0.5,
+      "ndcg": 0.48,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0186",
@@ -2601,9 +2601,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 9
     },
     {
       "id": "bw3-0187",
@@ -2613,8 +2613,8 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.76,
+      "mrr": 0.5,
+      "ndcg": 0.48,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2624,39 +2624,39 @@
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.924,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0189",
       "lang": "en",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.75,
-      "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 0.5,
-      "ndcg": 0.613,
+      "recall5": 0.5,
+      "recall10": 0.75,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.503,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0190",
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0.75,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.6,
-      "mrr": 1,
-      "ndcg": 0.753,
+      "precision5": 0.8,
+      "mrr": 0.5,
+      "ndcg": 0.66,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2666,11 +2666,11 @@
       "lang": "en",
       "split": "frozen",
       "domain": "epigenomics",
-      "recall5": 0.667,
+      "recall5": 0.333,
       "recall10": 0.667,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.867,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.495,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2687,49 +2687,49 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0193",
       "lang": "en",
       "split": "frozen",
       "domain": "epigenomics",
-      "recall5": 0.667,
-      "recall10": 0.667,
-      "precision5": 0.4,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
       "mrr": 0.5,
-      "ndcg": 0.601,
+      "ndcg": 0.335,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0194",
       "lang": "zh",
       "split": "frozen",
       "domain": "epigenomics",
-      "recall5": 0,
+      "recall5": 0.333,
       "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.143,
-      "ndcg": 0.177,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.335,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 4
+      "latencyMs": 5
     },
     {
       "id": "bw3-0195",
       "lang": "en",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 1,
+      "recall5": 0,
       "recall10": 1,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.387,
+      "precision5": 0,
+      "mrr": 0.143,
+      "ndcg": 0.333,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0196",
@@ -2741,9 +2741,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0197",
@@ -2754,10 +2754,10 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 0.5,
-      "ndcg": 0.651,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.693,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0198",
@@ -2767,11 +2767,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.307,
-      "unsuitableInTopK": 0,
+      "mrr": 1,
+      "ndcg": 0.613,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0199",
@@ -2785,7 +2785,7 @@
       "ndcg": 0.529,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0200",
@@ -2793,12 +2793,12 @@
       "split": "dev",
       "domain": "multi_omics",
       "recall5": 0,
-      "recall10": 0.25,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.113,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
+      "zeroRecall": 1,
       "latencyMs": 5
     },
     {
@@ -2813,21 +2813,21 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 8
     },
     {
       "id": "bw3-0202",
       "lang": "zh",
       "split": "dev",
       "domain": "multi_omics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0203",
@@ -2848,13 +2848,13 @@
       "lang": "zh",
       "split": "dev",
       "domain": "multi_omics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.48,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -2862,11 +2862,11 @@
       "lang": "en",
       "split": "dev",
       "domain": "multi_omics",
-      "recall5": 0,
+      "recall5": 0.25,
       "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.17,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -2883,7 +2883,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0207",
@@ -2893,25 +2893,25 @@
       "recall5": 0.333,
       "recall10": 0.333,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.532,
+      "mrr": 0.333,
+      "ndcg": 0.266,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0208",
       "lang": "zh",
       "split": "frozen",
       "domain": "multi_omics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.418,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 9
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0209",
@@ -2919,13 +2919,13 @@
       "split": "dev",
       "domain": "multi_omics",
       "recall5": 0.25,
-      "recall10": 0.25,
+      "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.213,
+      "mrr": 1,
+      "ndcg": 0.578,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0210",
@@ -2939,7 +2939,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0211",
@@ -2947,13 +2947,13 @@
       "split": "dev",
       "domain": "multi_omics",
       "recall5": 0,
-      "recall10": 0.25,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.152,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 4
+      "zeroRecall": 1,
+      "latencyMs": 6
     },
     {
       "id": "bw3-0212",
@@ -2974,28 +2974,28 @@
       "lang": "en",
       "split": "frozen",
       "domain": "multi_omics",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.4,
+      "recall5": 0.75,
+      "recall10": 0.75,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.628,
+      "ndcg": 0.818,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0214",
       "lang": "zh",
       "split": "frozen",
       "domain": "multi_omics",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
+      "recall5": 0.75,
+      "recall10": 0.75,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.477,
+      "ndcg": 0.866,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0215",
@@ -3006,7 +3006,7 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 1,
+      "ndcg": 0.92,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -3016,6 +3016,20 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "multi_omics",
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.613,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0217",
+      "lang": "en",
+      "split": "dev",
+      "domain": "multi_omics",
       "recall5": 0,
       "recall10": 0,
       "precision5": 0,
@@ -3023,21 +3037,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
-    },
-    {
-      "id": "bw3-0217",
-      "lang": "en",
-      "split": "dev",
-      "domain": "multi_omics",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.239,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0218",
@@ -3051,7 +3051,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0219",
@@ -3061,11 +3061,11 @@
       "recall5": 0.25,
       "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.426,
+      "mrr": 0.2,
+      "ndcg": 0.165,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0220",
@@ -3086,27 +3086,27 @@
       "lang": "en",
       "split": "frozen",
       "domain": "multi_omics",
-      "recall5": 0.5,
+      "recall5": 0.25,
       "recall10": 0.5,
-      "precision5": 0.4,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.61,
+      "ndcg": 0.578,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0222",
       "lang": "zh",
       "split": "frozen",
       "domain": "multi_omics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.307,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -3115,13 +3115,13 @@
       "split": "dev",
       "domain": "multi_omics",
       "recall5": 0,
-      "recall10": 0.333,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.202,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 6
+      "zeroRecall": 1,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0224",
@@ -3142,14 +3142,14 @@
       "lang": "en",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0.25,
+      "recall5": 0.75,
       "recall10": 0.75,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.515,
+      "precision5": 0.6,
+      "mrr": 0.333,
+      "ndcg": 0.514,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0226",
@@ -3157,13 +3157,13 @@
       "split": "dev",
       "domain": "pathways_networks",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.25,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.125,
+      "ndcg": 0.123,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0227",
@@ -3171,13 +3171,13 @@
       "split": "dev",
       "domain": "pathways_networks",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.5,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "mrr": 0.1,
+      "ndcg": 0.22,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0228",
@@ -3191,7 +3191,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0229",
@@ -3203,9 +3203,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0230",
@@ -3227,12 +3227,12 @@
       "split": "dev",
       "domain": "pathways_networks",
       "recall5": 0,
-      "recall10": 0.25,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.123,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
+      "zeroRecall": 1,
       "latencyMs": 6
     },
     {
@@ -3240,13 +3240,13 @@
       "lang": "zh",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.213,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -3257,11 +3257,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.591,
+      "mrr": 0.5,
+      "ndcg": 0.452,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0234",
@@ -3273,9 +3273,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0235",
@@ -3283,27 +3283,27 @@
       "split": "dev",
       "domain": "pathways_networks",
       "recall5": 0.667,
-      "recall10": 0.667,
+      "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.671,
+      "ndcg": 0.786,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0236",
       "lang": "zh",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.469,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0237",
@@ -3313,36 +3313,36 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 1,
+      "mrr": 0.5,
+      "ndcg": 0.693,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0238",
       "lang": "zh",
       "split": "frozen",
       "domain": "pathways_networks",
-      "recall5": 1,
+      "recall5": 0.5,
       "recall10": 1,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 1,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.457,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 8
     },
     {
       "id": "bw3-0239",
       "lang": "en",
       "split": "frozen",
       "domain": "pathways_networks",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.85,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.387,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -3359,35 +3359,35 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0241",
       "lang": "en",
       "split": "frozen",
       "domain": "pathways_networks",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.532,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.468,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0242",
       "lang": "zh",
       "split": "frozen",
       "domain": "pathways_networks",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.229,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0243",
@@ -3401,7 +3401,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0244",
@@ -3411,24 +3411,24 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.5,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 7
     },
     {
       "id": "bw3-0245",
       "lang": "en",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0.333,
-      "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.721,
+      "recall5": 0,
+      "recall10": 0,
+      "precision5": 0,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
+      "zeroRecall": 1,
       "latencyMs": 6
     },
     {
@@ -3450,12 +3450,12 @@
       "lang": "en",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 1,
+      "recall5": 0.667,
       "recall10": 1,
-      "precision5": 0.6,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.852,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.842,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -3464,14 +3464,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.335,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0249",
@@ -3482,7 +3482,7 @@
       "recall10": 0.75,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.764,
+      "ndcg": 0.866,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -3492,11 +3492,11 @@
       "lang": "zh",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0.25,
-      "recall10": 0.5,
-      "precision5": 0.2,
+      "recall5": 0.75,
+      "recall10": 0.75,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.636,
+      "ndcg": 0.866,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 8
@@ -3511,9 +3511,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0252",
@@ -3521,12 +3521,12 @@
       "split": "dev",
       "domain": "pathways_networks",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.1,
+      "ndcg": 0.077,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -3541,21 +3541,21 @@
       "ndcg": 0.765,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0254",
       "lang": "zh",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0.333,
+      "recall5": 0.667,
       "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.402,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.704,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0255",
@@ -3566,35 +3566,35 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.905,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.855,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0256",
       "lang": "zh",
       "split": "frozen",
       "domain": "pathways_networks",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.667,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.912,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0257",
       "lang": "en",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.4,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.924,
+      "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -3604,14 +3604,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 1,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.896,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0259",
@@ -3619,12 +3619,12 @@
       "split": "dev",
       "domain": "drug_target",
       "recall5": 0,
-      "recall10": 0.167,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.143,
-      "ndcg": 0.114,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
+      "zeroRecall": 1,
       "latencyMs": 4
     },
     {
@@ -3639,7 +3639,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 9
     },
     {
       "id": "bw3-0261",
@@ -3667,32 +3667,32 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0263",
       "lang": "en",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0.5,
+      "recall5": 0.75,
       "recall10": 0.75,
-      "precision5": 0.4,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.837,
+      "ndcg": 0.879,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0264",
       "lang": "zh",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.4,
+      "recall5": 0.75,
+      "recall10": 0.75,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.591,
+      "ndcg": 0.908,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 4
@@ -3709,21 +3709,21 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 7
     },
     {
       "id": "bw3-0266",
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 1,
+      "recall5": 0,
       "recall10": 1,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 1,
+      "precision5": 0,
+      "mrr": 0.111,
+      "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0267",
@@ -3731,25 +3731,25 @@
       "split": "frozen",
       "domain": "drug_target",
       "recall5": 0.667,
-      "recall10": 1,
+      "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.802,
+      "ndcg": 0.761,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0268",
       "lang": "zh",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.266,
-      "unsuitableInTopK": 0,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.761,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -3762,51 +3762,51 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.867,
+      "ndcg": 0.797,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0270",
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0.333,
+      "recall5": 0.667,
       "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.513,
-      "unsuitableInTopK": 0,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.867,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0271",
       "lang": "en",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0.4,
-      "recall10": 0.6,
-      "precision5": 0.4,
-      "mrr": 0.5,
-      "ndcg": 0.319,
+      "recall5": 0.2,
+      "recall10": 0.4,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.158,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0272",
       "lang": "zh",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.4,
+      "recall10": 0.8,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.575,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -3815,10 +3815,10 @@
       "split": "dev",
       "domain": "drug_target",
       "recall5": 0.2,
-      "recall10": 0.2,
+      "recall10": 0.4,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.085,
+      "mrr": 0.5,
+      "ndcg": 0.389,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -3828,28 +3828,28 @@
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0.2,
-      "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.062,
+      "recall5": 0.4,
+      "recall10": 0.4,
+      "precision5": 0.4,
+      "mrr": 0.25,
+      "ndcg": 0.322,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0275",
       "lang": "en",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0.333,
+      "recall5": 0,
       "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.275,
+      "precision5": 0,
+      "mrr": 0.125,
+      "ndcg": 0.202,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 4
+      "latencyMs": 7
     },
     {
       "id": "bw3-0276",
@@ -3863,48 +3863,48 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0277",
       "lang": "en",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0.333,
+      "recall5": 0.667,
       "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.504,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.527,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0278",
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.124,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.776,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0279",
       "lang": "en",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.426,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 4
     },
     {
@@ -3912,14 +3912,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.541,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0281",
@@ -3933,7 +3933,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 8
     },
     {
       "id": "bw3-0282",
@@ -3945,7 +3945,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
       "latencyMs": 6
     },
@@ -3954,11 +3954,11 @@
       "lang": "en",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.4,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.92,
+      "ndcg": 0.613,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -3975,35 +3975,35 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0285",
       "lang": "en",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.165,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 7
     },
     {
       "id": "bw3-0286",
       "lang": "zh",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.426,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0287",
@@ -4027,8 +4027,8 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.631,
+      "mrr": 0.2,
+      "ndcg": 0.387,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4038,11 +4038,11 @@
       "lang": "en",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0.8,
+      "recall5": 0.4,
       "recall10": 1,
-      "precision5": 0.8,
-      "mrr": 1,
-      "ndcg": 0.94,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.667,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4052,25 +4052,25 @@
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
-      "recall5": 0.4,
-      "recall10": 0.6,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.686,
+      "recall5": 0.2,
+      "recall10": 0.8,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.432,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0291",
       "lang": "en",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0,
+      "recall5": 0.25,
       "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.125,
-      "ndcg": 0.134,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.165,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4080,14 +4080,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.269,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0293",
@@ -4097,8 +4097,8 @@
       "recall5": 0.2,
       "recall10": 0.4,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.362,
+      "mrr": 1,
+      "ndcg": 0.518,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -4108,13 +4108,13 @@
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.4,
+      "recall10": 0.4,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.546,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 5
     },
     {
@@ -4129,21 +4129,21 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0296",
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.906,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 10
     },
     {
       "id": "bw3-0297",
@@ -4167,8 +4167,8 @@
       "recall5": 0.25,
       "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.269,
+      "mrr": 1,
+      "ndcg": 0.426,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 4
@@ -4182,28 +4182,42 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 1,
+      "ndcg": 0.92,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0300",
       "lang": "zh",
       "split": "frozen",
       "domain": "disease_phenotype",
-      "recall5": 0.5,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.525,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0301",
       "lang": "en",
+      "split": "dev",
+      "domain": "disease_phenotype",
+      "recall5": 0,
+      "recall10": 0,
+      "precision5": 0,
+      "mrr": 0,
+      "ndcg": 0,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 1,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0302",
+      "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
       "recall5": 0.25,
@@ -4216,20 +4230,6 @@
       "latencyMs": 5
     },
     {
-      "id": "bw3-0302",
-      "lang": "zh",
-      "split": "dev",
-      "domain": "disease_phenotype",
-      "recall5": 0,
-      "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.128,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
-    },
-    {
       "id": "bw3-0303",
       "lang": "en",
       "split": "frozen",
@@ -4239,7 +4239,7 @@
       "precision5": 0.6,
       "mrr": 1,
       "ndcg": 0.908,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 6
     },
@@ -4253,7 +4253,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
       "latencyMs": 5
     },
@@ -4262,11 +4262,11 @@
       "lang": "en",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0.333,
+      "recall5": 0.667,
       "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.685,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.541,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4276,12 +4276,12 @@
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.266,
-      "unsuitableInTopK": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.6,
+      "mrr": 1,
+      "ndcg": 0.928,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -4290,14 +4290,14 @@
       "lang": "en",
       "split": "frozen",
       "domain": "disease_phenotype",
-      "recall5": 0.167,
-      "recall10": 0.167,
-      "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.079,
+      "recall5": 0,
+      "recall10": 0.333,
+      "precision5": 0,
+      "mrr": 0.143,
+      "ndcg": 0.178,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0308",
@@ -4322,10 +4322,10 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.867,
+      "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0310",
@@ -4336,10 +4336,10 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.761,
+      "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0311",
@@ -4347,13 +4347,13 @@
       "split": "dev",
       "domain": "disease_phenotype",
       "recall5": 0.5,
-      "recall10": 0.75,
+      "recall10": 0.5,
       "precision5": 0.4,
-      "mrr": 0.5,
-      "ndcg": 0.462,
+      "mrr": 0.25,
+      "ndcg": 0.287,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0312",
@@ -4388,28 +4388,28 @@
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.532,
+      "ndcg": 0.699,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 8
     },
     {
       "id": "bw3-0315",
       "lang": "en",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0,
+      "recall5": 0.5,
       "recall10": 0.5,
-      "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.218,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0316",
@@ -4423,7 +4423,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0317",
@@ -4437,7 +4437,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0318",
@@ -4459,13 +4459,13 @@
       "split": "frozen",
       "domain": "literature_evidence",
       "recall5": 0,
-      "recall10": 0,
+      "recall10": 0.25,
       "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "mrr": 0.167,
+      "ndcg": 0.152,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0320",
@@ -4479,18 +4479,18 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0321",
       "lang": "en",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.509,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.269,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4504,7 +4504,7 @@
       "recall10": 0.5,
       "precision5": 0.4,
       "mrr": 0.5,
-      "ndcg": 0.299,
+      "ndcg": 0.348,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 4
@@ -4512,20 +4512,6 @@
     {
       "id": "bw3-0323",
       "lang": "en",
-      "split": "dev",
-      "domain": "literature_evidence",
-      "recall5": 0,
-      "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.123,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 4
-    },
-    {
-      "id": "bw3-0324",
-      "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
       "recall5": 0,
@@ -4538,6 +4524,20 @@
       "latencyMs": 4
     },
     {
+      "id": "bw3-0324",
+      "lang": "zh",
+      "split": "dev",
+      "domain": "literature_evidence",
+      "recall5": 0,
+      "recall10": 0,
+      "precision5": 0,
+      "mrr": 0,
+      "ndcg": 0,
+      "unsuitableInTopK": 1,
+      "zeroRecall": 1,
+      "latencyMs": 4
+    },
+    {
       "id": "bw3-0325",
       "lang": "en",
       "split": "dev",
@@ -4545,8 +4545,8 @@
       "recall5": 0.2,
       "recall10": 0.4,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.477,
+      "mrr": 0.2,
+      "ndcg": 0.255,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4584,25 +4584,25 @@
       "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0,
+      "recall5": 0.25,
       "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.143,
-      "ndcg": 0.142,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.426,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0329",
       "lang": "en",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.4,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.591,
+      "ndcg": 0.426,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -4612,14 +4612,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.426,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 7
     },
     {
       "id": "bw3-0331",
@@ -4633,7 +4633,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 6
     },
     {
       "id": "bw3-0332",
@@ -4647,7 +4647,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0333",
@@ -4661,7 +4661,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0334",
@@ -4675,7 +4675,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0335",
@@ -4689,7 +4689,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0336",
@@ -4699,8 +4699,8 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.631,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 5
@@ -4717,7 +4717,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0338",
@@ -4742,24 +4742,24 @@
       "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.97,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 4
     },
     {
       "id": "bw3-0340",
       "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0.667,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.4,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.892,
+      "ndcg": 0.9,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 4
     },
     {
       "id": "bw3-0341",
@@ -4773,21 +4773,21 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0342",
       "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0.5,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.2,
+      "precision5": 0.4,
       "mrr": 0.5,
-      "ndcg": 0.511,
+      "ndcg": 0.62,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0343",
@@ -4801,21 +4801,21 @@
       "ndcg": 0.964,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 5
     },
     {
       "id": "bw3-0344",
       "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.639,
+      "recall5": 0.667,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.553,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 23
+      "latencyMs": 4
     },
     {
       "id": "bw3-0345",
@@ -4829,7 +4829,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 4
     },
     {
       "id": "bw3-0346",
@@ -4843,21 +4843,21 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0347",
       "lang": "en",
       "split": "dev",
       "domain": "general_scientific",
-      "recall5": 0.8,
-      "recall10": 0.8,
-      "precision5": 0.8,
+      "recall5": 0.6,
+      "recall10": 0.6,
+      "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.93,
+      "ndcg": 0.773,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 8
     },
     {
       "id": "bw3-0348",
@@ -4867,11 +4867,11 @@
       "recall5": 0.2,
       "recall10": 0.2,
       "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.181,
-      "unsuitableInTopK": 0,
+      "mrr": 1,
+      "ndcg": 0.363,
+      "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0349",
@@ -4883,7 +4883,7 @@
       "precision5": 0.2,
       "mrr": 1,
       "ndcg": 1,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 2,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -4892,14 +4892,14 @@
       "lang": "zh",
       "split": "dev",
       "domain": "general_scientific",
-      "recall5": 0,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0,
-      "mrr": 0.143,
-      "ndcg": 0.333,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0351",
@@ -4913,7 +4913,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 10
+      "latencyMs": 6
     },
     {
       "id": "bw3-0352",
@@ -4927,7 +4927,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 9
+      "latencyMs": 8
     },
     {
       "id": "bw3-0353",
@@ -4935,13 +4935,13 @@
       "split": "dev",
       "domain": "general_scientific",
       "recall5": 0,
-      "recall10": 0.25,
+      "recall10": 0,
       "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.123,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 0,
-      "latencyMs": 9
+      "mrr": 0,
+      "ndcg": 0,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 1,
+      "latencyMs": 4
     },
     {
       "id": "bw3-0354",
@@ -4955,7 +4955,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0355",
@@ -4969,7 +4969,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0356",
@@ -4983,7 +4983,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 4
     },
     {
       "id": "bw3-0357",
@@ -4994,24 +4994,24 @@
       "recall10": 0.75,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.762,
+      "ndcg": 0.66,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0358",
       "lang": "zh",
       "split": "dev",
       "domain": "general_scientific",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.533,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 8
     },
     {
       "id": "bw3-0359",
@@ -5022,10 +5022,10 @@
       "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 1,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.885,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0360",
@@ -5033,13 +5033,13 @@
       "split": "dev",
       "domain": "general_scientific",
       "recall5": 0.667,
-      "recall10": 0.667,
+      "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.704,
-      "unsuitableInTopK": 1,
+      "ndcg": 0.922,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0361",
@@ -5053,7 +5053,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0362",
@@ -5067,7 +5067,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 10
+      "latencyMs": 5
     },
     {
       "id": "bw3-0363",
@@ -5079,9 +5079,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 2,
+      "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0364",
@@ -5095,7 +5095,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0365",
@@ -5106,24 +5106,24 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 0.5,
-      "ndcg": 0.498,
+      "ndcg": 0.531,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0366",
       "lang": "zh",
       "split": "dev",
       "domain": "genomics",
-      "recall5": 0.667,
+      "recall5": 0.333,
       "recall10": 0.667,
-      "precision5": 0.4,
+      "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.671,
+      "ndcg": 0.617,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0367",
@@ -5133,11 +5133,11 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 1,
+      "mrr": 0.333,
+      "ndcg": 0.5,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 11
     },
     {
       "id": "bw3-0368",
@@ -5149,7 +5149,7 @@
       "precision5": 0.2,
       "mrr": 0.333,
       "ndcg": 0.5,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -5159,13 +5159,13 @@
       "split": "frozen",
       "domain": "transcriptomics",
       "recall5": 0.5,
-      "recall10": 0.75,
+      "recall10": 0.5,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.83,
+      "ndcg": 0.695,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0370",
@@ -5175,11 +5175,11 @@
       "recall5": 0.25,
       "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.184,
+      "mrr": 0.333,
+      "ndcg": 0.213,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0371",
@@ -5193,7 +5193,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 7
     },
     {
       "id": "bw3-0372",
@@ -5217,25 +5217,25 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.76,
+      "mrr": 0.5,
+      "ndcg": 0.48,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0374",
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.76,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 6
     },
     {
       "id": "bw3-0375",
@@ -5245,25 +5245,25 @@
       "recall5": 0,
       "recall10": 0.333,
       "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.08,
+      "mrr": 0.1,
+      "ndcg": 0.154,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 8
     },
     {
       "id": "bw3-0376",
       "lang": "zh",
       "split": "dev",
       "domain": "transcriptomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.114,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 18
     },
     {
       "id": "bw3-0377",
@@ -5274,24 +5274,24 @@
       "recall10": 1,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.95,
+      "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 7
     },
     {
       "id": "bw3-0378",
       "lang": "zh",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.48,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.95,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0379",
@@ -5303,23 +5303,23 @@
       "precision5": 0.4,
       "mrr": 1,
       "ndcg": 0.924,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0380",
       "lang": "zh",
       "split": "dev",
       "domain": "single_cell",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.327,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 7
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0381",
@@ -5333,7 +5333,7 @@
       "ndcg": 0.95,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0382",
@@ -5343,25 +5343,25 @@
       "recall5": 1,
       "recall10": 1,
       "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.95,
+      "mrr": 0.5,
+      "ndcg": 0.67,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0383",
       "lang": "en",
       "split": "dev",
       "domain": "proteomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.387,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 5
+      "zeroRecall": 0,
+      "latencyMs": 6
     },
     {
       "id": "bw3-0384",
@@ -5375,7 +5375,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0385",
@@ -5383,13 +5383,13 @@
       "split": "dev",
       "domain": "proteomics",
       "recall5": 0.25,
-      "recall10": 0.5,
+      "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.568,
+      "mrr": 0.2,
+      "ndcg": 0.165,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0386",
@@ -5403,7 +5403,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0387",
@@ -5417,21 +5417,21 @@
       "ndcg": 0.92,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 7
     },
     {
       "id": "bw3-0388",
       "lang": "zh",
       "split": "dev",
       "domain": "proteomics",
-      "recall5": 0.5,
+      "recall5": 1,
       "recall10": 1,
-      "precision5": 0.2,
+      "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.798,
+      "ndcg": 0.92,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 9
     },
     {
       "id": "bw3-0389",
@@ -5439,13 +5439,13 @@
       "split": "dev",
       "domain": "proteomics",
       "recall5": 0.333,
-      "recall10": 0.333,
+      "recall10": 0.667,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.532,
+      "ndcg": 0.608,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0390",
@@ -5453,13 +5453,13 @@
       "split": "dev",
       "domain": "proteomics",
       "recall5": 0.333,
-      "recall10": 0.333,
+      "recall10": 0.667,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.229,
-      "unsuitableInTopK": 0,
+      "mrr": 1,
+      "ndcg": 0.612,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 5
     },
     {
       "id": "bw3-0391",
@@ -5473,77 +5473,77 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0392",
       "lang": "zh",
       "split": "dev",
       "domain": "proteomics",
-      "recall5": 0.667,
-      "recall10": 1,
-      "precision5": 0.4,
-      "mrr": 0.25,
-      "ndcg": 0.54,
+      "recall5": 0,
+      "recall10": 0.333,
+      "precision5": 0,
+      "mrr": 0.125,
+      "ndcg": 0.148,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0393",
       "lang": "en",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 1,
-      "recall10": 1,
-      "precision5": 0.6,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
       "mrr": 0.5,
-      "ndcg": 0.704,
+      "ndcg": 0.513,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 8
     },
     {
       "id": "bw3-0394",
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0.667,
-      "recall10": 0.667,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.737,
+      "recall5": 0,
+      "recall10": 0,
+      "precision5": 0,
+      "mrr": 0,
+      "ndcg": 0,
       "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
+      "zeroRecall": 1,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0395",
       "lang": "en",
       "split": "frozen",
       "domain": "metabolomics",
-      "recall5": 0.333,
+      "recall5": 0.667,
       "recall10": 0.667,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.383,
+      "precision5": 0.4,
+      "mrr": 0.333,
+      "ndcg": 0.495,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0396",
       "lang": "zh",
       "split": "frozen",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0.333,
-      "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.154,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 0.333,
+      "ndcg": 0.434,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0397",
@@ -5557,21 +5557,21 @@
       "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0398",
       "lang": "zh",
       "split": "dev",
       "domain": "metabolomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.25,
+      "recall10": 0.5,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.636,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0399",
@@ -5585,21 +5585,21 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0400",
       "lang": "zh",
       "split": "dev",
       "domain": "epigenomics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 1,
+      "recall10": 1,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.693,
       "unsuitableInTopK": 1,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 11
     },
     {
       "id": "bw3-0401",
@@ -5613,7 +5613,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0402",
@@ -5627,7 +5627,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0403",
@@ -5637,11 +5637,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.76,
+      "mrr": 0.5,
+      "ndcg": 0.48,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0404",
@@ -5651,11 +5651,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.327,
+      "mrr": 1,
+      "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0405",
@@ -5704,28 +5704,28 @@
       "lang": "zh",
       "split": "dev",
       "domain": "multi_omics",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.333,
+      "recall10": 0.667,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.685,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 6
+      "zeroRecall": 0,
+      "latencyMs": 5
     },
     {
       "id": "bw3-0409",
       "lang": "en",
       "split": "dev",
       "domain": "pathways_networks",
-      "recall5": 0.667,
+      "recall5": 0.333,
       "recall10": 0.667,
-      "precision5": 0.4,
-      "mrr": 1,
-      "ndcg": 0.737,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.495,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0410",
@@ -5735,11 +5735,11 @@
       "recall5": 0.333,
       "recall10": 0.333,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.335,
+      "mrr": 0.333,
+      "ndcg": 0.266,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 9
     },
     {
       "id": "bw3-0411",
@@ -5749,8 +5749,8 @@
       "recall5": 0,
       "recall10": 0.5,
       "precision5": 0,
-      "mrr": 0.1,
-      "ndcg": 0.22,
+      "mrr": 0.111,
+      "ndcg": 0.229,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -5778,10 +5778,10 @@
       "recall10": 0.5,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.509,
+      "ndcg": 0.518,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0414",
@@ -5792,7 +5792,7 @@
       "recall10": 0.5,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.493,
+      "ndcg": 0.502,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -5803,16 +5803,44 @@
       "split": "dev",
       "domain": "drug_target",
       "recall5": 0.333,
-      "recall10": 0.667,
+      "recall10": 0.333,
       "precision5": 0.2,
       "mrr": 1,
-      "ndcg": 0.616,
+      "ndcg": 0.532,
       "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 8
+    },
+    {
+      "id": "bw3-0416",
+      "lang": "zh",
+      "split": "dev",
+      "domain": "drug_target",
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.25,
+      "ndcg": 0.229,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 6
     },
     {
-      "id": "bw3-0416",
+      "id": "bw3-0417",
+      "lang": "en",
+      "split": "dev",
+      "domain": "drug_target",
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.2,
+      "ndcg": 0.185,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 5
+    },
+    {
+      "id": "bw3-0418",
       "lang": "zh",
       "split": "dev",
       "domain": "drug_target",
@@ -5826,34 +5854,6 @@
       "latencyMs": 5
     },
     {
-      "id": "bw3-0417",
-      "lang": "en",
-      "split": "dev",
-      "domain": "drug_target",
-      "recall5": 0.25,
-      "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.477,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 6
-    },
-    {
-      "id": "bw3-0418",
-      "lang": "zh",
-      "split": "dev",
-      "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0.25,
-      "precision5": 0,
-      "mrr": 0.111,
-      "ndcg": 0.144,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
-    },
-    {
       "id": "bw3-0419",
       "lang": "en",
       "split": "dev",
@@ -5861,11 +5861,11 @@
       "recall5": 0.25,
       "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.205,
+      "mrr": 0.5,
+      "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0420",
@@ -5875,25 +5875,25 @@
       "recall5": 0.25,
       "recall10": 0.25,
       "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.205,
+      "mrr": 1,
+      "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 8
     },
     {
       "id": "bw3-0421",
       "lang": "en",
       "split": "frozen",
       "domain": "drug_target",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 1,
-      "latencyMs": 8
+      "recall5": 0.333,
+      "recall10": 0.333,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.335,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 7
     },
     {
       "id": "bw3-0422",
@@ -5907,7 +5907,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0423",
@@ -5918,10 +5918,10 @@
       "recall10": 0.667,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.867,
+      "ndcg": 0.737,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0424",
@@ -5931,11 +5931,11 @@
       "recall5": 0.667,
       "recall10": 0.667,
       "precision5": 0.4,
-      "mrr": 0.5,
-      "ndcg": 0.601,
+      "mrr": 1,
+      "ndcg": 0.761,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0425",
@@ -5946,7 +5946,7 @@
       "recall10": 1,
       "precision5": 0.6,
       "mrr": 1,
-      "ndcg": 0.982,
+      "ndcg": 0.97,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -5956,70 +5956,70 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "disease_phenotype",
-      "recall5": 0.333,
-      "recall10": 0.333,
-      "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.532,
+      "recall5": 0.667,
+      "recall10": 0.667,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.564,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0427",
       "lang": "en",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0.4,
-      "recall10": 0.8,
-      "precision5": 0.4,
-      "mrr": 0.5,
-      "ndcg": 0.58,
+      "recall5": 0.2,
+      "recall10": 0.4,
+      "precision5": 0.2,
+      "mrr": 1,
+      "ndcg": 0.534,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0428",
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0.2,
-      "recall10": 0.2,
-      "precision5": 0.2,
-      "mrr": 0.25,
-      "ndcg": 0.17,
+      "recall5": 0.4,
+      "recall10": 0.4,
+      "precision5": 0.4,
+      "mrr": 0.333,
+      "ndcg": 0.349,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0429",
       "lang": "en",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0.2,
-      "recall10": 0.2,
-      "precision5": 0.2,
-      "mrr": 0.2,
-      "ndcg": 0.152,
+      "recall5": 0.4,
+      "recall10": 0.4,
+      "precision5": 0.4,
+      "mrr": 0.5,
+      "ndcg": 0.445,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 8
     },
     {
       "id": "bw3-0430",
       "lang": "zh",
       "split": "dev",
       "domain": "disease_phenotype",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.2,
+      "recall10": 0.4,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.305,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
-      "latencyMs": 8
+      "zeroRecall": 0,
+      "latencyMs": 7
     },
     {
       "id": "bw3-0431",
@@ -6033,7 +6033,7 @@
       "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0432",
@@ -6041,10 +6041,10 @@
       "split": "dev",
       "domain": "literature_evidence",
       "recall5": 0.333,
-      "recall10": 0.667,
+      "recall10": 0.333,
       "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.525,
+      "mrr": 1,
+      "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 7
@@ -6057,11 +6057,11 @@
       "recall5": 0.5,
       "recall10": 0.5,
       "precision5": 0.2,
-      "mrr": 1,
-      "ndcg": 0.613,
+      "mrr": 0.5,
+      "ndcg": 0.387,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0434",
@@ -6075,27 +6075,55 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0435",
       "lang": "en",
       "split": "dev",
       "domain": "literature_evidence",
-      "recall5": 0.25,
+      "recall5": 0,
       "recall10": 0.25,
-      "precision5": 0.2,
-      "mrr": 0.333,
-      "ndcg": 0.213,
-      "unsuitableInTopK": 1,
+      "precision5": 0,
+      "mrr": 0.167,
+      "ndcg": 0.152,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0436",
       "lang": "zh",
       "split": "dev",
       "domain": "literature_evidence",
+      "recall5": 0.25,
+      "recall10": 0.25,
+      "precision5": 0.2,
+      "mrr": 0.5,
+      "ndcg": 0.269,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 6
+    },
+    {
+      "id": "bw3-0437",
+      "lang": "en",
+      "split": "frozen",
+      "domain": "general_scientific",
+      "recall5": 0,
+      "recall10": 0.5,
+      "precision5": 0,
+      "mrr": 0.1,
+      "ndcg": 0.22,
+      "unsuitableInTopK": 0,
+      "zeroRecall": 0,
+      "latencyMs": 10
+    },
+    {
+      "id": "bw3-0438",
+      "lang": "zh",
+      "split": "frozen",
+      "domain": "general_scientific",
       "recall5": 0,
       "recall10": 0,
       "precision5": 0,
@@ -6104,34 +6132,6 @@
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
       "latencyMs": 6
-    },
-    {
-      "id": "bw3-0437",
-      "lang": "en",
-      "split": "frozen",
-      "domain": "general_scientific",
-      "recall5": 0.5,
-      "recall10": 0.5,
-      "precision5": 0.2,
-      "mrr": 0.5,
-      "ndcg": 0.48,
-      "unsuitableInTopK": 1,
-      "zeroRecall": 0,
-      "latencyMs": 9
-    },
-    {
-      "id": "bw3-0438",
-      "lang": "zh",
-      "split": "frozen",
-      "domain": "general_scientific",
-      "recall5": 0,
-      "recall10": 0.5,
-      "precision5": 0,
-      "mrr": 0.167,
-      "ndcg": 0.271,
-      "unsuitableInTopK": 0,
-      "zeroRecall": 0,
-      "latencyMs": 7
     },
     {
       "id": "bw3-0439",
@@ -6142,7 +6142,7 @@
       "recall10": 0.5,
       "precision5": 0.4,
       "mrr": 1,
-      "ndcg": 0.778,
+      "ndcg": 0.716,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
@@ -6152,13 +6152,13 @@
       "lang": "zh",
       "split": "frozen",
       "domain": "general_scientific",
-      "recall5": 0,
-      "recall10": 0,
-      "precision5": 0,
-      "mrr": 0,
-      "ndcg": 0,
+      "recall5": 0.5,
+      "recall10": 0.5,
+      "precision5": 0.4,
+      "mrr": 1,
+      "ndcg": 0.778,
       "unsuitableInTopK": 0,
-      "zeroRecall": 1,
+      "zeroRecall": 0,
       "latencyMs": 6
     },
     {
@@ -6173,7 +6173,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 5
     },
     {
       "id": "bw3-0442",
@@ -6201,7 +6201,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0444",
@@ -6229,7 +6229,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0446",
@@ -6243,7 +6243,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0447",
@@ -6255,7 +6255,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
     },
@@ -6285,7 +6285,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0450",
@@ -6297,9 +6297,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0451",
@@ -6327,7 +6327,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0453",
@@ -6353,9 +6353,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0455",
@@ -6369,7 +6369,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0456",
@@ -6383,7 +6383,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0457",
@@ -6395,7 +6395,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -6409,9 +6409,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0459",
@@ -6423,7 +6423,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
       "latencyMs": 6
     },
@@ -6437,7 +6437,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -6451,9 +6451,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0462",
@@ -6465,9 +6465,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0463",
@@ -6481,7 +6481,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0464",
@@ -6509,7 +6509,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0466",
@@ -6523,7 +6523,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 7
     },
     {
       "id": "bw3-0467",
@@ -6551,7 +6551,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0469",
@@ -6563,9 +6563,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 6
     },
     {
       "id": "bw3-0470",
@@ -6577,9 +6577,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0471",
@@ -6593,7 +6593,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0472",
@@ -6621,7 +6621,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0474",
@@ -6635,7 +6635,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 6
     },
     {
       "id": "bw3-0475",
@@ -6649,7 +6649,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0476",
@@ -6675,9 +6675,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0478",
@@ -6689,7 +6689,7 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 0,
+      "unsuitableInTopK": 1,
       "zeroRecall": 0,
       "latencyMs": 5
     },
@@ -6719,7 +6719,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 5
     },
     {
       "id": "bw3-0481",
@@ -6733,7 +6733,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0482",
@@ -6747,7 +6747,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0483",
@@ -6775,7 +6775,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0485",
@@ -6789,7 +6789,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 5
     },
     {
       "id": "bw3-0486",
@@ -6803,7 +6803,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0487",
@@ -6817,7 +6817,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0488",
@@ -6845,7 +6845,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0490",
@@ -6901,7 +6901,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0494",
@@ -6971,7 +6971,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0499",
@@ -6985,7 +6985,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 8
     },
     {
       "id": "bw3-0500",
@@ -6997,9 +6997,9 @@
       "precision5": 0,
       "mrr": 0,
       "ndcg": 0,
-      "unsuitableInTopK": 1,
+      "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     }
   ]
 }

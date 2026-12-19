@@ -13,7 +13,7 @@
       "ndcg": 0.335,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 9
     },
     {
       "id": "bw3-0002",
@@ -27,7 +27,7 @@
       "ndcg": 0.318,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 23
+      "latencyMs": 15
     },
     {
       "id": "bw3-0003",
@@ -41,7 +41,7 @@
       "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0004",
@@ -55,7 +55,7 @@
       "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0005",
@@ -69,7 +69,7 @@
       "ndcg": 0.541,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0006",
@@ -83,7 +83,7 @@
       "ndcg": 0.331,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 13
     },
     {
       "id": "bw3-0007",
@@ -97,7 +97,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0008",
@@ -111,7 +111,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0009",
@@ -125,7 +125,7 @@
       "ndcg": 0.517,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0010",
@@ -139,7 +139,7 @@
       "ndcg": 0.735,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 9
     },
     {
       "id": "bw3-0011",
@@ -153,7 +153,7 @@
       "ndcg": 0.879,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0012",
@@ -167,7 +167,7 @@
       "ndcg": 0.985,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 11
     },
     {
       "id": "bw3-0013",
@@ -181,7 +181,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0014",
@@ -195,7 +195,7 @@
       "ndcg": 0.269,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 23
+      "latencyMs": 17
     },
     {
       "id": "bw3-0015",
@@ -209,7 +209,7 @@
       "ndcg": 0.229,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0016",
@@ -223,7 +223,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 20
+      "latencyMs": 15
     },
     {
       "id": "bw3-0017",
@@ -237,7 +237,7 @@
       "ndcg": 0.465,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0018",
@@ -251,7 +251,7 @@
       "ndcg": 0.469,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0019",
@@ -265,7 +265,7 @@
       "ndcg": 0.426,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0020",
@@ -279,7 +279,7 @@
       "ndcg": 0.266,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 23
+      "latencyMs": 13
     },
     {
       "id": "bw3-0021",
@@ -293,7 +293,7 @@
       "ndcg": 0.965,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 4
     },
     {
       "id": "bw3-0022",
@@ -307,7 +307,7 @@
       "ndcg": 0.965,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 11
     },
     {
       "id": "bw3-0023",
@@ -321,7 +321,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 4
     },
     {
       "id": "bw3-0024",
@@ -335,7 +335,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 11
     },
     {
       "id": "bw3-0025",
@@ -349,7 +349,7 @@
       "ndcg": 0.936,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0026",
@@ -363,7 +363,7 @@
       "ndcg": 0.86,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0027",
@@ -377,7 +377,7 @@
       "ndcg": 0.474,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0028",
@@ -391,7 +391,7 @@
       "ndcg": 0.818,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 9
     },
     {
       "id": "bw3-0029",
@@ -405,7 +405,7 @@
       "ndcg": 0.771,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0030",
@@ -419,7 +419,7 @@
       "ndcg": 0.493,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0031",
@@ -433,7 +433,7 @@
       "ndcg": 0.189,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0032",
@@ -447,7 +447,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 18
+      "latencyMs": 16
     },
     {
       "id": "bw3-0033",
@@ -461,7 +461,7 @@
       "ndcg": 0.613,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0034",
@@ -475,7 +475,7 @@
       "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0035",
@@ -489,7 +489,7 @@
       "ndcg": 0.928,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0036",
@@ -503,7 +503,7 @@
       "ndcg": 0.965,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0037",
@@ -517,7 +517,7 @@
       "ndcg": 0.623,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0038",
@@ -531,7 +531,7 @@
       "ndcg": 0.514,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 12
     },
     {
       "id": "bw3-0039",
@@ -545,7 +545,7 @@
       "ndcg": 0.495,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0040",
@@ -559,7 +559,7 @@
       "ndcg": 0.089,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0041",
@@ -573,7 +573,7 @@
       "ndcg": 0.896,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0042",
@@ -587,7 +587,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0043",
@@ -615,7 +615,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0045",
@@ -629,7 +629,7 @@
       "ndcg": 0.383,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0046",
@@ -643,7 +643,7 @@
       "ndcg": 0.266,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 11
     },
     {
       "id": "bw3-0047",
@@ -657,7 +657,7 @@
       "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0048",
@@ -671,7 +671,7 @@
       "ndcg": 0.647,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0049",
@@ -685,7 +685,7 @@
       "ndcg": 0.956,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0050",
@@ -699,7 +699,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 9
     },
     {
       "id": "bw3-0051",
@@ -713,7 +713,7 @@
       "ndcg": 0.554,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0052",
@@ -755,7 +755,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0055",
@@ -769,7 +769,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0056",
@@ -783,7 +783,7 @@
       "ndcg": 0.896,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0057",
@@ -797,7 +797,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0058",
@@ -811,7 +811,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0059",
@@ -825,7 +825,7 @@
       "ndcg": 0.292,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0060",
@@ -839,7 +839,7 @@
       "ndcg": 0.332,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0061",
@@ -853,7 +853,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0062",
@@ -867,7 +867,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0063",
@@ -881,7 +881,7 @@
       "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0064",
@@ -895,7 +895,7 @@
       "ndcg": 0.477,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 9
     },
     {
       "id": "bw3-0065",
@@ -909,7 +909,7 @@
       "ndcg": 0.722,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0066",
@@ -923,7 +923,7 @@
       "ndcg": 0.722,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 9
     },
     {
       "id": "bw3-0067",
@@ -951,7 +951,7 @@
       "ndcg": 0.16,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0069",
@@ -965,7 +965,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0070",
@@ -993,7 +993,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0072",
@@ -1007,7 +1007,7 @@
       "ndcg": 0.492,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0073",
@@ -1021,7 +1021,7 @@
       "ndcg": 0.205,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0074",
@@ -1035,7 +1035,7 @@
       "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0075",
@@ -1049,7 +1049,7 @@
       "ndcg": 0.444,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0076",
@@ -1063,7 +1063,7 @@
       "ndcg": 0.453,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0077",
@@ -1105,7 +1105,7 @@
       "ndcg": 0.944,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0080",
@@ -1119,7 +1119,7 @@
       "ndcg": 0.892,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0081",
@@ -1133,7 +1133,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0082",
@@ -1147,7 +1147,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0083",
@@ -1161,7 +1161,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0084",
@@ -1175,7 +1175,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0085",
@@ -1203,7 +1203,7 @@
       "ndcg": 0.484,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0087",
@@ -1217,7 +1217,7 @@
       "ndcg": 0.605,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0088",
@@ -1245,7 +1245,7 @@
       "ndcg": 0.5,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0090",
@@ -1259,7 +1259,7 @@
       "ndcg": 0.333,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0091",
@@ -1273,7 +1273,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0092",
@@ -1287,7 +1287,7 @@
       "ndcg": 0.237,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0093",
@@ -1301,7 +1301,7 @@
       "ndcg": 0.62,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 4
+      "latencyMs": 3
     },
     {
       "id": "bw3-0094",
@@ -1315,7 +1315,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0095",
@@ -1329,7 +1329,7 @@
       "ndcg": 0.084,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0096",
@@ -1343,7 +1343,7 @@
       "ndcg": 0.43,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0097",
@@ -1357,7 +1357,7 @@
       "ndcg": 0.912,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0098",
@@ -1371,7 +1371,7 @@
       "ndcg": 0.367,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0099",
@@ -1385,7 +1385,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 4
+      "latencyMs": 3
     },
     {
       "id": "bw3-0100",
@@ -1399,7 +1399,7 @@
       "ndcg": 0.16,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0101",
@@ -1413,7 +1413,7 @@
       "ndcg": 0.643,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0102",
@@ -1427,7 +1427,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0103",
@@ -1441,7 +1441,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 4
+      "latencyMs": 3
     },
     {
       "id": "bw3-0104",
@@ -1455,7 +1455,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 11
+      "latencyMs": 9
     },
     {
       "id": "bw3-0105",
@@ -1483,7 +1483,7 @@
       "ndcg": 0.271,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0107",
@@ -1497,7 +1497,7 @@
       "ndcg": 0.695,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0108",
@@ -1511,7 +1511,7 @@
       "ndcg": 0.426,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0109",
@@ -1539,7 +1539,7 @@
       "ndcg": 0.632,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0111",
@@ -1553,7 +1553,7 @@
       "ndcg": 0.387,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0112",
@@ -1567,7 +1567,7 @@
       "ndcg": 0.307,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0113",
@@ -1581,7 +1581,7 @@
       "ndcg": 0.631,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0114",
@@ -1595,7 +1595,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0115",
@@ -1623,7 +1623,7 @@
       "ndcg": 0.801,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0117",
@@ -1637,7 +1637,7 @@
       "ndcg": 0.296,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0118",
@@ -1651,7 +1651,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0119",
@@ -1665,7 +1665,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0120",
@@ -1707,7 +1707,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0123",
@@ -1721,7 +1721,7 @@
       "ndcg": 0.908,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0124",
@@ -1735,7 +1735,7 @@
       "ndcg": 0.86,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0125",
@@ -1749,7 +1749,7 @@
       "ndcg": 0.709,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0126",
@@ -1763,7 +1763,7 @@
       "ndcg": 0.867,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0127",
@@ -1791,7 +1791,7 @@
       "ndcg": 0.509,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0129",
@@ -1819,7 +1819,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0131",
@@ -1833,7 +1833,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0132",
@@ -1847,7 +1847,7 @@
       "ndcg": 0.335,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0133",
@@ -1861,7 +1861,7 @@
       "ndcg": 0.664,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0134",
@@ -1875,7 +1875,7 @@
       "ndcg": 0.718,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0135",
@@ -1889,7 +1889,7 @@
       "ndcg": 0.703,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0136",
@@ -1917,7 +1917,7 @@
       "ndcg": 0.897,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0138",
@@ -1945,7 +1945,7 @@
       "ndcg": 0.471,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0140",
@@ -1973,7 +1973,7 @@
       "ndcg": 0.956,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0142",
@@ -2001,7 +2001,7 @@
       "ndcg": 0.776,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0144",
@@ -2015,7 +2015,7 @@
       "ndcg": 0.319,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0145",
@@ -2029,7 +2029,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0146",
@@ -2043,7 +2043,7 @@
       "ndcg": 0.24,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0147",
@@ -2071,7 +2071,7 @@
       "ndcg": 0.2,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0149",
@@ -2085,7 +2085,7 @@
       "ndcg": 0.947,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0150",
@@ -2113,7 +2113,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0152",
@@ -2127,7 +2127,7 @@
       "ndcg": 0.5,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0153",
@@ -2141,7 +2141,7 @@
       "ndcg": 0.936,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0154",
@@ -2155,7 +2155,7 @@
       "ndcg": 0.86,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 9
     },
     {
       "id": "bw3-0155",
@@ -2183,7 +2183,7 @@
       "ndcg": 0.333,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0157",
@@ -2211,7 +2211,7 @@
       "ndcg": 0.315,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0159",
@@ -2225,7 +2225,7 @@
       "ndcg": 0.542,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0160",
@@ -2239,7 +2239,7 @@
       "ndcg": 0.307,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0161",
@@ -2267,7 +2267,7 @@
       "ndcg": 0.761,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0163",
@@ -2281,7 +2281,7 @@
       "ndcg": 0.947,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0164",
@@ -2295,7 +2295,7 @@
       "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0165",
@@ -2309,7 +2309,7 @@
       "ndcg": 0.707,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0166",
@@ -2337,7 +2337,7 @@
       "ndcg": 0.666,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0168",
@@ -2379,7 +2379,7 @@
       "ndcg": 0.699,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0171",
@@ -2393,7 +2393,7 @@
       "ndcg": 0.561,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0172",
@@ -2421,7 +2421,7 @@
       "ndcg": 0.182,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0174",
@@ -2435,7 +2435,7 @@
       "ndcg": 0.182,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0175",
@@ -2449,7 +2449,7 @@
       "ndcg": 0.787,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0176",
@@ -2463,7 +2463,7 @@
       "ndcg": 0.812,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0177",
@@ -2491,7 +2491,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0179",
@@ -2519,7 +2519,7 @@
       "ndcg": 0.475,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0181",
@@ -2533,7 +2533,7 @@
       "ndcg": 0.336,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0182",
@@ -2547,7 +2547,7 @@
       "ndcg": 0.509,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0183",
@@ -2575,7 +2575,7 @@
       "ndcg": 0.631,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0185",
@@ -2603,7 +2603,7 @@
       "ndcg": 0.544,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 8
     },
     {
       "id": "bw3-0187",
@@ -2631,7 +2631,7 @@
       "ndcg": 0.924,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0189",
@@ -2645,7 +2645,7 @@
       "ndcg": 0.407,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0190",
@@ -2659,7 +2659,7 @@
       "ndcg": 0.08,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0191",
@@ -2673,7 +2673,7 @@
       "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0192",
@@ -2687,7 +2687,7 @@
       "ndcg": 0.266,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0193",
@@ -2715,7 +2715,7 @@
       "ndcg": 0.335,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0195",
@@ -2743,7 +2743,7 @@
       "ndcg": 0.356,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0197",
@@ -2771,7 +2771,7 @@
       "ndcg": 0.613,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0199",
@@ -2785,7 +2785,7 @@
       "ndcg": 0.642,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0200",
@@ -2799,7 +2799,7 @@
       "ndcg": 0.637,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0201",
@@ -2813,7 +2813,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0202",
@@ -2827,7 +2827,7 @@
       "ndcg": 0.387,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0203",
@@ -2855,7 +2855,7 @@
       "ndcg": 0.95,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0205",
@@ -2869,7 +2869,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0206",
@@ -2883,7 +2883,7 @@
       "ndcg": 0.159,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0207",
@@ -2897,7 +2897,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0208",
@@ -2911,7 +2911,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 18
+      "latencyMs": 17
     },
     {
       "id": "bw3-0209",
@@ -2925,7 +2925,7 @@
       "ndcg": 0.555,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0210",
@@ -2939,7 +2939,7 @@
       "ndcg": 0.695,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 9
     },
     {
       "id": "bw3-0211",
@@ -2953,7 +2953,7 @@
       "ndcg": 0.213,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0212",
@@ -2967,7 +2967,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 16
+      "latencyMs": 19
     },
     {
       "id": "bw3-0213",
@@ -2981,7 +2981,7 @@
       "ndcg": 0.716,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0214",
@@ -2995,7 +2995,7 @@
       "ndcg": 0.444,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0215",
@@ -3009,7 +3009,7 @@
       "ndcg": 0.218,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0216",
@@ -3023,7 +3023,7 @@
       "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0217",
@@ -3051,7 +3051,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 17
+      "latencyMs": 16
     },
     {
       "id": "bw3-0219",
@@ -3065,7 +3065,7 @@
       "ndcg": 0.568,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0220",
@@ -3079,7 +3079,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0221",
@@ -3093,7 +3093,7 @@
       "ndcg": 0.695,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0222",
@@ -3107,7 +3107,7 @@
       "ndcg": 0.616,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0223",
@@ -3135,7 +3135,7 @@
       "ndcg": 0.16,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 19
+      "latencyMs": 17
     },
     {
       "id": "bw3-0225",
@@ -3149,7 +3149,7 @@
       "ndcg": 0.586,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0226",
@@ -3163,7 +3163,7 @@
       "ndcg": 0.508,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0227",
@@ -3191,7 +3191,7 @@
       "ndcg": 0.38,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0229",
@@ -3219,7 +3219,7 @@
       "ndcg": 0.312,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 16
     },
     {
       "id": "bw3-0231",
@@ -3233,7 +3233,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0232",
@@ -3275,7 +3275,7 @@
       "ndcg": 0.107,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0235",
@@ -3303,7 +3303,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0237",
@@ -3317,7 +3317,7 @@
       "ndcg": 0.693,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0238",
@@ -3331,7 +3331,7 @@
       "ndcg": 0.591,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0239",
@@ -3345,7 +3345,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0240",
@@ -3359,7 +3359,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0241",
@@ -3373,7 +3373,7 @@
       "ndcg": 0.608,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0242",
@@ -3387,7 +3387,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0243",
@@ -3401,7 +3401,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0244",
@@ -3415,7 +3415,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0245",
@@ -3443,7 +3443,7 @@
       "ndcg": 0.841,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0247",
@@ -3471,7 +3471,7 @@
       "ndcg": 0.357,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0249",
@@ -3527,7 +3527,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0253",
@@ -3541,7 +3541,7 @@
       "ndcg": 0.913,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0254",
@@ -3555,7 +3555,7 @@
       "ndcg": 0.922,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 8
     },
     {
       "id": "bw3-0255",
@@ -3569,7 +3569,7 @@
       "ndcg": 0.84,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0256",
@@ -3583,7 +3583,7 @@
       "ndcg": 0.403,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0257",
@@ -3597,7 +3597,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0258",
@@ -3611,7 +3611,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0259",
@@ -3639,7 +3639,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0261",
@@ -3653,7 +3653,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0262",
@@ -3667,7 +3667,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0263",
@@ -3681,7 +3681,7 @@
       "ndcg": 0.426,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0264",
@@ -3695,7 +3695,7 @@
       "ndcg": 0.426,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0265",
@@ -3709,7 +3709,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0266",
@@ -3723,7 +3723,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0267",
@@ -3737,7 +3737,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0268",
@@ -3765,7 +3765,7 @@
       "ndcg": 0.797,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0270",
@@ -3779,7 +3779,7 @@
       "ndcg": 0.737,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0271",
@@ -3793,7 +3793,7 @@
       "ndcg": 0.412,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0272",
@@ -3807,7 +3807,7 @@
       "ndcg": 0.254,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0273",
@@ -3821,7 +3821,7 @@
       "ndcg": 0.25,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0274",
@@ -3835,7 +3835,7 @@
       "ndcg": 0.07,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0275",
@@ -3849,7 +3849,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0276",
@@ -3877,7 +3877,7 @@
       "ndcg": 0.776,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0278",
@@ -3891,7 +3891,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0279",
@@ -3905,7 +3905,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0280",
@@ -3975,7 +3975,7 @@
       "ndcg": 0.307,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0285",
@@ -3989,7 +3989,7 @@
       "ndcg": 0.269,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0286",
@@ -4003,7 +4003,7 @@
       "ndcg": 0.426,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0287",
@@ -4031,7 +4031,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0289",
@@ -4073,7 +4073,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0292",
@@ -4115,7 +4115,7 @@
       "ndcg": 0.693,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0295",
@@ -4129,7 +4129,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0296",
@@ -4143,7 +4143,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0297",
@@ -4171,7 +4171,7 @@
       "ndcg": 0.591,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0299",
@@ -4213,7 +4213,7 @@
       "ndcg": 0.397,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0302",
@@ -4241,7 +4241,7 @@
       "ndcg": 0.355,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0304",
@@ -4283,7 +4283,7 @@
       "ndcg": 0.9,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0307",
@@ -4311,7 +4311,7 @@
       "ndcg": 0.232,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0309",
@@ -4325,7 +4325,7 @@
       "ndcg": 0.525,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0310",
@@ -4339,7 +4339,7 @@
       "ndcg": 0.692,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0311",
@@ -4367,7 +4367,7 @@
       "ndcg": 0.642,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0313",
@@ -4395,7 +4395,7 @@
       "ndcg": 0.769,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0315",
@@ -4409,7 +4409,7 @@
       "ndcg": 0.613,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0316",
@@ -4437,7 +4437,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0318",
@@ -4465,7 +4465,7 @@
       "ndcg": 0.064,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0320",
@@ -4479,7 +4479,7 @@
       "ndcg": 0.142,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0321",
@@ -4493,7 +4493,7 @@
       "ndcg": 0.61,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0322",
@@ -4507,7 +4507,7 @@
       "ndcg": 0.355,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 11
     },
     {
       "id": "bw3-0323",
@@ -4521,7 +4521,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 4
     },
     {
       "id": "bw3-0324",
@@ -4535,7 +4535,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0325",
@@ -4563,7 +4563,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 18
+      "latencyMs": 16
     },
     {
       "id": "bw3-0327",
@@ -4591,7 +4591,7 @@
       "ndcg": 0.397,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0329",
@@ -4619,7 +4619,7 @@
       "ndcg": 0.213,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0331",
@@ -4633,7 +4633,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0332",
@@ -4647,7 +4647,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0333",
@@ -4661,7 +4661,7 @@
       "ndcg": 0.394,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0334",
@@ -4675,7 +4675,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0335",
@@ -4689,7 +4689,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0336",
@@ -4717,7 +4717,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0338",
@@ -4731,7 +4731,7 @@
       "ndcg": 0.731,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 11
     },
     {
       "id": "bw3-0339",
@@ -4745,7 +4745,7 @@
       "ndcg": 0.982,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 4
+      "latencyMs": 3
     },
     {
       "id": "bw3-0340",
@@ -4759,7 +4759,7 @@
       "ndcg": 0.892,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0341",
@@ -4773,7 +4773,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0342",
@@ -4787,7 +4787,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0343",
@@ -4801,7 +4801,7 @@
       "ndcg": 0.86,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0344",
@@ -4815,7 +4815,7 @@
       "ndcg": 0.547,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 18
+      "latencyMs": 16
     },
     {
       "id": "bw3-0345",
@@ -4829,7 +4829,7 @@
       "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0346",
@@ -4843,7 +4843,7 @@
       "ndcg": 0.301,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 7
     },
     {
       "id": "bw3-0347",
@@ -4871,7 +4871,7 @@
       "ndcg": 0.852,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0349",
@@ -4885,7 +4885,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0350",
@@ -4899,7 +4899,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 8
     },
     {
       "id": "bw3-0351",
@@ -4913,7 +4913,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0352",
@@ -4927,7 +4927,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0353",
@@ -4941,7 +4941,7 @@
       "ndcg": 0.628,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "id": "bw3-0354",
@@ -4955,7 +4955,7 @@
       "ndcg": 0.364,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 18
+      "latencyMs": 16
     },
     {
       "id": "bw3-0355",
@@ -4983,7 +4983,7 @@
       "ndcg": 0.631,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0357",
@@ -4997,7 +4997,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "id": "bw3-0358",
@@ -5011,7 +5011,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 20
+      "latencyMs": 18
     },
     {
       "id": "bw3-0359",
@@ -5025,7 +5025,7 @@
       "ndcg": 0.913,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0360",
@@ -5039,7 +5039,7 @@
       "ndcg": 0.704,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 23
+      "latencyMs": 13
     },
     {
       "id": "bw3-0361",
@@ -5067,7 +5067,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 12
+      "latencyMs": 10
     },
     {
       "id": "bw3-0363",
@@ -5081,7 +5081,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0364",
@@ -5095,7 +5095,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0365",
@@ -5123,7 +5123,7 @@
       "ndcg": 0.86,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 11
     },
     {
       "id": "bw3-0367",
@@ -5137,7 +5137,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0368",
@@ -5151,7 +5151,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0369",
@@ -5165,7 +5165,7 @@
       "ndcg": 0.868,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0370",
@@ -5179,7 +5179,7 @@
       "ndcg": 0.975,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 10
+      "latencyMs": 9
     },
     {
       "id": "bw3-0371",
@@ -5207,7 +5207,7 @@
       "ndcg": 0.639,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0373",
@@ -5235,7 +5235,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0375",
@@ -5249,7 +5249,7 @@
       "ndcg": 0.16,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0376",
@@ -5263,7 +5263,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0377",
@@ -5277,7 +5277,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0378",
@@ -5319,7 +5319,7 @@
       "ndcg": 0.327,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 18
+      "latencyMs": 17
     },
     {
       "id": "bw3-0381",
@@ -5333,7 +5333,7 @@
       "ndcg": 0.95,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0382",
@@ -5347,7 +5347,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0383",
@@ -5375,7 +5375,7 @@
       "ndcg": 0.877,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0385",
@@ -5403,7 +5403,7 @@
       "ndcg": 0.184,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0387",
@@ -5417,7 +5417,7 @@
       "ndcg": 0.92,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0388",
@@ -5431,7 +5431,7 @@
       "ndcg": 0.693,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0389",
@@ -5445,7 +5445,7 @@
       "ndcg": 0.699,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0390",
@@ -5473,7 +5473,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0392",
@@ -5487,7 +5487,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0393",
@@ -5501,7 +5501,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0394",
@@ -5515,7 +5515,7 @@
       "ndcg": 0.266,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 16
     },
     {
       "id": "bw3-0395",
@@ -5529,7 +5529,7 @@
       "ndcg": 0.97,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0396",
@@ -5543,7 +5543,7 @@
       "ndcg": 0.589,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0397",
@@ -5557,7 +5557,7 @@
       "ndcg": 0.647,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0398",
@@ -5571,7 +5571,7 @@
       "ndcg": 0.682,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 12
     },
     {
       "id": "bw3-0399",
@@ -5585,7 +5585,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0400",
@@ -5613,7 +5613,7 @@
       "ndcg": 1,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0402",
@@ -5655,7 +5655,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0405",
@@ -5683,7 +5683,7 @@
       "ndcg": 0.512,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0407",
@@ -5697,7 +5697,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0408",
@@ -5711,7 +5711,7 @@
       "ndcg": 0.229,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 18
+      "latencyMs": 17
     },
     {
       "id": "bw3-0409",
@@ -5739,7 +5739,7 @@
       "ndcg": 0.605,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0411",
@@ -5753,7 +5753,7 @@
       "ndcg": 0.24,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0412",
@@ -5767,7 +5767,7 @@
       "ndcg": 0.76,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0413",
@@ -5781,7 +5781,7 @@
       "ndcg": 0.961,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0414",
@@ -5795,7 +5795,7 @@
       "ndcg": 0.695,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0415",
@@ -5823,7 +5823,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0417",
@@ -5837,7 +5837,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0418",
@@ -5851,7 +5851,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     {
       "id": "bw3-0419",
@@ -5879,7 +5879,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0421",
@@ -5893,7 +5893,7 @@
       "ndcg": 0.532,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0422",
@@ -5907,7 +5907,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 17
+      "latencyMs": 16
     },
     {
       "id": "bw3-0423",
@@ -5935,7 +5935,7 @@
       "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0425",
@@ -5949,7 +5949,7 @@
       "ndcg": 0.982,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0426",
@@ -5963,7 +5963,7 @@
       "ndcg": 0.527,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0427",
@@ -5991,7 +5991,7 @@
       "ndcg": 0.563,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0429",
@@ -6005,7 +6005,7 @@
       "ndcg": 0.546,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0430",
@@ -6019,7 +6019,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0431",
@@ -6033,7 +6033,7 @@
       "ndcg": 0.867,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0432",
@@ -6075,7 +6075,7 @@
       "ndcg": 0.693,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 11
+      "latencyMs": 10
     },
     {
       "id": "bw3-0435",
@@ -6089,7 +6089,7 @@
       "ndcg": 0.299,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0436",
@@ -6103,7 +6103,7 @@
       "ndcg": 0.269,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0437",
@@ -6117,7 +6117,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 1,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0438",
@@ -6131,7 +6131,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 1,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0439",
@@ -6159,7 +6159,7 @@
       "ndcg": 0.717,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 13
     },
     {
       "id": "bw3-0441",
@@ -6173,7 +6173,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0442",
@@ -6187,7 +6187,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0443",
@@ -6201,7 +6201,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 5
+      "latencyMs": 4
     },
     {
       "id": "bw3-0444",
@@ -6229,7 +6229,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0446",
@@ -6243,7 +6243,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0447",
@@ -6257,7 +6257,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0448",
@@ -6271,7 +6271,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 15
     },
     {
       "id": "bw3-0449",
@@ -6285,7 +6285,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0450",
@@ -6299,7 +6299,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 12
     },
     {
       "id": "bw3-0451",
@@ -6313,7 +6313,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0452",
@@ -6327,7 +6327,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 14
+      "latencyMs": 12
     },
     {
       "id": "bw3-0453",
@@ -6341,7 +6341,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "id": "bw3-0454",
@@ -6355,7 +6355,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 14
     },
     {
       "id": "bw3-0455",
@@ -6369,7 +6369,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0456",
@@ -6383,7 +6383,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0457",
@@ -6397,7 +6397,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0458",
@@ -6411,7 +6411,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 11
     },
     {
       "id": "bw3-0459",
@@ -6425,7 +6425,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0460",
@@ -6439,7 +6439,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 12
     },
     {
       "id": "bw3-0461",
@@ -6453,7 +6453,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0462",
@@ -6467,7 +6467,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 14
     },
     {
       "id": "bw3-0463",
@@ -6481,7 +6481,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0464",
@@ -6495,7 +6495,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 13
+      "latencyMs": 11
     },
     {
       "id": "bw3-0465",
@@ -6509,7 +6509,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "id": "bw3-0466",
@@ -6523,7 +6523,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 12
     },
     {
       "id": "bw3-0467",
@@ -6551,7 +6551,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 14
     },
     {
       "id": "bw3-0469",
@@ -6565,7 +6565,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0470",
@@ -6579,7 +6579,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 2,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 13
     },
     {
       "id": "bw3-0471",
@@ -6607,7 +6607,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 21
+      "latencyMs": 19
     },
     {
       "id": "bw3-0473",
@@ -6621,7 +6621,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0474",
@@ -6705,7 +6705,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0480",
@@ -6719,7 +6719,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 18
     },
     {
       "id": "bw3-0481",
@@ -6747,7 +6747,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 15
+      "latencyMs": 16
     },
     {
       "id": "bw3-0483",
@@ -6873,7 +6873,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0492",
@@ -6887,7 +6887,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0493",
@@ -6901,7 +6901,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0494",
@@ -6915,7 +6915,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 19
+      "latencyMs": 17
     },
     {
       "id": "bw3-0495",
@@ -6943,7 +6943,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 17
+      "latencyMs": 14
     },
     {
       "id": "bw3-0497",
@@ -6957,7 +6957,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 7
+      "latencyMs": 6
     },
     {
       "id": "bw3-0498",
@@ -6971,7 +6971,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 0,
       "zeroRecall": 0,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "id": "bw3-0499",
@@ -6985,7 +6985,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 9
+      "latencyMs": 7
     },
     {
       "id": "bw3-0500",
@@ -6999,7 +6999,7 @@
       "ndcg": 0,
       "unsuitableInTopK": 1,
       "zeroRecall": 0,
-      "latencyMs": 18
+      "latencyMs": 16
     }
   ]
 }
