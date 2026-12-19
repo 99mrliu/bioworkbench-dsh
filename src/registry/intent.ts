@@ -23,14 +23,14 @@ export const INTENT_LABELS: Record<IntentType, { zh: string; en: string }> = {
 }
 
 const INTENT_RULES: [RegExp, IntentType][] = [
-  [/\b(enrich|enrichment|over-?representation|gsea|ora|富集)/i, 'enrichment_analysis'],
-  [/\b(pathway|reactome|kegg|signaling|cascade|通路|信号通路)/i, 'pathway_retrieval'],
-  [/\b(literature|paper|publication|pubmed|article|reference|review|文献|论文)/i, 'literature_search'],
-  [/\b(plot|chart|visualiz|graph|draw|render|绘图|可视化|画图)/i, 'visualization'],
-  [/\b(dataset|datasets|scrna|single-?cell|geo|accession.*data|数据集|数据发现)/i, 'dataset_discovery'],
-  [/\b(compute|calculate|analysis|analyze|differential|cluster|quantif|计算|分析|差异表达)/i, 'omics_computation'],
-  [/\b(drug|compound|target|inhibitor|agonist|chembl|binding|affinity|docking|药物|靶点|化合物)/i, 'drug_target_association'],
-  [/\b(resolve|map|convert|normalize|identifier|accession|symbol.*to|id.*to|解析|转换|标识符)/i, 'id_resolution'],
+  [/(enrich|enrichment|over-?representation|gsea|ora|富集)/i, 'enrichment_analysis'],
+  [/(pathway|reactome|kegg|signaling|cascade|通路|信号通路)/i, 'pathway_retrieval'],
+  [/(literature|paper|publication|pubmed|article|reference|review|文献|论文)/i, 'literature_search'],
+  [/(plot|chart|visualiz|graph|draw|render|绘图|可视化|画图)/i, 'visualization'],
+  [/(dataset|datasets|scrna|single-?cell|geo|accession.*data|数据集|数据发现)/i, 'dataset_discovery'],
+  [/(compute|calculate|analysis|analyze|differential|cluster|quantif|计算|分析|差异表达)/i, 'omics_computation'],
+  [/(drug|compound|target|inhibitor|agonist|chembl|binding|affinity|docking|药物|靶点|化合物)/i, 'drug_target_association'],
+  [/(resolve|map|convert|normalize|identifier|accession|symbol.*to|id.*to|解析|转换|标识符)/i, 'id_resolution'],
 ]
 
 const RE_PREDICT = /\b(predict|prediction|folding|de novo|ab initio|modeling|modelling)\b|结构预测|预测/i

@@ -6,6 +6,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Catalog } from '../lib/registry/catalog.js'
 import { SearchEngineV2 } from '../lib/registry/search-v2.js'
+import { DiscoveryEngine } from '../lib/registry/discovery-engine.js'
 import { PluginStore } from '../lib/host/store.js'
 import { createWorkbenchRoutes } from '../lib/host/workbench.js'
 import { ActivityLog } from '../lib/runtime/loader.js'
@@ -26,7 +27,7 @@ function setup() {
   const activity = new ActivityLog()
   const adapter = { getState: () => 'connected', getServerVersion: () => ({ version: '4.2.10' }), async connect() {}, async executeTool(name, args) { return { ok: true, value: { echoed: name, args }, raw: '{}', isError: false } } }
   const loader = {}
-  const routes = createWorkbenchRoutes({}, { catalog, engine, adapter, loader, activity, store, settings: { candidateLimit: 10 }, resolveAgent: () => null, sessionOf: () => 's1' },
+  const routes = createWorkbenchRoutes({}, { catalog, engine, discovery: new DiscoveryEngine(catalog), adapter, loader, activity, store, settings: { candidateLimit: 10 }, resolveAgent: () => null, sessionOf: () => 's1' },
     (path, handler, methods = ['GET']) => ({ path, handler, methods }),
     async (request) => request._body ?? {})
   const byPath = Object.fromEntries(routes.map(r => [r.path.replace('/api/bioworkbench/', ''), r]))
@@ -36,7 +37,7 @@ function setup() {
 test('search2 returns intent and explained candidates', async () => {
   const { byPath } = setup()
   const out = await byPath.search2.handler(null, new URL('http://x/search2?task=protein structure of human TP53&limit=5'))
-  assert.ok(out.intent.intent)
+  assert.ok(out.intent.id)
   assert.ok(out.candidates.length > 0)
   assert.ok(out.candidates[0].reasons.length >= 0)
   assert.ok(out.candidates[0].availability)

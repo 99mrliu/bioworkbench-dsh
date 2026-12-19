@@ -6,6 +6,7 @@ import { ToolUniverseAdapter, defaultAdapterConfig, type AdapterConfig } from '.
 import { ToolLoader, ActivityLog, defaultLoaderConfig, type SchemaRecord } from '../runtime/loader.js'
 import { discover, routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
 import { SearchEngineV2 } from '../registry/search-v2.js'
+import { DiscoveryEngine } from '../registry/discovery-engine.js'
 import { PluginStore } from './store.js'
 import { createWorkbenchRoutes } from './workbench.js'
 
@@ -51,6 +52,8 @@ export function apply(ctx: HostContext): void {
   const loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
   const store = new PluginStore()
   const engine = new SearchEngineV2(catalog)
+  // v0.3 统一 Discovery Engine：所有 UI/Agent 检索入口共用（含中文、领域软路由、可降级语义）。
+  const discovery = new DiscoveryEngine(catalog)
 
   const rebuildAdapter = () => {
     loader.updateConfig({ maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
@@ -107,15 +110,15 @@ export function apply(ctx: HostContext): void {
       output: textOutput,
       async execute(args: { task: string; domains?: string[]; limit?: number }) {
         const task = String(args.task ?? '')
-        const intent = engine.explainIntent(task)
-        const results = engine.search(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
+        const result = discovery.discover(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
         return textResult({
-          intent: { id: intent.intent, label: intent.label, species: intent.species, entities: intent.entities },
-          total: results.length,
-          candidates: results.map(r => ({
-            name: r.tool.name, description: r.tool.description.slice(0, 300), domains: r.tool.domains,
-            category: r.tool.category, gated: r.tool.gated, available: r.tool.available,
-            reasons: r.explanation.reasons, risks: r.explanation.risks,
+          intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
+          total: result.candidates.length,
+          debug: result.debug,
+          candidates: result.candidates.map(c => ({
+            name: c.tool.name, description: c.tool.description.slice(0, 300), domains: c.tool.domains,
+            category: c.tool.category, gated: c.tool.gated, available: c.tool.available,
+            channels: c.channels, reasons: c.reasons, risks: c.risks, confidence: c.confidence,
           })),
         })
       },
@@ -295,7 +298,7 @@ export function apply(ctx: HostContext): void {
   // v0.2 工作台路由 + 执行持久化（每条真实执行落盘 execution-log.jsonl）
   const origRecord = activity.record.bind(activity)
   ;(activity as any).record = (e: any) => { const full = origRecord(e); try { store.appendJsonl('execution-log.jsonl', full) } catch { /* ignore */ } return full }
-  for (const r of createWorkbenchRoutes(ctx, { catalog, engine, adapter, loader, activity, store, settings, resolveAgent, sessionOf }, route, readBody)) {
+  for (const r of createWorkbenchRoutes(ctx, { catalog, engine, discovery, adapter, loader, activity, store, settings, resolveAgent, sessionOf }, route, readBody)) {
     ctx.effect(() => ctx.connection.fetch.register(r), `bioworkbench: route ${r.path}`)
   }
 

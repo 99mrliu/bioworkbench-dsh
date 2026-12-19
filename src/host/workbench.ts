@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url'
 import type { HostContext, FetchRoute } from './dsh-host.js'
 import type { Catalog } from '../registry/catalog.js'
 import type { SearchEngineV2 } from '../registry/search-v2.js'
+import type { DiscoveryEngine } from '../registry/discovery-engine.js'
 import type { ToolUniverseAdapter } from '../adapter/tooluniverse.js'
 import type { ToolLoader, ActivityLog } from '../runtime/loader.js'
 import { resolveAvailability, availabilityLabel, buildNameMapping, isSelectable } from '../registry/availability.js'
@@ -14,6 +15,7 @@ const readData = (f: string, fb: any) => { try { return JSON.parse(readFileSync(
 interface WorkbenchDeps {
   catalog: Catalog
   engine: SearchEngineV2
+  discovery: DiscoveryEngine
   adapter: ToolUniverseAdapter
   loader: ToolLoader
   activity: ActivityLog
@@ -48,7 +50,7 @@ export function createWorkbenchRoutes(
   route: (path: string, handler: (request: Request, url: URL) => any, methods?: string[]) => FetchRoute,
   readBody: (request: Request) => Promise<any>,
 ): FetchRoute[] {
-  const { catalog, engine, adapter, activity, store, settings } = deps
+  const { catalog, engine, adapter, activity, store, settings, discovery } = deps
   const templates = readData('task-templates.json', [])
   const backendNames: Set<string> = new Set<string>(readData('../artifacts/backend-tools.json', { names: [] }).names ?? [])
   const verifiedNames = new Set(store.readJsonl<any>('execution-log.jsonl', 5000).filter(e => e.status === 'ok').map(e => e.originalName))
@@ -64,16 +66,17 @@ export function createWorkbenchRoutes(
       const task = url.searchParams.get('task') ?? ''
       const limit = Number(url.searchParams.get('limit') ?? settings.candidateLimit)
       const domains = url.searchParams.getAll('domain')
-      const intent = engine.explainIntent(task)
-      const results = engine.search(task, { limit, domains: domains.length ? domains : undefined })
+      // v0.3 统一走 Discovery Engine（中文/领域软路由/可降级语义/可解释）
+      const result = discovery.discover(task, { limit, domains: domains.length ? domains : undefined })
       return {
-        intent,
-        total: results.length,
-        candidates: results.map(r => ({
-          name: r.tool.name, description: r.tool.description.slice(0, 240), domains: r.tool.domains,
-          category: r.tool.category, gated: r.tool.gated, available: r.tool.available,
-          availability: availabilityLabel(availOf(r.tool)),
-          score: +r.score.toFixed(2), reasons: r.explanation.reasons, risks: r.explanation.risks,
+        intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
+        total: result.candidates.length,
+        debug: result.debug,
+        candidates: result.candidates.map(c => ({
+          name: c.tool.name, description: c.tool.description.slice(0, 240), domains: c.tool.domains,
+          category: c.tool.category, gated: c.tool.gated, available: c.tool.available,
+          availability: availabilityLabel(availOf(c.tool)),
+          score: +c.score.toFixed(4), reasons: c.reasons, risks: c.risks, channels: c.channels, confidence: c.confidence,
         })),
       }
     }),
