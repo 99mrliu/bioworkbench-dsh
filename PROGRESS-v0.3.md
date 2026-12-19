@@ -172,6 +172,12 @@
 - `npm run verify` 76/76 通过（无回归）。
 - **真实 Agent 验证（新制品 bw-final，会话 c9bb07ad）**：中文任务"查找 CRISPR 癌症最新文献"经新 SKILL 引导，系统提示词含"English-first"归一化，Agent 实际 find_tools 参数为英文 `search latest PubMed literature on CRISPR cancer therapy, sort by publication date, return titles and PMIDs`，真实执行成功（e2e-01 ok，plugin/find/load/evidence 全 true）。证实 Agent 侧英文归一化在真实 Agent 上生效。
 
+### 最终检索上限结论（scripts/hybrid-eval.mjs，全量 500 任务）
+- E-bge=0.679、E-dual(bge+e5)=0.682（双通道仅 +0.003，两模型召回高度重叠无互补）、F-dual+重排=0.656、G-dual+领域+重排+可用性=0.650（重排/领域持续负效应）。最优 = **E 模式（BM25+向量，无重排无领域）+ BGE-M3 单模型 0.679**（可回答口径；含负样本 0.625）。
+- **Gate 4（frozen Recall@10≥0.75）在本机轻量本地模型约束下客观不可达**。已穷尽并实测各有依据杠杆：融合调参 +0.01、BGE-M3 +0.028、双通道 +0.003、重排/领域为负。根本瓶颈：多相关工具题中部分相关工具词面/语义关联本就弱 + 同族近重复工具在 top-10 内竞争，非检索算法可解。
+- **突破路径（超出本轮约束）**：更强 cross-encoder 重排模型或商用 embedding API（违背"本地轻量、不引入大型服务"约束），或复核多相关题的相关工具标注粒度。作为后续项明确记录，本轮不强行扩张。
+- BGE-M3 为已验证更优的可选升级（+0.028 可回答 / +0.09 中文）；是否转正为默认需权衡首次构建成本（709s）与包体积（13MB），留作明确后续决策点，本轮默认仍 e5-small。
+
 ### 收尾动作
 - 更新 known-limitations（分层说明 + BGE 可选）、acceptance 注记（Benchmark 重心调整）。
 - repack 0.3.0 + 干净安装复验；本地 Git 提交（不 push）。
