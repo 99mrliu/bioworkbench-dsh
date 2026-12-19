@@ -40,7 +40,7 @@ export class SearchEngineV2 {
   private readonly b = 0.75
 
   constructor(private catalog: Catalog) {
-    const tools = catalog.search('', { limit: 10000 }).tools
+    const tools = catalog.all()
     this.N = tools.length
     let totalLen = 0
     for (const tool of tools) {
@@ -99,7 +99,7 @@ export class SearchEngineV2 {
     for (const e of entities) for (const tok of tokenize(String(e))) { if (!seen.has(tok)) { seen.add(tok); terms.push({ term: tok, weight: 0.6 }) } }
     for (const g of geneTokens) { const tok = g.toLowerCase(); if (!seen.has(tok)) { seen.add(tok); terms.push({ term: tok, weight: 1.5 }) } }
 
-    let pool = this.catalog.search('', { limit: 10000 }).tools
+    let pool = this.catalog.all()
     if (domainFilter) pool = pool.filter(t => t.domains.some(d => domainFilter.has(d)))
 
     const results: ScoredTool[] = []

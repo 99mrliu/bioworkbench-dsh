@@ -72,6 +72,9 @@ export class Catalog {
 
   get total(): number { return this.byName.size }
 
+  /** 全量工具（不受 search 的 limit 上限截断），供检索引擎建索引。 */
+  all(): CatalogTool[] { return [...this.byName.values()] }
+
   get(name: string): CatalogTool | undefined { return this.byName.get(name) }
 
   domainList(): { id: string; zh: string; en: string; count: number }[] {
