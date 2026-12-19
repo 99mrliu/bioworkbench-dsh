@@ -1,0 +1,36 @@
+{
+  "sampleSize": 160,
+  "accuracy": 0.981,
+  "hardIssues": [
+    {
+      "name": "RXNChemistry_predict_reaction",
+      "category": "rxn_chemistry",
+      "domains": [
+        "unclassified"
+      ],
+      "reason": "预测类工具应属 proteomics"
+    },
+    {
+      "name": "Replicate_get_prediction",
+      "category": "replicate",
+      "domains": [
+        "unclassified"
+      ],
+      "reason": "预测类工具应属 proteomics"
+    },
+    {
+      "name": "AlphaGenome_predict_variant",
+      "category": "alphagenome",
+      "domains": [
+        "genomics",
+        "epigenomics"
+      ],
+      "reason": "预测类工具应属 proteomics"
+    }
+  ],
+  "softFlags": [],
+  "breakdown": {
+    "unclassified": 40,
+    "multiLabel": 64
+  }
+}
