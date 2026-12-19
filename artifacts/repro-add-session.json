@@ -1,0 +1,42 @@
+{
+  "steps": [
+    "live agent session: session-90ccf998-24e3-4e66-970e-84724a3beb85",
+    "capabilities content length: 8544",
+    "clicked 加入会话: 加入会话",
+    "notices: [{\"text\":\"操作已处理，没有新增变更。\\n已存在而跳过: ACC_list_guidelines\",\"inView\":false,\"role\":\"status\"},{\"text\":\"操作已处理，没有新增变更。\\n已存在而跳过: ACC_list_guidelines\",\"inView\":true,\"role\":\"status\"}]",
+    "FLOATING TOAST: {\"text\":\"会话工具已更新\\n×\\n操作已处理，没有新增变更。\\n已存在而跳过: ACC_list_guidelines\",\"inView\":true,\"rect\":{\"top\":791,\"left\":1220,\"width\":202}}",
+    "load response: {\"status\":200,\"body\":\"{\\\"loaded\\\":[],\\\"skipped\\\":[\\\"ACC_list_guidelines\\\"],\\\"failed\\\":[],\\\"backend\\\":\\\"connected\\\",\\\"scope\\\":\\\"agent\\\"}\"}",
+    "loaded in session: [\"advanced_literature_search_agent\",\"ACC_list_guidelines\"]",
+    "DONE"
+  ],
+  "consoleErrors": [],
+  "notices": [
+    {
+      "text": "操作已处理，没有新增变更。\n已存在而跳过: ACC_list_guidelines",
+      "inView": false,
+      "role": "status"
+    },
+    {
+      "text": "操作已处理，没有新增变更。\n已存在而跳过: ACC_list_guidelines",
+      "inView": true,
+      "role": "status"
+    }
+  ],
+  "toast": {
+    "text": "会话工具已更新\n×\n操作已处理，没有新增变更。\n已存在而跳过: ACC_list_guidelines",
+    "inView": true,
+    "rect": {
+      "top": 791,
+      "left": 1220,
+      "width": 202
+    }
+  },
+  "loadResponse": {
+    "status": 200,
+    "body": "{\"loaded\":[],\"skipped\":[\"ACC_list_guidelines\"],\"failed\":[],\"backend\":\"connected\",\"scope\":\"agent\"}"
+  },
+  "loadedTools": [
+    "advanced_literature_search_agent",
+    "ACC_list_guidelines"
+  ]
+}
