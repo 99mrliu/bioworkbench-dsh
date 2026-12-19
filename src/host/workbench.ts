@@ -114,7 +114,7 @@ export function createWorkbenchRoutes(
       if (domainFilter || expandTool) {
         const tools = expandTool ? [catalog.get(expandTool)].filter(Boolean) : catalog.byDomainTools(domainFilter!).slice(0, 40)
         for (const tool of tools as any[]) {
-          nodes.push({ id: `tool:${tool.name}`, type: 'tool', label: tool.name, available: tool.available, gated: tool.gated })
+          nodes.push({ id: `tool:${tool.name}`, type: 'tool', label: tool.name, nameZh: tool.nameZh ?? null, nameEn: tool.nameEn ?? null, available: tool.available, gated: tool.gated })
           for (const d of tool.domains) if (nodes.some(n => n.id === `domain:${d}`)) edges.push({ from: `tool:${tool.name}`, to: `domain:${d}`, kind: 'in-domain' })
           if (nodes.some(n => n.id === `resource:${tool.category}`)) edges.push({ from: `tool:${tool.name}`, to: `resource:${tool.category}`, kind: 'from-resource' })
         }

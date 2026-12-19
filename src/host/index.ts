@@ -4,7 +4,7 @@ import type { HostContext, ToolDefinition, FetchRoute, ToolRunContext } from './
 import { Catalog, enrichIndex, type CatalogIndex, type ToolMetadata } from '../registry/catalog.js'
 import { ToolUniverseAdapter, defaultAdapterConfig, type AdapterConfig } from '../adapter/tooluniverse.js'
 import { ToolLoader, ActivityLog, defaultLoaderConfig, type SchemaRecord } from '../runtime/loader.js'
-import { discover, routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
+import { routeTask, DOMAIN_KEYWORDS } from '../router/discovery.js'
 import { SearchEngineV2 } from '../registry/search-v2.js'
 import { DiscoveryEngine } from '../registry/discovery-engine.js'
 import { PluginStore } from './store.js'
@@ -238,7 +238,7 @@ export function apply(ctx: HostContext): void {
       const offset = Number(url.searchParams.get('offset') ?? 0)
       const includeGated = url.searchParams.get('gated') !== 'exclude'
       const result = catalog.search(q, { domains, limit, offset, includeGated })
-      return { ...result, tools: result.tools.map(t => ({ name: t.name, description: t.description.slice(0, 240), domains: t.domains, category: t.category, gated: t.gated })) }
+      return { ...result, tools: result.tools.map(t => ({ name: t.name, description: t.description.slice(0, 240), nameZh: t.nameZh ?? null, nameEn: t.nameEn ?? null, summaryZh: t.summaryZh ?? null, summaryEn: t.summaryEn ?? null, aliases: t.aliases ?? [], source: t.source ?? t.category, domains: t.domains, category: t.category, gated: t.gated })) }
     }),
     route('tool', (_req, url) => {
       const name = url.searchParams.get('name') ?? ''
@@ -247,10 +247,17 @@ export function apply(ctx: HostContext): void {
       const schema = schemas[name] ?? null
       return { ...meta, schema }
     }),
-    route('search', (_req, url) => {
+    route('search', async (_req, url) => {
       const task = url.searchParams.get('task') ?? ''
       const limit = Number(url.searchParams.get('limit') ?? settings.candidateLimit)
-      return discover(catalog, task, { limit })
+      // 统一走 Discovery Engine（与 find_tools / search2 同一核心检索），消除多实现分叉。
+      const result = await discovery.discover(task, { limit })
+      return {
+        intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
+        total: result.candidates.length,
+        debug: result.debug,
+        candidates: result.candidates.map(c => ({ name: c.tool.name, nameEn: c.tool.nameEn ?? undefined, description: (c.tool.summaryEn ?? c.tool.nameEn ?? c.tool.description).slice(0, 200), domains: c.tool.domains, category: c.tool.category, gated: c.tool.gated, available: c.tool.available, channels: c.channels, reasons: c.reasons, risks: c.risks, confidence: c.confidence })),
+      }
     }),
     route('loaded', (_req, url) => ({ session: sessionOf(url), tools: loader.listLoaded(sessionOf(url)) })),
     route('load', async (request, url) => {
