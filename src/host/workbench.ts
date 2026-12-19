@@ -67,7 +67,7 @@ export function createWorkbenchRoutes(
       const limit = Number(url.searchParams.get('limit') ?? settings.candidateLimit)
       const domains = url.searchParams.getAll('domain')
       // v0.3 统一走 Discovery Engine（中文/领域软路由/可降级语义/可解释）
-      const result = await discovery.discover(task, { limit, domains: domains.length ? domains : undefined })
+      const result = await discovery.discover(task, { limit, domains: domains.length ? domains : undefined, channels: { keyword: true, domain: false, semantic: true }, rerank: false })
       return {
         intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
         total: result.candidates.length,

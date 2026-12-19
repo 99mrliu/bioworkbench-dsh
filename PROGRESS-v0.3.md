@@ -179,6 +179,27 @@
 - BGE-M3 为已验证更优的可选升级（+0.028 可回答 / +0.09 中文）；是否转正为默认需权衡首次构建成本（709s）与包体积（13MB），留作明确后续决策点，本轮默认仍 e5-small。
 - **cross-encoder 重排实测（scripts/rerank-mini.mjs）**：bge-reranker-v2-m3 在 Xenova 不可用(401)；bge-reranker-base 可加载但为单标签回归模型，transformers.js text-classification 无法正确驱动——强相关/弱相关/无关打分恒为 1，重排后 R10 持平（40 任务 0.604=基线）。正确实现需手写 ONNX 推理+tokenization，超出本轮收尾范围。**结论：本机轻量约束下召回侧（融合/BGE/双通道）与重排侧（手工规则/cross-encoder pipeline）杠杆均已实测到天花板，Gate 4(0.75) 不可达。**
 
+---
+
+## 2026-12-19 08:00 — 轻量化发布定稿（COMPLETE）
+
+> Target 调整：停止追逐 0.75，交付轻量、低依赖、易安装、有真实实验依据的科研插件。无重型后台任务遗留，公共模型缓存与其他项目进程未动。
+
+### 关键实测转折（轻量配置对照 scripts/audit-configs.mjs）
+- **纯 BM25(C) 为最优轻量**：frozen R10_all=0.583、可回答 0.634、MRR 0.623、nDCG 0.523，优于原生 A(0.483/0.530/0.445) 与 v0.2(0.431)。领域软路由与确定性重排在改序层面负效应（0.583→加领域 0.528→加重排 0.552→叠加 0.511），故**默认不改序**（保留为可选实验能力 + 顶层可解释 + BM25 cat 字段加权）。
+- **默认运行时零模型依赖**：仅 @modelcontextprotocol/sdk；向量（e5/BGE）与 cross-encoder 解耦为独立实验模块（运行时 `BIOWB_SEMANTIC=1` opt-in，或 scripts/*-eval.mjs）。
+- **口径澄清**：0.679 = BM25+BGE-M3（含模型，可回答），非纯轻量；cross-encoder 重排 0.707 同样含模型。均不纳入正式运行时。
+- **cross-encoder 正确实现**：AutoTokenizer+AutoModelForSequenceClassification 取 raw logit（强相关 7.34/无关 -10.18），text-classification pipeline 对单标签模型打分恒为 1、不可用。
+
+### 发布验收（bw-release 独立 profile，无模型）
+- 干净安装 exit 0（93 包）；九视图全点零溢出零控制台/页面错误、Benchmark Lab 真实数据；真实 Agent e2e-01 ok（无模型发现+动态加载+真实执行）；会话隔离 PASS（A/B 隔离 + 无效会话 409 + unload 生命周期）；76/76 测试全绿。
+- acceptance-v0.3.json 重写为轻量发布验收，**结论 COMPLETE**（不再以 0.75 为发布条件；frozen 调参如实标注）。
+
+### 交付文档
+- docs/benchmark-audit-v03.md（实验审计 + 轻量vs原生对照 + frozen 调参标记 + 0.679 口径澄清）
+- docs/architecture-agent-ui-split.md（Agent/UI 分层）、docs/known-limitations.md（轻量限制）、README（轻量 + 对照 + 安装包 0.3.0）
+- 含模型实验脚本保留为独立模块（scripts/bge-*.mjs、rerank-*.mjs、hybrid-eval.mjs），非运行时依赖。
+
 ### 收尾动作
 - 更新 known-limitations（分层说明 + BGE 可选）、acceptance 注记（Benchmark 重心调整）。
 - repack 0.3.0 + 干净安装复验；本地 Git 提交（不 push）。

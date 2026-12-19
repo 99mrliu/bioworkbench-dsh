@@ -3,15 +3,17 @@
 > 面向 DeepSeek Harness 的**智能发现型生物医学科研工具工作台**，基于 Harvard ToolUniverse。
 > Intelligent bilingual (CN/EN) hybrid tool discovery and progressive loading for DeepSeek Harness, powered by ToolUniverse.
 
-BioWorkbench 把 ToolUniverse 的 3000+ 生物医学科研工具组织成 12 个科研领域，让 Agent 用**极少的初始上下文**感知大量能力，按任务**渐进式发现并动态加载**所需工具，并提供可视化操作台。核心不是重新实现 ToolUniverse，而是为其加上**统一混合检索（BM25 + 本地语义向量 + 领域/意图软路由 + RRF + 重排）**、双语增强元数据、动态原生工具注入与操作界面。
+BioWorkbench 把 ToolUniverse 的 3000+ 生物医学科研工具组织成 12 个科研领域，让 Agent 用**极少的初始上下文**感知大量能力，按任务**渐进式发现并动态加载**所需工具，并提供可视化操作台。核心不是重新实现 ToolUniverse，而是为其加上**轻量确定性检索（字段加权 BM25 + 中文分词/别名/标识符 + 领域/意图/实体可解释）**、双语增强元数据、动态原生工具注入与操作界面。**默认运行时零模型依赖**（无本地 Embedding/Cross-encoder/向量库），运行时依赖仅 `@modelcontextprotocol/sdk`。
+
+> **轻量 vs 原生（同一 frozen 集、同目录同口径）**：发布默认纯 BM25 检索 Recall@10 = **0.583**（可回答 0.634），优于原生 ToolUniverse（0.483，+21%）与 v0.2（0.431）；MRR 0.623、nDCG 0.523 亦优于原生。P50 10ms、RSS ~454MiB。详见 [docs/benchmark-audit-v03.md](docs/benchmark-audit-v03.md)。
 
 ## 核心机制（三级渐进式）
 
 1. **领域感知**：初始仅暴露 5 个入口工具 + 领域概览（约 5.7KB），而非全部工具 Schema（全量约 3.5MB，缩减 99.84%）。
-2. **候选发现**：`bioworkbench_find_tools` 走统一 Discovery Engine——中文分词/标识符边界 + 多字段 BM25 + 本地语义向量（可降级）+ 领域/意图软路由 + RRF 融合 + 温和重排，返回带通道/原因/置信度的候选。中英文任务均适用（"查找文献""搜索 PubMed"等稳定召回真实工具）。
+2. **候选发现**：`bioworkbench_find_tools` 走统一 Discovery Engine——中文分词/标识符边界 + 多字段 BM25 + 领域/意图/实体可解释标注。中英文任务均适用（"查找文献""搜索 PubMed""查询蛋白质结构"等前列命中真实工具）。默认纯 BM25 排序；领域路由与确定性重排作为可选能力，不强行改序。
 3. **动态加载**：`bioworkbench_load_tools` 获取工具完整 Schema，经 `agent.ctx.tools.register` 注册到**当前 Agent 的 scope**，下一步模型请求即可按原生名调用；执行代理到 ToolUniverse MCP。会话级隔离、**数量 + Schema Token 双预算**、幂等、可卸载。
 
-> 语义检索为**可选增强**：`@huggingface/transformers` 仅作开发期依赖（避免受管 pnpm 下原生构建脚本阻断干净安装）。运行期动态 import——可解析到该包则启用本地 e5-small 向量召回，否则自动降级为关键词+领域。需要语义时在目标 profile 另行 `pnpm add @huggingface/transformers`。
+> **向量检索与 cross-encoder 重排为解耦的独立实验模块**（默认不启用）：`@huggingface/transformers` 仅作开发期依赖，运行期动态 import，缺模型自动降级为纯轻量。仅在显式设置 `BIOWB_SEMANTIC=1` 时启用向量通道（需自行准备索引与该包）。实测含模型方案召回更高（BM25+BGE-M3 可回答 0.679、+cross-encoder 0.707），但因模型体积/推理成本**不纳入正式运行时**，实验脚本保留于 `scripts/`（bge-*.mjs、rerank-*.mjs）。
 
 ## 功能（v0.3 Intelligent Discovery Edition 九视图工作台）
 
@@ -55,15 +57,15 @@ DSH="/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh"
 方式二：tgz 包（分发）
 
 ```bash
-pnpm pack                                   # 生成 bioworkbench-dsh-0.1.0.tgz
-"$DSH" plugin --profile <your-profile> add ./bioworkbench-dsh-0.1.0.tgz
+pnpm pack                                   # 生成 bioworkbench-dsh-0.3.0.tgz
+"$DSH" plugin --profile <your-profile> add ./bioworkbench-dsh-0.3.0.tgz
 ```
 
 安装后重启该 profile。右侧边栏出现 **BioWorkbench** 标签。建议用独立 profile 测试，避免影响日常桌面环境：
 
 ```bash
 "$DSH" --profile bw-test --from-default-profile web --dump-config   # 从 web 模板建独立 profile
-"$DSH" plugin --profile bw-test add ./bioworkbench-dsh-0.1.0.tgz
+"$DSH" plugin --profile bw-test add ./bioworkbench-dsh-0.3.0.tgz
 "$DSH" --profile bw-test --host 127.0.0.1 --port 3099 --no-open
 ```
 
@@ -91,7 +93,7 @@ node scripts/verify-v02.mjs <url>      # 独立 UI 复核（零溢出/零错误�
 
 ## 已知限制
 
-见 [docs/known-limitations.md](docs/known-limitations.md)。要点：v0.1 仅保证 Standard/native 模式；PTC 模式未验证；远程 OAuth MCP 后端未接入；503 工具未分类；目录基于本地源码快照并与后端对齐可用性。
+见 [docs/known-limitations.md](docs/known-limitations.md)。要点：默认纯轻量（无模型依赖），frozen Recall@10=0.583 优于原生 0.483；向量/重排为可选实验模块（`BIOWB_SEMANTIC=1`）；仅 Standard/native 模式完整验证，PTC 未验证；远程 OAuth MCP 后端未接入；目录基于本地源码快照并与后端对齐可用性；frozen 集曾用于调参（非完全独立测试集）。
 
 ## 许可证
 

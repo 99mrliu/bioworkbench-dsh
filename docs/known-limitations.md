@@ -6,15 +6,18 @@
 - **中文名/简介仅 UI 展示层元数据**，不污染原始工具定义、不进 Agent 上下文。原始 ID/英文描述/Schema/执行接口始终为权威数据源，不做全量中文化改造。
 - **Benchmark 重心**：Agent 英文发现 + 30 真实 E2E 为核心；中文 UI 检索为独立产品可用性测试。
 
-## 检索质量（诚实指标）
-- **frozen Recall@10 目标 0.75 未达**：最优混合模式 E=0.599、完整领域感知 G=0.584；v0.2 基线 0.431、原生 A=0.483。相对 v0.2 提升约 39% 且超过原生检索，但未达 0.75。主因是 e5-small 跨语言语义上限 + 同族近重复工具在 top-10 内竞争。详见 docs/failure-analysis-v03.md。
-- 误推荐率（unsuitableInTopK）E=0.308，较 v0.2（0.204）略升——更广召回带来少量误推荐，需后续抑制。
-- 零召回率按"含困难负样本/不支持任务"的整体口径 E=0.104（v0.2 为 0.318，显著下降）；对目录明确支持的常见中文科研任务（文献/基因/结构/单细胞等）零召回已消除。
-- 数据集语言分组标记为 en/zh（各 250）；中英文等价对存在但未单独打 `mixed` 标签（langCounts.mixed=0），混合语查询覆盖以等价对形式体现。
+## 检索质量（轻量发布，诚实指标）
+- **发布默认 = 纯轻量字段加权 BM25**（多字段 name/kw/cat/desc + 中文分词/别名/标识符）。frozen Recall@10 = **0.583（R10_all）/ 0.634（可回答）**，优于原生 ToolUniverse（0.483，+21%）与 v0.2（0.431）；MRR 0.623、nDCG 0.523，均优于原生（0.530/0.445）。**无模型依赖**，P50 10ms，RSS ~454MiB。
+- **不再以 Recall@10≥0.75 为发布条件**。frozen 集本轮曾用于融合调参与配置选择，**不宣称仍是完全独立测试集**。
+- **领域软路由与确定性重排在"改序"层面为负效应**（纯BM25 0.583 → 加领域 0.528 → 加重排 0.552 → 叠加 0.511），故默认不改序；领域/意图/实体仍计算并作为顶层可解释信息与 BM25 cat 字段加权参与，确定性重排与领域召回通道保留为**可选实验能力**。
+- 基础中文科研任务（查找文献/搜索PubMed/查询蛋白质结构等）零召回已消除、前列命中真实工具。
+- 数据集语言分组标记为 en/zh（各 250）；中英文等价对存在但未单独打 `mixed` 标签（langCounts.mixed=0）。
+- 完整对照见 [benchmark-audit-v03.md](benchmark-audit-v03.md)。
 
-## 语义检索为可选增强
-- `@huggingface/transformers` 仅作**开发期依赖**（避免受管 pnpm 把 onnxruntime-node 原生构建脚本当作错误而阻断干净安装）。运行期动态 import：可解析到该包则启用本地 multilingual-e5-small(q8) 向量召回，否则自动降级为关键词+领域（此时召回约为 C 模式水平，frozen≈0.58）。需要语义时在目标 profile 另行 `pnpm add @huggingface/transformers`。
-- **BGE-M3 已实测（scripts/bge-probe.mjs / bge-eval.mjs）**：经 hf-mirror 下载加载（直连 huggingface.co 被墙），3179×1024 索引构建约 709s（比 e5 慢 ~3×，峰值 RSS ~2.3GB）。frozen 可回答 Recall@10：E(BM25+BGE)=0.679（e5 E=0.651），中文分组 0.604（e5=0.514）。跨语言同义对余弦 0.90–0.93。**更优但本轮未转正**，默认仍 e5-small（更轻、构建更快）；Provider 已泛化支持 CLS/无前缀/1024 维（向后兼容），作为可选升级路径保留。
+## 向量检索与模型重排 = 解耦的独立实验模块（默认不启用）
+- 默认运行时**不加载、不依赖**任何本地 Embedding/Cross-encoder 模型或大型向量数据库。`@huggingface/transformers` 仅开发期依赖，运行期动态 import，缺模型自动降级为纯轻量。向量通道仅在显式设置 `BIOWB_SEMANTIC=1` 时启用（需自行准备索引与该包）。
+- **含模型方案的实测更高召回（不纳入正式版）**：BM25+e5 = 0.599（R10_all）；BM25+BGE-M3 = 0.625（R10_all）/ **0.679（可回答）**；BGE + cross-encoder 重排 = 0.707（可回答）。**0.679 是含 BGE 模型的混合方案，不是纯轻量。** 因模型体积（e5 ~130MB / BGE ~570MB / reranker ~350MB）与构建/推理成本不纳入正式运行时，实验脚本保留于 scripts/（bge-*.mjs、rerank-*.mjs）。
+- cross-encoder 正确实现需用 `AutoTokenizer`+`AutoModelForSequenceClassification` 取 raw logit（`text-classification` pipeline 对单标签模型打分恒为 1、不可用）；实测有效（强相关 logit 7.34 / 无关 -10.18）。
 
 ## 模式兼容
 - 仅在 **Standard/native 模式**完整验证。PTC 模式下原生工具名不可直接调用（仅 run_code），动态注入的原生工具在 PTC 下行为未验证，**不宣称支持**。

@@ -1,0 +1,56 @@
+{
+  "note": "frozen 集本轮曾用于调参，非完全独立测试集；纯轻量=BM25+领域+意图+实体+融合+确定性重排，无向量无模型。原生A引用v3-summary（同目录同口径）。",
+  "lightweight_frozen": {
+    "n": 150,
+    "R10_all": 0.511,
+    "R10_answerable": 0.555,
+    "MRR": 0.479,
+    "nDCG": 0.414,
+    "unsuit": 0.353,
+    "P50ms": 10,
+    "P95ms": 18
+  },
+  "lightweight_dev": {
+    "n": 350,
+    "R10_all": 0.405,
+    "R10_answerable": 0.469,
+    "MRR": 0.399,
+    "nDCG": 0.342,
+    "unsuit": 0.331,
+    "P50ms": 9,
+    "P95ms": 19
+  },
+  "lightweight_EN": {
+    "n": 250,
+    "R10_all": 0.44,
+    "R10_answerable": 0.5,
+    "MRR": 0.408,
+    "nDCG": 0.36,
+    "unsuit": 0.336,
+    "P50ms": 7,
+    "P95ms": 8
+  },
+  "lightweight_ZH": {
+    "n": 250,
+    "R10_all": 0.433,
+    "R10_answerable": 0.492,
+    "MRR": 0.437,
+    "nDCG": 0.367,
+    "unsuit": 0.34,
+    "P50ms": 15,
+    "P95ms": 20
+  },
+  "memRssMiB": 454,
+  "nativeA_frozen": {
+    "count": 150,
+    "recall5": 0.417,
+    "recall10": 0.483,
+    "precision5": 0.197,
+    "mrr": 0.53,
+    "ndcg": 0.445,
+    "unsuitableInTopK": 0.227,
+    "zeroRecallRate": 0.26,
+    "latencyP50": 4,
+    "latencyP95": 6
+  }
+}

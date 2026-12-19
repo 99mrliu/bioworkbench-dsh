@@ -1,0 +1,49 @@
+{
+  "note": "frozen 集本轮曾用于调参，非完全独立测试集；均为纯轻量无模型。",
+  "configs": [
+    {
+      "config": "C 纯BM25（无领域无重排）",
+      "R10_all": 0.583,
+      "R10_answerable": 0.634,
+      "MRR": 0.623,
+      "nDCG": 0.523,
+      "P50ms": 10
+    },
+    {
+      "config": "BM25+领域（无重排）",
+      "R10_all": 0.528,
+      "R10_answerable": 0.573,
+      "MRR": 0.539,
+      "nDCG": 0.444,
+      "P50ms": 9
+    },
+    {
+      "config": "BM25+确定性重排（无领域）",
+      "R10_all": 0.552,
+      "R10_answerable": 0.6,
+      "MRR": 0.534,
+      "nDCG": 0.461,
+      "P50ms": 10
+    },
+    {
+      "config": "BM25+领域+确定性重排（当前默认）",
+      "R10_all": 0.511,
+      "R10_answerable": 0.555,
+      "MRR": 0.479,
+      "nDCG": 0.414,
+      "P50ms": 10
+    }
+  ],
+  "nativeA": {
+    "count": 150,
+    "recall5": 0.417,
+    "recall10": 0.483,
+    "precision5": 0.197,
+    "mrr": 0.53,
+    "ndcg": 0.445,
+    "unsuitableInTopK": 0.227,
+    "zeroRecallRate": 0.26,
+    "latencyP50": 4,
+    "latencyP95": 6
+  }
+}

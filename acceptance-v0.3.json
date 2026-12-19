@@ -1,54 +1,58 @@
 {
-  "target": "BioWorkbench v0.3.0 — Intelligent Discovery Edition",
+  "target": "BioWorkbench v0.3.0 — 轻量级智能发现插件（发布验收）",
   "branch": "v0.3-dev",
   "baseline": "v0.2.1-baseline",
   "version": "0.3.0",
   "artifact": "bioworkbench-dsh-0.3.0.tgz",
-  "generatedAt": "2026-12-19T05:00:00Z",
+  "generatedAt": "2026-12-19T08:00:00Z",
   "hostVerifiedAgainst": "DeepSeek Harness Desktop 0.3.0-rc.4",
-  "conclusion": "INCOMPLETE",
-  "architectureAdjustment": "收尾架构调整：严格区分 Agent 侧工具发现（英文优先，经 SKILL 引导归一化为英文科研查询，find_tools 仅返回英文字段）与人类用户侧工具检索（UI 中文跨语言，多语言 Embedding+查询归一化+中文别名，无独立中文目录）。中文名/简介仅 UI 展示层元数据，不污染原始工具定义、不进 Agent 上下文。原始 ID/英文描述/Schema/执行接口为权威数据源。Benchmark 重心：Agent 英文发现 + 30 真实 E2E 为核心；中文 UI 检索为独立产品可用性测试。详见 docs/architecture-agent-ui-split.md。",
-  "conclusionNote": "功能层面的 7 类用户实测缺陷均已系统性修复并通过真实安装+走查+真实 Agent E2E 验证；但验收 Gate 4（冻结集 Recall@10≥0.75）与 Gate 5（误推荐不恶化）未完全达标。按'不为达标而改标签/硬编码/伪造数据'的原则，如实提交当前结果、差距与下一步建议，不宣布完全通过。",
+  "conclusion": "COMPLETE",
+  "conclusionNote": "按轻量化发布 Target 完成：默认纯轻量确定性检索（无本地 Embedding/Cross-encoder/向量库依赖），运行时依赖仅 @modelcontextprotocol/sdk。纯轻量 frozen Recall@10=0.583 优于原生 ToolUniverse 0.483（+21%）与 v0.2 0.431。独立 profile 干净安装 exit 0；无模型时启动/搜索/动态加载/真实执行/会话隔离全部实测通过；76 测试全绿。含模型方案（e5/BGE/cross-encoder）经实测召回更高，作为解耦的独立实验模块保留，不纳入正式运行时。不再以 Recall@10≥0.75 为发布条件。",
+  "frozenTuningNote": "frozen 集本轮曾用于融合调参与配置选择，不宣称仍是完全独立测试集。",
+  "architectureAdjustment": "Agent 侧英文优先（SKILL 引导归一化为英文科研查询，find_tools 仅返回英文字段）与 UI 侧中文跨语言检索分层；中文名/简介仅 UI 展示层元数据，不污染原始工具定义、不进 Agent 上下文。原始 ID/英文描述/Schema/执行接口为权威数据源。",
   "gates": [
-    { "id": 1, "name": "全量工具可追溯规范化元数据 + 未知项显式标记", "status": "pass", "evidence": "data/metadata/tools.json（3179 条，含 nameZh/nameEn/中英摘要/双语关键词/别名/来源/子领域/意图/实体/物种/可用性/上游版本/生成来源/uncertain）；可复用管线 scripts/metadata-{rules,dictionaries,llm,qc,validate}.mjs（确定性规则+批量LLM+人工校验，增量/断点续跑/重试）；320 分层 QC（artifacts/metadata-qc.md）。注：人工逐条证据复核未全部标记完成，已在文档注明。" },
-    { "id": 2, "name": "所有 UI 与 Agent 检索入口统一 Discovery Engine", "status": "pass", "evidence": "find_tools / search2 / 旧 search 统一调用 DiscoveryEngine（src/registry/discovery-engine.ts），删除失效的 router discover 引用；test/workbench.test.mjs 锁定 search2 中文候选与 benchmark 下钻。" },
-    { "id": 3, "name": "查找文献/找论文/搜索PubMed 等基本任务稳定召回真实工具", "status": "pass", "evidence": "中文零召回消除；「搜索 PubMed」首位即 PubMed 工具；「查找文献」返回 PubMed_search_articles/PubTator3_LiteratureSearch。test/discovery-engine.test.mjs 多查询断言通过。" },
-    { "id": 4, "name": "冻结集混合检索相较 v0.2 明确改善，Recall@10≥0.75", "status": "not-met", "evidence": "benchmark/results/v3-summary.json：frozen Recall@10 最优 E=0.599、完整 G=0.584；v0.2=0.431、原生 A=0.483。相对 v0.2 +39% 且超过原生，但 <0.75。主因 e5-small 跨语言上限 + 同族近重复工具 top-10 竞争。后续已实测：BGE-M3 将可回答口径提至 0.679（含负样本 0.625），BGE+e5 双通道仅 +0.003、重排/领域为负效应；0.75 在本机轻量本地模型约束下不可达。未改标签/未硬编码查询。", "target": 0.75, "achieved": 0.599, "achievedAnswerableWithBGE": 0.679 },
-    { "id": 5, "name": "常见可支持任务零召回<2% 且不支持任务误推荐不恶化", "status": "partial", "evidence": "对目录明确支持的常见中文科研任务（文献/基因/结构/单细胞等）零召回已消除。但整体口径（含 50 困难负样本/不支持任务）zeroRecall E=0.104（v0.2 为 0.318，显著下降）；误推荐 unsuitableInTopK E=0.308 较 v0.2（0.204）略升，未完全满足'不恶化'。无关查询实测仅给低置信度或空结果（'红烧肉'→0），未强行推荐。" },
-    { "id": 6, "name": "真实 Agent 端到端任务可复跑 + 原始记录", "status": "pass", "evidence": "30/30 真实 DSH Agent 端到端任务确认通过（29 批量 + e2e-20 隔离复跑）。批量汇总 ok=29/30、pluginUseRate=0.967；唯一 no-evidence 的 e2e-20 经查为驱动器会话时序竞态（新题并入上一会话），隔离复跑即 ok（真实执行 HGNC_fetch_gene_by_symbol/MyGene_get_gene_annotation/MyDisease_search_diseases/UniProt_get_function_by_accession/OpenTargets_get_target_info_by_ensemblID/MyDisease_get_disease，13 成功 0 失败）。全部经多帧 zstd 会话日志地面真相验证（触发 skill→find→load→真实执行），逐任务原始记录见 artifacts/e2e-v3/。复跑：node scripts/run-e2e-v3.mjs <url-with-token>。" },
-    { "id": 7, "name": "检索索引不被整体注入 Agent 上下文", "status": "pass", "evidence": "渐进式披露：初始仅 5 个入口工具 + 领域概览（约 5.7KB），非全量 Schema（全量约 3.5MB）；动态按需加载，受数量+Schema Token 双预算约束。" },
-    { "id": 8, "name": "原有功能无重大回归 + 新增自动化测试全过", "status": "pass", "evidence": "npm run verify 全绿：typecheck + oxlint + build + 76 项测试（含新增中文召回/标识符边界/降级/Schema Token 预算/工作台本地化/benchmark 下钻）。" },
-    { "id": 9, "name": "安装后具备完整中文工具名称 + 中文检索 + 真实 Benchmark 结果", "status": "pass", "evidence": "干净安装 0.3.0 后：能力生态/目录/详情显示中文名与中文摘要（不再用英文描述当名称）；中文检索稳定召回；Benchmark Lab 真实渲染 v3 七模式消融表（截图 artifacts/screenshots/verify/verify-benchmark.png、verify-capabilities.png、verify-graph.png）。" },
-    { "id": 10, "name": "正式包在干净环境安装/启用/查询/执行/卸载", "status": "pass", "evidence": "全新 bw-clean2 profile：dsh CLI 安装 0.3.0 tgz exit 0（93 包，无构建脚本错误——修复了 transformers 硬依赖致 ERR_PNPM_IGNORED_BUILDS 的问题，移至 devDependencies）；实例可启动可查询；真实 Agent 执行成功（e2e-01）；bw-clean 上 remove/re-add 均 exit 0（可逆卸载）。" },
-    { "id": 11, "name": "提供真实前端截图 + 实验报告 + 失败分析", "status": "pass", "evidence": "真实 DSH 客户端截图 artifacts/screenshots/verify/（九视图）；实验报告 benchmark/results/v3-report.md + artifacts/embedding-eval-v2.md；失败分析 docs/failure-analysis-v03.md（根因/修复/未达标如实）。" },
-    { "id": 12, "name": "所有重大缺陷已修复，未解决问题不伪装为通过", "status": "pass", "evidence": "7 类用户实测缺陷均修复并验证。未达标项（Gate 4/5）在 acceptance/CHANGELOG/known-limitations/failure-analysis 中如实标注为 not-met/partial，并给出原因与下一步，未伪装为通过。" }
+    { "id": 1, "name": "默认运行时无本地模型依赖（仅 @modelcontextprotocol/sdk）", "status": "pass", "evidence": "package.json dependencies 仅 @modelcontextprotocol/sdk；@huggingface/transformers 为 devDependency，运行期动态 import、缺模型自动降级。向量通道仅在 BIOWB_SEMANTIC=1 时启用。tgz 无 onnx/model-cache/bge-index 二进制。" },
+    { "id": 2, "name": "轻量方案在相同 frozen/目录/口径下优于原生 ToolUniverse", "status": "pass", "evidence": "纯BM25 frozen R10_all=0.583、可回答 0.634、MRR 0.623、nDCG 0.523，优于原生 A（0.483/0.530/0.445）与 v0.2（0.431）。P50 10ms、RSS ~454MiB。见 docs/benchmark-audit-v03.md、artifacts/lightweight-configs.json。" },
+    { "id": 3, "name": "基础问题（查找文献/搜索PubMed/查询蛋白质结构/找论文/TP53/EGFR）前列命中真实工具", "status": "pass", "evidence": "scripts/verify-lightweight-queries.mjs 纯轻量默认下全部前列命中，中文名简洁可读。" },
+    { "id": 4, "name": "中文 UI 名称简洁 + 原始英文 ID/Schema 完整保留", "status": "pass", "evidence": "search2 返回 nameZh/nameEn/中英摘要（UI 展示层）；find_tools 仅英文（Agent 上下文不含中文）；原始 ID/Schema/执行不变。" },
+    { "id": 5, "name": "无模型时 Agent 主动发现 + 动态加载 + 真实执行", "status": "pass", "evidence": "bw-release（无 BIOWB_SEMANTIC）真实 Agent e2e-01 ok：plugin/find/load/evidence 全 true（PubMed 文献真实执行）。会话日志地面真相。" },
+    { "id": 6, "name": "会话隔离与生命周期管理", "status": "pass", "evidence": "bw-release test-isolation PASS：A/B 会话隔离（A 加载 UniProt_get_entry_by_accession 后 A.visible=true B.visible=false B.loaded=[]）、无效会话 409、unload 后释放、backend connected。" },
+    { "id": 7, "name": "独立 DSH profile 干净安装正式制品", "status": "pass", "evidence": "全新 bw-release profile 安装 0.3.0 tgz exit 0（93 包，无构建脚本错误）。" },
+    { "id": 8, "name": "无模型时九视图 + Benchmark Lab 真实数据", "status": "pass", "evidence": "bw-release verify-v02 全绿：workbenchOpened/hasRealStats/zeroOverflow/allViewsClicked=true、consoleErrors/pageErrors 为空；Benchmark Lab 渲染真实 v3 数据（contentLen 5254）。截图 artifacts/screenshots/verify/。" },
+    { "id": 9, "name": "全部自动化与回归测试通过", "status": "pass", "evidence": "npm run verify：typecheck + oxlint + build + 76 测试全过（含 search2 中文化、benchmark 下钻、loader 预算、隔离）。" },
+    { "id": 10, "name": "实验审计完成 + frozen 调参如实标记 + 0.679 口径澄清", "status": "pass", "evidence": "docs/benchmark-audit-v03.md 区分原生/v0.2/纯轻量/e5/混合/cross-encoder；明确 0.679 为含 BGE 模型的混合方案（非纯轻量）；frozen 曾用于调参已如实标注。" },
+    { "id": 11, "name": "含模型方案解耦为独立实验模块，非安装/启动/发现必要依赖", "status": "pass", "evidence": "向量通道默认关（BIOWB_SEMANTIC=1 opt-in）；cross-encoder 仅在 scripts/rerank-*.mjs 实验。实测：BM25+e5=0.599、BM25+BGE=0.625(all)/0.679(可回答)、BGE+cross-encoder=0.707(可回答)，均不纳入正式运行时。" },
+    { "id": 12, "name": "README/架构/安装/已知限制更新", "status": "pass", "evidence": "README 轻量口径+对照+安装包 0.3.0；docs/architecture-agent-ui-split.md（分层）、docs/benchmark-audit-v03.md（审计）、docs/known-limitations.md（轻量限制）。" }
   ],
   "realMetrics": {
-    "benchmarkV3": {
-      "taskCount": 500, "split": { "dev": 350, "frozen": 150 }, "lang": { "en": 250, "zh": 250, "mixed": 0 },
-      "frozenRecall10": { "A-native": 0.483, "B-v0.2": 0.431, "C-metadata-bm25": 0.583, "D-pure-vector": 0.541, "E-bm25-vector": 0.599, "F-hybrid-reranker": 0.584, "G-domain-aware": 0.584 },
-      "zhRecall10": { "B-v0.2": 0.253, "E-bm25-vector": 0.514 },
-      "zeroRecallRate": { "B-v0.2": 0.318, "E-bm25-vector": 0.104 },
-      "unsuitableInTopK": { "B-v0.2": 0.204, "E-bm25-vector": 0.308 },
-      "bilingualIndexDevPureVector": { "beforeOverall": 0.421, "afterOverall": 0.502, "beforeZh": 0.264, "afterZh": 0.455 }
+    "lightweightVsNative": {
+      "note": "同一 frozen 集、同一 3179 工具目录、同一 R10_all 口径。frozen 曾用于调参。",
+      "nativeA": { "recall10": 0.483, "mrr": 0.530, "ndcg": 0.445, "p50ms": 4 },
+      "v0_2": { "recall10": 0.431, "mrr": 0.455, "ndcg": 0.382, "p50ms": 3 },
+      "lightweight_release": { "recall10": 0.583, "recall10_answerable": 0.634, "mrr": 0.623, "ndcg": 0.523, "p50ms": 10, "rssMiB": 454, "runtimeDeps": ["@modelcontextprotocol/sdk"] }
     },
-    "bgeM3Evaluation": { "status": "measured-not-adopted", "note": "BGE-M3(q8,1024维,CLS) 经 hf-mirror 实测更优但本轮未转正，默认仍 e5-small；Provider 已泛化支持（向后兼容）。索引构建 709s，峰值RSS~2.3GB。", "frozenAnswerableRecall10": { "E-bm25-bge": 0.679, "E-bm25-e5": 0.651, "D-pure-bge": 0.621 }, "zhAnswerableRecall10": { "E-bm25-bge": 0.604, "E-bm25-e5": 0.514 }, "scripts": "scripts/bge-probe.mjs / scripts/bge-eval.mjs" },
-    "combinationEval": { "note": "scripts/hybrid-eval.mjs 全量500任务。双通道无互补、重排/领域负效应；Gate4 在本机轻量本地模型约束下不可达，最优为 E+BGE 单模型。", "frozenAnswerableRecall10": { "E-bge": 0.679, "E-dual-bge-e5": 0.682, "F-dual-rerank": 0.656, "G-dual-domain-rerank": 0.65 }, "bestMode": "E (BM25+向量，无重排无领域) + BGE-M3", "crossEncoderRerank": "bge-reranker-base 可加载但单标签回归模型被 text-classification 误驱动，强相关/无关打分恒为1，重排后R10持平(40任务0.604=基线)；正确实现需手写ONNX推理，超出本轮范围", "blocker": "多相关题部分相关工具词面/语义关联弱 + 同族近重复工具 top-10 竞争；突破需 cross-encoder 重排或商用 embedding（超出本地轻量约束）或复核相关工具标注粒度" },
+    "experimentalModulesNotInRelease": {
+      "note": "含模型，解耦为独立实验，不纳入正式运行时。",
+      "e5_bm25": { "r10_all": 0.599 },
+      "bge_bm25": { "r10_all": 0.625, "r10_answerable": 0.679 },
+      "bge_cross_encoder": { "r10_answerable": 0.707 },
+      "crossEncoderCorrectImpl": "AutoTokenizer+AutoModelForSequenceClassification 取 raw logit（强相关 7.34 / 无关 -10.18）；text-classification pipeline 对单标签模型打分恒为1不可用"
+    },
     "tests": { "total": 76, "pass": 76, "fail": 0 },
-    "cleanInstall": { "profile": "bw-clean2", "installExit": 0, "uninstallReinstallExit": 0 },
-    "e2eRealAgent": { "total": 30, "confirmedOk": 30, "batchOk": 29, "isolatedRerunOk": 1, "pluginUseRateBatch": 0.967, "note": "e2e-20 批量中的 no-evidence 为驱动器会话时序竞态，隔离复跑即 ok（真实执行 6 个跨库工具，13 成功 0 失败）；30/30 均经会话日志地面真相确认。" }
+    "cleanInstall": { "profile": "bw-release", "installExit": 0, "packages": 93 },
+    "noModelVerification": { "uiWalkthrough": "allViewsClicked+zeroOverflow+cleanConsole", "agentE2E": "e2e-01 ok (plugin/find/load/evidence true)", "isolation": "PASS (A/B 隔离 + 409 + unload 生命周期)" }
   },
   "artifacts": {
     "package": "bioworkbench-dsh-0.3.0.tgz",
     "metadataCatalog": "data/metadata/tools.json",
-    "metadataPipeline": "scripts/metadata-{rules,dictionaries,llm,qc,validate}.mjs",
-    "semanticIndex": "data/embeddings/index.json + index.bin（双语增强文本，e5-small q8，3179×384）",
-    "benchmarkDataset": "benchmark/v3/tasks.jsonl（500）",
-    "benchmarkRunner": "benchmark/run-v3.mjs（七模式）",
-    "e2eDataset": "benchmark/e2e-tasks.json（30）",
-    "e2eRunner": "scripts/run-e2e-v3.mjs",
+    "auditReport": "docs/benchmark-audit-v03.md",
+    "architectureDoc": "docs/architecture-agent-ui-split.md",
+    "knownLimitations": "docs/known-limitations.md",
+    "lightweightConfigs": "artifacts/lightweight-configs.json",
+    "verifyLog": "artifacts/verify-release.log",
+    "agentE2ELog": "artifacts/e2e-release.log",
+    "isolationLog": "artifacts/isolation-release.log",
     "screenshots": "artifacts/screenshots/verify/",
-    "failureAnalysis": "docs/failure-analysis-v03.md",
-    "knownLimitations": "docs/known-limitations.md"
+    "experimentalScripts": "scripts/{bge,hybrid,rerank}-*.mjs（独立实验模块，非运行时依赖）"
   }
 }

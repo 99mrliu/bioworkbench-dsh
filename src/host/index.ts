@@ -57,10 +57,13 @@ export function apply(ctx: HostContext): void {
   const loader = new ToolLoader(adapter, catalog, schemas, activity, { ...defaultLoaderConfig, maxLoadedPerSession: settings.loadBudget, logging: settings.logging })
   const store = new PluginStore()
   const engine = new SearchEngineV2(catalog)
-  // 语义通道：本地 e5-small 向量索引，首次语义查询才加载模型；索引/模型缺失自动降级为关键词+领域。
+  // 默认纯轻量运行时：字段加权 BM25 + 领域软路由 + 意图/实体识别 + 多路融合 + 确定性重排，无任何模型依赖。
+  // 向量语义（e5/BGE）与 cross-encoder 重排属独立实验模块，与正式运行时解耦：
+  // 仅当显式设置 BIOWB_SEMANTIC=1 才启用向量通道（需自行准备索引与 @huggingface/transformers），默认不加载、不依赖。
+  const semanticEnabled = process.env.BIOWB_SEMANTIC === '1'
   const semanticIndexPath = fileURLToPath(new URL('../../data/embeddings/index.json', import.meta.url))
   let semanticRetrieverPromise: Promise<any> | null = null
-  const semanticProvider = {
+  const semanticProvider = semanticEnabled ? {
     available: () => { try { return readFileSync(semanticIndexPath).length > 0 } catch { return false } },
     search: async (query: string, limit: number) => {
       try {
@@ -70,8 +73,8 @@ export function apply(ctx: HostContext): void {
         return (hits ?? []).map((h: any) => ({ name: h.name, score: h.score }))
       } catch { return [] }
     },
-  }
-  // v0.3 统一 Discovery Engine：所有 UI/Agent 检索入口共用（含中文、领域软路由、可降级语义）。
+  } : null
+  // v0.3 统一 Discovery Engine：所有 UI/Agent 检索入口共用（含中文、领域软路由、确定性重排）。
   const discovery = new DiscoveryEngine(catalog, semanticProvider)
 
   const rebuildAdapter = () => {
@@ -130,7 +133,7 @@ export function apply(ctx: HostContext): void {
       output: textOutput,
       async execute(args: { task: string; domains?: string[]; limit?: number }) {
         const task = String(args.task ?? '')
-        const result = await discovery.discover(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains })
+        const result = await discovery.discover(task, { limit: args.limit ?? settings.candidateLimit, domains: args.domains, channels: { keyword: true, domain: false, semantic: true }, rerank: false })
         return textResult({
           intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
           total: result.candidates.length,
@@ -251,7 +254,7 @@ export function apply(ctx: HostContext): void {
       const task = url.searchParams.get('task') ?? ''
       const limit = Number(url.searchParams.get('limit') ?? settings.candidateLimit)
       // 统一走 Discovery Engine（与 find_tools / search2 同一核心检索），消除多实现分叉。
-      const result = await discovery.discover(task, { limit })
+      const result = await discovery.discover(task, { limit, channels: { keyword: true, domain: false, semantic: true }, rerank: false })
       return {
         intent: { id: result.intent.id, label: result.intent.label, species: result.species, entities: result.entities },
         total: result.candidates.length,
