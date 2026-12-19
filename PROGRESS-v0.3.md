@@ -170,6 +170,7 @@
 - Agent 英文发现：EGFR→PharmacoDB/GtoPdb/GPCRdb；CRISPR cancer→文献+CRISPR 设计；TP53→蛋白功能。全英文字段。
 - UI 中文检索：查找文献→PubTator3/OpenAlex；TP53 结构→PDBe/UniProt；EGFR 药物靶点→PharmacoDB/KEGG。中文名简洁准确。
 - `npm run verify` 76/76 通过（无回归）。
+- **真实 Agent 验证（新制品 bw-final，会话 c9bb07ad）**：中文任务"查找 CRISPR 癌症最新文献"经新 SKILL 引导，系统提示词含"English-first"归一化，Agent 实际 find_tools 参数为英文 `search latest PubMed literature on CRISPR cancer therapy, sort by publication date, return titles and PMIDs`，真实执行成功（e2e-01 ok，plugin/find/load/evidence 全 true）。证实 Agent 侧英文归一化在真实 Agent 上生效。
 
 ### 收尾动作
 - 更新 known-limitations（分层说明 + BGE 可选）、acceptance 注记（Benchmark 重心调整）。
