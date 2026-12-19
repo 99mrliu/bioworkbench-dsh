@@ -1,0 +1,14 @@
+{
+  "sessionPath": "<DSH_SESSIONS_ROOT>/session-9b4b35b3-cc6d-4ea9-9c4c-34eab5f6d214/session.v4.jsonl.zstd",
+  "task": "v4-gv-01 TP53 标准命名+UniProt accession",
+  "group": "native 原生 ToolUniverse Compact MCP",
+  "findToolsCalls": 3,
+  "executedRealTools": [
+    "HGNC_fetch_gene_by_symbol",
+    "UniProt_get_recommended_name_by_accession",
+    "UniProt_get_organism_by_accession",
+    "proteins_api_search"
+  ],
+  "p04637Mentioned": true,
+  "note": "配额耗尽前的真实成功：Agent 主动 find_tools + execute_tool 执行真实工具，TP53 UniProt accession P04637 命中。原生 MCP 接入验证通过。"
+}

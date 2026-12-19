@@ -1,0 +1,10 @@
+{
+  "edition": "BioWorkbench v0.4 — Scientific Validation Edition",
+  "frozenAt": "2026-12-19",
+  "host": { "name": "DeepSeek Harness Desktop", "version": "0.3.0-rc.4", "cli": "/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" },
+  "plugin": { "name": "bioworkbench-dsh", "version": "0.3.0", "gitTag": "v0.3.0", "gitCommit": "1753650", "retrieval": "字段加权 BM25（纯轻量，无 Embedding/Reranker/向量库依赖）", "semanticChannel": "默认关闭（BIOWB_SEMANTIC 未设置）" },
+  "tooluniverse": { "backend": "本地 stdio MCP（uvx tooluniverse）", "version": "v4.2.10", "catalogTools": 3179, "backendAvailable": 2818 },
+  "runtime": { "node": "v24.22.1", "platform": "darwin/arm64", "model": "DeepSeek Harness 桌面默认模型（各 profile 继承 web 模板配置）" },
+  "experimentProfile": "bw-v4",
+  "notes": "v0.3 检索算法已冻结，本轮不做任何检索调参；不引入大型模型。A 组=原生 ToolUniverse Compact MCP，B 组=BioWorkbench v0.3，同一模型同一任务输入，独立会话真实执行。"
+}
