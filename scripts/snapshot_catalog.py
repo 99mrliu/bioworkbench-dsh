@@ -6,10 +6,19 @@
 import importlib.util
 import json
 import sys
+import os
+import hashlib
+import subprocess
 from collections import Counter
 from pathlib import Path
 
-TU_SRC = Path("<TOOLUNIVERSE_SRC>/src/tooluniverse")
+TU_SRC = Path(os.environ.get("TOOLUNIVERSE_SRC", str(Path(__file__).resolve().parents[2] / "ToolUniverse" / "src" / "tooluniverse")))
+SOURCE_COMMIT = os.environ.get("TOOLUNIVERSE_COMMIT") or subprocess.check_output(["git", "-C", str(TU_SRC.parent.parent), "rev-parse", "HEAD"], text=True).strip()
+SOURCE_REPOSITORY = os.environ.get("TOOLUNIVERSE_REPOSITORY", "https://github.com/mims-harvard/ToolUniverse")
+DERIVATIVE_NOTICE = "Modified by BioWorkbench: normalization, deduplication, domain labels, bilingual metadata and backend availability alignment."
+
+def notice(value, default):
+    return value if isinstance(value, (str, int, float)) and value else default
 OUT = Path(__file__).resolve().parent.parent / "artifacts"
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -25,6 +34,7 @@ category_counts = Counter()
 field_counts = Counter()
 gated = []
 total_raw = 0
+source_file_hashes = {}
 
 for category, fpath in mapping.items():
     p = Path(fpath)
@@ -32,7 +42,9 @@ for category, fpath in mapping.items():
         missing_files.append(str(p))
         continue
     try:
-        data = json.loads(p.read_text(encoding="utf-8"))
+        raw = p.read_bytes()
+        source_file_hashes[p.name] = hashlib.sha256(raw).hexdigest()
+        data = json.loads(raw.decode("utf-8"))
     except Exception as e:
         missing_files.append(f"{p}: {e}")
         continue
@@ -49,6 +61,9 @@ for category, fpath in mapping.items():
             "name": name,
             "category": category,
             "source_file": p.name,
+            "author": notice(it.get("author"), "ToolUniverse Contributors"),
+            "license": notice(it.get("license"), "Apache-2.0"),
+            "attribution": notice(it.get("attribution", it.get("author")), "ToolUniverse Contributors"),
             "type": it.get("type"),
             "description": it.get("description", ""),
             "parameter": it.get("parameter"),
@@ -67,7 +82,10 @@ for category, fpath in mapping.items():
             records[name] = rec
 
 snapshot = {
-    "source": str(TU_SRC),
+    "source": SOURCE_REPOSITORY,
+    "source_commit": SOURCE_COMMIT,
+    "source_file_hashes": source_file_hashes,
+    "derivative_notice": DERIVATIVE_NOTICE,
     "generated_at": __import__("datetime").datetime.now().isoformat(),
     "total_unique": len(records),
     "total_raw": total_raw,

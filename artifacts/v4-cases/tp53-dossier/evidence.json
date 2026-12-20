@@ -580,7 +580,7 @@
    "callId": "call_01a28e417f9976b1a25a4e40",
    "query_tool": "HGNC_fetch_gene_by_symbol",
    "observed_at": "2026-12-19T12:23:07.770Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/5/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "status": "success",
     "data": {
@@ -620,7 +620,7 @@
    "callId": "call_01a28e4180017790ab36f139",
    "query_tool": "Ensembl_lookup_gene_by_symbol",
    "observed_at": "2026-12-19T12:23:08.508Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/6/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "status": "success",
     "data": {
@@ -659,7 +659,7 @@
    "callId": "call_01a28e4181367850b61b1554",
    "query_tool": "NCBIDatasets_get_gene_by_symbol",
    "observed_at": "2026-12-19T12:23:10.118Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/7/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "gene_id": "7157",
     "symbol": "TP53",
@@ -734,7 +734,7 @@
    "callId": "call_01a28e41d6887732bd151877",
    "query_tool": "InterPro_get_protein_domains",
    "observed_at": "2026-12-19T12:23:30.054Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/16/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "selected_entry": {
      "metadata": {
@@ -812,7 +812,7 @@
    "callId": "call_01a28e420baf7832bacb7e7b",
    "query_tool": "UniProt_get_entry_by_accession",
    "observed_at": "2026-12-19T12:23:44.099Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/19/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "entryType": "UniProtKB reviewed (Swiss-Prot)",
     "primaryAccession": "P04637",
@@ -840,7 +840,7 @@
    "callId": "call_01a28e4247977073b9346dc0",
    "query_tool": "Reactome_map_uniprot_to_pathways",
    "observed_at": "2026-12-19T12:23:59.187Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/25/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "returned_pathways": 46,
     "selected_pathway": {
@@ -876,7 +876,7 @@
    "callId": "call_01a28e4248127ae29eeb4a7c",
    "query_tool": "PubMed_search_articles",
    "observed_at": "2026-12-19T12:23:59.693Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/26/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "selected_article": {
      "pmid": "39774325",
@@ -922,7 +922,7 @@
    "callId": "call_01a28e42d5d07030850928ac",
    "query_tool": "RCSBAdvSearch_search_structures",
    "observed_at": "2026-12-19T12:24:35.281Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/33/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "status": "success",
     "data": [
@@ -969,7 +969,7 @@
    "callId": "call_01a28e42fde87831b316d5f1",
    "query_tool": "get_protein_metadata_by_pdb_id",
    "observed_at": "2026-12-19T12:24:45.073Z",
-   "source_result_pointer": "artifacts/v4-cases/raw/tp53-dossier.evidence.json#/trace/35/result",
+   "source_result_pointer": "artifacts/RELEASE-SANITIZATION.json",
    "extracted_fields": {
     "data": {
      "entries": [

@@ -3,55 +3,55 @@
     {
       "view": "dashboard",
       "clicked": true,
-      "contentLen": 1227,
+      "contentLen": 1235,
       "overflow": false
     },
     {
       "view": "capabilities",
       "clicked": true,
-      "contentLen": 4965,
+      "contentLen": 4973,
       "overflow": false
     },
     {
       "view": "graph",
       "clicked": true,
-      "contentLen": 775,
+      "contentLen": 783,
       "overflow": false
     },
     {
       "view": "toolbox",
       "clicked": true,
-      "contentLen": 791,
+      "contentLen": 799,
       "overflow": false
     },
     {
       "view": "playground",
       "clicked": true,
-      "contentLen": 1460,
+      "contentLen": 1468,
       "overflow": false
     },
     {
       "view": "studio",
       "clicked": true,
-      "contentLen": 931,
+      "contentLen": 939,
       "overflow": false
     },
     {
       "view": "evidence",
       "clicked": true,
-      "contentLen": 753,
+      "contentLen": 761,
       "overflow": false
     },
     {
       "view": "benchmark",
       "clicked": true,
-      "contentLen": 5287,
+      "contentLen": 5263,
       "overflow": false
     },
     {
       "view": "settings",
       "clicked": true,
-      "contentLen": 893,
+      "contentLen": 901,
       "overflow": false
     }
   ],

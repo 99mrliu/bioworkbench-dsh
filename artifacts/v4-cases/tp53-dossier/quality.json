@@ -305,5 +305,12 @@
     }
   },
   "unsupported_record_ids": [],
-  "limitations_reference": "case.json#/limitations"
+  "limitations_reference": "case.json#/limitations",
+  "releaseSanitization": {
+    "publicSchema": "sanitized-v1",
+    "historicalScientificAudit": "pre-sanitization",
+    "rawResponseAccess": "Long raw responses and verbatim excerpts are removed; only derived facts and stored-payload SHA256 values are public.",
+    "publicReproductionLimit": "Historical direct-output and verbatim-excerpt checks cannot be re-read from sanitized files. Revalidate structure, identifiers, call metadata, derived facts and originalTraceSHA256 lineage instead.",
+    "manifest": "artifacts/RELEASE-SANITIZATION.json"
+  }
 }

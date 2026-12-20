@@ -19,3 +19,28 @@ data/embeddings/index.bin
 data/embeddings/bge-index.json
 data/embeddings/bge-index.bin
 data/embeddings/*.partial.*
+
+# 私有会话、认证材料与本地运行状态
+.dsh/
+*.pem
+*.key
+id_rsa*
+credentials*
+secrets*
+session.v4.jsonl.zstd
+*.zstd
+*.session
+coverage/
+.pytest_cache/
+
+# 模型权重与下载缓存（实验可重建，正式运行不需要）
+*.onnx
+*.gguf
+*.safetensors
+data/embeddings/model-cache/
+data/embeddings/index.bin
+data/embeddings/bge-index.bin
+
+# 原始科研响应只保留在发布者本地，不进入公开历史
+release-private/
+private-artifacts/

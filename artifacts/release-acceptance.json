@@ -1,0 +1,52 @@
+{
+  "version": "0.3.0",
+  "generatedAt": "2026-12-20T12:05:00Z",
+  "build": {
+    "frozenInstall": true,
+    "typecheck": "pass",
+    "lintErrors": 0,
+    "lintWarnings": 2,
+    "build": "pass",
+    "testsTotal": 93,
+    "testsPassed": 92,
+    "testsSkippedExpected": 1,
+    "testsFailed": 0
+  },
+  "experiments": {
+    "exp01Records": 60,
+    "metricsUnchanged": true,
+    "positiveCompletion": "24/24 in both groups",
+    "negativeFalseTriggers": "0/6 in both groups",
+    "activeDiscovery": "87.5% -> 100%",
+    "meanTotalTokens": "411096.3 -> 299694.2"
+  },
+  "package": {
+    "file": "bioworkbench-dsh-0.3.0.tgz",
+    "files": 73,
+    "metadataCheckpointExcluded": true,
+    "requiredNoticesIncluded": true,
+    "runtimeDependencies": ["@modelcontextprotocol/sdk"],
+    "personalPathOrCredentialPatterns": 0
+  },
+  "freshProfile": {
+    "name": "bw-release-public",
+    "installExit": 0,
+    "uninstallExit": 0,
+    "reinstallExit": 0,
+    "packagesAdded": 93,
+    "workbenchOpened": true,
+    "hasRealStats": true,
+    "views": 9,
+    "allViewsClicked": true,
+    "zeroOverflow": true,
+    "consoleErrors": 0,
+    "pageErrors": 0
+  },
+  "historyAudit": {
+    "personalAbsolutePaths": 0,
+    "actualCredentialsFound": 0,
+    "nodeModulesTracked": 0,
+    "modelWeightsTracked": 0,
+    "rawPayloadPolicy": "Long raw third-party responses removed; derived results, call metadata and stored-value hashes retained"
+  }
+}

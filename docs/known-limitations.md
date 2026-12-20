@@ -2,7 +2,7 @@
 
 ## 架构：Agent 侧与 UI 侧检索分层
 - **Agent 侧英文优先**：经 SKILL 引导，模型把任何语言科研需求归一化为英文科研查询再调 `find_tools`；返回仅含原始 ID + 英文摘要，不含中文字段。见 [architecture-agent-ui-split.md](architecture-agent-ui-split.md)。
-- **中文检索服务 UI 人类用户**：工作台中文跨语言检索（多语言 Embedding + 查询归一化 + 中文别名），无独立中文目录。
+- **中文检索服务 UI 人类用户**：工作台中文跨语言检索（中文分词/别名/查询归一化；可选多语言 Embedding 默认关闭），无独立中文目录。
 - **中文名/简介仅 UI 展示层元数据**，不污染原始工具定义、不进 Agent 上下文。原始 ID/英文描述/Schema/执行接口始终为权威数据源，不做全量中文化改造。
 - **Benchmark 重心**：Agent 英文发现 + 30 真实 E2E 为核心；中文 UI 检索为独立产品可用性测试。
 
@@ -21,7 +21,7 @@
 
 ## 模式兼容
 - 仅在 **Standard/native 模式**完整验证。PTC 模式下原生工具名不可直接调用（仅 run_code），动态注入的原生工具在 PTC 下行为未验证，**不宣称支持**。
-- 真实模型 E2E 使用当前桌面配置的默认模型；其他模型/提供商未逐一验证（机制与模型无关，但工具调用意愿依模型而异）。
+- 真实模型 E2E 的模型与推理等级以各实验 environment.json 为准；其他模型/提供商未逐一验证（机制与模型无关，但工具调用意愿依模型而异）。
 
 ## 后端
 - 主后端为**本地 stdio MCP**（`uvx tooluniverse`）。远程 `https://mcp.aiscientist.tools` 需 OAuth 浏览器登录，未接入（需用户授权）。
@@ -42,7 +42,13 @@
 - v3 消融为**静态检索**实验（recall/precision/MRR/nDCG/延迟），不推断真实任务完成率；真实 Agent 端到端任务单独执行并记录（benchmark/e2e-tasks.json + artifacts/e2e-v3/）。
 - 字节/Token 为序列化近似或会话日志实测，标注区分；未测量的项保持"未测量"，不填演示数据。
 
+## 公开发布与数据许可
+- 公开历史省略长原始第三方科研响应，仅保留派生结果、调用元数据和存储片段 SHA256；需要完整原文复核时必须重新执行公开查询，详见 [release-security.md](release-security.md)。
+- 历史质量报告中的“原文直接匹配”属于脱敏前审计，不能在移除的响应上重放；公开版复核结构化结果和哈希链。
+- ToolUniverse 目录为 Apache-2.0 衍生数据，固定修订与修改说明见 `NOTICE`、`THIRD_PARTY_NOTICES.md` 和 `data/catalog-manifest.json`。UniProt（CC BY 4.0）、ChEMBL（CC BY-SA 3.0）及其他提供方条款仍需遵守。
+- 数据库关联、计算互作和通路映射不自动构成实验验证的因果机制；外部记录须结合来源与不确定性解释。
+
 ## 其他
 - 深色主题经宿主主题令牌/currentColor 自适应。
 - 活动日志内存环形缓冲（500 条）+ 持久化 execution-log.jsonl；证据包可导出。
-- 未发布 npm（private:true），仅本地 tgz/link 分发。Git 仅本地提交，未 push。
+- npm 保持 private:true，采用 GitHub 与 tgz/link 分发；公开历史见 GitHub 仓库。

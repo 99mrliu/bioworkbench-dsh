@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-20T12:18:51.477928+00:00",
+  "historySourceHead": "2040124",
+  "policy": "Long third-party raw response payloads are removed. Derived results, call metadata, source identifiers and stored-value hashes are retained.",
+  "hashScope": "Hashes embedded in [release-removed] fields cover only the exact stored response or excerpt, not an upstream full record. originalTraceSHA256 covers the complete pre-sanitization trace file.",
+  "payloadFields": [
+    "result",
+    "resultPreview",
+    "_preview",
+    "result_excerpt",
+    "key_excerpt",
+    "verbatim_excerpts"
+  ],
+  "pathPlaceholders": [
+    "<USER_HOME>",
+    "<DSH_HOME>",
+    "<DSH_SESSIONS_ROOT>",
+    "<TOOLUNIVERSE_SRC>",
+    "<BIOWORKBENCH_ROOT>",
+    "<EXP01_WORKDIR>",
+    "<QODER_HOME>"
+  ],
+  "fileCount": 82,
+  "files": [
+    {
+      "path": "NOTICE",
+      "originalSHA256": null,
+      "sanitizedSHA256": "4dea0a1838fb3969180ab97e3cc0b983e6b64ddf6712952f4487acf21a6d6ab1"
+    },
+    {
+      "path": "artifacts/cases/disease_phenotype.json",
+      "originalSHA256": "8a805467511cf337252d5e655e5ebffba84c1f1aba77e5faef2f7800bd191788",
+      "sanitizedSHA256": "0dc6ec8888cc1eb5babd421a96e6e7001d58ee471d56d87f38921d6774c1959b"
+    },
+    {
+      "path": "artifacts/cases/drug_target.json",
+      "originalSHA256": "2a2330928bb7a90b0aa3b7c3f484436da5c6101164d550c9037cce7f193a1c50",
+      "sanitizedSHA256": "be48908332541d1a4cd0c7cce84467a487b0cc7239fee34ec6aff8478b7e963c"
+    },
+    {
+      "path": "artifacts/cases/genomics.json",
+      "originalSHA256": "0c5c515c029266349e8c95fcc532cd16041cfcb5196090a7aaee3a2ec61298f8",
+      "sanitizedSHA256": "b07b4f527752734f1bbd585eb29cb5401450d5c55ce95560efc1d801e906bafe"
+    },
+    {
+      "path": "artifacts/cases/literature_evidence.json",
+      "originalSHA256": "0930dadce94edd9b635e9046bceabcbb7c2eeac7f2a70ffa5d9e699cd8ff23ea",
+      "sanitizedSHA256": "5962125ea6db5cab48568a366ca609b900612870753fb3fed653acf0041e93b6"
+    },
+    {
+      "path": "artifacts/cases/pathways_networks.json",
+      "originalSHA256": "c595d8c76b2776432ee6786779cba03bdc1070cc6b6932eeccbc4dbb2cb44a65",
+      "sanitizedSHA256": "7b61ae531a099b75ff20621291189d75d4e6f0922853993b25698618a7ed2ff2"
+    },
+    {
+      "path": "artifacts/cases/proteomics.json",
+      "originalSHA256": "7e36bac28ff237b521d9924cde9cd9cbdbe35a2e9fa7da7ea473468421c415a9",
+      "sanitizedSHA256": "842978de86757b731928f8861dc78cae28d673f556e69ccf9aa76ae2329bb84d"
+    },
+    {
+      "path": "artifacts/cases/summary.json",
+      "originalSHA256": "edea66d1b2c97534bac8577593958a55ed5d25f59b04563378434ee37d720331",
+      "sanitizedSHA256": "effee9776299125897db40acee9270494e235c8a44e6dde8b11237dd4a721fb1"
+    },
+    {
+      "path": "artifacts/cases/transcriptomics.json",
+      "originalSHA256": "f707ec3a3a7181943538ff96b4b4f60143f2dc149fe17d1c135cd89bb9d7f1a2",
+      "sanitizedSHA256": "4aa95423cbe9cc325b8df44ae439d5e01108132493ea30b9715258f8c12f4438"
+    },
+    {
+      "path": "artifacts/research-cases/case1-tp53/execution-log.jsonl",
+      "originalSHA256": "277821c62f7b16ebe626177c18b30d3d8ca3541ddbb43955270109ae0dbbbc81",
+      "sanitizedSHA256": "f8138c51fbe8cdd62dddb2439db573623f7c58022d17b42eaee5f07931741bfd"
+    },
+    {
+      "path": "artifacts/research-cases/case2-egfr/execution-log.jsonl",
+      "originalSHA256": "0c7e87162ede7aa197a0a2624f607fc4f32e2664616e6a4015f4a28b13c4e797",
+      "sanitizedSHA256": "e2b11e02f826c60a7cdcf85e6ad5fc45d41217dd60f8405f034d9bf4d8a84330"
+    },
+    {
+      "path": "artifacts/research-cases/case3-omics/execution-log.jsonl",
+      "originalSHA256": "adf44ad3b78f46d6efdbe32dfdfc74289875a31d1bbebbe4f6e695d83d971a5e",
+      "sanitizedSHA256": "48f2c446c62da51653d56e99c6ec16b714bab3e3dfada7540e669c1af3a967a5"
+    },
+    {
+      "path": "artifacts/research-cases/case4-crossdomain/execution-log.jsonl",
+      "originalSHA256": "bd3b339038fd855a272a357fea109a3beea8d12a09b84809d7c3af0a5d81cd3f",
+      "sanitizedSHA256": "41fe3683183b89424a428b94f9dbf1df9ab0be6d65f2c500e9a8f02b4444d54a"
+    },
+    {
+      "path": "artifacts/stdio-execute-tp53.json",
+      "originalSHA256": "8de505b1726fcb87238f846bda0850b60c81ef26d16f472a803f15c913a47718",
+      "sanitizedSHA256": "175a4f85c49a8ae81eecd2f0fcb8794b58dfa976ebafc3681725ec0fb1804a8f"
+    },
+    {
+      "path": "artifacts/v4-cases/egfr-nsclc-evidence/execution-trace.json",
+      "originalSHA256": "5c5d454b2ad5a3888fe459d9b2b2c305767321be5c6f319ce616ce355bfa6251",
+      "sanitizedSHA256": "0bf95dc18d0434bdfaf4ba068c290a0b349bcc93c9e45b8ef7f2545cc19ec71f"
+    },
+    {
+      "path": "artifacts/v4-cases/egfr-nsclc-evidence/quality.json",
+      "originalSHA256": "af914817a26b56a47d154bba35892141bc851d9dc08dc6bca5ade592ce92d9c9",
+      "sanitizedSHA256": "545ef04793ff228a28ff59f96e931e2695eed49e78e73d3a6261cb5a1274cbfe"
+    },
+    {
+      "path": "artifacts/v4-cases/human-lung-single-cell-survey/execution-trace.csv",
+      "originalSHA256": "13ab075964bfa269cf9187126e22e6a23f9087ab1b08cc58b3b6c412ea75de9e",
+      "sanitizedSHA256": "c4dabb8ecd8ce89087c93c382c9b0b67ae99c6fce04b131642c60ab5ac2732da"
+    },
+    {
+      "path": "artifacts/v4-cases/human-lung-single-cell-survey/execution-trace.json",
+      "originalSHA256": "2873b38e41b62c4d1e5a2414a67643990205595951cef5ae26d7d8c43e7cf75c",
+      "sanitizedSHA256": "ae1e84f7059c8cb5a580bca6eece9133c2ea041492ab0ebe5e3f8671619b7a0e"
+    },
+    {
+      "path": "artifacts/v4-cases/human-lung-single-cell-survey/quality.json",
+      "originalSHA256": "229aca8ba276c1150cda8956e58397019a4bbcf41994c4019a6d96ce76467c98",
+      "sanitizedSHA256": "a7563f4863799d15e9347d56b03c9c2e5f98856fef4d7c424da0b644bc66ae22"
+    },
+    {
+      "path": "artifacts/v4-cases/raw/egfr-nsclc-evidence.evidence.json",
+      "originalSHA256": "1ec824ac353640df957c20678d27f29e90462f4b97916ed441e21d4a7b37509b",
+      "sanitizedSHA256": "eb76d8e5e11ad801f65e991e71f3811234767c8dbdf87ab176ec73d6b1dd4610"
+    },
+    {
+      "path": "artifacts/v4-cases/raw/egfr-nsclc-evidence.json",
+      "originalSHA256": "aa37753a13932d5b1cfbd8b93729ba09a3724389d3afaa4259c033b02d804f51",
+      "sanitizedSHA256": "fa9fe983489ec1a6ca32bde943545f90d536c7467c3266ad7802526ddbe288ca"
+    },
+    {
+      "path": "artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json",
+      "originalSHA256": "16a26b196d64d60e9e3775228d1302bdddab3c979d88e21ac6be1e3360f58fd4",
+      "sanitizedSHA256": "adc9bbc582b127edb2448e95a15a12d2bff96face097aa52ea54fcd920548432"
+    },
+    {
+      "path": "artifacts/v4-cases/raw/human-lung-single-cell-survey.json",
+      "originalSHA256": "b016640ccdaca0489e01d5fafeba609fa5be49ee0480c499dc04a188848fe806",
+      "sanitizedSHA256": "c755df5b486c13ecef230c298b9c5f13dea8c3afa0cd735c271f0c596f2a684e"
+    },
+    {
+      "path": "artifacts/v4-cases/raw/tp53-dossier.evidence.json",
+      "originalSHA256": "3cdc8ef1cae7e876b651010efadb0ade1fa80e8243c83a7002b749d95ca00e1e",
+      "sanitizedSHA256": "838d66cac392ea7c502d6c0f02a3e88cdd9494a13599adfd9c09319336de32ed"
+    },
+    {
+      "path": "artifacts/v4-cases/raw/tp53-dossier.json",
+      "originalSHA256": "85f4e365585c58da422fd8b7cc569cd6b71019d7a3a094093fd37c55dd646a46",
+      "sanitizedSHA256": "adc42f7f75582cee0830743bc98900b0eb113e94055f1cc39868a8c95ea275a4"
+    },
+    {
+      "path": "artifacts/v4-cases/tp53-dossier/evidence.json",
+      "originalSHA256": "b654b981529600c2dc7c9a74bf715a3283f4fb49490a33efc75543563692a5ad",
+      "sanitizedSHA256": "2d62a331765c0b867b1b9eeea4f4f9507f7261f7d7a59ed2a59da9759cf76ef7"
+    },
+    {
+      "path": "artifacts/v4-cases/tp53-dossier/execution-trace.csv",
+      "originalSHA256": "5f8632cc5d68ab5c23767dae9879e412a0312f0515a436db5fb9ca19e86d4c87",
+      "sanitizedSHA256": "3f280b5148d17b288e74512d65629339481de987eb7588fa282ada6c31b797ec"
+    },
+    {
+      "path": "artifacts/v4-cases/tp53-dossier/execution-trace.json",
+      "originalSHA256": "72f12b8fdd1bf45752f076a3d217accd96356d676717e5b8d93bcae97621877a",
+      "sanitizedSHA256": "9f6ee50aefe4a648831b593476c2cd321f990a74e50291ed5a6e6557573d41a9"
+    },
+    {
+      "path": "artifacts/v4-cases/tp53-dossier/quality.json",
+      "originalSHA256": "ccf13d0fa86530f02ff3917511e49a0caca76cd4f08b53f3164b7b4d1738e8b2",
+      "sanitizedSHA256": "a046f5ffb0816146c6591e831820d1621c69d0f1db260cabd879a4ec857f4397"
+    },
+    {
+      "path": "docs/plans/2026-12-20-open-source-release.md",
+      "originalSHA256": null,
+      "sanitizedSHA256": "65df372ed08adb8bb29b95e6984c2f1d9e126d6e4850fa2f840a699e4af224dd"
+    },
+    {
+      "path": "docs/release-security.md",
+      "originalSHA256": null,
+      "sanitizedSHA256": "d15bbf5353c11fb7fd2062caf903dbca4d721afb67532467a32af9f5481bf2f9"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/README.md",
+      "originalSHA256": "b4202987907d57f95808b18bf497ac8a3de38449f72f095ae60bd5d7cb63d7c7",
+      "sanitizedSHA256": "3865c51f55c91ea6b86043955d9e057399f1a5a8832eec8020a5952e67edb774"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/review.py",
+      "originalSHA256": "762fae44896d853ba63b45fbe1518afee825dd3bb2c9b76e33120d40a66585e0",
+      "sanitizedSHA256": "578f086934689c46948aed266d6c515c19a412f9f413e30e14632de7dda25c6f"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A01.json",
+      "originalSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523",
+      "sanitizedSHA256": "58d35ded0e1f25db64c6ac49038258c8ecbb10d35764e1688eed65e54dbf7350"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A02.json",
+      "originalSHA256": "562833d390b410ea12a1d4f06f01e4b78d394fe9f0e77ce44694cb0eb0c3a80d",
+      "sanitizedSHA256": "fc8b79db12c9960d3a8576b4aa32bd07dc661e6bb4e201cce263d1715f72df5a"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A03.json",
+      "originalSHA256": "d245ffe984f538657898b04c6a5043d0aabf009523f472efe793da048d1d71d2",
+      "sanitizedSHA256": "a0122ffe280d1ee67fec42c2f0ef1c4bc2d1ede07add6957c5f57851b0ccf6d8"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A04.json",
+      "originalSHA256": "668b5d550d85275c49fb04fbee66a14d8e542152ac505068dd4d644ba1d28614",
+      "sanitizedSHA256": "2a5d38a8db3b4cf1dd24c447ca473fb5d3a246edd6f7d696a1a6b45cae078763"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A05.json",
+      "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+      "sanitizedSHA256": "3f86ae9fe7600dd19bb2e7dd3048e225b4483d5d6cd5b8aacb6bf2555440cf40"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A06.json",
+      "originalSHA256": "b64b2cf340eab13a1f6c484b4a7327846163a436f417f2743161308b99f30e67",
+      "sanitizedSHA256": "6fb1dc11af763f4eb1f8744400f819d814edd99226d70561fa8c292576871013"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A07.json",
+      "originalSHA256": "91c6f2ef0d27b6d8cca886ac04d4b2f0bbbf09fc7840b882af4d04a84168f8af",
+      "sanitizedSHA256": "7964e0e81b08a7cfd0ff96b21f1952f5671ae92348a1cb6d125a7ca9082a34e4"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A08.json",
+      "originalSHA256": "52f79668598e8d452143b80a854a867f0c856ac0faa0b1c4bb07e8a63eda6ce5",
+      "sanitizedSHA256": "a1d43a1280d3416724d040661537990708c992c69fc681edf2b4a7bba2b1124d"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A09.json",
+      "originalSHA256": "2b089482f25dba21e9dfe6fad0c2af93f2694bbb22ae6724c5d32943e5d778f0",
+      "sanitizedSHA256": "1fda8a10c74849d78aa41bba5a917ca1706ea1199cd52f1367afa3dd9c93a024"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A10.json",
+      "originalSHA256": "0e21d2d91132714b8dd548c33b72815ad9046e1f4b1b9b187214f5adc28900a2",
+      "sanitizedSHA256": "d678e102dc5656ca396258dd53d7b383d84d6b32536e677f43297b14e3c4992f"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A11.json",
+      "originalSHA256": "b1f3271b98e2ff997f295fb77ebd9407cde0bfb4113cd532bd345ca719bfe050",
+      "sanitizedSHA256": "2afd12a071e69b676386f0c33d84a3b17a54d78e82683df98eb7480b16fe0e33"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A12.json",
+      "originalSHA256": "d401613e3d819b141bce71474dad5a439e915f4257fec40bf9ea98fa6316d062",
+      "sanitizedSHA256": "a28e4ca8ae4ee5f4b76bc4f1507a7dfa5ddbf628252454de8457ccd5bfc59ec0"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A14.json",
+      "originalSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404",
+      "sanitizedSHA256": "ca0cca75c6ad13b5fc03e3c85d4fe60a019e3eb8bc602cbd7c172d2127496eed"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A15.json",
+      "originalSHA256": "169fc5d5d7825081135ac2452d239c9e3afb7d0f7b1d4fb033fa2a3aba988414",
+      "sanitizedSHA256": "d5fdde75dade637b695c4241c5a5ef033d83b960a07295704a95628cf9db6a02"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A16.json",
+      "originalSHA256": "6f219160c0e2c11e45968a5dc2151d2a7e357ad3c160b57056144a2f30ed2762",
+      "sanitizedSHA256": "72fe8082555f10b7e5445ecd6136455ea259109c23e653fcaf302c3e82fd3fd9"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A17.json",
+      "originalSHA256": "de160f2c6848802fd11f1c2c1bde411ea4ed451b522d58084cf39318dd157c51",
+      "sanitizedSHA256": "a68bb0ff0bf1c2b397a69999197e1074126de2b95342f9baa733c5260dcd2a08"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A18.json",
+      "originalSHA256": "4109e9038ecc4677869c42d62f1c190a7bc78de47ede8c837a38bda84721493a",
+      "sanitizedSHA256": "6d1c98be05f053bb25d48d227e575c85bb8d671b15d7b21314b32261ffa6904e"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A19.json",
+      "originalSHA256": "655636b2299b26a9a69a775633c50489ece8a51489aa1b1b03a388c0b56ac5ba",
+      "sanitizedSHA256": "1b69375397ef3a80e2c4624d951081a372ece82b0cac1e463e5bb87fd544c3d6"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A20.json",
+      "originalSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506",
+      "sanitizedSHA256": "58ad75e4285e57fe710319dc80df734077799e874b1a144ef78fa6e786b397f7"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A21.json",
+      "originalSHA256": "674f9e4aff97dde6a170a9f60d4872c9d9c5759c72c362ee98f66ed80cb28b01",
+      "sanitizedSHA256": "a60f9334a050c9388cf557909dac106fa3b1fc5158ccb9f17f75591b78ca9f40"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A22.json",
+      "originalSHA256": "2b8fe8d96ad8f25ef4cc81731566a268d837f58016f64eda3cbd3b101084e642",
+      "sanitizedSHA256": "bf26763d0ad0ea5cabf9ba6c3b5397b11f49628e9b6b650a0b297bc73a5373ed"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A23.json",
+      "originalSHA256": "de0bf3d872168c0d366a764dffc8e27d8e6ac89715678e219e83284e3f784d02",
+      "sanitizedSHA256": "05aff1689c46ca32ed2415822584c1bdbaca0f49fb1ba55e3f2cd32682842635"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/A24.json",
+      "originalSHA256": "0e0b0e45eabd754fe6f065353fb181df595a59a6265c6be8556701209922988c",
+      "sanitizedSHA256": "20085d4d8b1555bb66fcf48f650f465c4dd3409983c126690553ecb955abc993"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/Asmoke.json",
+      "originalSHA256": "c1a38e02a37cba746fd3d92d1fb3c0076503dcdea247986f12b7972f46d35f2a",
+      "sanitizedSHA256": "8bf1fc7987ee76e1e9404eb84267e7171817e638e214f6e429d26795292816b7"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B01.json",
+      "originalSHA256": "7ded47074cbff3e05cd020aefe8b3606b0f7605a3c3c94e69254dd79de8b1f57",
+      "sanitizedSHA256": "4e0d51630851111f70a8182fa688354f327eb7c5bd7d1de28f3491679d61503f"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B02.json",
+      "originalSHA256": "dbfd3a919c95b923db9047c9254b8ba5a5e6c3dde02bfa7b9dc16402ef7d5454",
+      "sanitizedSHA256": "647cbc55308a8d0045e0ca4db9255c753e59db71a5919fa7f8ecd3f5c80cee76"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B03.json",
+      "originalSHA256": "5d727b8dbc99f5e55334810f66e0dc448146c6a9c6ad64e40997e43369fc2cbd",
+      "sanitizedSHA256": "5b39f4740a6701e9f4379fcde1d5a26a08cb1e6e0d04e6bf334e6181595e8033"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B04.json",
+      "originalSHA256": "e91ee124e9e5b5e1d77adc1d41ca22f13bbc01ac61479965a6060a80fbafab7f",
+      "sanitizedSHA256": "955fc6c77c0f9db34885f9c7cee06ac463105e6ff6fdd827dacad67ccff9daef"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B05.json",
+      "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+      "sanitizedSHA256": "4d240839ee3e506b64996aa00890546a4e54c14a10005abe27b67ca5947a1925"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B06.json",
+      "originalSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1",
+      "sanitizedSHA256": "2b74c5b7112b8524f96c5ccf3e46bb29e6abceaca4f305ac0314db32d68f9a6c"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B07.json",
+      "originalSHA256": "e7d6736c5fcc73ab950da947a267b420c63ee2f98d1a96ba87d1f5484c2ca746",
+      "sanitizedSHA256": "7044cf6524a63242969aa620cd53422b0a3ca5276503c4b2791143ff0e713c62"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B08.json",
+      "originalSHA256": "3394b58fd39d29e95be715c2aada4df0912bf194053870a41390b213d309e10c",
+      "sanitizedSHA256": "25c15c0f077aa840078f247f11d6c2a5f09dc63b661052ef4a9aee721aaf7156"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B09.json",
+      "originalSHA256": "43aa9773d7bc659a1c0a5e32c292e2fee891b2746420cf2853c852659af75ec3",
+      "sanitizedSHA256": "17fe856414cc91f2ceb4048c42b3b00446b29f5cffa0aa97b1271f584a152899"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B10.json",
+      "originalSHA256": "3b912ca87a1ceb4a9f4cec7aa0e8a86e5d5bc1f06f2965eb8e25bf2370fdab50",
+      "sanitizedSHA256": "32fe0d4895ffba1c325ac95c61fe107150584c6cac3f59115513b171a3f44e85"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B11.json",
+      "originalSHA256": "a88de23d2ad892abeccfc0f879e6c2639dbc0a300350f42981deb0ef1fe86ffa",
+      "sanitizedSHA256": "9d5cbd98e8c02ce81edaaef9c15be7036fbfc3bb61dba07789f980ee0d95cc0c"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B12.json",
+      "originalSHA256": "34d72bfceab48efb38a573a83183a57cc4ff31d1581ee6f414b0826d983a9620",
+      "sanitizedSHA256": "221b1ef6ea416110dc25148b12b9fd5599bb586b8cc904dae3fd7599b16ac7bc"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B13.json",
+      "originalSHA256": "b6b8ac7ed36fe99aee471f2f20c7f1a9966c9d04c72aae27ceb3241e6d929499",
+      "sanitizedSHA256": "89f8901e89925b94c0b5bd73abd8d743c2c8355c5f69e21f5079e2a1cd31201a"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B14.json",
+      "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+      "sanitizedSHA256": "e5d9a3848f46a38f1a588ee0bb46dab2414fb6daf214963535baefb175423163"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B15.json",
+      "originalSHA256": "ea55f804ddfe12492e9c68562eb3c7a84b96dec7cd23b31e7fb3787a5457cf5d",
+      "sanitizedSHA256": "173419c5530a1cc25e114f78f76a02df2010de61e27e41a94403ed8cd323b49c"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B16.json",
+      "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+      "sanitizedSHA256": "688ebbd4f5cf5328582fc808db3c8e3cef35aa085e9afd0db0b30d156252a86c"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B17.json",
+      "originalSHA256": "a90d296061ce4a4f0afa5c734bb76f277e95d592f676c01e9b8a2c639dc29c43",
+      "sanitizedSHA256": "41e4597c9f707efbc2ec77fcd952f59e3f726b0430e675f5c2ce37eb5a3433f7"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B18.json",
+      "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+      "sanitizedSHA256": "8f4f73b891b389f62705e5756cd8ce8fd659f045cd3b279a17058e9ed53c997d"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B19.json",
+      "originalSHA256": "49c37369973d075d653f42f6a76a5667fa3c103dbcacd91ad9468bc60661a3aa",
+      "sanitizedSHA256": "1dea2d90c6ede94f20b729b763dde796aa4c0fa2c1e7888af1a53fcbcafeb518"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B20.json",
+      "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+      "sanitizedSHA256": "819a78062077dc8665d91a0db04cc8fef27974b502a3988005d716b4b0c2bd17"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B21.json",
+      "originalSHA256": "79c0a27f0e4c27448d12b666dae4c7bc0a36400aa38a1d8659170257a9559c14",
+      "sanitizedSHA256": "6938a5aa24aafc0146a764ae08f3ec5ba712c51a25d9df1ede79bd4e03632c61"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B22.json",
+      "originalSHA256": "e6446bcd34b23d009aa01d72f63f7d0087478658be675f5c7f6bec39fbb16d5e",
+      "sanitizedSHA256": "9543a31cd2d3538542569f78ea025f5b59024aa2ac425977040551dccdd28cd6"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B23.json",
+      "originalSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622",
+      "sanitizedSHA256": "92f49c14b5aec16d26eedc817b7bba996c47ff2d45e68dfd3c0513ac9cf6f087"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/B24.json",
+      "originalSHA256": "06a2869f581a75db6821b1d15803f68c3e37a3c2b3a327b5546640d1e700495a",
+      "sanitizedSHA256": "0b9020f869fca4611a64690993a68286dfdf4d2f6fd19bbf5c4ff3e1dc797508"
+    },
+    {
+      "path": "experiments/exp-01-agent-tool-activation/traces/Bsmoke.json",
+      "originalSHA256": "56bcc4e579e04e60db917f421299aafbccee976e607902430163728fe585e27f",
+      "sanitizedSHA256": "1d8d1e0492a89dbb2dad9a13236915371d7916454c042e335e4eb8b6c6771946"
+    }
+  ]
+}

@@ -25,7 +25,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=7372a5945bc7ddaf2869bc01ff45fab5a6af18d9b5fac62ddddcbefbd5d8c96b]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/0/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -44,7 +44,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=d23db2f6acdb9cbfd036a5dd63dda6e0930314d9b9a225e9d4883c834fd053d1]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/1/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -78,7 +78,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "Updated todo list: 2 pending, 1 in progress, 0 completed.",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/2/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 4,
@@ -99,7 +99,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=8392853d4c05d0b10b9a82600a3e032bc8fe0320ac81420cd5fc18e5e7e89f0b]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/3/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -125,7 +125,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=cdbaee408ee3a0b0363a6b70da910063c07f0d73e0053828670f297ffdf88f67]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/4/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -150,7 +150,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=df0a8a964f3971ba8d2234e0c953228f9fec13cd845a602316ae0f35a1f9f61d]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/5/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -177,7 +177,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"loaded\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\"]}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/6/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 8,
@@ -196,7 +196,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=2561ec3476a518b64b8dd108b48cfc6d177cd647ed900edc7c880d6dc525e55b]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/7/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -219,7 +219,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=41bfc9ac497bc3fb0fe20b829b500ea12b10c547c2aed8b65fe1e13731ad2f97]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/8/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -242,7 +242,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "Error: tool call timed out after 60000ms",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/9/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 11,
@@ -260,7 +260,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"status\":\"error\",\"error\":\"HTTPSConnectionPool(host='service.azul.data.humancellatlas.org', port=443): Max retries exceeded with url: /index/projects?size=20&filters=%7B%22organ%22%3A+%7B%22is%22%3A+%5B%22lung%22%5D%7D%7D (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/10/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 12,
@@ -278,7 +278,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=df1ad395e1b077f627b8d2bd48de91e395ca5629e1a1f173d6320ed83d85f7fc]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/11/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -300,7 +300,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=6ef9f144ec2638250a6be78191f25d9c96d7f5d2e672431a3349249b05825294]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/12/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -324,7 +324,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"loaded\":[\"GEO_get_dataset_details\",\"CxGDisc_get_collection\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\",\"GEO_get_dataset_details\",\"CxGDisc_get_collection\"]}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/13/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 15,
@@ -343,7 +343,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"status\":\"error\",\"error\":\"Failed to connect to API. Check network connectivity.\"}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/14/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 16,
@@ -364,7 +364,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=7bbf713a5d325c7b1a4db78397fec18eda60bf2b47861303b18f919a67c374ba]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/15/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -385,7 +385,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=0f7cca0c96f8b8686f810d38a0a1ba644d4213fd8f5cc8c1e641ff554d67016b]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/16/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -406,7 +406,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=f69b905d4c60d384f1f3cc24cda6aa230801dd1d0572b8169625f6c71d2525ca]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/17/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -427,7 +427,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=6120d1f6e95ca5127098ae344a5817b4cf31e146522be6b1a678d20e0c27f52e]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/18/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -448,7 +448,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"status\":\"error\",\"error\":\"Dataset with ID '227136' not found in GEO\"}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/19/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 21,
@@ -465,7 +465,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=760a69a98c509577ece8ddfa27ea53c242cb8f0c53f92d95e6bb0b75bfd1c073]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/20/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -488,7 +488,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=b32c4e936369a7825ad547b76c64bf6fca67a0bf576b2f578e6360acc861db37]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/21/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -511,7 +511,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"loaded\":[\"geo_get_dataset_info\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"CxGDisc_search_datasets\",\"GEO_search_rnaseq_datasets\",\"geo_search_datasets\",\"SCXA_list_experiments\",\"hca_search_projects\",\"GEO_get_dataset_details\",\"CxGDisc_get_collection\",\"geo_get_dataset_info\"]}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/22/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 24,
@@ -528,7 +528,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "{\"status\":\"error\",\"error\":\"Dataset with ID '274199' not found in GEO\"}",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/23/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 25,
@@ -547,7 +547,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=723f02992c6cc5b45b50d100e10a472874ec60104f797b97d7ce25529332552e]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/24/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -568,7 +568,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=6490011e6e50981b3249493713850b1db8a65cd90f201d04ef9c7a1a6144c715]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/25/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -589,7 +589,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=1bef10151746d071bb556d7f25e27cc93c509a127d7161ad7a388da756608e63]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/26/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -610,7 +610,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "[release-removed: third-party response payload omitted; sha256=6817065ccf5b2d480c48dc08738f487db54a65b6fdfb04c371fdb1bf176edc1b]",
    "key_excerpt_truncated": true,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/27/result",
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json",
    "_releaseSanitization": {
     "originalSHA256": "e9708f0fdc5b88a4cd107015beaec26c7e178e4ae036c91b93840b8f4c234336",
     "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
@@ -632,7 +632,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "2026-12-19T20:28:49+08:00",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/28/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 30,
@@ -662,7 +662,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "Updated todo list: 0 pending, 1 in progress, 2 completed.",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/29/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   },
   {
    "trace_index": 31,
@@ -692,7 +692,7 @@
    "raw_result_truncated": false,
    "key_excerpt": "Updated todo list: 0 pending, 0 in progress, 3 completed.",
    "key_excerpt_truncated": false,
-   "full_result_ref": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json#/trace/30/result"
+   "full_result_ref": "artifacts/RELEASE-SANITIZATION.json"
   }
  ],
  "_releaseSanitization": {

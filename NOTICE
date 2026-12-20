@@ -1,0 +1,57 @@
+BioWorkbench
+Copyright (c) 2026 BioWorkbench contributors
+
+BioWorkbench source code is distributed under the MIT License; see LICENSE.
+
+ToolUniverse attribution and derivative-work notice
+---------------------------------------------------
+This distribution contains modified tool catalog records, parameter schemas and
+research metadata derived from ToolUniverse, an Apache License 2.0 project.
+
+Upstream project: https://github.com/mims-harvard/ToolUniverse
+Upstream revision: 285ae4debd6d1a51f575049aaea95685684dd731
+Upstream copyright notice: Copyright [2025] [ToolUniverse team]
+Additional upstream attribution appearing in source records:
+  - ToolUniverse Contributors
+  - ToolUniverse Team
+  - EBI OLS
+
+The complete Apache License 2.0 text is provided at licenses/Apache-2.0.txt.
+No separate upstream NOTICE file was present in the pinned upstream revision.
+
+Modified derivative file families include, but are not limited to:
+  - data/catalog-index.json and data/catalog-index.prev.json
+  - data/catalog-schemas.json
+  - data/metadata/tools.json
+  - artifacts/catalog-snapshot.json and catalog/backend alignment reports
+  - domain classifications, bilingual metadata and downstream research reports
+
+Modifications include normalization, deduplication, domain labels, bilingual
+names/summaries/aliases, availability alignment, derived evidence projections,
+and removal of long third-party response payloads for open-source distribution.
+The generation pipeline preserves applicable author, attribution, license and
+source-file fields. Source and derivative SHA256 values are recorded in
+data/catalog-manifest.json.
+
+Scientific response sanitization
+--------------------------------
+Public history retains research protocols, tasks, final answers, judgments,
+metrics, tool names, arguments, timestamps, call identifiers and derived facts.
+Long raw third-party scientific response payloads are replaced with
+"[release-removed: third-party response payload omitted; sha256=...]".
+These hashes cover the exact stored response or excerpt, not a provider's full
+record unless explicitly named originalTraceSHA256/originalSHA256. Historical
+quality judgments refer to the pre-sanitization evidence; they are not claims
+that removed payloads can be re-read from this repository.
+
+Derived research summaries attribute their sources. In particular:
+  - UniProtKB/Swiss-Prot: CC BY 4.0; see licenses/CC-BY-4.0.txt and
+    https://www.expasy.org/resources/uniprotkb-swiss-prot
+  - ChEMBL: CC BY-SA 3.0; see licenses/CC-BY-SA-3.0.txt and
+    https://www.ebi.ac.uk/chembl/
+
+Other scientific providers remain subject to their own terms. No long raw
+UniProt, ChEMBL, Open Targets/IntOGen, CELLxGENE, GEO, Reactome, Ensembl,
+InterPro/Pfam, STRING, PubMed or other database response is redistributed in
+the public history. See THIRD_PARTY_NOTICES.md for the complete attribution and
+provider-term inventory.

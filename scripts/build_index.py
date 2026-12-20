@@ -55,6 +55,9 @@ for tool in snapshot["tools"]:
         "name": tool["name"],
         "category": tool.get("category"),
         "source_file": tool.get("source_file"),
+        "author": tool.get("author", "ToolUniverse Contributors"),
+        "license": tool.get("license", "Apache-2.0"),
+        "attribution": tool.get("attribution", tool.get("author", "ToolUniverse Contributors")),
         "type": tool.get("type"),
         "description": tool.get("description") or "",
         "domains": doms,
@@ -69,6 +72,10 @@ for tool in snapshot["tools"]:
             "parameter": tool.get("parameter"),
             "return_schema": tool.get("return_schema"),
             "test_examples": tool.get("test_examples"),
+            "source_file": tool.get("source_file"),
+            "author": tool.get("author", "ToolUniverse Contributors"),
+            "license": tool.get("license", "Apache-2.0"),
+            "attribution": tool.get("attribution", tool.get("author", "ToolUniverse Contributors")),
         }
 
 index.sort(key=lambda r: r["name"].lower())
@@ -76,6 +83,9 @@ catalog_version = snapshot.get("generated_at", "")
 index_doc = {
     "version": catalog_version,
     "source": snapshot.get("source"),
+    "source_commit": snapshot.get("source_commit"),
+    "source_file_hashes": snapshot.get("source_file_hashes", {}),
+    "derivative_notice": snapshot.get("derivative_notice"),
     "backend_version": backend_version,
     "total": len(index),
     "available_total": sum(1 for t in index if t["available"]),
@@ -84,7 +94,21 @@ index_doc = {
 }
 (ROOT / "data").mkdir(exist_ok=True)
 (ROOT / "data/catalog-index.json").write_text(json.dumps(index_doc, ensure_ascii=False), encoding="utf-8")
+(ROOT / "data/catalog-index.prev.json").write_text(json.dumps(index_doc, ensure_ascii=False), encoding="utf-8")
 (ROOT / "data/catalog-schemas.json").write_text(json.dumps(schemas, ensure_ascii=False), encoding="utf-8")
+
+metadata_path = ROOT / "data/metadata/tools.json"
+if metadata_path.exists():
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+    index_by_name = {tool["name"]: tool for tool in index}
+    for record in metadata:
+        tool = index_by_name.get(record.get("id"), {})
+        record["upstreamAuthor"] = tool.get("author", "ToolUniverse Contributors")
+        record["upstreamLicense"] = tool.get("license", "Apache-2.0")
+        record["upstreamAttribution"] = tool.get("attribution", tool.get("author", "ToolUniverse Contributors"))
+        record["upstreamSourceCommit"] = snapshot.get("source_commit")
+        record["derivativeNotice"] = "Modified by BioWorkbench: bilingual names, summaries, aliases and research-domain metadata added."
+    metadata_path.write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 classified = len(index) - len(unclassified)
 coverage = classified / len(index) * 100 if index else 0

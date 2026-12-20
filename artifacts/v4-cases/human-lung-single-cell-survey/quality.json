@@ -111,7 +111,7 @@
       "scientific_call_count": 17,
       "scientific_call_limit": 24,
       "within_limit": true,
-      "full_results_location": "<BIOWORKBENCH_ROOT>/artifacts/v4-cases/raw/human-lung-single-cell-survey.evidence.json"
+      "full_results_location": "artifacts/RELEASE-SANITIZATION.json"
     }
   },
   "excluded_or_not_counted_candidates": [
@@ -138,5 +138,12 @@
     {"record_id": null, "field": "sample-level disjointness", "value": null, "reason": "未下载矩阵或全样本元数据；只保证逻辑数据集及已返回别名不重复。"}
   ],
   "unsupported_record_ids": [],
-  "pass_rationale": "三个核心数据集均逐项满足人类、肺组织、scRNA-seq/snRNA-seq；跨库别名只计一次；使用两类真实来源；全部记录有真实 callId、精确参数和时间；混合/不合格候选未进入核心计数；缺失未被编造。跨库数值差异和未独立核验项均已显式保留，而不是为 pass 隐去。"
+  "pass_rationale": "三个核心数据集均逐项满足人类、肺组织、scRNA-seq/snRNA-seq；跨库别名只计一次；使用两类真实来源；全部记录有真实 callId、精确参数和时间；混合/不合格候选未进入核心计数；缺失未被编造。跨库数值差异和未独立核验项均已显式保留，而不是为 pass 隐去。",
+  "releaseSanitization": {
+    "publicSchema": "sanitized-v1",
+    "historicalScientificAudit": "pre-sanitization",
+    "rawResponseAccess": "Long raw responses and verbatim excerpts are removed; only derived facts and stored-payload SHA256 values are public.",
+    "publicReproductionLimit": "Historical direct-output and verbatim-excerpt checks cannot be re-read from sanitized files. Revalidate structure, identifiers, call metadata, derived facts and originalTraceSHA256 lineage instead.",
+    "manifest": "artifacts/RELEASE-SANITIZATION.json"
+  }
 }

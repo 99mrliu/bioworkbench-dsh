@@ -1,7 +1,7 @@
 # ToolUniverse 工具目录统计报告
 
-- 目录版本（快照时间）：2026-12-19T01:32:06.693249
-- 来源：<TOOLUNIVERSE_SRC>/src/tooluniverse
+- 目录版本（快照时间）：2026-12-20T20:01:53.553540
+- 来源：https://github.com/mims-harvard/ToolUniverse
 - 工具总数（唯一）：**3179**
 - 已分类（≥1 领域）：**2820**（覆盖率 88.7%）
 - 未分类（unclassified）：**359**
