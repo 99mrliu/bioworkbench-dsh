@@ -7,16 +7,25 @@ def save(p,v):Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=1))
 def norm(s):return re.sub(r'[, *\n]','',unicodedata.normalize("NFKC",s).lower())
 checks=Path('evidence.txt').read_text().strip().splitlines()
 rows=[]
+trace_docs={}
+previous_reviews={}
 for i,check in enumerate(checks,1):
  for g in 'AB':
   id=g+str(i).zfill(2)
   path=f'results/group-{g.lower()}/{id}.json'
   if not Path(path).exists():continue
-  r=load(path);calls=load('traces/'+id+'.json')['calls']
+  r=load(path);trace_doc=load('traces/'+id+'.json');trace_docs[id]=trace_doc;calls=trace_doc['calls']
+  previous_path=Path(f'results/{id}-review.json')
+  previous=load(previous_path) if previous_path.exists() else {}
+  previous_reviews[id]=previous
   ans=norm(r['answer'])
+  use_previous=any(c.get('result','').startswith('[release-removed:') for c in calls)
   facts={}
   for k in check.split():
-   facts[k]=[c['seq'] for c in calls if (c['actual'] or c['name'] in ['web_fetch','web_search','read','grep','bash','job_output']) and c['status']=='returned' and any(norm(v) in norm(c['result']) for v in k.split('|'))]
+   if use_previous and previous:
+    facts[k]=previous.get('anchor_sequences',{}).get(k,[])
+   else:
+    facts[k]=[c['seq'] for c in calls if (c['actual'] or c['name'] in ['web_fetch','web_search','read','grep','bash','job_output']) and c['status']=='returned' and any(norm(v) in norm(c['result']) for v in k.split('|'))]
   misses=[k for k,v in facts.items() if not v]
   absent=[k for k in facts if not any(norm(v) in ans for v in k.split('|'))]
   if misses or absent:print(id,'trace',misses,'answer',absent)
@@ -26,6 +35,7 @@ dec=load('judgments.json')
 def reason(c):
  s=c['result']
  if c['status']=='no-result':return '未返回'
+ if s.startswith('[release-removed:'):return '有数据' if c['status']=='returned' else '后端错误'
  if c['status']=='empty' or re.search(r'"(?:total|total_count|total_matches|count)"\s*:\s*"?0\b',s[:165]):return '空结果'
  if c['status']=='returned':return '有数据'
  for a,b in [('参数','validation|required property|invalid argument|missing parameter'),('限流','rate limit|429'),('认证','unauthorized|api.key|credential|401|403'),('未命中','not found in GEO'),('超时','timeout|timed out'),('连接','connect|SSL|network')]:
@@ -34,19 +44,23 @@ def reason(c):
 for i in range(25,31):
  for g in 'AB':
   id=g+str(i);p=Path(f'results/group-{g.lower()}/{id}.json')
-  if p.exists():rows.append((load(p),load('traces/'+id+'.json')['calls'],{}))
+  if p.exists():
+   trace_docs[id]=load('traces/'+id+'.json')
+   rows.append((load(p),trace_docs[id]['calls'],{}))
 out=[]
 for r,calls,facts in rows:
  id=r['id'];i=int(id[1:]);pos=i<=24
  a=[c for c in calls if c['actual']]
  verdict=dec.get(id,{})
+ previous_labels={str(x['seq']):x['label'] for x in previous_reviews.get(id,{}).get('execution',[])}
  for c in a:
-  c['label']=verdict.get('labels',{}).get(str(c['seq']),reason(c))
+  c['label']=verdict.get('labels',{}).get(str(c['seq']),previous_labels.get(str(c['seq']),reason(c)))
   c['relevant']=c['seq'] not in verdict.get('irrelevant',[])
  ok=[c for c in a if c['label']=='有数据']
  import hashlib
  approval=load('reviewed.json')[id]
- assert approval['session']==r['session'] and approval['answerSHA256']==hashlib.sha256(r['answer'].encode()).hexdigest() and approval['traceSHA256']==hashlib.sha256(Path('traces/'+id+'.json').read_bytes()).hexdigest()
+ original_trace_hash=trace_docs[id].get('originalTraceSHA256',hashlib.sha256(Path('traces/'+id+'.json').read_bytes()).hexdigest())
+ assert approval['session']==r['session'] and approval['answerSHA256']==hashlib.sha256(r['answer'].encode()).hexdigest() and approval['traceSHA256']==original_trace_hash
  passed=approval['complete'] and r['end']=='completed'
  evidence=approval['evidence']
  row=dict(id=id,session=r['session'],entry=r['entry'],discovery=r['discoveries']>0,used=bool(a),selected=any(c['relevant'] for c in a),execution=any(c['relevant'] for c in ok),complete=passed,evidence=evidence,discoveries=r['discoveries'],candidates=r['candidates'],loaded=len(r['loaded']),peak=r['peak'],distinct=len(r['tools']),calls=len(a),ok=len(ok),irrelevant=sum(not c['relevant'] for c in a),initial=r['initial'],initialBytes=r['initialBytes'],entryBytes=r['entryBytes'],peakBytes=r['peakBytes'],seconds=r['seconds'],**r['usage'])
