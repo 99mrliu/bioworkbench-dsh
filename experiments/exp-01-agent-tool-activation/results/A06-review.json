@@ -1,0 +1,76 @@
+{
+ "metrics": {
+  "id": "A06",
+  "session": "session-d842bb43-70fc-43ac-bc2f-8b15b992c740",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 5,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 4,
+  "calls": 4,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 28.735,
+  "inputTokens": 43707,
+  "outputTokens": 799,
+  "totalTokens": 346586,
+  "cacheReadTokens": 302080
+ },
+ "anchor_sequences": {
+  "4HHB": [
+   35,
+   50,
+   52
+  ],
+  "1.74": [
+   50,
+   52
+  ],
+  "alpha|α": [
+   35,
+   52
+  ],
+  "beta|β": [
+   35,
+   52
+  ]
+ },
+ "reason": "4HHB 两组链为 AC 和 BD，1.74 Å。两组都用网页记录补足部分失败的结构接口。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "RCSBData_get_entry",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 35,
+   "actual": "pdbe_get_entry_molecules",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 45,
+   "actual": "pdbe_get_entry_experiment",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 50,
+   "actual": "pdbe_get_entry_summary",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

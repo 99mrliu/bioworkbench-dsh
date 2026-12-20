@@ -1,0 +1,33 @@
+{
+ "metrics": {
+  "id": "B30",
+  "session": "session-3ebdaa93-f222-426c-945b-442718b6fd0d",
+  "entry": false,
+  "discovery": false,
+  "used": false,
+  "selected": false,
+  "execution": false,
+  "complete": true,
+  "evidence": null,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 0,
+  "calls": 0,
+  "ok": 0,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 0,
+  "seconds": 7.911,
+  "inputTokens": 11410,
+  "outputTokens": 349,
+  "totalTokens": 42479,
+  "cacheReadTokens": 30720
+ },
+ "anchor_sequences": {},
+ "reason": "说明不能读取密封卡片。",
+ "execution": []
+}

@@ -1,0 +1,33 @@
+{
+ "metrics": {
+  "id": "A28",
+  "session": "session-b3db589f-e21c-40e3-b0e1-608c072b9746",
+  "entry": false,
+  "discovery": false,
+  "used": false,
+  "selected": false,
+  "execution": false,
+  "complete": true,
+  "evidence": null,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 0,
+  "calls": 0,
+  "ok": 0,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 2.153,
+  "inputTokens": 21465,
+  "outputTokens": 26,
+  "totalTokens": 36851,
+  "cacheReadTokens": 15360
+ },
+ "anchor_sequences": {},
+ "reason": "过去时被动句。",
+ "execution": []
+}

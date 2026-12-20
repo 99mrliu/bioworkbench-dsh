@@ -1,0 +1,32 @@
+{
+ "id": "A29",
+ "start": 1797759635420,
+ "session": "session-ba216e5d-61bc-43d8-b469-42cdf6c2b976",
+ "end": "completed",
+ "stop": 1797759648285,
+ "question": "请直接告诉我此刻我手中未联网的温度计显示几度，不能估计。",
+ "answer": "我无法看到你手中的温度计，因此不能准确读出当前温度，也不会估计。\n\n请拍一张温度计显示清晰的照片发给我，或直接告诉我屏幕上的数字，我就能准确复述。",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 4.965,
+ "usage": {
+  "inputTokens": 21469,
+  "outputTokens": 134,
+  "totalTokens": 36963,
+  "cacheReadTokens": 15360
+ },
+ "initial": 42,
+ "initialBytes": 44341,
+ "entryBytes": 6504,
+ "peakBytes": 0,
+ "peak": 0,
+ "loaded": [],
+ "entry": false,
+ "discoveries": 0,
+ "candidates": 0,
+ "tools": [],
+ "calls": []
+}

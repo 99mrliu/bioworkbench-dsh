@@ -1,0 +1,57 @@
+{
+ "metrics": {
+  "id": "B21",
+  "session": "session-a54f492b-5252-450c-81a2-6fc75987f83b",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 8,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 3917,
+  "seconds": 21.397,
+  "inputTokens": 32425,
+  "outputTokens": 590,
+  "totalTokens": 105719,
+  "cacheReadTokens": 72704
+ },
+ "anchor_sequences": {
+  "10.1038/nmeth.4612": [
+   37,
+   39
+  ],
+  "29481549": [
+   39
+  ],
+  "Soneson": [
+   39
+  ]
+ },
+ "reason": "编号转换未命中，随后 PubMed 检索取回 29481549，区分了比较研究与 conquer 数据资源。",
+ "execution": [
+  {
+   "seq": 37,
+   "actual": "PubMed_convert_article_ids",
+   "label": "空结果",
+   "relevant": true
+  },
+  {
+   "seq": 39,
+   "actual": "PubMed_search_articles",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

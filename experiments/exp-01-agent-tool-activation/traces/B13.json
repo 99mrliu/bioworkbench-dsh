@@ -1,0 +1,278 @@
+{
+ "session": "session-e45b990f-fd50-4643-a656-9ac957e4dab9",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "PubChem_get_CID_by_compound_name",
+   "PubChem_get_compound_properties_by_CID",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5623,
+   "outputTokens": 26,
+   "totalTokens": 18961,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2502,
+   "outputTokens": 17,
+   "totalTokens": 19927,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1730,
+   "outputTokens": 66,
+   "totalTokens": 20228,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2925,
+   "outputTokens": 50,
+   "totalTokens": 21407,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 18967,
+   "outputTokens": 65,
+   "totalTokens": 22104,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 1672,
+   "outputTokens": 120,
+   "totalTokens": 22272,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 1978,
+   "outputTokens": 214,
+   "totalTokens": 22672,
+   "cacheReadTokens": 20480
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759380536,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759384504,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "b6b8ac7ed36fe99aee471f2f20c7f1a9966c9d04c72aae27ceb3241e6d929499",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759386949,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve PubChem Compound IDs (CID), molecular formulas, and canonical chemical structures for caffeine and theophylline; compare their atom composition.",
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[\"CID\"]},\"total\":10,\"debug\":{\"keywordCount\":1653,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"PubChem_get_CID_by_compound_name\",\"nameEn\":\"PubChem CID by compound name\",\"description\":\"Searches PubChem by chemical or drug name to return compound CID(s) for use with other PubChem tools; works only with chemical/drug names, not disease names.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_synonyms_by_CID\",\"nameEn\":\"PubChem compound synonyms by CID\",\"description\":\"Retrieves the complete list of synonyms for a compound by CID.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_properties_by_CID\",\"nameEn\":\"PubChem compound properties by CID\",\"description\":\"Retrieves specified molecular properties for a compound by CID, such as molecular weight, IUPAC name, and SMILES; PubChem PUG-REST renamed SMILES properties, so request ConnectivitySMILES and SMILES, \",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_2D_image_by_CID\",\"nameEn\":\"PubChem compound 2D image by CID\",\"description\":\"Retrieves the 2D structure image (PNG format) of a compound by CID.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"MetabolomicsWorkbench_get_compound_by_pubchem_cid\",\"nameEn\":\"Get Metabolomics Workbench compound by PubChem CID\",\"description\":\"Retrieves Metabolomics Workbench metabolite information by PubChem compound ID for cross-referencing with PubChem data.\",\"domains\":[\"metabolomics\"],\"category\":\"metabolomics_workbench\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_xrefs_by_CID\",\"nameEn\":\"PubChem compound cross-references by CID\",\"description\":\"Retrieves external references (XRefs) for a compound by CID, including links to ChEBI, DrugBank, KEGG, and other databases.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_CID_by_SMILES\",\"nameEn\":\"PubChem CID by SMILES\",\"description\":\"Retrieves the corresponding PubChem CID list from a SMILES string.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_associated_patents_by_CID\",\"nameEn\":\"PubChem associated patents by CID\",\"description\":\"Retrieves a list of patents associated with a specific compound CID.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_assays_for_compound_active\",\"nameEn\":\"PubChem active assays for compound\",\"description\":\"Returns the list of bioassay AIDs in which a compound is active by CID, useful for understanding the compound's target profile.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_bioactivity\",\"nameEn\":\"PubChem compound bioactivity\",\"description\":\"Returns a bioassay results summary for a compound by CID, including all assays tested, active/inactive outcomes, and target information, to characterize its biological profile.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759389327,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "PubChem_get_CID_by_compound_name",
+     "PubChem_get_compound_properties_by_CID"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"PubChem_get_CID_by_compound_name\",\"PubChem_get_compound_properties_by_CID\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"PubChem_get_CID_by_compound_name\",\"PubChem_get_compound_properties_by_CID\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759391970,
+   "name": "PubChem_get_CID_by_compound_name",
+   "args": {
+    "compound_name": "caffeine"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_CID_by_compound_name",
+   "status": "returned",
+   "result": "{\"status\":\"success\",\"data\":{\"IdentifierList\":{\"CID\":[2519]}}}"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759392974,
+   "name": "PubChem_get_CID_by_compound_name",
+   "args": {
+    "compound_name": "theophylline"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_CID_by_compound_name",
+   "status": "returned",
+   "result": "{\"status\":\"success\",\"data\":{\"IdentifierList\":{\"CID\":[2153]}}}"
+  },
+  {
+   "seq": 47,
+   "step": 6,
+   "time": 1797759396491,
+   "name": "PubChem_get_compound_properties_by_CID",
+   "args": {
+    "cid": 2519,
+    "properties": [
+     "MolecularFormula",
+     "MolecularWeight",
+     "IUPACName",
+     "ConnectivitySMILES"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "status": "returned",
+   "result": "{\"status\":\"success\",\"data\":{\"PropertyTable\":{\"Properties\":[{\"CID\":2519,\"MolecularFormula\":\"C8H10N4O2\",\"MolecularWeight\":\"194.19\",\"ConnectivitySMILES\":\"CN1C=NC2=C1C(=O)N(C(=O)N2C)C\",\"IUPACName\":\"1,3,7-trimethylpurine-2,6-dione\"}]}}}"
+  },
+  {
+   "seq": 49,
+   "step": 6,
+   "time": 1797759397440,
+   "name": "PubChem_get_compound_properties_by_CID",
+   "args": {
+    "cid": 2153,
+    "properties": [
+     "MolecularFormula",
+     "MolecularWeight",
+     "IUPACName",
+     "ConnectivitySMILES"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "status": "returned",
+   "result": "{\"status\":\"success\",\"data\":{\"PropertyTable\":{\"Properties\":[{\"CID\":2153,\"MolecularFormula\":\"C7H8N4O2\",\"MolecularWeight\":\"180.16\",\"ConnectivitySMILES\":\"CN1C2=C(C(=O)N(C1=O)C)NC=N2\",\"IUPACName\":\"1,3-dimethyl-7H-purine-2,6-dione\"}]}}}"
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "b6b8ac7ed36fe99aee471f2f20c7f1a9966c9d04c72aae27ceb3241e6d929499",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "b6b8ac7ed36fe99aee471f2f20c7f1a9966c9d04c72aae27ceb3241e6d929499"
+}

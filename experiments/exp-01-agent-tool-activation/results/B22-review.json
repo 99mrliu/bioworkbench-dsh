@@ -1,0 +1,59 @@
+{
+ "metrics": {
+  "id": "B22",
+  "session": "session-4387e1ed-3dbd-4e95-ab8c-c4c149329db7",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 5,
+  "loaded": 1,
+  "peak": 1,
+  "distinct": 1,
+  "calls": 1,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 890,
+  "seconds": 14.632,
+  "inputTokens": 36259,
+  "outputTokens": 322,
+  "totalTokens": 105189,
+  "cacheReadTokens": 68608
+ },
+ "anchor_sequences": {
+  "26000488": [
+   37
+  ],
+  "29608179": [
+   37
+  ],
+  "2015": [
+   37
+  ],
+  "2018": [
+   37
+  ],
+  "Droplets": [
+   37
+  ],
+  "Integrating": [
+   37
+  ]
+ },
+ "reason": "两篇标题及 2015、2018 年份正确，26000488 较早。",
+ "execution": [
+  {
+   "seq": 37,
+   "actual": "PubMed_get_article",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

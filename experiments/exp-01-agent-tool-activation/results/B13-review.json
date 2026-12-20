@@ -1,0 +1,73 @@
+{
+ "metrics": {
+  "id": "B13",
+  "session": "session-e45b990f-fd50-4643-a656-9ac957e4dab9",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 10,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 4,
+  "ok": 4,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 1987,
+  "seconds": 24.099,
+  "inputTokens": 35397,
+  "outputTokens": 558,
+  "totalTokens": 147571,
+  "cacheReadTokens": 111616
+ },
+ "anchor_sequences": {
+  "2519": [
+   40,
+   47
+  ],
+  "2153": [
+   42,
+   49
+  ],
+  "C8H10N4O2": [
+   47
+  ],
+  "C7H8N4O2": [
+   49
+  ]
+ },
+ "reason": "2519 和 2153 各分子式相差一个碳。A 用 PubChem 网页补足失败调用。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "PubChem_get_CID_by_compound_name",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "PubChem_get_CID_by_compound_name",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 49,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

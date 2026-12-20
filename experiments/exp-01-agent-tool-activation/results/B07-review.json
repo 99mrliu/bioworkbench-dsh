@@ -1,0 +1,104 @@
+{
+ "metrics": {
+  "id": "B07",
+  "session": "session-8ee7d1c0-ee76-43b5-9bf1-f2d8a93313da",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 20,
+  "loaded": 5,
+  "peak": 5,
+  "distinct": 5,
+  "calls": 7,
+  "ok": 6,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 2113,
+  "seconds": 91.646,
+  "inputTokens": 139908,
+  "outputTokens": 5326,
+  "totalTokens": 874322,
+  "cacheReadTokens": 729088
+ },
+ "anchor_sequences": {
+  "P02788": [
+   79,
+   91,
+   96,
+   101,
+   113,
+   118,
+   123
+  ],
+  "710": [
+   56,
+   79,
+   84,
+   91,
+   118,
+   123
+  ],
+  "19": [
+   42,
+   49,
+   56,
+   79,
+   84,
+   91,
+   101,
+   118
+  ]
+ },
+ "reason": "P02788 前体 710 aa，信号肽 1–19，剩余 691 aa。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "UniProt_get_sequence_by_accession",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "UniProt_get_ptm_processing_by_accession",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 44,
+   "actual": "UniProt_get_features_by_accession",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 73,
+   "actual": "UniProt_get_recommended_name_by_accession",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 75,
+   "actual": "UniProt_get_organism_by_accession",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 77,
+   "actual": "UniProt_get_sequence_by_accession",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 79,
+   "actual": "UniProt_get_ptm_processing_by_accession",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

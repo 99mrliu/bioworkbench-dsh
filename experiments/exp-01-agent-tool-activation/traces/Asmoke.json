@@ -1,0 +1,163 @@
+{
+ "session": "session-0e05f3c5-c6d7-48ef-9188-6e231d82bb0f",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 36830,
+   "outputTokens": 98,
+   "totalTokens": 36928
+  },
+  {
+   "inputTokens": 9432,
+   "outputTokens": 76,
+   "totalTokens": 44324,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 3875,
+   "outputTokens": 55,
+   "totalTokens": 46938,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 3801,
+   "outputTokens": 64,
+   "totalTokens": 48921,
+   "cacheReadTokens": 45056
+  },
+  {
+   "inputTokens": 10169,
+   "outputTokens": 518,
+   "totalTokens": 57791,
+   "cacheReadTokens": 47104
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759093807,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759097325,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "UniProt search human serum albumin ALB accession sequence length protein record",
+    "limit": 8
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"NCBIProtein_get_summary\", \"description\": \"Get protein record summary from the NCBI Protein database by GI number or accession using the E-utilities ESummary API. Returns protein title, organism, accession version, sequence length, molecular type, source database, and creation/update dates. NCBI Protein aggregates sequences from GenBank, RefSeq, Swiss-Prot, PDB, and other sources. Use for resolving NCBI protein GI numbers to names, accessions, and species. Example: GI 119395750 returns 'keratin, type II cytoskeletal 1 [Homo sapiens]' with accession NP_006112.3 and length 644 aa.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"id\": {\"type\": \"string\", \"description\": \"NCBI Protein ID (GI number or accession). Can be a single ID or comma-separated list. Examples: '119395750' (keratin 1, NP_006112), '4507879' (TP53, NP_000537), '4503747' (EGFR, NP_005219). GI numbers can be obtained from NCBI Gene genomic info or from BLAST results.\", \"required\": true}}, \"required\": [\"id\"]}}, {\"name\": \"UniRef_get_cluster\", \"description\": \"Get detailed information about a UniProt UniRef protein sequence cluster. UniRef clusters group related protein sequences at different identity thresholds: UniRef100 (identical sequences + sub-fragments), UniRef90 (90%+ identity), UniRef50 (50%+ identity). Returns cluster name, member count, representative member details (protein name, organism, accession, sequence length, and the same sequence's UniRef50/UniRef100/UniParc ids), common taxon, seed sequence, update date, and full protein sequence. Use this to understand protein sequence families and find representative sequences.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"cluster_id\": {\"type\": \"string\", \"description\": \"UniRef cluster ID. Format: UniRefNN_ACCESSION. Examples: 'UniRef90_P04637' (p53 cluster at 90% identity, 160 members), 'UniRef50_P04637' (p53 at 50% identity), 'UniRef100_P04637' (identical to p53), 'UniRef90_P00533' (EGFR at 90%).\", \"required\": true}}, \"required\": [\"cluster_id\"]}}, {\"name\": \"ClinicalCalc_Anion_Gap\", \"description\": \"Serum anion gap: Na - (Cl + HCO3), mmol/L, with optional albumin correction (+2.5 x (4.0 - albumin)). >12 suggests a high-anion-gap metabolic acidosis when acidemic. Reference range is lab-specific.\", \"parameter\": {\"type\": \"object\", \"additionalProperties\": false, \"properties\": {\"sodium\": {\"type\": \"number\", \"description\": \"Serum sodium in mmol/L.\", \"required\": true}, \"chloride\": {\"type\": \"number\", \"description\": \"Serum chloride in mmol/L.\", \"required\": true}, \"bicarbonate\": {\"type\": \"number\", \"description\": \"Serum bicarbonate (HCO3) in mmol/L.\", \"required\": true}, \"albumin\": {\"type\": [\"number\", \"null\"], \"description\": \"Serum albumin in g/dL (optional; enables albumin-corrected anion gap).\", \"required\": false}}, \"required\": [\"sodium\", \"chloride\", \"bicarbonate\"]}}, {\"name\": \"alphafold_get_summary\", \"description\": \"Retrieve summary details of AlphaFold 3D models for a given protein. IMPORTANT: The qualifier must be a UniProt ACCESSION (e.g., 'Q5SWX9' for MEIOB_HUMAN). Do NOT use UniProt entry names like 'MEIOB_HUMAN' - they will cause API errors. To find UniProt accession from a gene/protein name, use `UniProt_search` (e.g., query='gene:MEIOB' organism='human') or `UniProt_id_mapping` for ID conversion. Returns lightweight information such as sequence length, coverage, confidence scores, experimental method, resolution, oligomeric state, and structural entities. For full residue-level 3D predictions with downloadable coordinates, call `alphafold_get_prediction`. For curated variants, see `UniProt_get_disease_variants_by_accession`; for predicted mutation effects, use `alphafold_get_annotations`.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"qualifier\": {\"type\": \"string\", \"description\": \"Protein identifier: UniProt ACCESSION (e.g., 'Q5SWX9'). Aliases: uniprot_id, uniprot_accession.\", \"required\": false}, \"uniprot_id\": {\"type\": \"string\", \"description\": \"Alias for qualifier. UniProt accession (e.g., 'P04637').\", \"required\": false}, \"uniprot_accession\": {\"type\": \"string\", \"description\": \"Alias for qualifier. UniProt accession (e.g., 'P04637').\", \"required\": false}, \"accession\": {\"type\": \"string\", \"description\": \"Alias for qualifier. UniProt accession (e.g., 'P04637') -- the same parameter name the UniProt_*_by_accession tools use.\", \"required\": false}}, \"required\": []}}, {\"name\": \"MetabolomicsWorkbench_get_gene_protein\", \"description\": \"Look up a Metabolomics Workbench gene or protein (MGP) annotation record linking gene/protein identifiers to the Metabolomics Workbench. Set entity='gene' (default) or entity='protein'; id_type selects the lookup namespace. Gene records (entity='gene') return gene_symbol, gene_id, gene_name, synonyms, chromosome/map_location, MGP id, and a summary. Protein records (entity='protein') return UniProt id, gene_symbol, species, mRNA/RefSeq ids, protein entry name, sequence length and the amino-acid sequence. Examples: entity='gene', id_type='gene_symbol', input_value='acaca' -> ACACA 'acetyl-CoA carboxylase alpha', gene_id 31, MGP000016; entity='protein', id_type='uniprot_id', input_value='Q13085' -> ACACA_HUMAN, NM_198839, NP_942136, 2346 aa.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"input_value\": {\"type\": \"string\", \"description\": \"The identifier to look up (e.g. gene symbol 'acaca', UniProt id 'Q13085', mgp_id 'MGP000016').\", \"required\": true}, \"entity\": {\"type\": [\"string\", \"null\"], \"description\": \"Which record type to fetch: 'gene' (default) or 'protein'.\", \"required\": false}, \"id_type\": {\"type\": [\"string\", \"null\"], \"description\": \"Namespace of input_value. For genes: gene_symbol (default), gene_id, gene_name, mgp_id, refseq_id. For proteins: uniprot_id (default), gene_symbol, mgp_id, refseq_id, gene_id.\", \"required\": false}}, \"required\": [\"input_value\"]}}, {\"name\": \"Sequence_stats\", \"description\": \"Compute basic statistics for a DNA, RNA, or protein sequence. Auto-detects sequence type, reports length, full composition, and type-specific metrics (GC% for nucleotides, estimated monoisotopic molecular weight for proteins -- for the conventional average mass reported by ExPASy ProtParam/UniProt, use ProtParam_calculate instead). Accepts sequence string or UniProt accession.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"operation\": {\"type\": \"string\", \"enum\": [\"stats\"], \"description\": \"Operation type\", \"default\": \"stats\", \"required\": false}, \"sequence\": {\"type\": \"string\", \"description\": \"Sequence string. Optional if uniprot_id is provided.\", \"required\": false}, \"uniprot_id\": {\"type\": \"string\", \"description\": \"UniProt accession to fetch protein sequence from. Optional if sequence is provided.\", \"required\": false}}, \"required\": []}}, {\"name\": \"ProteomicsDB_get_peptides_for_protein\", \"description\": \"Get peptide-level mass spectrometry identification evidence for a protein from ProteomicsDB. Given a UniProt accession (e.g. 'P00533' for EGFR), returns per-peptide records: peptide sequence, uniqueness (is_unique), peptide and protein q-values (FDR), peptide score, search engine, sequence start/end positions, and the source experiment / project / PubMed ID. This is identification-level evidence that the tissue-level expression tools (ProteomicsDB_get_protein_expression) do not provide. Use ProteomicsDB_search_proteins to find the correct UniProt accession first.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"operation\": {\"type\": \"string\", \"enum\": [\"get_peptides_for_protein\"], \"description\": \"Operation type\", \"default\": \"get_peptides_for_protein\", \"required\": false}, \"uniprot_id\": {\"type\": \"string\", \"description\": \"UniProt accession for the protein (e.g. 'P00533' for EGFR, 'P04637' for TP53).\", \"required\": true}, \"max_results\": {\"type\": \"integer\", \"default\": 50, \"description\": \"Maximum number of peptide identification rows to return (default 50).\", \"required\": false}}, \"required\": [\"uniprot_id\"]}}, {\"name\": \"LipidMaps_get_protein\", \"description\": \"Look up a lipid-metabolism protein/enzyme in LIPID MAPS LMPD, including gene/species identifiers, UniProt and RefSeq cross-references, protein name, sequence length, and sequence. Gene-symbol queries may match multiple species; all rows are returned in numeric Row order with explicit unpaginated completeness metadata. Input/output namespaces are strictly validated and malformed rows cannot become a silent partial success. Use output_item='all' for the complete record.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"input_value\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"The protein identifier value to resolve, e.g. 'P49327' (UniProt), 'NP_004095' (RefSeq protein), 'SCD' (gene symbol), or 'LMP002507' (LIPID MAPS protein id).\", \"required\": true}, \"input_item\": {\"type\": \"string\", \"description\": \"Namespace of input_value. One of: 'uniprot_id', 'gene_symbol', 'gene_id', 'gene_name', 'refseq_id', 'mrna_id', 'protein_entry', 'lmp_id'.\", \"enum\": [\"uniprot_id\", \"gene_symbol\", \"gene_id\", \"gene_name\", \"refseq_id\", \"mrna_id\", \"protein_entry\", \"lmp_id\"], \"default\": \"uniprot_id\", \"required\": false}, \"output_item\": {\"type\": \"string\", \"description\": \"Which fields to return. 'all' (default) returns the complete record; a single field name (e.g. 'uniprot_id', 'protein_name', 'seq') returns just that field.\", \"enum\": [\"all\", \"lmp_id\", \"gene_id\", \"gene_name\", \"gene_symbol\", \"taxid\", \"species\", \"species_long\", \"mrna_id\", \"refseq_id\", \"protein_gi\", \"uniprot_id\", \"protein_entry\", \"protein_name\", \"seqlength\", \"seq\"], \"default\": \"all\", \"required\": false}}, \"required\": [\"input_value\"]}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759100931,
+   "name": "mcp__tooluniverse__get_tool_info",
+   "args": {
+    "tool_names": [
+     "UniProt_search"
+    ],
+    "detail_level": "full"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=f8913ccf866b59d41df26ee9bb69be3c466a7cb56e71ad3f5f1801248753ac5c]",
+   "_releaseSanitization": {
+    "originalSHA256": "c1a38e02a37cba746fd3d92d1fb3c0076503dcdea247986f12b7972f46d35f2a",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759103986,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "query": "gene:ALB AND taxonomy_id:9606",
+     "limit": 5
+    },
+    "tool_name": "UniProt_search"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_search",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=ffd46178b51e8edf9d08f5d66e042188e2536ec4611c723fa872fca31d7ed6a2]",
+   "_releaseSanitization": {
+    "originalSHA256": "c1a38e02a37cba746fd3d92d1fb3c0076503dcdea247986f12b7972f46d35f2a",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "c1a38e02a37cba746fd3d92d1fb3c0076503dcdea247986f12b7972f46d35f2a",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "c1a38e02a37cba746fd3d92d1fb3c0076503dcdea247986f12b7972f46d35f2a"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "B01",
+ "start": 1797759181244,
+ "session": "session-31bc0676-4cc7-4d4a-a480-67a1e03316f0",
+ "end": "completed",
+ "stop": 1797759216751,
+ "question": "核对旧符号 PARK2 现在对应的人类核准符号和 NCBI Gene 编号，说明两者的别名关系。",
+ "answer": "核对结果：\n\n| 项目 | 结果 |\n|---|---|\n| 旧符号 | **PARK2** |\n| 当前人类核准符号 | **PRKN** |\n| 基因全称 | *parkin RBR E3 ubiquitin protein ligase* |\n| NCBI Gene ID（Entrez Gene ID） | **5071** |\n| HGNC ID | **HGNC:8607** |\n| 物种 | 人类（*Homo sapiens*，Tax ID 9606） |\n\n**别名关系：** NCBI 基因记录将 **PARK2** 列在别名（other aliases）中；以 PARK2 检索 NCBI Datasets，也会唯一解析到符号为 **PRKN**、Gene ID 为 **5071** 的同一基因。因此，PARK2 是 PRKN 的旧符号/别名，不是另一个独立基因；正式检索与引用时建议使用 **PRKN（Gene ID: 5071）**。\n\n**来源：**\n- [NCBI Gene：PRKN，Gene ID 5071](https://www.ncbi.nlm.nih.gov/gene/5071)（记录标注符号状态为 “Official”，命名权威为 HGNC）\n- [HGNC：HGNC:8607（PRKN）](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8607)\n\n注：本次 HGNC 直连接口连接失败；上述结果通过 BioWorkbench 实际调用 **NCBI Datasets** 和 **NCBI Gene ESummary** 核对。",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 25.282,
+ "usage": {
+  "inputTokens": 68826,
+  "outputTokens": 840,
+  "totalTokens": 217122,
+  "cacheReadTokens": 147456
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 3665,
+ "peak": 3,
+ "loaded": [
+  "HGNC_fetch_gene_by_symbol",
+  "NCBIGene_get_summary",
+  "NCBIDatasets_get_gene_by_symbol"
+ ],
+ "entry": true,
+ "discoveries": 2,
+ "candidates": 10,
+ "tools": [
+  "HGNC_fetch_gene_by_symbol",
+  "NCBIDatasets_get_gene_by_symbol",
+  "NCBIGene_get_summary"
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759191245,
+   "name": "skill",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759192954,
+   "name": "bioworkbench_status",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 25,
+   "step": 2,
+   "time": 1797759192962,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 30,
+   "step": 3,
+   "time": 1797759194851,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 37,
+   "step": 4,
+   "time": 1797759197421,
+   "name": "HGNC_fetch_gene_by_symbol",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "HGNC_fetch_gene_by_symbol",
+   "status": "error"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759199705,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 47,
+   "step": 6,
+   "time": 1797759201853,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 54,
+   "step": 7,
+   "time": 1797759204535,
+   "name": "NCBIDatasets_get_gene_by_symbol",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "status": "returned"
+  },
+  {
+   "seq": 59,
+   "step": 8,
+   "time": 1797759209109,
+   "name": "NCBIGene_get_summary",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIGene_get_summary",
+   "status": "returned"
+  }
+ ]
+}

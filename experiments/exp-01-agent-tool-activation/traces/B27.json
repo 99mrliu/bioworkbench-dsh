@@ -1,0 +1,55 @@
+{
+ "session": "session-7fa6e71a-71e9-4660-8090-e1c553c151b7",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5617,
+   "outputTokens": 7,
+   "totalTokens": 18936,
+   "cacheReadTokens": 13312
+  }
+ ],
+ "calls": []
+}

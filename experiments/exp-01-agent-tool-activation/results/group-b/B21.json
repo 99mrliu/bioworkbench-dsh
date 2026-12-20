@@ -1,0 +1,105 @@
+{
+ "id": "B21",
+ "start": 1797759527499,
+ "session": "session-a54f492b-5252-450c-81a2-6fc75987f83b",
+ "end": "completed",
+ "stop": 1797759558184,
+ "question": "核对 DOI 10.1038/nmeth.4612 对应的 PMID、第一作者与方法名。",
+ "answer": "已通过 PubMed 按 DOI 精确核对：\n\n| 项目 | 结果 |\n|---|---|\n| **DOI** | 10.1038/nmeth.4612 |\n| **PMID** | **29481549** |\n| **第一作者** | **Charlotte Soneson**（署名：Soneson C） |\n| **论文标题** | *Bias, robustness and scalability in single-cell differential expression analysis* |\n| **发表信息** | *Nature Methods*，2018 年 4 月 |\n\n**关于“方法名”**：该论文并非提出一种新的差异表达分析方法，而是比较评估了 **36 种单细胞 RNA 测序差异表达分析方法**；文中同时推出了标准化公共数据资源 **conquer**。因此，不宜将 conquer 记作论文评估的差异表达方法名。\n\n来源：[PubMed：29481549](https://pubmed.ncbi.nlm.nih.gov/29481549/)（PubMed/MEDLINE 数据库返回结果）。",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 21.397,
+ "usage": {
+  "inputTokens": 32425,
+  "outputTokens": 590,
+  "totalTokens": 105719,
+  "cacheReadTokens": 72704
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 3917,
+ "peak": 2,
+ "loaded": [
+  "PubMed_convert_article_ids",
+  "PubMed_search_articles"
+ ],
+ "entry": true,
+ "discoveries": 1,
+ "candidates": 8,
+ "tools": [
+  "PubMed_convert_article_ids",
+  "PubMed_search_articles"
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759542422,
+   "name": "skill",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759545211,
+   "name": "bioworkbench_status",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 25,
+   "step": 2,
+   "time": 1797759545221,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 30,
+   "step": 3,
+   "time": 1797759547763,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 37,
+   "step": 4,
+   "time": 1797759550576,
+   "name": "PubMed_convert_article_ids",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubMed_convert_article_ids",
+   "status": "returned"
+  },
+  {
+   "seq": 39,
+   "step": 4,
+   "time": 1797759551226,
+   "name": "PubMed_search_articles",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubMed_search_articles",
+   "status": "returned"
+  }
+ ]
+}

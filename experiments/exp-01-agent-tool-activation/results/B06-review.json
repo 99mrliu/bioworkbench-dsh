@@ -1,0 +1,84 @@
+{
+ "metrics": {
+  "id": "B06",
+  "session": "session-f8656911-ca5c-41f4-86bf-55022e2624a0",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 3,
+  "candidates": 21,
+  "loaded": 3,
+  "peak": 3,
+  "distinct": 3,
+  "calls": 5,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 2364,
+  "seconds": 36.293,
+  "inputTokens": 92687,
+  "outputTokens": 1015,
+  "totalTokens": 295430,
+  "cacheReadTokens": 201728
+ },
+ "anchor_sequences": {
+  "4HHB": [
+   40,
+   57,
+   76,
+   77
+  ],
+  "1.74": [
+   40
+  ],
+  "alpha|α": [
+   40,
+   76,
+   77
+  ],
+  "beta|β": [
+   40,
+   76,
+   77
+  ]
+ },
+ "reason": "4HHB 两组链为 AC 和 BD，1.74 Å。两组都用网页记录补足部分失败的结构接口。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "RCSBData_get_entry",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 57,
+   "actual": "get_polymer_entity_ids_by_pdb_id",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 59,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 64,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 66,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "label": "连接",
+   "relevant": true
+  }
+ ]
+}

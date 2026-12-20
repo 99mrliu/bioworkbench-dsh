@@ -1,0 +1,97 @@
+{
+ "metrics": {
+  "id": "A03",
+  "session": "session-4165ba99-df50-4f9a-9588-6de3ada26d22",
+  "entry": true,
+  "discovery": false,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 4,
+  "calls": 9,
+  "ok": 5,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 40.04,
+  "inputTokens": 67582,
+  "outputTokens": 1250,
+  "totalTokens": 347360,
+  "cacheReadTokens": 278528
+ },
+ "anchor_sequences": {
+  "18508": [
+   43,
+   47
+  ],
+  "5080": [
+   36,
+   43
+  ]
+ },
+ "reason": "人 5080 在 11 号，小鼠 18508 在 2 号，直系同源记录或共同分组支持结论。",
+ "execution": [
+  {
+   "seq": 30,
+   "actual": "ensembl_lookup_gene",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 32,
+   "actual": "ensembl_lookup_gene",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 34,
+   "actual": "EnsemblCompara_get_orthologues",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 36,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 38,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 43,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 45,
+   "actual": "ensembl_lookup_gene",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 52,
+   "actual": "EnsemblCompara_get_orthologues",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 54,
+   "actual": "ensembl_get_homology",
+   "label": "参数",
+   "relevant": true
+  }
+ ]
+}

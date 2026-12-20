@@ -1,0 +1,77 @@
+{
+ "metrics": {
+  "id": "A14",
+  "session": "session-683cce7a-e887-4d0d-b484-773a0c202310",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 15,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 5,
+  "calls": 5,
+  "ok": 3,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 57.399,
+  "inputTokens": 54484,
+  "outputTokens": 965,
+  "totalTokens": 341145,
+  "cacheReadTokens": 285696
+ },
+ "anchor_sequences": {
+  "DPP4|DPP-4": [
+   30,
+   47
+  ],
+  "inhibit": [
+   28,
+   30
+  ],
+  "DB01261|CHEMBL1422": [
+   28,
+   30
+  ]
+ },
+ "reason": "DPP4 抑制剂，接受 DrugBank DB01261 或 ChEMBL CHEMBL1422。",
+ "execution": [
+  {
+   "seq": 28,
+   "actual": "ChEMBL_get_drug_mechanisms",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 30,
+   "actual": "drugbank_get_phar_by_drug_name_or_drug_id",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 40,
+   "actual": "ChEMBL_get_target",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 45,
+   "actual": "DrugCentral_get_targets",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "ChEMBL_search_targets",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "metrics": {
+  "id": "A12",
+  "session": "session-8b248591-525a-414d-9246-89b3e561d62c",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 20,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 4,
+  "calls": 4,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 54.175,
+  "inputTokens": 75614,
+  "outputTokens": 2654,
+  "totalTokens": 670140,
+  "cacheReadTokens": 591872
+ },
+ "anchor_sequences": {
+  "GSE86573": [
+   35,
+   37,
+   42,
+   47,
+   73
+  ],
+  "brain": [
+   35,
+   37,
+   47,
+   48,
+   55
+  ],
+  "Mus|mouse": [
+   35,
+   37,
+   47,
+   48,
+   55
+  ],
+  "sequencing|RNA-seq": [
+   35,
+   47,
+   48,
+   55
+  ]
+ },
+ "reason": "脑部、小鼠、RNA 测序，注明了附加比较样本。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "GEO_get_dataset_details",
+   "label": "未命中",
+   "relevant": true
+  },
+  {
+   "seq": 35,
+   "actual": "geo_get_sample_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 37,
+   "actual": "OmicsDI_get_dataset",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 61,
+   "actual": "NCBI_SRA_search_runs",
+   "label": "连接",
+   "relevant": true
+  }
+ ]
+}

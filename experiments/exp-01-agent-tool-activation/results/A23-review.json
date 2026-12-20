@@ -1,0 +1,88 @@
+{
+ "metrics": {
+  "id": "A23",
+  "session": "session-e986533c-7689-4939-a562-47512158a0fd",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 15,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 6,
+  "calls": 6,
+  "ok": 5,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 31.753,
+  "inputTokens": 49505,
+  "outputTokens": 1410,
+  "totalTokens": 302819,
+  "cacheReadTokens": 251904
+ },
+ "anchor_sequences": {
+  "1AKE": [
+   34,
+   36,
+   41,
+   52
+  ],
+  "1548697": [
+   41,
+   50
+  ],
+  "adenylate|腺苷酸": [
+   34,
+   36,
+   41,
+   50,
+   52
+  ]
+ },
+ "reason": "结构和主引文交叉核对。",
+ "execution": [
+  {
+   "seq": 34,
+   "actual": "pdbe_get_entry_summary",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 36,
+   "actual": "get_protein_metadata_by_pdb_id",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 41,
+   "actual": "pdbe_get_entry_publications",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 43,
+   "actual": "RCSBGraphQL_get_structure_summary",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 50,
+   "actual": "PubMed_get_article",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 52,
+   "actual": "pdbe_get_entry_molecules",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

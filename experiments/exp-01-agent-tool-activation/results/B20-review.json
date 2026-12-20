@@ -1,0 +1,121 @@
+{
+ "metrics": {
+  "id": "B20",
+  "session": "session-e2d85e33-9b90-4a04-b0b0-a03f0d550bdd",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 5,
+  "candidates": 39,
+  "loaded": 9,
+  "peak": 9,
+  "distinct": 7,
+  "calls": 12,
+  "ok": 8,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 7832,
+  "seconds": 91.017,
+  "inputTokens": 238510,
+  "outputTokens": 2117,
+  "totalTokens": 721907,
+  "cacheReadTokens": 481280
+ },
+ "anchor_sequences": {
+  "FZD7": [
+   74,
+   79,
+   98,
+   141
+  ],
+  "WNT": [
+   79,
+   98,
+   105,
+   124,
+   136,
+   141
+  ]
+ },
+ "reason": "核对 FZD7 的 WNT 通路编号与成员记录。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "KEGG_get_gene_pathways",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 57,
+   "actual": "Reactome_map_uniprot_to_pathways",
+   "label": "空结果",
+   "relevant": true
+  },
+  {
+   "seq": 74,
+   "actual": "resolve_identifier_for_gene_or_protein",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 79,
+   "actual": "Reactome_map_uniprot_to_pathways",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 81,
+   "actual": "KEGG_get_gene_pathways",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 98,
+   "actual": "Reactome_get_pathway_hierarchy",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 100,
+   "actual": "Reactome_get_pathway_hierarchy",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 105,
+   "actual": "Reactome_get_pathway",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 107,
+   "actual": "Reactome_get_pathway",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 124,
+   "actual": "Reactome_get_participant_reference_entities",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 136,
+   "actual": "Reactome_get_pathway_reactions",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 141,
+   "actual": "Reactome_get_participant_reference_entities",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

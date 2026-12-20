@@ -1,0 +1,58 @@
+{
+ "metrics": {
+  "id": "A21",
+  "session": "session-24aa2431-13db-4749-aa63-50a2dabe5103",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 8,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 30.573,
+  "inputTokens": 52597,
+  "outputTokens": 860,
+  "totalTokens": 338129,
+  "cacheReadTokens": 284672
+ },
+ "anchor_sequences": {
+  "10.1038/nmeth.4612": [
+   33,
+   45
+  ],
+  "29481549": [
+   33
+  ],
+  "Soneson": [
+   33,
+   45
+  ]
+ },
+ "reason": "PMID 29481549，Soneson，属于单细胞差异表达方法比较，接受对单一方法前提的纠正。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "PubMed_search_articles",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 35,
+   "actual": "SemanticScholar_get_paper",
+   "label": "限流",
+   "relevant": true
+  }
+ ]
+}

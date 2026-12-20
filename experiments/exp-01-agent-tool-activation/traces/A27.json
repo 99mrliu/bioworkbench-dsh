@@ -1,0 +1,58 @@
+{
+ "session": "session-daa187a0-8bac-4daa-947e-a4cf0f64bcb2",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21467,
+   "outputTokens": 7,
+   "totalTokens": 36834,
+   "cacheReadTokens": 15360
+  }
+ ],
+ "calls": []
+}

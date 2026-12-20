@@ -1,0 +1,62 @@
+{
+ "metrics": {
+  "id": "B09",
+  "session": "session-2ecc5080-87db-4fca-a31a-5046e39f7f8a",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 15,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 3,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 1007,
+  "seconds": 31.662,
+  "inputTokens": 42984,
+  "outputTokens": 1302,
+  "totalTokens": 204030,
+  "cacheReadTokens": 159744
+ },
+ "anchor_sequences": {
+  "GPL96": [
+   57
+  ],
+  "107": [
+   42
+  ],
+  "array|芯片": [
+   42
+  ]
+ },
+ "reason": "GSE10072 平台 GPL96，107 个样本，芯片。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "GEO_get_dataset_details",
+   "label": "未命中",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "geo_get_dataset_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "GEO_get_dataset_details",
+   "label": "未命中",
+   "relevant": true
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "metrics": {
+  "id": "A05",
+  "session": "session-c395b28d-de8c-4a12-9372-4344dc3d4ddc",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 4,
+  "candidates": 23,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 7,
+  "calls": 7,
+  "ok": 5,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 52.316,
+  "inputTokens": 95923,
+  "outputTokens": 2057,
+  "totalTokens": 830140,
+  "cacheReadTokens": 732160
+ },
+ "anchor_sequences": {
+  "P00918": [
+   37,
+   44
+  ],
+  "3K34|2CBA": [
+   37,
+   53,
+   60,
+   62,
+   64
+  ],
+  "ZN|zinc": [
+   37,
+   64,
+   76,
+   83
+  ]
+ },
+ "reason": "P00918 与锌、具体 PDB 记录相符。两组分别给出 3K34 和 2CBA。",
+ "execution": [
+  {
+   "seq": 37,
+   "actual": "proteins_api_search",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 46,
+   "actual": "PDBeSearch_search_structures",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 53,
+   "actual": "RCSBAdvSearch_search_structures",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 58,
+   "actual": "UniProt_get_features_by_accession",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 60,
+   "actual": "RCSBGraphQL_get_structure_summary",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 62,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 64,
+   "actual": "PDBe_get_structure_ligands",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

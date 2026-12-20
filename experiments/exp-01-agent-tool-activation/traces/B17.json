@@ -1,0 +1,224 @@
+{
+ "session": "session-86ccd7f8-b3f8-4a94-a2ed-34d55152c0de",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "Reactome_get_event_ancestors",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5626,
+   "outputTokens": 26,
+   "totalTokens": 18964,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2505,
+   "outputTokens": 17,
+   "totalTokens": 19930,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1733,
+   "outputTokens": 76,
+   "totalTokens": 20241,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2865,
+   "outputTokens": 50,
+   "totalTokens": 21347,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 18890,
+   "outputTokens": 33,
+   "totalTokens": 21995,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 7386,
+   "outputTokens": 291,
+   "totalTokens": 28157,
+   "cacheReadTokens": 20480
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759471901,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759473048,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "a90d296061ce4a4f0afa5c734bb76f277e95d592f676c01e9b8a2c639dc29c43",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759475212,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve Reactome record R-HSA-199420 name, species, and one direct child event identifier",
+    "domains": [
+     "pathways_networks"
+    ],
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"pathway_retrieval\",\"label\":{\"zh\":\"通路检索\",\"en\":\"Pathway retrieval\"},\"species\":[],\"entities\":[\"HSA\"]},\"total\":10,\"debug\":{\"keywordCount\":1912,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"Reactome_list_species\",\"nameEn\":\"List Reactome species\",\"description\":\"Lists all species available in the Reactome database.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_event_ancestors\",\"nameEn\":\"Get Reactome event ancestors\",\"description\":\"Retrieves ancestor events, or parent pathways, for a reaction or pathway by Stable ID.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_query_by_ids\",\"nameEn\":\"Query Reactome records by stable IDs\",\"description\":\"Query detailed information for pathways, reactions, or other entities using a list of Reactome stable identifiers; external IDs must first be converted through mapping endpoints.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_events_hierarchy\",\"nameEn\":\"Get Reactome events hierarchy\",\"description\":\"Retrieves the full pathway and reaction event hierarchy for a species, returning top-level pathways with nested subpathways and reactions.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PlantReactome_list_species\",\"nameEn\":\"List Plant Reactome species\",\"description\":\"List all plant species available in Plant Reactome with their taxonomy IDs, helping identify species with curated pathway data.\",\"domains\":[\"pathways_networks\"],\"category\":\"plant_reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PlantReactome_get_species_pathway_tree\",\"nameEn\":\"Get Plant Reactome species pathway tree\",\"description\":\"Retrieve the complete hierarchical pathway/event tree for a plant species by NCBI taxonomy ID, from top-level pathways down to reactions.\",\"domains\":[\"pathways_networks\"],\"category\":\"plant_reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ReactomeAnalysis_species_comparison_v2\",\"nameEn\":\"Reactome Analysis species comparison v2\",\"description\":\"Compare the entire pathway set of a source species against a target species by orthology projection using Reactome's species-to-species endpoint, reporting pathway and unmapped identifier counts.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome_analysis\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_list_top_pathways\",\"nameEn\":\"List Reactome top-level pathways\",\"description\":\"List Reactome top-level pathways for a species, returning pathways without parent pathways along with their metadata and basic information.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ReactomeAnalysis_species_comparison\",\"nameEn\":\"Reactome Analysis species comparison\",\"description\":\"Submit protein or gene identifiers from supported species to project them to human pathways via orthology and perform overrepresentation enrichment analysis.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome_analysis\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_map_uniprot_to_pathways\",\"nameEn\":\"Map UniProt protein to Reactome pathways\",\"description\":\"Map a UniProt protein identifier to all Reactome pathways that contain the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759476901,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "Reactome_query_by_ids",
+     "Reactome_get_event_ancestors"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"Reactome_query_by_ids\",\"Reactome_get_event_ancestors\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"Reactome_query_by_ids\",\"Reactome_get_event_ancestors\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759479461,
+   "name": "Reactome_query_by_ids",
+   "args": {
+    "ids": [
+     "R-HSA-199420"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_query_by_ids",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=6f0f130458085fc183b267885de675f61a7acf32115601de56b6b56874e1e256]",
+   "_releaseSanitization": {
+    "originalSHA256": "a90d296061ce4a4f0afa5c734bb76f277e95d592f676c01e9b8a2c639dc29c43",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "a90d296061ce4a4f0afa5c734bb76f277e95d592f676c01e9b8a2c639dc29c43",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "a90d296061ce4a4f0afa5c734bb76f277e95d592f676c01e9b8a2c639dc29c43"
+}

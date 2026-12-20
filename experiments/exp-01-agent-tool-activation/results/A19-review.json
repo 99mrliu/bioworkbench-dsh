@@ -1,0 +1,76 @@
+{
+ "metrics": {
+  "id": "A19",
+  "session": "session-f34af8be-d2d7-4e8a-a3f6-bf3f6a0fc16a",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 13,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 2,
+  "calls": 4,
+  "ok": 3,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 24.824,
+  "inputTokens": 53626,
+  "outputTokens": 1115,
+  "totalTokens": 343509,
+  "cacheReadTokens": 288768
+ },
+ "anchor_sequences": {
+  "hsa00010": [
+   33,
+   35,
+   47
+  ],
+  "hsa00020": [
+   33,
+   35
+  ],
+  "3098|2597": [
+   33,
+   47
+  ],
+  "HK1|GAPDH": [
+   33,
+   47
+  ]
+ },
+ "reason": "糖酵解与糖异生、柠檬酸循环名称相符。分别举出 HK1 3098 与 GAPDH 2597。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "kegg_get_pathway_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 35,
+   "actual": "kegg_get_pathway_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 40,
+   "actual": "kegg_get_gene_info",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "kegg_get_gene_info",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

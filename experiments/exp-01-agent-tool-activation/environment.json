@@ -1,0 +1,1 @@
+{"date":"2026-12-20","dsh":"0.3.0-rc.4","model":"stepfun/step-5","reasoning":"high","backend":"ToolUniverse SMCP Server 4.2.10","officialSkillTree":"285ae4debd6d1a51f575049aaea95685684dd731","B":"bioworkbench-dsh 0.3.0","A":"bw-v4-native","B_profile":"bw-v4","freeze":"97a013d","timeoutSeconds":300,"parallelPairs":3,"driver":"Puppeteer DSH web","node":"v24.6.0"}

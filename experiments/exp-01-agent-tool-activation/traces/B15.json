@@ -1,0 +1,303 @@
+{
+ "session": "session-7cf78da4-9e12-4f8e-95aa-fa432d675542",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "PubChem_get_CID_by_SMILES",
+   "PubChem_get_compound_properties_by_CID",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5624,
+   "outputTokens": 26,
+   "totalTokens": 18962,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2503,
+   "outputTokens": 17,
+   "totalTokens": 19928,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1731,
+   "outputTokens": 59,
+   "totalTokens": 20222,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2372,
+   "outputTokens": 90,
+   "totalTokens": 20894,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 18359,
+   "outputTokens": 64,
+   "totalTokens": 21495,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 2260,
+   "outputTokens": 150,
+   "totalTokens": 21866,
+   "cacheReadTokens": 19456
+  },
+  {
+   "inputTokens": 1633,
+   "outputTokens": 88,
+   "totalTokens": 22201,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 1923,
+   "outputTokens": 206,
+   "totalTokens": 22609,
+   "cacheReadTokens": 20480
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759438064,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759440109,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "ea55f804ddfe12492e9c68562eb3c7a84b96dec7cd23b31e7fb3787a5457cf5d",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759442395,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 5,
+    "task": "Query PubChem for ethanol and dimethyl ether CID, molecular formula, canonical SMILES and isomeric relationship"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"general\",\"label\":{\"zh\":\"通用\",\"en\":\"General\"},\"species\":[],\"entities\":[\"CID\",\"SMILES\"]},\"total\":5,\"debug\":{\"keywordCount\":391,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"PubChem_get_CID_by_SMILES\",\"nameEn\":\"PubChem CID by SMILES\",\"description\":\"Retrieves the corresponding PubChem CID list from a SMILES string.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_properties_by_CID\",\"nameEn\":\"PubChem compound properties by CID\",\"description\":\"Retrieves specified molecular properties for a compound by CID, such as molecular weight, IUPAC name, and SMILES; PubChem PUG-REST renamed SMILES properties, so request ConnectivitySMILES and SMILES, \",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_associated_patents_by_CID\",\"nameEn\":\"PubChem associated patents by CID\",\"description\":\"Retrieves a list of patents associated with a specific compound CID.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_synonyms_by_CID\",\"nameEn\":\"PubChem compound synonyms by CID\",\"description\":\"Retrieves the complete list of synonyms for a compound by CID.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_get_compound_2D_image_by_CID\",\"nameEn\":\"PubChem compound 2D image by CID\",\"description\":\"Retrieves the 2D structure image (PNG format) of a compound by CID.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759445116,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "PubChem_get_CID_by_SMILES",
+     "PubChem_get_compound_properties_by_CID"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"PubChem_get_CID_by_SMILES\",\"PubChem_get_compound_properties_by_CID\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"PubChem_get_CID_by_SMILES\",\"PubChem_get_compound_properties_by_CID\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759448481,
+   "name": "PubChem_get_CID_by_SMILES",
+   "args": {
+    "smiles": "CCO"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_CID_by_SMILES",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to request PubChem PUG-REST: HTTPSConnectionPool(host='pubchem.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /rest/pug/compound/smiles/CCO/cids/JSON (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759448749,
+   "name": "PubChem_get_CID_by_SMILES",
+   "args": {
+    "smiles": "COC"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_CID_by_SMILES",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to request PubChem PUG-REST: HTTPSConnectionPool(host='pubchem.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /rest/pug/compound/smiles/COC/cids/JSON (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 47,
+   "step": 6,
+   "time": 1797759451909,
+   "name": "PubChem_get_compound_properties_by_CID",
+   "args": {
+    "cid": 702,
+    "properties": [
+     "Title",
+     "IUPACName",
+     "MolecularFormula",
+     "ConnectivitySMILES"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to request PubChem PUG-REST: HTTPSConnectionPool(host='pubchem.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /rest/pug/compound/cid/702/property/Title,IUPACName,MolecularFormula,ConnectivitySMILES/JSON (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 49,
+   "step": 6,
+   "time": 1797759452219,
+   "name": "PubChem_get_compound_properties_by_CID",
+   "args": {
+    "cid": 8254,
+    "properties": [
+     "Title",
+     "IUPACName",
+     "MolecularFormula",
+     "ConnectivitySMILES"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to request PubChem PUG-REST: HTTPSConnectionPool(host='pubchem.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /rest/pug/compound/cid/8254/property/Title,IUPACName,MolecularFormula,ConnectivitySMILES/JSON (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 54,
+   "step": 7,
+   "time": 1797759455221,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/702,8254/property/Title,IUPACName,MolecularFormula,ConnectivitySMILES/JSON"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=a7434103c9df924550f97ea8084e64b3e818de37dfe276b8828ca8007c11f4c5]",
+   "_releaseSanitization": {
+    "originalSHA256": "ea55f804ddfe12492e9c68562eb3c7a84b96dec7cd23b31e7fb3787a5457cf5d",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "ea55f804ddfe12492e9c68562eb3c7a84b96dec7cd23b31e7fb3787a5457cf5d",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "ea55f804ddfe12492e9c68562eb3c7a84b96dec7cd23b31e7fb3787a5457cf5d"
+}

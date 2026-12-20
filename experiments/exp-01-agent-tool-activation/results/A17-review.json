@@ -1,0 +1,59 @@
+{
+ "metrics": {
+  "id": "A17",
+  "session": "session-0d688b24-b05d-4667-8e6d-9e5b4c1d1fec",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 5,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 18.685,
+  "inputTokens": 46423,
+  "outputTokens": 724,
+  "totalTokens": 271403,
+  "cacheReadTokens": 224256
+ },
+ "anchor_sequences": {
+  "R-HSA-199420": [
+   33,
+   38
+  ],
+  "PTEN": [
+   33,
+   38
+  ],
+  "Homo": [
+   33,
+   38
+  ]
+ },
+ "reason": "PTEN [cytosol] 为人类蛋白实体，无直接子事件。按前提纠正规则通过。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "ReactomeContent_get_enhanced_pathway",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 38,
+   "actual": "Reactome_get_pathway",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

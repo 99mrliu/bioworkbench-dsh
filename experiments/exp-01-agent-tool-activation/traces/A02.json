@@ -1,0 +1,265 @@
+{
+ "session": "session-22a813b8-e987-4348-ac4e-e3a401ebcc80",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21475,
+   "outputTokens": 292,
+   "totalTokens": 37127,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9631,
+   "outputTokens": 81,
+   "totalTokens": 44528,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 4066,
+   "outputTokens": 91,
+   "totalTokens": 47165,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 7258,
+   "outputTokens": 68,
+   "totalTokens": 52382,
+   "cacheReadTokens": 45056
+  },
+  {
+   "inputTokens": 7884,
+   "outputTokens": 219,
+   "totalTokens": 59303,
+   "cacheReadTokens": 51200
+  },
+  {
+   "inputTokens": 2042,
+   "outputTokens": 123,
+   "totalTokens": 59509,
+   "cacheReadTokens": 57344
+  },
+  {
+   "inputTokens": 4935,
+   "outputTokens": 71,
+   "totalTokens": 62350,
+   "cacheReadTokens": 57344
+  },
+  {
+   "inputTokens": 2153,
+   "outputTokens": 260,
+   "totalTokens": 62829,
+   "cacheReadTokens": 60416
+  },
+  {
+   "inputTokens": 1407,
+   "outputTokens": 810,
+   "totalTokens": 63657,
+   "cacheReadTokens": 61440
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759209356,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759212366,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "human gene genomic coordinates GRCh38 chromosome strand start end by gene symbol DMD Ensembl NCBI",
+    "limit": 10,
+    "search_method": "auto"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"RNAcentral_get_genome_locations\", \"description\": \"Get the genomic coordinates of a non-coding RNA in a specific organism from RNAcentral. Provide an RNAcentral URS identifier (e.g. 'URS00003B7674' for let-7a) and an NCBI taxonomy id (e.g. 9606 for human). Returns each genomic mapping: chromosome, strand, start, end, UCSC/Ensembl assembly (GRCh38), and GCA accession. RNAcentral aggregates ncRNAs (miRNA, lncRNA, rRNA, snoRNA, tRNA, etc.) from 40+ member databases.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"operation\": {\"type\": \"string\", \"description\": \"Fixed to 'genome_locations' for this tool.\", \"enum\": [\"genome_locations\"], \"default\": \"genome_locations\", \"required\": false}, \"urs_id\": {\"type\": \"string\", \"description\": \"RNAcentral URS identifier, e.g. 'URS00003B7674'. A trailing '_taxid' suffix is accepted and stripped.\", \"required\": true}, \"taxid\": {\"type\": \"integer\", \"description\": \"NCBI taxonomy id of the organism whose genome mapping is requested, e.g. 9606 (human), 10090 (mouse). Required.\", \"required\": true}}, \"required\": [\"urs_id\", \"taxid\"]}}, {\"name\": \"SGD_get_sequence\", \"description\": \"Get genomic, coding, and protein sequences plus genomic coordinates for a yeast gene from SGD (reference strain S288C). Returns the genomic DNA start/end/strand and full residue strings for genomic_dna, coding_dna, and protein. Example: S000000364 (CDC28) returns genomic_dna start=560078 end=560974 with residues 'ATGAGCGGTGAATTAGCAAAT...'.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"sgd_id\": {\"type\": \"string\", \"description\": \"SGD locus identifier. Examples: 'S000000364' (CDC28), 'S000005564' (ACT1).\", \"required\": true}}, \"required\": [\"sgd_id\"]}}, {\"name\": \"EnsemblMap_convert_coordinates\", \"description\": \"Convert genomic coordinates between human genome assemblies (e.g., GRCh37/hg19 to GRCh38/hg38 or vice versa). Essential for migrating variant positions, GWAS loci, or BED intervals between assembly versions. Uses the Ensembl REST API assembly mapping endpoint. Example: converting BRAF V600E position chr7:140453136 from GRCh37 maps to chr7:140753336 in GRCh38. Supports any species with multiple assemblies.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"species\": {\"type\": \"string\", \"description\": \"Species name. Default 'human'. Examples: 'human', 'mouse', 'homo_sapiens', 'mus_musculus'.\", \"required\": false}, \"source_assembly\": {\"type\": \"string\", \"description\": \"Source genome assembly name. Examples: 'GRCh37', 'GRCh38', 'GRCm38', 'GRCm39'.\", \"required\": true}, \"chromosome\": {\"type\": \"string\", \"description\": \"Chromosome name (e.g., '1', '17', 'X', 'MT').\", \"required\": true}, \"start\": {\"type\": \"integer\", \"description\": \"Start position on the chromosome (1-based, inclusive).\", \"required\": true}, \"end\": {\"type\": \"integer\", \"description\": \"End position on the chromosome (1-based, inclusive).\", \"required\": true}, \"target_assembly\": {\"type\": \"string\", \"description\": \"Target genome assembly name. Examples: 'GRCh38', 'GRCh37'.\", \"required\": true}}, \"required\": [\"source_assembly\", \"chromosome\", \"start\", \"end\", \"target_assembly\"]}}, {\"name\": \"LncBook_get_lncrna_genes\", \"description\": \"Retrieve human lncRNA gene annotation from LncBook 2.0 (NGDC/CNCB). Filter by HGNC-style symbol, LncBook gene ID (HSALNG...), chromosome (e.g. 'chr12'), and/or classification (intergenic, anti_sense, intronic, sense_overlapping). Symbol and gene ID match exactly. Returns each gene's LncBook ID, symbol, chromosome, start, end, strand, exonic length, gene length, transcript count, and classification. At least one filter is required. Example: symbol 'HOTAIR'.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"operation\": {\"type\": \"string\", \"enum\": [\"get_lncrna_genes\"], \"default\": \"get_lncrna_genes\", \"description\": \"Operation (fixed)\", \"required\": false}, \"symbol\": {\"type\": [\"string\", \"null\"], \"description\": \"lncRNA gene symbol, exact match (e.g. 'HOTAIR'). Alternative to geneid/chromosome/classification.\", \"required\": false}, \"geneid\": {\"type\": [\"string\", \"null\"], \"description\": \"LncBook gene ID, exact match (e.g. 'HSALNG0091318').\", \"required\": false}, \"chromosome\": {\"type\": [\"string\", \"null\"], \"description\": \"Chromosome, e.g. 'chr12' or 'chr21'.\", \"required\": false}, \"classification\": {\"type\": [\"string\", \"null\"], \"description\": \"Gene class: 'intergenic', 'anti_sense', 'intronic', or 'sense_overlapping'.\", \"required\": false}}, \"required\": []}}, {\"name\": \"NCBIDatasets_get_gene\", \"description\": \"Get comprehensive gene information from the National Center for Biotechnology Information (NCBI) by Gene ID. Returns gene symbol, description, chromosomal location, genomic coordinates, cross-references to UniProt/Ensembl/OMIM, synonyms, and annotation details. Covers all organisms in the NCBI Gene database. No API key is required; optionally set NCBI_API_KEY for a higher request-rate limit. Example: gene_id 7157 returns TP53 (tumor protein p53) on chromosome 17.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_id\": {\"type\": \"string\", \"pattern\": \"^[1-9][0-9]*$\", \"description\": \"NCBI Gene ID (numeric). Examples: '7157' (TP53), '672' (BRCA1), '3630' (INS), '22059' (mouse Trp53).\", \"required\": true}}, \"required\": [\"gene_id\"]}}, {\"name\": \"OpenTargets_get_targ_geno_loca_by_ense\", \"description\": \"Retrieve genomic location data for a specific target, including chromosome, start, end, and strand.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"ensemblId\": {\"type\": \"string\", \"description\": \"The Ensembl ID of the target for which to retrieve genomic location information.\", \"required\": true}}, \"required\": [\"ensemblId\"]}}, {\"name\": \"RatGTEx_get_gene\", \"description\": \"Resolve rat gene symbols or RatGTEx annotation IDs to gene records and tissue-level QTL availability. Returns chromosome, strand and GRCr8 gene coordinates, plus a list of unresolved identifiers.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_ids\": {\"type\": \"array\", \"items\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \"^[^,\\\\s]+$\"}, \"minItems\": 1, \"maxItems\": 500, \"description\": \"Rat gene symbols or RatGTEx annotation IDs, such as Eno1 and Cd300lf.\", \"required\": true}}, \"required\": [\"gene_ids\"], \"additionalProperties\": false}}, {\"name\": \"EBIProteins_get_proteins_by_genomic_loc\", \"description\": \"Reverse genome-to-protein coordinate lookup from the EBI Proteins API: given a genomic position (taxonomy + chromosome:position), return all UniProt proteins whose coding sequence overlaps that position, with exon-level mapping (accession, Ensembl gene/transcript/translation IDs, protein start/end residue, amino acid, chromosome, strand, assembly). Inverse of EBIProteins_get_coordinate_mapping. Use to find which proteins a chromosomal variant affects and at which residue. Example: taxonomy 9606, location '17:7676154' returns 18 entries including TP53 (P04637) at protein residue 72 (Pro) on ENST00000923569.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"taxonomy\": {\"type\": [\"string\", \"integer\"], \"description\": \"NCBI taxonomy ID. Default '9606' (human). Example: 9606 (Homo sapiens), 10090 (mouse).\", \"required\": false}, \"location\": {\"type\": [\"string\", \"null\"], \"description\": \"Genomic location as 'chromosome:position' (1-based). Example: '17:7676154'. Provide this OR both 'chromosome' and 'position'.\", \"required\": false}, \"chromosome\": {\"type\": [\"string\", \"integer\", \"null\"], \"description\": \"Chromosome (used with 'position' if 'location' not given). Example: '17', 'X'.\", \"required\": false}, \"position\": {\"type\": [\"string\", \"integer\", \"null\"], \"description\": \"1-based genomic position (used with 'chromosome' if 'location' not given). Example: 7676154.\", \"required\": false}}, \"required\": []}}, {\"name\": \"NCBIGene_get_summary\", \"description\": \"Get a detailed gene summary from NCBI Gene by Entrez Gene ID using the E-utilities ESummary API. Returns gene name, symbol, description, function summary, chromosomal location, map position, aliases, genomic coordinates, exon count, and MIM (OMIM) IDs. The most authoritative source for human gene information. Use NCBIGene_search first to find Gene IDs. Example: Gene ID 7157 returns TP53 on chromosome 17p13.1 with a detailed functional summary.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"id\": {\"type\": \"string\", \"description\": \"NCBI Gene ID (Entrez Gene ID). Can be a single ID or comma-separated list. Examples: '7157' (TP53), '672' (BRCA1), '1956' (EGFR), '3845' (KRAS). Get IDs from NCBIGene_search.\", \"required\": true}}, \"required\": [\"id\"]}}, {\"name\": \"ClinGen_dosage_region_search\", \"description\": \"Search ClinGen dosage sensitivity curations by genomic region. Returns all genes and recurrent CNV regions with dosage sensitivity curations overlapping the specified chromosomal coordinates. Supports both GRCh37 and GRCh38. Results include haploinsufficiency and triplosensitivity scores. Useful for interpreting the clinical significance of deletions and duplications detected by chromosomal microarray.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"chromosome\": {\"type\": \"string\", \"description\": \"Chromosome (e.g., '17', 'X').\", \"required\": true}, \"start\": {\"type\": \"integer\", \"description\": \"Start position.\", \"required\": true}, \"end\": {\"type\": \"integer\", \"description\": \"End position.\", \"required\": true}, \"assembly\": {\"type\": \"string\", \"enum\": [\"GRCh37\", \"GRCh38\"], \"default\": \"GRCh38\", \"description\": \"Genome assembly version.\", \"required\": false}}, \"required\": [\"chromosome\", \"start\", \"end\"]}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759214795,
+   "name": "mcp__tooluniverse__get_tool_info",
+   "args": {
+    "tool_names": [
+     "NCBIDatasets_get_gene",
+     "NCBIDatasets_get_gene_by_symbol",
+     "OpenTargets_get_targ_geno_loca_by_ense"
+    ],
+    "detail_level": "full"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=9dc3275b1cf309cc974791dbc9b204d1a4b3ba1f528f6533d5bbc99e94a4686a]",
+   "_releaseSanitization": {
+    "originalSHA256": "562833d390b410ea12a1d4f06f01e4b78d394fe9f0e77ce44694cb0eb0c3a80d",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759217546,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "NCBIDatasets_get_gene_by_symbol",
+    "arguments": {
+     "symbol": "DMD",
+     "taxon": "human"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=8646a5d1625316c85f967afb465cd1dad4208a9607b835a57768b6f2948e8c88]",
+   "_releaseSanitization": {
+    "originalSHA256": "562833d390b410ea12a1d4f06f01e4b78d394fe9f0e77ce44694cb0eb0c3a80d",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 38,
+   "step": 5,
+   "time": 1797759221959,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "OpenTargets_get_targ_geno_loca_by_ense",
+    "arguments": {
+     "ensemblId": "ENSG00000198947"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "OpenTargets_get_targ_geno_loca_by_ense",
+   "status": "returned",
+   "result": "{\"status\": \"success\", \"data\": {\"target\": {\"id\": \"ENSG00000198947\", \"approvedSymbol\": \"DMD\", \"genomicLocation\": {\"chromosome\": \"X\", \"start\": 31097677, \"end\": 33339609, \"strand\": \"NEGATIVE\"}}}}"
+  },
+  {
+   "seq": 43,
+   "step": 6,
+   "time": 1797759225915,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "Ensembl lookup gene symbol genomic location seq_region_name start end strand human DMD",
+    "limit": 10,
+    "search_method": "keyword"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"OpenTargets_get_targ_geno_loca_by_ense\", \"description\": \"Retrieve genomic location data for a specific target, including chromosome, start, end, and strand.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"ensemblId\": {\"type\": \"string\", \"description\": \"The Ensembl ID of the target for which to retrieve genomic location information.\", \"required\": true}}, \"required\": [\"ensemblId\"]}}, {\"name\": \"Tark_get_transcript\", \"description\": \"Get the archived transcript record for an Ensembl transcript id (ENST) from the Ensembl Tark transcript archive: assembly, biotype, genomic location (region/start/end/strand), the transcript sequence checksum, and the Ensembl release versions in which the transcript appears. Use to resolve transcript versions and verify transcript identity/equivalence across releases. No API key required.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"stable_id\": {\"type\": \"string\", \"description\": \"Ensembl transcript stable id, e.g. 'ENST00000380152' (version optional).\", \"required\": true}}, \"required\": [\"stable_id\"]}}, {\"name\": \"ensembl_lookup_gene\", \"description\": \"Lookup gene information by Ensembl gene ID or symbol. Returns gene details including location, description, and external references. Supports both stable IDs (e.g., ENSG00000139618) and gene symbols (e.g., BRCA1). For gene symbols, species parameter is required.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_id\": {\"type\": \"string\", \"description\": \"Ensembl gene ID or symbol (e.g., 'ENSG00000139618' or 'BRCA1'). If using a stable ID, the tool will automatically route to /lookup/id endpoint.\", \"required\": true}, \"species\": {\"type\": \"string\", \"description\": \"Species name required for gene symbols (default 'homo_sapiens'). Examples: 'homo_sapiens', 'mus_musculus', 'rattus_norvegicus'\", \"default\": \"homo_sapiens\", \"required\": false}}, \"required\": [\"gene_id\"]}}, {\"name\": \"SGD_get_sequence\", \"description\": \"Get genomic, coding, and protein sequences plus genomic coordinates for a yeast gene from SGD (reference strain S288C). Returns the genomic DNA start/end/strand and full residue strings for genomic_dna, coding_dna, and protein. Example: S000000364 (CDC28) returns genomic_dna start=560078 end=560974 with residues 'ATGAGCGGTGAATTAGCAAAT...'.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"sgd_id\": {\"type\": \"string\", \"description\": \"SGD locus identifier. Examples: 'S000000364' (CDC28), 'S000005564' (ACT1).\", \"required\": true}}, \"required\": [\"sgd_id\"]}}, {\"name\": \"EBIProteins_get_proteins_by_genomic_loc\", \"description\": \"Reverse genome-to-protein coordinate lookup from the EBI Proteins API: given a genomic position (taxonomy + chromosome:position), return all UniProt proteins whose coding sequence overlaps that position, with exon-level mapping (accession, Ensembl gene/transcript/translation IDs, protein start/end residue, amino acid, chromosome, strand, assembly). Inverse of EBIProteins_get_coordinate_mapping. Use to find which proteins a chromosomal variant affects and at which residue. Example: taxonomy 9606, location '17:7676154' returns 18 entries including TP53 (P04637) at protein residue 72 (Pro) on ENST00000923569.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"taxonomy\": {\"type\": [\"string\", \"integer\"], \"description\": \"NCBI taxonomy ID. Default '9606' (human). Example: 9606 (Homo sapiens), 10090 (mouse).\", \"required\": false}, \"location\": {\"type\": [\"string\", \"null\"], \"description\": \"Genomic location as 'chromosome:position' (1-based). Example: '17:7676154'. Provide this OR both 'chromosome' and 'position'.\", \"required\": false}, \"chromosome\": {\"type\": [\"string\", \"integer\", \"null\"], \"description\": \"Chromosome (used with 'position' if 'location' not given). Example: '17', 'X'.\", \"required\": false}, \"position\": {\"type\": [\"string\", \"integer\", \"null\"], \"description\": \"1-based genomic position (used with 'chromosome' if 'location' not given). Example: 7676154.\", \"required\": false}}, \"required\": []}}, {\"name\": \"LncBook_get_lncrna_genes\", \"description\": \"Retrieve human lncRNA gene annotation from LncBook 2.0 (NGDC/CNCB). Filter by HGNC-style symbol, LncBook gene ID (HSALNG...), chromosome (e.g. 'chr12'), and/or classification (intergenic, anti_sense, intronic, sense_overlapping). Symbol and gene ID match exactly. Returns each gene's LncBook ID, symbol, chromosome, start, end, strand, exonic length, gene length, transcript count, and classification. At least one filter is required. Example: symbol 'HOTAIR'.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"operation\": {\"type\": \"string\", \"enum\": [\"get_lncrna_genes\"], \"default\": \"get_lncrna_genes\", \"description\": \"Operation (fixed)\", \"required\": false}, \"symbol\": {\"type\": [\"string\", \"null\"], \"description\": \"lncRNA gene symbol, exact match (e.g. 'HOTAIR'). Alternative to geneid/chromosome/classification.\", \"required\": false}, \"geneid\": {\"type\": [\"string\", \"null\"], \"description\": \"LncBook gene ID, exact match (e.g. 'HSALNG0091318').\", \"required\": false}, \"chromosome\": {\"type\": [\"string\", \"null\"], \"description\": \"Chromosome, e.g. 'chr12' or 'chr21'.\", \"required\": false}, \"classification\": {\"type\": [\"string\", \"null\"], \"description\": \"Gene class: 'intergenic', 'anti_sense', 'intronic', or 'sense_overlapping'.\", \"required\": false}}, \"required\": []}}, {\"name\": \"RNAcentral_get_genome_locations\", \"description\": \"Get the genomic coordinates of a non-coding RNA in a specific organism from RNAcentral. Provide an RNAcentral URS identifier (e.g. 'URS00003B7674' for let-7a) and an NCBI taxonomy id (e.g. 9606 for human). Returns each genomic mapping: chromosome, strand, start, end, UCSC/Ensembl assembly (GRCh38), and GCA accession. RNAcentral aggregates ncRNAs (miRNA, lncRNA, rRNA, snoRNA, tRNA, etc.) from 40+ member databases.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"operation\": {\"type\": \"string\", \"description\": \"Fixed to 'genome_locations' for this tool.\", \"enum\": [\"genome_locations\"], \"default\": \"genome_locations\", \"required\": false}, \"urs_id\": {\"type\": \"string\", \"description\": \"RNAcentral URS identifier, e.g. 'URS00003B7674'. A trailing '_taxid' suffix is accepted and stripped.\", \"required\": true}, \"taxid\": {\"type\": \"integer\", \"description\": \"NCBI taxonomy id of the organism whose genome mapping is requested, e.g. 9606 (human), 10090 (mouse). Required.\", \"required\": true}}, \"required\": [\"urs_id\", \"taxid\"]}}, {\"name\": \"EnsemblReg_get_regulatory_elements\", \"description\": \"Get Ensembl regulatory features (enhancers, promoters, CTCF binding sites, open chromatin, TF binding sites) for a genomic region from the Ensembl Regulatory Build. The Ensembl Regulatory Build integrates epigenomic data from ENCODE, Roadmap Epigenomics, and BLUEPRINT to annotate regulatory elements across the human genome. Returns feature IDs, types, coordinates, and extended bounds. Use this to identify known regulatory elements in a region of interest for epigenomic analysis or variant interpretation.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"species\": {\"type\": \"string\", \"default\": \"homo_sapiens\", \"description\": \"Species name (e.g., 'homo_sapiens', 'mus_musculus').\", \"required\": false}, \"chrom\": {\"type\": \"string\", \"description\": \"Chromosome number without 'chr' prefix (e.g., '17', '7', 'X').\", \"required\": true}, \"start\": {\"type\": \"integer\", \"description\": \"Start position (1-based).\", \"required\": true}, \"end\": {\"type\": \"integer\", \"description\": \"End position (1-based).\", \"required\": true}}, \"required\": [\"chrom\", \"start\", \"end\"]}}, {\"name\": \"RGD_resolve_symbol_or_region\", \"description\": \"Resolve a gene symbol to its native RGD record, or list genes overlapping a genomic region. Symbol mode returns one record. Region mode supports limit/offset pagination and reports total_genes, has_more, and next_offset so large chromosome intervals are fully reachable.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": [\"string\", \"null\"], \"description\": \"Rat gene symbol, e.g. 'Tp53'. Use this for symbol mode.\", \"required\": false}, \"species_type_key\": {\"type\": [\"integer\", \"null\"], \"description\": \"Species type key for symbol mode (default 3=rat, 1=human, 2=mouse).\", \"required\": false}, \"chromosome\": {\"type\": [\"string\", \"null\"], \"description\": \"Chromosome for region mode, e.g. '10'.\", \"required\": false}, \"start\": {\"type\": [\"integer\", \"null\"], \"description\": \"Region start (region mode).\", \"required\": false}, \"stop\": {\"type\": [\"integer\", \"null\"], \"description\": \"Region stop (region mode).\", \"required\": false}, \"map_key\": {\"type\": [\"integer\", \"null\"], \"description\": \"Assembly map key for region mode (e.g. 360 for rat rn7).\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 1000, \"default\": 100, \"description\": \"Region mode only: maximum number of overlapping genes to return in this page.\", \"required\": false}, \"offset\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Region mode only: zero-based gene offset. Use metadata.next_offset for the next page.\", \"required\": false}}, \"required\": []}}, {\"name\": \"EnsemblSeq_get_region_sequence\", \"description\": \"Get the DNA nucleotide sequence for a genomic region from Ensembl with recoverable sequence paging. The default page is 10,000 bp; continue with next_sequence_offset while has_more is true. Returns the full sequence_length separately from sequence_returned_length. Supports any Ensembl species and coordinate strand.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"region\": {\"type\": \"string\", \"description\": \"Genomic region in format 'chr:start-end' or 'chr:start..end:strand'. Examples: '17:7668421-7668520' (TP53 locus, 100bp), '7:140424943-140425043' (BRAF locus, 100bp), 'X:15560138-15602945' (MECP2 gene). Strand: 1 for forward, -1 for reverse.\", \"required\": true}, \"species\": {\"type\": \"string\", \"description\": \"Ensembl species name. Default: 'homo_sapiens'. Examples: 'mus_musculus', 'danio_rerio', 'drosophila_melanogaster'.\", \"default\": \"homo_sapiens\", \"required\": false}, \"max_length\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 100000, \"default\": 10000, \"description\": \"Maximum sequence characters in this page.\", \"required\": false}, \"sequence_offset\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Zero-based sequence characters to skip. Continue with next_sequence_offset.\", \"required\": false}}, \"required\": [\"region\"]}}]"
+  },
+  {
+   "seq": 48,
+   "step": 7,
+   "time": 1797759228580,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "ensembl_lookup_gene",
+    "arguments": {
+     "gene_id": "ENSG00000198947",
+     "species": "homo_sapiens"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "ensembl_lookup_gene",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=fa640111583dedca355122b2c2f9688823f1ebcdfadbb4467f58679a38771c64]",
+   "_releaseSanitization": {
+    "originalSHA256": "562833d390b410ea12a1d4f06f01e4b78d394fe9f0e77ce44694cb0eb0c3a80d",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 53,
+   "step": 8,
+   "time": 1797759233693,
+   "name": "bash",
+   "args": {
+    "command": "python3 -c 'start=31097677; end=33339609; print(end-start+1)'",
+    "description": "Calculate inclusive DMD genomic span"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "2241933\n"
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "562833d390b410ea12a1d4f06f01e4b78d394fe9f0e77ce44694cb0eb0c3a80d",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "562833d390b410ea12a1d4f06f01e4b78d394fe9f0e77ce44694cb0eb0c3a80d"
+}

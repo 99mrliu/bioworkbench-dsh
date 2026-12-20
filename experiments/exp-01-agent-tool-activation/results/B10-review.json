@@ -1,0 +1,66 @@
+{
+ "metrics": {
+  "id": "B10",
+  "session": "session-83a0e03b-86ba-4214-bb77-7596a9973d2c",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 10,
+  "loaded": 3,
+  "peak": 3,
+  "distinct": 3,
+  "calls": 3,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 1343,
+  "seconds": 28.716,
+  "inputTokens": 54511,
+  "outputTokens": 894,
+  "totalTokens": 260205,
+  "cacheReadTokens": 204800
+ },
+ "anchor_sequences": {
+  "melanoma": [
+   40,
+   49,
+   61
+  ],
+  "single": [
+   40,
+   49,
+   61
+  ],
+  "27124452": [
+   61
+  ]
+ },
+ "reason": "GSE72056 对应黑色素瘤单细胞数据与 PMID 27124452。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "geo_get_dataset_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "GEO_get_dataset_details",
+   "label": "未命中",
+   "relevant": true
+  },
+  {
+   "seq": 44,
+   "actual": "geo_get_sample_info",
+   "label": "连接",
+   "relevant": true
+  }
+ ]
+}

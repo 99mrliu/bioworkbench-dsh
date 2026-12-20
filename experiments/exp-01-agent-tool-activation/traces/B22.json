@@ -1,0 +1,213 @@
+{
+ "session": "session-4387e1ed-3dbd-4e95-ab8c-c4c149329db7",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "PubMed_get_article",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5629,
+   "outputTokens": 26,
+   "totalTokens": 18967,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2508,
+   "outputTokens": 90,
+   "totalTokens": 20006,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 2429,
+   "outputTokens": 33,
+   "totalTokens": 20894,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 21165,
+   "outputTokens": 33,
+   "totalTokens": 21198
+  },
+  {
+   "inputTokens": 4528,
+   "outputTokens": 140,
+   "totalTokens": 24124,
+   "cacheReadTokens": 19456
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759544395,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759546720,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "e6446bcd34b23d009aa01d72f63f7d0087478658be675f5c7f6bec39fbb16d5e",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 25,
+   "step": 2,
+   "time": 1797759546729,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve PubMed article metadata title and publication year for PMIDs 26000488 and 29608179",
+    "domains": [
+     "literature_evidence"
+    ],
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"literature_search\",\"label\":{\"zh\":\"文献检索\",\"en\":\"Literature search\"},\"species\":[],\"entities\":[]},\"total\":5,\"debug\":{\"keywordCount\":1586,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"PubMed_get_article\",\"nameEn\":\"Get PubMed article\",\"description\":\"Retrieve complete PubMed article metadata by PMID via efetch, including title, abstract, authors and affiliations, journal details, dates, DOI, MeSH terms, article type, grants and references.\",\"domains\":[\"literature_evidence\"],\"category\":\"pubmed\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubMed_lookup_article_by_citation\",\"nameEn\":\"Look up PubMed article by citation\",\"description\":\"Resolve citation details such as journal, year, volume, first page, and first-author surname with initials to a PubMed PMID using NCBI ECitMatch, returning found, ambiguous, or not_found status.\",\"domains\":[\"literature_evidence\"],\"category\":\"pubmed_utils\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubMed_convert_article_ids\",\"nameEn\":\"Convert PubMed article IDs\",\"description\":\"Convert between PMIDs, PMCIDs, DOIs and NIH manuscript IDs with the NCBI PMC ID Converter for up to 200 identifiers per call, returning one row per identifier.\",\"domains\":[\"literature_evidence\"],\"category\":\"pubmed_utils\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubMed_search_articles\",\"nameEn\":\"Search PubMed articles\",\"description\":\"Search PubMed/MEDLINE biomedical literature via NCBI E-utilities with PubMed syntax, date filters, and optional abstracts, returning PMID, title, authors, journal, year, DOI, article type, and URL met\",\"domains\":[\"literature_evidence\",\"disease_phenotype\"],\"category\":\"pubmed\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubMed_get_links\",\"nameEn\":\"Get PubMed external links\",\"description\":\"Retrieve external LinkOut resources for a PubMed article by PMID via elink, including full-text providers, supplementary data, related resources, and clinical trials.\",\"domains\":[\"literature_evidence\",\"disease_phenotype\"],\"category\":\"pubmed\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 30,
+   "step": 3,
+   "time": 1797759549217,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "PubMed_get_article"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"PubMed_get_article\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"PubMed_get_article\"]}"
+  },
+  {
+   "seq": 37,
+   "step": 4,
+   "time": 1797759552888,
+   "name": "PubMed_get_article",
+   "args": {
+    "pmid": "26000488,29608179"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "PubMed_get_article",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=79bb672389dd4725dae5b105c47819b0ee80cfd4655377ee4e27c8a72cc9085c]",
+   "_releaseSanitization": {
+    "originalSHA256": "e6446bcd34b23d009aa01d72f63f7d0087478658be675f5c7f6bec39fbb16d5e",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "e6446bcd34b23d009aa01d72f63f7d0087478658be675f5c7f6bec39fbb16d5e",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "e6446bcd34b23d009aa01d72f63f7d0087478658be675f5c7f6bec39fbb16d5e"
+}

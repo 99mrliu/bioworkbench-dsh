@@ -1,0 +1,65 @@
+{
+ "metrics": {
+  "id": "B01",
+  "session": "session-31bc0676-4cc7-4d4a-a480-67a1e03316f0",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 10,
+  "loaded": 3,
+  "peak": 3,
+  "distinct": 3,
+  "calls": 3,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 3665,
+  "seconds": 25.282,
+  "inputTokens": 68826,
+  "outputTokens": 840,
+  "totalTokens": 217122,
+  "cacheReadTokens": 147456
+ },
+ "anchor_sequences": {
+  "PARK2": [
+   54,
+   59
+  ],
+  "PRKN": [
+   54,
+   59
+  ],
+  "5071": [
+   54,
+   59
+  ]
+ },
+ "reason": "PARK2 是 PRKN 的历史符号，NCBI 5071，别名与现名区分清楚。",
+ "execution": [
+  {
+   "seq": 37,
+   "actual": "HGNC_fetch_gene_by_symbol",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 54,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 59,
+   "actual": "NCBIGene_get_summary",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

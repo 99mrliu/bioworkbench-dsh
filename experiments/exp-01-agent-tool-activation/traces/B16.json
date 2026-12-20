@@ -1,0 +1,712 @@
+{
+ "session": "session-53b52790-70d4-4caf-805a-39e099d6dcd0",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "UniProt_get_function_by_accession",
+   "UniProt_get_organism_by_accession",
+   "UniProt_get_recommended_name_by_accession",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "ChEMBL_get_molecule_targets",
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "OpenTargets_get_drug_chembId_by_generic_name",
+   "UniProt_get_entry_by_accession",
+   "UniProt_get_function_by_accession",
+   "UniProt_get_organism_by_accession",
+   "UniProt_get_recommended_name_by_accession",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "ChEMBL_get_molecule_targets",
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "OpenTargets_get_drug_chembId_by_generic_name",
+   "OpenTargets_get_drug_mechanisms_of_action_by_chemblId",
+   "UniProt_get_entry_by_accession",
+   "UniProt_get_function_by_accession",
+   "UniProt_get_organism_by_accession",
+   "UniProt_get_recommended_name_by_accession",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5627,
+   "outputTokens": 26,
+   "totalTokens": 18965,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2506,
+   "outputTokens": 17,
+   "totalTokens": 19931,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1734,
+   "outputTokens": 206,
+   "totalTokens": 20372,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2846,
+   "outputTokens": 124,
+   "totalTokens": 21402,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2988,
+   "outputTokens": 91,
+   "totalTokens": 22535,
+   "cacheReadTokens": 19456
+  },
+  {
+   "inputTokens": 23482,
+   "outputTokens": 92,
+   "totalTokens": 23574
+  },
+  {
+   "inputTokens": 2954,
+   "outputTokens": 132,
+   "totalTokens": 24590,
+   "cacheReadTokens": 21504
+  },
+  {
+   "inputTokens": 3132,
+   "outputTokens": 76,
+   "totalTokens": 25736,
+   "cacheReadTokens": 22528
+  },
+  {
+   "inputTokens": 1863,
+   "outputTokens": 64,
+   "totalTokens": 26503,
+   "cacheReadTokens": 24576
+  },
+  {
+   "inputTokens": 24590,
+   "outputTokens": 186,
+   "totalTokens": 27848,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 2306,
+   "outputTokens": 221,
+   "totalTokens": 29151,
+   "cacheReadTokens": 26624
+  },
+  {
+   "inputTokens": 3354,
+   "outputTokens": 153,
+   "totalTokens": 31155,
+   "cacheReadTokens": 27648
+  },
+  {
+   "inputTokens": 2288,
+   "outputTokens": 130,
+   "totalTokens": 32114,
+   "cacheReadTokens": 29696
+  },
+  {
+   "inputTokens": 28503,
+   "outputTokens": 141,
+   "totalTokens": 32740,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 2800,
+   "outputTokens": 95,
+   "totalTokens": 33615,
+   "cacheReadTokens": 30720
+  },
+  {
+   "inputTokens": 13086,
+   "outputTokens": 54,
+   "totalTokens": 44884,
+   "cacheReadTokens": 31744
+  },
+  {
+   "inputTokens": 16862,
+   "outputTokens": 767,
+   "totalTokens": 60637,
+   "cacheReadTokens": 43008
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759451321,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759453355,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759456408,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "domains": [
+     "drug_target"
+    ],
+    "limit": 8,
+    "task": "Find adalimumab drug record ID, DrugBank identifier, mechanism of action and human protein target"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[\"human\"],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1783,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"drugbank_get_drug_desc_pharmacology_by_moa\",\"nameEn\":\"Get drug description and pharmacology by mechanism of action\",\"description\":\"Retrieve drug name, ID, description, pharmacodynamics, mechanism of action, and pharmacokinetics by drug mechanism of action.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_drug_names_by_mechanism_of_action\",\"nameEn\":\"Get openFDA drug names by mechanism of action\",\"description\":\"Retrieves drug names based on specified mechanism of action information, with indication filtering and pagination.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_mechanism_of_action_by_drug_name\",\"nameEn\":\"FDA Drug Label Mechanism of Action by Drug Name\",\"description\":\"Retrieves mechanism of action information from FDA drug labels by drug name; pass route when the dosage form is known to restrict results to that route.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_pharmacology_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get pharmacology by drug name or DrugBank ID\",\"description\":\"Retrieve pharmacodynamics, mechanism of action, and pharmacokinetics by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_mechanisms_of_action_by_chemblId\",\"nameEn\":\"Get Open Targets drug mechanisms of action by ChEMBL ID\",\"description\":\"Retrieves the mechanisms of action associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_name_and_description_by_target_name\",\"nameEn\":\"Get drug name and description by target name\",\"description\":\"Retrieve associated drug names and descriptions for a target, enzyme, carrier, or transporter protein.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_indications_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get indications by drug name or DrugBank ID\",\"description\":\"Retrieve drug indications and therapeutic uses by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_pathways_reactions_by_drug_or_id\",\"nameEn\":\"Get pathways and reactions by drug or ID\",\"description\":\"Retrieve drug pathways and metabolic reactions by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\",\"pathways_networks\",\"metabolomics\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759459339,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "domains": [
+     "drug_target",
+     "proteomics",
+     "general_scientific"
+    ],
+    "limit": 10,
+    "task": "Retrieve DrugBank adalimumab DB00001 targets and UniProt accession for human tumor necrosis factor TNF P01375"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[\"human\"],\"entities\":[\"P01375\",\"DB00001\",\"TNF\"]},\"total\":10,\"debug\":{\"keywordCount\":1386,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"drugbank_get_targets_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get targets by drug name or DrugBank ID\",\"description\":\"Retrieve drug targets, enzymes, carriers, and transporters by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\",\"drug_target\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_sequence_by_accession\",\"nameEn\":\"Get UniProt sequence by accession\",\"description\":\"Get UniProt sequence by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_organism_by_accession\",\"nameEn\":\"Get UniProt organism by accession\",\"description\":\"Get UniProt organism by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_alternative_names_by_accession\",\"nameEn\":\"Get UniProt alternative names by accession\",\"description\":\"Get UniProt alternative names by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_recommended_name_by_accession\",\"nameEn\":\"Get UniProt recommended name by accession\",\"description\":\"Get UniProt recommended name by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_disease_variants_by_accession\",\"nameEn\":\"Get UniProt disease variants by accession\",\"description\":\"Get UniProt disease variants by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\",\"genomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_isoform_ids_by_accession\",\"nameEn\":\"Get UniProt isoform IDs by accession\",\"description\":\"Get UniProt isoform IDs by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_ptm_processing_by_accession\",\"nameEn\":\"Get UniProt ptm processing by accession\",\"description\":\"Get UniProt ptm processing by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_subcellular_location_by_accession\",\"nameEn\":\"Get UniProt subcellular location by accession\",\"description\":\"Get UniProt subcellular location by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_function_by_accession\",\"nameEn\":\"Get UniProt protein function annotation by accession\",\"description\":\"Get UniProt protein function annotation by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 38,
+   "step": 5,
+   "time": 1797759461118,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "FDA_get_mechanism_of_action_by_drug_name",
+     "UniProt_get_recommended_name_by_accession",
+     "UniProt_get_organism_by_accession",
+     "UniProt_get_function_by_accession"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"FDA_get_mechanism_of_action_by_drug_name\",\"UniProt_get_recommended_name_by_accession\",\"UniProt_get_organism_by_accession\",\"UniProt_get_function_by_accession\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"FDA_get_mechanism_of_action_by_drug_name\",\"UniProt_get_recommended_name_by_accession\",\"UniProt_get_organism_by_accession\",\"UniProt_get_function_by_accession\"]}"
+  },
+  {
+   "seq": 45,
+   "step": 6,
+   "time": 1797759464179,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 8,
+    "task": "adalimumab ChEMBL ID DrugBank ID drug record lookup by name"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1654,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"drugbank_get_indications_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get indications by drug name or DrugBank ID\",\"description\":\"Retrieve drug indications and therapeutic uses by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_basic_info_by_drug_name_or_id\",\"nameEn\":\"Get DrugBank drug basic info by name or ID\",\"description\":\"Retrieve basic drug information, including name, description, CAS number, and approval status, by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_pathways_reactions_by_drug_or_id\",\"nameEn\":\"Get pathways and reactions by drug or ID\",\"description\":\"Retrieve drug pathways and metabolic reactions by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\",\"pathways_networks\",\"metabolomics\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_name_and_description_by_indication\",\"nameEn\":\"Get drug name and description by indication\",\"description\":\"Retrieve drug name, DrugBank ID, and description by drug indication.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_targets_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get targets by drug name or DrugBank ID\",\"description\":\"Retrieve drug targets, enzymes, carriers, and transporters by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\",\"drug_target\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_safety_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get safety information by drug name or DrugBank ID\",\"description\":\"Retrieve drug toxicity, contraindications, and safety information by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_products_by_name_or_drugbank_id\",\"nameEn\":\"Get drug products by name or DrugBank ID\",\"description\":\"Retrieve commercial drug products, dosage forms, and pricing information by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_chemistry_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get drug chemistry by name or DrugBank ID\",\"description\":\"Retrieve drug chemical properties, including molecular formula, weight, and structure, by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 50,
+   "step": 7,
+   "time": 1797759466436,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 10,
+    "task": "ChEMBL molecule search retrieve molecule record by drug name adalimumab"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[]},\"total\":10,\"debug\":{\"keywordCount\":1708,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"ChEMBL_get_compound_record\",\"nameEn\":\"Get ChEMBL compound record\",\"description\":\"Retrieve compound record information by ChEMBL compound record ID.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_molecule\",\"nameEn\":\"Get Ch EMBL molecule\",\"description\":\"Get Ch EMBL molecule using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_molecule_targets\",\"nameEn\":\"Get Ch EMBL molecule targets\",\"description\":\"Get Ch EMBL molecule targets using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_molecule_image\",\"nameEn\":\"Get Ch EMBL molecule image\",\"description\":\"Get Ch EMBL molecule image using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_compound_record_activities\",\"nameEn\":\"Get ChEMBL compound record activities\",\"description\":\"Retrieve all bioactivity measurements for a compound record by compound record ID, with paginated results.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_chembId_by_generic_name\",\"nameEn\":\"Get Open Targets drug ChEMBL ID by generic name\",\"description\":\"Fetches the ChEMBL ID and description of a drug from Open Targets based on its generic name.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_synonyms_by_chemblId\",\"nameEn\":\"Get Open Targets drug synonyms by ChEMBL ID\",\"description\":\"Retrieves synonyms associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_names_by_chemblId\",\"nameEn\":\"Get Open Targets drug names by ChEMBL ID\",\"description\":\"Retrieves a drug's generic name, trade names, and synonyms from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_warnings_by_chemblId\",\"nameEn\":\"Get Open Targets drug warnings by ChEMBL ID\",\"description\":\"Retrieves warnings for a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_parent_child_molecules_by_chembl_ID\",\"nameEn\":\"Get Open Targets parent and child molecules by ChEMBL ID\",\"description\":\"Retrieves the parent and child molecules associated with a specified drug ChEMBL ID from Open Targets, supporting exploration of molecule hierarchy relationships.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 55,
+   "step": 8,
+   "time": 1797759469088,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 6,
+    "task": "UniProtKB reviewed entry status accession P01375 search human TNF"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 6,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"literature_search\",\"label\":{\"zh\":\"文献检索\",\"en\":\"Literature search\"},\"species\":[\"human\"],\"entities\":[\"P01375\",\"TNF\"]},\"total\":6,\"debug\":{\"keywordCount\":672,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"UniProt_get_entry_by_accession\",\"nameEn\":\"Get UniProt protein entry by accession\",\"description\":\"Get UniProt protein entry by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"pdbe_get_entry_status\",\"nameEn\":\"Get PDBe entry status\",\"description\":\"Retrieves status information for a PDB entry, including release date, status code, authors, experimental method and whether the entry has been superseded or obsoleted.\",\"domains\":[\"proteomics\"],\"category\":\"pdbe_api\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RNAcentral_get_by_accession\",\"nameEn\":\"Get RNAcentral entry by accession\",\"description\":\"Retrieve a single RNAcentral entry by accession, returning detailed annotations and source cross-references for cross-database ID mapping and metadata lookup.\",\"domains\":[\"transcriptomics\"],\"category\":\"rnacentral\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"DDBJ_get_entry\",\"nameEn\":\"Get DDBJ entry\",\"description\":\"Retrieve a DNA Data Bank of Japan record by accession, covering INSDC sequence records and JGA, GEA, and MetaboBank entries; entry type is usually inferred from the accession prefix.\",\"domains\":[\"genomics\"],\"category\":\"ddbj\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ena_get_entry_summary\",\"nameEn\":\"Get ENA entry summary\",\"description\":\"Retrieve a comprehensive ENA entry summary by EMBL/GenBank accession, including description, version, project ID, sample ID, molecule type, taxon ID, data type, publication references, sequence length\",\"domains\":[\"genomics\",\"literature_evidence\"],\"category\":\"ena_browser\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"SASBDB_get_entry\",\"nameEn\":\"Get SASBDB entry\",\"description\":\"Get SASBDB entry using the original ToolUniverse SASBDB operation.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"sasbdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 60,
+   "step": 9,
+   "time": 1797759471632,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "OpenTargets_get_drug_chembId_by_generic_name",
+     "ChEMBL_get_molecule_targets",
+     "UniProt_get_entry_by_accession"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"OpenTargets_get_drug_chembId_by_generic_name\",\"ChEMBL_get_molecule_targets\",\"UniProt_get_entry_by_accession\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"FDA_get_mechanism_of_action_by_drug_name\",\"UniProt_get_recommended_name_by_accession\",\"UniProt_get_organism_by_accession\",\"UniProt_get_function_by_accession\",\"OpenTargets_get_drug_chembId_by_generic_name\",\"ChEMBL_get_molecule_targets\",\"UniProt_get_entry_by_accession\"]}"
+  },
+  {
+   "seq": 67,
+   "step": 10,
+   "time": 1797759475356,
+   "name": "OpenTargets_get_drug_chembId_by_generic_name",
+   "args": {
+    "drugName": "adalimumab"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "OpenTargets_get_drug_chembId_by_generic_name",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=268feb10c8ae142a4470ae040464ef0fa28d7193305cbd471f6780d8a60bbdf7]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 69,
+   "step": 10,
+   "time": 1797759476312,
+   "name": "UniProt_get_entry_by_accession",
+   "args": {
+    "accession": "P01375",
+    "compact": true,
+    "include_publications": false,
+    "comment_limit": 5,
+    "feature_limit": 5,
+    "reference_limit": 5
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_entry_by_accession",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Request to UniProt API failed: HTTPSConnectionPool(host='rest.uniprot.org', port=443): Max retries exceeded with url: /uniprotkb/P01375.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 71,
+   "step": 10,
+   "time": 1797759476648,
+   "name": "FDA_get_mechanism_of_action_by_drug_name",
+   "args": {
+    "drug_name": "adalimumab",
+    "limit": 3,
+    "route": "SUBCUTANEOUS"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "status": "error",
+   "result": "[release-removed: third-party response payload omitted; sha256=d1e88357aaa8ce0cd8391d190490873ab43038fdf27a737c264b1d9057786de0]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 76,
+   "step": 11,
+   "time": 1797759480388,
+   "name": "ChEMBL_get_molecule_targets",
+   "args": {
+    "molecule_chembl_id__exact": "CHEMBL1201580",
+    "limit": 100
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_molecule_targets",
+   "status": "returned",
+   "result": "{\"status\":\"success\",\"data\":{\"targets\":[{\"target_chembl_id\":\"CHEMBL3879801\",\"pref_name\":\"NON-PROTEIN TARGET\",\"organism\":null},{\"target_chembl_id\":\"CHEMBL612545\",\"pref_name\":\"Unchecked\",\"organism\":null}]},\"molecule_chembl_id\":\"CHEMBL1201580\",\"count\":2,\"url\":\"https://www.ebi.ac.uk/chembl/api/data/activity.json?molecule_chembl_id=CHEMBL1201580&limit=100&format=json&only=target_chembl_id%2Ctarget_pref_name%2Ctarget_organism%2Ctarget_tax_id\"}"
+  },
+  {
+   "seq": 78,
+   "step": 11,
+   "time": 1797759485165,
+   "name": "UniProt_get_entry_by_accession",
+   "args": {
+    "accession": "P01375",
+    "compact": true,
+    "include_publications": false,
+    "comment_limit": 5,
+    "feature_limit": 5,
+    "reference_limit": 5
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_entry_by_accession",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Request to UniProt API failed: HTTPSConnectionPool(host='rest.uniprot.org', port=443): Max retries exceeded with url: /uniprotkb/P01375.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 80,
+   "step": 11,
+   "time": 1797759485458,
+   "name": "FDA_get_mechanism_of_action_by_drug_name",
+   "args": {
+    "drug_name": "HUMIRA",
+    "limit": 2,
+    "route": "SUBCUTANEOUS"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=bac2852c160f31894c71ef5788acd9ea5cca0b07cbd5d1917a30dfcddcb0d5d6]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 85,
+   "step": 12,
+   "time": 1797759490338,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 8,
+    "task": "UniProt search query accession reviewed status protein name organism"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"literature_search\",\"label\":{\"zh\":\"文献检索\",\"en\":\"Literature search\"},\"species\":[],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1456,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"UniProt_get_organism_by_accession\",\"nameEn\":\"Get UniProt organism by accession\",\"description\":\"Get UniProt organism by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_recommended_name_by_accession\",\"nameEn\":\"Get UniProt recommended name by accession\",\"description\":\"Get UniProt recommended name by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_function_by_accession\",\"nameEn\":\"Get UniProt protein function annotation by accession\",\"description\":\"Get UniProt protein function annotation by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_entry_by_accession\",\"nameEn\":\"Get UniProt protein entry by accession\",\"description\":\"Get UniProt protein entry by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_sequence_by_accession\",\"nameEn\":\"Get UniProt sequence by accession\",\"description\":\"Get UniProt sequence by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_alternative_names_by_accession\",\"nameEn\":\"Get UniProt alternative names by accession\",\"description\":\"Get UniProt alternative names by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_disease_variants_by_accession\",\"nameEn\":\"Get UniProt disease variants by accession\",\"description\":\"Get UniProt disease variants by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\",\"genomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_isoform_ids_by_accession\",\"nameEn\":\"Get UniProt isoform IDs by accession\",\"description\":\"Get UniProt isoform IDs by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 90,
+   "step": 13,
+   "time": 1797759493618,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "drugbank_get_targets_by_drug_name_or_drugbank_id",
+     "OpenTargets_get_drug_mechanisms_of_action_by_chemblId"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=d696f6f1785e7eb69092e2cf8950bc5c55cfb983251fb193637fbae82150f53f]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 97,
+   "step": 14,
+   "time": 1797759495918,
+   "name": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "args": {
+    "query": "DB00001",
+    "exact_match": true,
+    "limit": 10
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=7df15fbafade747f449ceec222cddf64b620dc420153d5278084c32987e9cb3e]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 99,
+   "step": 14,
+   "time": 1797759507408,
+   "name": "OpenTargets_get_drug_mechanisms_of_action_by_chemblId",
+   "args": {
+    "chemblId": "CHEMBL1201580"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "OpenTargets_get_drug_mechanisms_of_action_by_chemblId",
+   "status": "error",
+   "result": "[release-removed: third-party response payload omitted; sha256=db559ad312832d67d0b3e71f6b1787e1116f23ae4a96e5bfdd9e04aa1f3c7790]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 101,
+   "step": 14,
+   "time": 1797759507753,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://www.uniprot.org/uniprotkb/P01375/entry"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=39b88912b0a5dccdf5df307493ca65339f9f4e46543a8f79724914775a41b988]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 106,
+   "step": 15,
+   "time": 1797759511957,
+   "name": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "args": {
+    "query": "adalimumab",
+    "exact_match": true,
+    "limit": 10
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=f37b6c45c12046b1947bbe8b755fd8136af634c7e5984ac023263c2fadbbd36e]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 111,
+   "step": 16,
+   "time": 1797759518219,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://rest.uniprot.org/uniprotkb/P01375.json"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=2638e4e2d4e3df99cc29aa722111a0adc213ae20e0aba13175646ec281333e89]",
+   "_releaseSanitization": {
+    "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "d7651850217f03e42dbcc3868bb50a49457f65078e3a5019efa6926073ff00cb"
+}

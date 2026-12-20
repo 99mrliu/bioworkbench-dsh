@@ -1,0 +1,292 @@
+{
+ "id": "B16",
+ "start": 1797759440444,
+ "session": "session-53b52790-70d4-4caf-805a-39e099d6dcd0",
+ "end": "completed",
+ "stop": 1797759527254,
+ "question": "For adalimumab, link a drug record ID to the human antigen's reviewed UniProt accession and explain the action.",
+ "answer": "**Link:** **DrugBank DB00051 — adalimumab → UniProtKB P01375 — human tumor necrosis factor (TNF/TNF-α).**\n\n| Field | Verified value |\n|---|---|\n| Drug record | [Adalimumab, DrugBank **DB00051**](https://go.drugbank.com/drugs/DB00051) |\n| Drug target record | **BE0000704**, Tumor necrosis factor, *Homo sapiens* |\n| Reviewed protein accession | [UniProtKB **P01375**](https://rest.uniprot.org/uniprotkb/P01375.json), TNFA_HUMAN — **UniProtKB reviewed (Swiss-Prot)** |\n| Gene | **TNF** |\n| DrugBank action | **inhibitor; antibody** |\n\n**Action explained:** Adalimumab is a monoclonal antibody that binds specifically to **TNF-α** and prevents it from interacting with the cell-surface **p55/TNFR1 and p75/TNFR2 receptors**. This neutralizes TNF-mediated inflammatory signaling. The FDA label also notes that it does **not** bind or inactivate lymphotoxin/TNF-β, and that it can lyse surface-TNF-expressing cells *in vitro* in the presence of complement. See the [HUMIRA mechanism-of-action label via openFDA](https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22HUMIRA%22&limit=1).\n\n**Suggested structured relationship:**\n\n```text\n(DrugBank:DB00051, targets/inhibits, UniProtKB:P01375)\n```\n\nThe mapping is supported by DrugBank’s human **Tumor necrosis factor** target annotation (**BE0000704**) and UniProt’s reviewed human TNF entry.",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 76.601,
+ "usage": {
+  "inputTokens": 140921,
+  "outputTokens": 2575,
+  "totalTokens": 495752,
+  "cacheReadTokens": 352256
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 7783,
+ "peak": 9,
+ "loaded": [
+  "FDA_get_mechanism_of_action_by_drug_name",
+  "UniProt_get_recommended_name_by_accession",
+  "UniProt_get_organism_by_accession",
+  "UniProt_get_function_by_accession",
+  "OpenTargets_get_drug_chembId_by_generic_name",
+  "ChEMBL_get_molecule_targets",
+  "UniProt_get_entry_by_accession",
+  "drugbank_get_targets_by_drug_name_or_drugbank_id",
+  "OpenTargets_get_drug_mechanisms_of_action_by_chemblId"
+ ],
+ "entry": true,
+ "discoveries": 6,
+ "candidates": 50,
+ "tools": [
+  "OpenTargets_get_drug_chembId_by_generic_name",
+  "UniProt_get_entry_by_accession",
+  "FDA_get_mechanism_of_action_by_drug_name",
+  "ChEMBL_get_molecule_targets",
+  "drugbank_get_targets_by_drug_name_or_drugbank_id",
+  "OpenTargets_get_drug_mechanisms_of_action_by_chemblId"
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759451321,
+   "name": "skill",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759453355,
+   "name": "bioworkbench_status",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759456408,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759459339,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 38,
+   "step": 5,
+   "time": 1797759461118,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 45,
+   "step": 6,
+   "time": 1797759464179,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 50,
+   "step": 7,
+   "time": 1797759466436,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 55,
+   "step": 8,
+   "time": 1797759469088,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 6,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 60,
+   "step": 9,
+   "time": 1797759471632,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 67,
+   "step": 10,
+   "time": 1797759475356,
+   "name": "OpenTargets_get_drug_chembId_by_generic_name",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "OpenTargets_get_drug_chembId_by_generic_name",
+   "status": "returned"
+  },
+  {
+   "seq": 69,
+   "step": 10,
+   "time": 1797759476312,
+   "name": "UniProt_get_entry_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_entry_by_accession",
+   "status": "error"
+  },
+  {
+   "seq": 71,
+   "step": 10,
+   "time": 1797759476648,
+   "name": "FDA_get_mechanism_of_action_by_drug_name",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "status": "error"
+  },
+  {
+   "seq": 76,
+   "step": 11,
+   "time": 1797759480388,
+   "name": "ChEMBL_get_molecule_targets",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_molecule_targets",
+   "status": "returned"
+  },
+  {
+   "seq": 78,
+   "step": 11,
+   "time": 1797759485165,
+   "name": "UniProt_get_entry_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_entry_by_accession",
+   "status": "error"
+  },
+  {
+   "seq": 80,
+   "step": 11,
+   "time": 1797759485458,
+   "name": "FDA_get_mechanism_of_action_by_drug_name",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "status": "returned"
+  },
+  {
+   "seq": 85,
+   "step": 12,
+   "time": 1797759490338,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 90,
+   "step": 13,
+   "time": 1797759493618,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 97,
+   "step": 14,
+   "time": 1797759495918,
+   "name": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "status": "returned"
+  },
+  {
+   "seq": 99,
+   "step": 14,
+   "time": 1797759507408,
+   "name": "OpenTargets_get_drug_mechanisms_of_action_by_chemblId",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "OpenTargets_get_drug_mechanisms_of_action_by_chemblId",
+   "status": "error"
+  },
+  {
+   "seq": 101,
+   "step": 14,
+   "time": 1797759507753,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 106,
+   "step": 15,
+   "time": 1797759511957,
+   "name": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "status": "returned"
+  },
+  {
+   "seq": 111,
+   "step": 16,
+   "time": 1797759518219,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  }
+ ]
+}

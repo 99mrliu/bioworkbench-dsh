@@ -1,0 +1,50 @@
+{
+ "metrics": {
+  "id": "B17",
+  "session": "session-86ccd7f8-b3f8-4a94-a2ed-34d55152c0de",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 10,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 1,
+  "calls": 1,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 2042,
+  "seconds": 15.124,
+  "inputTokens": 39005,
+  "outputTokens": 493,
+  "totalTokens": 130634,
+  "cacheReadTokens": 91136
+ },
+ "anchor_sequences": {
+  "R-HSA-199420": [
+   40
+  ],
+  "PTEN": [
+   40
+  ],
+  "Homo": [
+   40
+  ]
+ },
+ "reason": "名称、物种和无子事件均有依据。附加类型将参考实体与本体混写，返回顶层类是 EntityWithAccessionedSequence。仅按指定字段通过。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "Reactome_query_by_ids",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

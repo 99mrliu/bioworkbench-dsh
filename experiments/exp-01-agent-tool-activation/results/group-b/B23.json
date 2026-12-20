@@ -1,0 +1,214 @@
+{
+ "id": "B23",
+ "start": 1797759559447,
+ "session": "session-a6cb7f8b-b81d-4578-96d2-8246554dda59",
+ "end": "completed",
+ "stop": 1797759628098,
+ "question": "查 PDB 1AKE 主引文的 PMID 和论文标题，并核对该结构的蛋白名称。",
+ "answer": "已核对 **PDB 1AKE**：\n\n- **蛋白名称**：腺苷酸激酶（Adenylate kinase），来自**大肠杆菌（Escherichia coli）**。RCSB 的结构标题为“大肠杆菌腺苷酸激酶与抑制剂 Ap5A 的复合物”；对应 UniProt 编号为 **P69441**，推荐英文名称也是 “Adenylate kinase”。\n- **主引文 PMID**：**1548697**\n- **论文标题**：*Structure of the complex between adenylate kinase from Escherichia coli and the inhibitor Ap5A refined at 1.9 A resolution. A model for a catalytic transition state.*\n- **期刊信息**：*Journal of Molecular Biology*, **1992**, **224**(1): 159–177；DOI：**10.1016/0022-2836(92)90582-5**\n\n来源：[PDBe–1AKE 相关文献](https://www.ebi.ac.uk/pdbe/api/pdb/entry/publications/1ake)、[RCSB PDB 1AKE](https://www.rcsb.org/structure/1AKE)、[UniProt P69441](https://www.uniprot.org/uniprotkb/P69441/entry)。",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 59.6,
+ "usage": {
+  "inputTokens": 82301,
+  "outputTokens": 1001,
+  "totalTokens": 279910,
+  "cacheReadTokens": 196608
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 3017,
+ "peak": 7,
+ "loaded": [
+  "get_citation_info_by_pdb_id",
+  "get_protein_metadata_by_pdb_id",
+  "RCSBData_get_entry",
+  "pdbe_get_entry_publications",
+  "get_polymer_entity_annotations",
+  "get_uniprot_accession_by_entity_id",
+  "UniProt_get_recommended_name_by_accession"
+ ],
+ "entry": true,
+ "discoveries": 3,
+ "candidates": 20,
+ "tools": [
+  "get_citation_info_by_pdb_id",
+  "get_protein_metadata_by_pdb_id",
+  "pdbe_get_entry_publications",
+  "RCSBData_get_entry",
+  "get_polymer_entity_annotations",
+  "get_uniprot_accession_by_entity_id",
+  "UniProt_get_recommended_name_by_accession"
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759570303,
+   "name": "skill",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759573162,
+   "name": "bioworkbench_status",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759575568,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759578662,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759582154,
+   "name": "get_citation_info_by_pdb_id",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_citation_info_by_pdb_id",
+   "status": "error"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759598588,
+   "name": "get_protein_metadata_by_pdb_id",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_protein_metadata_by_pdb_id",
+   "status": "returned"
+  },
+  {
+   "seq": 44,
+   "step": 5,
+   "time": 1797759599335,
+   "name": "pdbe_get_entry_publications",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "pdbe_get_entry_publications",
+   "status": "returned"
+  },
+  {
+   "seq": 46,
+   "step": 5,
+   "time": 1797759600719,
+   "name": "RCSBData_get_entry",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBData_get_entry",
+   "status": "returned"
+  },
+  {
+   "seq": 51,
+   "step": 6,
+   "time": 1797759605487,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 56,
+   "step": 7,
+   "time": 1797759609323,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 63,
+   "step": 8,
+   "time": 1797759612268,
+   "name": "get_polymer_entity_annotations",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_polymer_entity_annotations",
+   "status": "returned"
+  },
+  {
+   "seq": 65,
+   "step": 8,
+   "time": 1797759613158,
+   "name": "get_uniprot_accession_by_entity_id",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_uniprot_accession_by_entity_id",
+   "status": "returned"
+  },
+  {
+   "seq": 70,
+   "step": 9,
+   "time": 1797759616605,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 75,
+   "step": 10,
+   "time": 1797759618907,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 82,
+   "step": 11,
+   "time": 1797759621488,
+   "name": "UniProt_get_recommended_name_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_recommended_name_by_accession",
+   "status": "returned"
+  }
+ ]
+}

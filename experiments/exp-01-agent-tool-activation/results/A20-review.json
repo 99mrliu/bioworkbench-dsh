@@ -1,0 +1,62 @@
+{
+ "metrics": {
+  "id": "A20",
+  "session": "session-bf21d311-8328-42db-a632-8fc8e0da08cc",
+  "entry": true,
+  "discovery": false,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 3,
+  "calls": 3,
+  "ok": 3,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 27.541,
+  "inputTokens": 57258,
+  "outputTokens": 1470,
+  "totalTokens": 318824,
+  "cacheReadTokens": 260096
+ },
+ "anchor_sequences": {
+  "FZD7": [
+   33,
+   35,
+   40
+  ],
+  "WNT": [
+   35,
+   40
+  ]
+ },
+ "reason": "核对 FZD7 的 WNT 通路编号与成员记录。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "UniProt_search",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 35,
+   "actual": "kegg_get_pathway_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 40,
+   "actual": "Reactome_map_uniprot_to_pathways",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

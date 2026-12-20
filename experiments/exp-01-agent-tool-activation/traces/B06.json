@@ -1,0 +1,448 @@
+{
+ "session": "session-f8656911-ca5c-41f4-86bf-55022e2624a0",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBData_get_entry",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBData_get_entry",
+   "RCSBGraphQL_get_polymer_entity",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "get_polymer_entity_ids_by_pdb_id",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5624,
+   "outputTokens": 26,
+   "totalTokens": 18962,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2503,
+   "outputTokens": 17,
+   "totalTokens": 19928,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1731,
+   "outputTokens": 60,
+   "totalTokens": 20223,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2418,
+   "outputTokens": 64,
+   "totalTokens": 20914,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 18184,
+   "outputTokens": 30,
+   "totalTokens": 21286,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 2105,
+   "outputTokens": 83,
+   "totalTokens": 21644,
+   "cacheReadTokens": 19456
+  },
+  {
+   "inputTokens": 1874,
+   "outputTokens": 51,
+   "totalTokens": 22405,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 18805,
+   "outputTokens": 87,
+   "totalTokens": 22988,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 1553,
+   "outputTokens": 100,
+   "totalTokens": 23157,
+   "cacheReadTokens": 21504
+  },
+  {
+   "inputTokens": 1703,
+   "outputTokens": 103,
+   "totalTokens": 23310,
+   "cacheReadTokens": 21504
+  },
+  {
+   "inputTokens": 2908,
+   "outputTokens": 177,
+   "totalTokens": 24589,
+   "cacheReadTokens": 21504
+  },
+  {
+   "inputTokens": 33279,
+   "outputTokens": 217,
+   "totalTokens": 56024,
+   "cacheReadTokens": 22528
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759252174,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759254202,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759255796,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve PDB entry 4HHB protein chain identifiers grouped by subunit type and experimental X-ray resolution",
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[],\"entities\":[\"4HHB\",\"PDB\"]},\"total\":5,\"debug\":{\"keywordCount\":1706,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"get_refinement_resolution_by_pdb_id\",\"nameEn\":\"Get RCSB PDB refinement resolution by PDB ID\",\"description\":\"Retrieve the reported resolution from refinement data for an X-ray structure using its PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBData_get_entry\",\"nameEn\":\"Get RCSB PDB entry\",\"description\":\"Retrieve comprehensive structure metadata for a PDB entry from the RCSB Data API, including experimental method, resolution, deposition and release dates, polymer and nonpolymer entity counts, molecul\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_data\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_protein_metadata_by_pdb_id\",\"nameEn\":\"Get RCSB PDB protein metadata by PDB ID\",\"description\":\"Retrieves basic protein structure metadata for a PDB ID, including structure title, experimental method, resolution, and initial release date.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBAdvSearch_search_structures\",\"nameEn\":\"Search RCSB PDB structures\",\"description\":\"Search RCSB Protein Data Bank structures by combining filters such as organism, resolution, experimental method, polymer description, and deposition date, with optional free-text search, returning PDB\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_advanced_search\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_type_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer entity type by entity ID\",\"description\":\"Returns the polymer entity type, such as protein or DNA, for a given polymer entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759259001,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "RCSBData_get_entry"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"RCSBData_get_entry\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"RCSBData_get_entry\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759261550,
+   "name": "RCSBData_get_entry",
+   "args": {
+    "pdb_id": "4HHB"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBData_get_entry",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=db14e1359fab26a8658f11689fa9fd29eae1b019d2b431068c947234145f1ddd]",
+   "_releaseSanitization": {
+    "originalSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 45,
+   "step": 6,
+   "time": 1797759264869,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Get RCSB PDB polymer entity instances auth_asym_ids chain identifiers and descriptions for entry 4HHB",
+    "limit": 6
+   },
+   "entry": true,
+   "discover": true,
+   "count": 6,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[],\"entities\":[\"4HHB\",\"RCSB\",\"PDB\"]},\"total\":6,\"debug\":{\"keywordCount\":507,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"get_polymer_entity_ids_by_pdb_id\",\"nameEn\":\"Get RCSB PDB polymer entity IDs by PDB ID\",\"description\":\"Lists the polymer entity IDs for a given PDB ID, enabling follow-up queries on individual polymer entities.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_count_by_pdb_id\",\"nameEn\":\"Get polymer entity count by PDB ID\",\"description\":\"Get the number of distinct polymer entities (chains) in a structure by PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_type_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer entity type by entity ID\",\"description\":\"Returns the polymer entity type, such as protein or DNA, for a given polymer entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_molecular_weight_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer molecular weight by entity ID\",\"description\":\"Retrieves the molecular weight of a polymer entity from its entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBGraphQL_get_polymer_entity\",\"nameEn\":\"Get RCSB PDB polymer entity\",\"description\":\"Retrieve detailed polymer entity information from PDB structures, including amino acid sequence, chain IDs, polymer type, source organism, and domain or family annotations such as Pfam and GO terms.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_graphql\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_annotations\",\"nameEn\":\"Get polymer entity annotations\",\"description\":\"Retrieve functional annotations for a polymer entity by entity ID, including Pfam domains, GO terms, and associated UniProt accession IDs.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 50,
+   "step": 7,
+   "time": 1797759267153,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "get_polymer_entity_ids_by_pdb_id",
+     "RCSBGraphQL_get_polymer_entity"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"get_polymer_entity_ids_by_pdb_id\",\"RCSBGraphQL_get_polymer_entity\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"RCSBData_get_entry\",\"get_polymer_entity_ids_by_pdb_id\",\"RCSBGraphQL_get_polymer_entity\"]}"
+  },
+  {
+   "seq": 57,
+   "step": 8,
+   "time": 1797759269865,
+   "name": "get_polymer_entity_ids_by_pdb_id",
+   "args": {
+    "pdb_id": "4HHB"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_polymer_entity_ids_by_pdb_id",
+   "status": "returned",
+   "result": "{\"data\":{\"entries\":[{\"rcsb_id\":\"4HHB\",\"rcsb_entry_container_identifiers\":{\"polymer_entity_ids\":[\"1\",\"2\"]}}]}}"
+  },
+  {
+   "seq": 59,
+   "step": 8,
+   "time": 1797759270645,
+   "name": "RCSBGraphQL_get_polymer_entity",
+   "args": {
+    "entity_ids": "4HHB_1,4HHB_2",
+    "pdb_id": "4HHB"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to RCSB Data API\"}"
+  },
+  {
+   "seq": 64,
+   "step": 9,
+   "time": 1797759273299,
+   "name": "RCSBGraphQL_get_polymer_entity",
+   "args": {
+    "pdb_id": "4HHB",
+    "entity_num": 1
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to RCSB Data API\"}"
+  },
+  {
+   "seq": 66,
+   "step": 9,
+   "time": 1797759273596,
+   "name": "RCSBGraphQL_get_polymer_entity",
+   "args": {
+    "pdb_id": "4HHB",
+    "entity_num": 2
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to RCSB Data API\"}"
+  },
+  {
+   "seq": 71,
+   "step": 10,
+   "time": 1797759277034,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "4HHB hemoglobin alpha beta chain A B C D entity chain mapping RCSB polymer entity",
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"id_resolution\",\"label\":{\"zh\":\"标识符解析\",\"en\":\"Identifier resolution\"},\"species\":[],\"entities\":[\"4HHB\",\"RCSB\"]},\"total\":10,\"debug\":{\"keywordCount\":268,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"get_polymer_entity_ids_by_pdb_id\",\"nameEn\":\"Get RCSB PDB polymer entity IDs by PDB ID\",\"description\":\"Lists the polymer entity IDs for a given PDB ID, enabling follow-up queries on individual polymer entities.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_type_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer entity type by entity ID\",\"description\":\"Returns the polymer entity type, such as protein or DNA, for a given polymer entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_count_by_pdb_id\",\"nameEn\":\"Get polymer entity count by PDB ID\",\"description\":\"Get the number of distinct polymer entities (chains) in a structure by PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_molecular_weight_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer molecular weight by entity ID\",\"description\":\"Retrieves the molecular weight of a polymer entity from its entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBGraphQL_get_polymer_entity\",\"nameEn\":\"Get RCSB PDB polymer entity\",\"description\":\"Retrieve detailed polymer entity information from PDB structures, including amino acid sequence, chain IDs, polymer type, source organism, and domain or family annotations such as Pfam and GO terms.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_graphql\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_annotations\",\"nameEn\":\"Get polymer entity annotations\",\"description\":\"Retrieve functional annotations for a polymer entity by entity ID, including Pfam domains, GO terms, and associated UniProt accession IDs.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_gene_name_by_entity_id\",\"nameEn\":\"Get gene name by entity ID\",\"description\":\"Retrieve gene name or names associated with a polymer entity identifier.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBData_get_nonpolymer_entity\",\"nameEn\":\"Get RCSB PDB nonpolymer entity\",\"description\":\"Retrieve non-polymer entity (ligand or small molecule) details from a PDB structure via the RCSB Data API, including chemical name, component ID, formula weight, chain assignments, and DrugBank or oth\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_data\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_uniprot_accession_by_entity_id\",\"nameEn\":\"Get UniProt accession by entity ID\",\"description\":\"Returns UniProt accession numbers associated with a specific polymer entity.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_ec_number_by_entity_id\",\"nameEn\":\"Get RCSB PDB ec number by entity ID\",\"description\":\"Get RCSB PDB ec number by entity ID using the original ToolUniverse RCSB PDB operation.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 76,
+   "step": 11,
+   "time": 1797759279917,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/4HHB/1"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=cfe97ce312fca72a0c9979f300422d1879ce2858d412722122eb22faa08dee55]",
+   "_releaseSanitization": {
+    "originalSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 77,
+   "step": 11,
+   "time": 1797759279918,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/4HHB/2"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=421f19d5421471ac4869bbc9d9eae6576666b05e6cb331db8fd4c5559d81fb55]",
+   "_releaseSanitization": {
+    "originalSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "897a1fd5ad510d4f0480c4445c53a24e897050e3ef1b1bd12ba9efa3994d62d1"
+}

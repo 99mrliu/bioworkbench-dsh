@@ -1,0 +1,127 @@
+{
+ "id": "B02",
+ "start": 1797759195802,
+ "session": "session-07f56cb2-324b-4451-9da7-27602e092759",
+ "end": "completed",
+ "stop": 1797759229506,
+ "question": "For human DMD, report the GRCh38 chromosome, strand and genomic span in bases calculated from both endpoints.",
+ "answer": "For human **DMD** (dystrophin; **ENSG00000198947**) on **GRCh38**, Ensembl reports:\n\n| Field | Value |\n|---|---|\n| Chromosome | **X** |\n| Strand | **−1** (reverse/minus strand) |\n| Genomic span | **X:31,097,677–33,339,609** (1-based, inclusive) |\n| Span length | **2,241,933 bp** |\n\nCalculation using both endpoints: **33,339,609 − 31,097,677 + 1 = 2,241,933 bases**.\n\nSource: [Ensembl REST gene lookup](https://rest.ensembl.org/lookup/symbol/homo_sapiens/DMD) (GRCh38; release 19).\n\n*Note: NCBI’s RefSeq GRCh38.p14 annotation gives a slightly different gene-model span, X:31,119,222–33,339,388, or 2,220,167 bp inclusive.*",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 23.711,
+ "usage": {
+  "inputTokens": 46733,
+  "outputTokens": 793,
+  "totalTokens": 187814,
+  "cacheReadTokens": 140288
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 2349,
+ "peak": 2,
+ "loaded": [
+  "ensembl_lookup_gene",
+  "NCBIDatasets_get_gene_by_symbol"
+ ],
+ "entry": true,
+ "discoveries": 2,
+ "candidates": 25,
+ "tools": [
+  "ensembl_lookup_gene",
+  "NCBIDatasets_get_gene_by_symbol"
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759206679,
+   "name": "skill",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759208258,
+   "name": "bioworkbench_status",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759210541,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759212943,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 15,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 38,
+   "step": 5,
+   "time": 1797759215443,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 45,
+   "step": 6,
+   "time": 1797759218309,
+   "name": "ensembl_lookup_gene",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ensembl_lookup_gene",
+   "status": "returned"
+  },
+  {
+   "seq": 47,
+   "step": 6,
+   "time": 1797759219960,
+   "name": "NCBIDatasets_get_gene_by_symbol",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "status": "returned"
+  },
+  {
+   "seq": 52,
+   "step": 7,
+   "time": 1797759224274,
+   "name": "bash",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  }
+ ]
+}

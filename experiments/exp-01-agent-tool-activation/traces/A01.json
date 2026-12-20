@@ -1,0 +1,230 @@
+{
+ "session": "session-f8ab4488-9d8b-4b2b-b41e-583754ad1be9",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21475,
+   "outputTokens": 66,
+   "totalTokens": 36901,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9405,
+   "outputTokens": 87,
+   "totalTokens": 44308,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 4279,
+   "outputTokens": 122,
+   "totalTokens": 47409,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 2685,
+   "outputTokens": 213,
+   "totalTokens": 48978,
+   "cacheReadTokens": 46080
+  },
+  {
+   "inputTokens": 16101,
+   "outputTokens": 391,
+   "totalTokens": 63596,
+   "cacheReadTokens": 47104
+  },
+  {
+   "inputTokens": 3615,
+   "outputTokens": 467,
+   "totalTokens": 65522,
+   "cacheReadTokens": 61440
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759192657,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759195765,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "resolve gene symbol aliases previous symbols HGNC NCBI Gene PARK2 PRKN",
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"HGNC_fetch_gene_by_symbol\", \"description\": \"Fetch detailed gene information from HGNC (HUGO Gene Nomenclature Committee) by official gene symbol. Returns comprehensive gene data including HGNC ID, full name, chromosomal location, cross-references to Ensembl, NCBI Entrez, UniProt, OMIM, and RefSeq. HGNC is the authoritative source for human gene nomenclature. A direct hit requires one unique upstream document whose returned symbol is verified case-insensitively before success (metadata.exact_identifier_verified). Example: 'TP53' returns tumor protein p53 with all its identifiers. Retired symbols are resolved automatically: if the symbol is not a current approved symbol, it is looked up as a previous symbol and then as an alias symbol, and the current gene's full record is returned with the substitution disclosed in metadata ('resolved_from', 'resolved_symbol', 'resolution_relation', 'symbol_resolution_note'). Example: 'CYP2E' returns CYP2E1 (renamed in 2002), 'DIA4' returns NQO1. If the retired symbol is ambiguous (shared by several genes) an error naming every candidate is returned instead of an arbitrary pick; if the symbol is unknown to HGNC entirely, metadata carries 'no_results_note' pointing at HGNC_search_genes.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"Official HGNC gene symbol. Examples: 'TP53', 'BRCA1', 'EGFR', 'INS', 'ACE2'.\", \"required\": true}}, \"required\": [\"symbol\"]}}, {\"name\": \"HGNC_search_genes\", \"description\": \"Search HGNC by symbol, name, alias, previous symbol, external ID, or location. Wildcards are supported. The HGNC REST search endpoint returns its entire result set and ignores Solr-style rows/start controls (verified live: name=kinase returned 812/812); ToolUniverse therefore exposes no fake pagination and verifies len(docs)==numFound before reporting result_set_complete=true.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"Search query - gene symbol, partial name, or keyword. Supports wildcards (*). Examples: 'BRCA*', 'tumor protein', 'insulin receptor'.\", \"required\": true}, \"search_field\": {\"type\": [\"string\", \"null\"], \"enum\": [\"symbol\", \"name\", \"alias_symbol\", \"prev_symbol\", \"entrez_id\", \"ensembl_gene_id\", \"uniprot_ids\", \"location\", null], \"description\": \"Field to search in. Options: 'symbol', 'name', 'alias_symbol', 'prev_symbol', 'entrez_id', 'ensembl_gene_id', 'uniprot_ids', 'location'. Default searches across symbol and name.\", \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"MARRVEL_get_gene\", \"description\": \"Get a complete normalized MARRVEL human-gene record by symbol: HGNC/Ensembl/Entrez/UniProt cross-references, GRCh38 and hg19 coordinates, cytogenetic location, aliases, status/update date, summaries, and Pharos ligand/target IDs. The wrapper verifies the returned symbol and duplicate HGNC/Pharos fields before success. It intentionally excludes the upstream xref.omimId because that field is a confirmed invalid placeholder; use MARRVEL_get_omim_phenotypes for the verified gene MIM number. MARRVEL indexes only current approved HGNC symbols, so a retired symbol or alias (e.g. 'RP20'/'LCA2' for RPE65) is resolved once via HGNC and re-queried; when that happens the substitution is disclosed in metadata.resolved_symbol and metadata.resolved_note, and metadata.query_symbol keeps the symbol you asked for. MARRVEL currently serves this API only over unencrypted HTTP because its HTTPS certificate does not match api.marrvel.org; metadata makes that transport limitation explicit. No API key required.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"HGNC gene symbol, e.g. 'CFTR', 'BRCA1'. Input is normalized to uppercase because the MARRVEL gene endpoint is case-sensitive and otherwise returns a silent empty object.\", \"required\": false}, \"gene_symbol\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"Alias for symbol. If multiple aliases are supplied, all must identify the same symbol.\", \"required\": false}, \"gene\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"Alias for symbol. If multiple aliases are supplied, all must identify the same symbol.\", \"required\": false}}, \"required\": [], \"anyOf\": [{\"required\": [\"symbol\"]}, {\"required\": [\"gene_symbol\"]}, {\"required\": [\"gene\"]}]}}, {\"name\": \"CPIC_get_gene_info\", \"description\": \"Get pharmacogenomics information for a gene from the Clinical Pharmacogenomics Implementation Consortium (CPIC) database. Returns gene coordinates, sequence IDs, and cross-references to PharmGKB, HGNC, NCBI, and Ensembl. Use this to find which genes are pharmacogenomically relevant. Example genes: CYP2D6, CYP2C19, CYP2C9, SLCO1B1, TPMT, DPYD, UGT1A1, VKORC1, G6PD.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": [\"string\", \"null\"], \"description\": \"Gene symbol (e.g., 'CYP2D6', 'CYP2C19', 'SLCO1B1', 'TPMT', 'DPYD')\", \"required\": false}, \"gene\": {\"type\": [\"string\", \"null\"], \"description\": \"Gene symbol alias -- alternative to symbol.\", \"required\": false}, \"gene_symbol\": {\"type\": [\"string\", \"null\"], \"description\": \"Gene symbol alias -- alternative to symbol.\", \"required\": false}}, \"required\": [], \"anyOf\": [{\"required\": [\"symbol\"]}, {\"required\": [\"gene\"]}, {\"required\": [\"gene_symbol\"]}]}}, {\"name\": \"cBioPortal_get_gene_info\", \"description\": \"Get basic information about a specific gene by Entrez Gene ID. Returns the HUGO gene symbol and gene type (e.g., 'protein-coding'); does not return aliases -- use HGNC_fetch_gene_by_symbol or NCBIGene_get_summary for gene aliases/chromosome location.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"entrez_gene_id\": {\"type\": \"integer\", \"description\": \"Entrez Gene ID (e.g., 672 for BRCA1)\", \"required\": true}}, \"required\": [\"entrez_gene_id\"]}}, {\"name\": \"RGD_resolve_symbol_or_region\", \"description\": \"Resolve a gene symbol to its native RGD record, or list genes overlapping a genomic region. Symbol mode returns one record. Region mode supports limit/offset pagination and reports total_genes, has_more, and next_offset so large chromosome intervals are fully reachable.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": [\"string\", \"null\"], \"description\": \"Rat gene symbol, e.g. 'Tp53'. Use this for symbol mode.\", \"required\": false}, \"species_type_key\": {\"type\": [\"integer\", \"null\"], \"description\": \"Species type key for symbol mode (default 3=rat, 1=human, 2=mouse).\", \"required\": false}, \"chromosome\": {\"type\": [\"string\", \"null\"], \"description\": \"Chromosome for region mode, e.g. '10'.\", \"required\": false}, \"start\": {\"type\": [\"integer\", \"null\"], \"description\": \"Region start (region mode).\", \"required\": false}, \"stop\": {\"type\": [\"integer\", \"null\"], \"description\": \"Region stop (region mode).\", \"required\": false}, \"map_key\": {\"type\": [\"integer\", \"null\"], \"description\": \"Assembly map key for region mode (e.g. 360 for rat rn7).\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 1000, \"default\": 100, \"description\": \"Region mode only: maximum number of overlapping genes to return in this page.\", \"required\": false}, \"offset\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Region mode only: zero-based gene offset. Use metadata.next_offset for the next page.\", \"required\": false}}, \"required\": []}}, {\"name\": \"ThaleMine_get_gene\", \"description\": \"Get the TAIR/Araport-curated Arabidopsis gene record from ThaleMine (the InterMine at the BAR). Resolves a locus id OR symbol OR synonym (LOOKUP) to symbol, full name, TAIR curator summary of gene function, short/computational descriptions, aliases and chromosome location. Example: gene='AG' (or 'AT4G18960') returns AGAMOUS with the curator summary 'Floral homeotic gene encoding a MADS domain transcription factor...'. Distinct from BAR_get_gene_info, which returns position/strand/aliases only and no TAIR curator summary.\", \"parameter\": {\"type\": \"object\", \"required\": [\"gene\"], \"properties\": {\"gene\": {\"type\": \"string\", \"description\": \"Arabidopsis locus id, gene symbol or synonym, e.g. 'AT4G18960', 'AG' or 'AGAMOUS'.\", \"required\": true}, \"organism\": {\"type\": [\"string\", \"null\"], \"description\": \"Organism short name scoping the LOOKUP, e.g. 'A. thaliana' (default).\", \"required\": false}}}}, {\"name\": \"ClinGen_get_gene_validity\", \"description\": \"Get ClinGen gene-disease validity curations with classifications (Definitive, Strong, Moderate, Limited). The full catalog contains thousands of rows and is paged with limit/offset; total and next_offset make every curation reachable. An optional exact gene-symbol filter is available. The `gene` parameter takes an HGNC GENE SYMBOL only: this file carries no coordinate, transcript or ontology index, so a region, an Ensembl id, a RefSeq accession or an HGVS expression is refused with an error rather than answered with an empty result. Resolve a region to symbols first (Ensembl_get_region_features with feature_types='gene').\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene\": {\"type\": \"string\", \"description\": \"Optional: Filter by gene symbol. HGNC symbol only (e.g. BRCA1). A genomic range, Ensembl id, RefSeq accession or HGVS expression is refused with an error naming what to convert it with -- it is not answered with an empty list, which would be indistinguishable from an uncurated gene.\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 500, \"default\": 100, \"description\": \"Maximum curations per page.\", \"required\": false}, \"offset\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Zero-based curation offset. Continue with next_offset while has_more is true.\", \"required\": false}}, \"required\": []}}, {\"name\": \"ClinGen_search_gene_validity\", \"description\": \"Search ClinGen gene-disease validity curations by gene symbol. Returns classification (Definitive, Strong, Moderate, Limited, Disputed, Refuted), disease associations, and inheritance patterns. Essential for ACMG variant classification. Example: BRCA1 returns validity scores for hereditary breast/ovarian cancer. The `gene` parameter takes an HGNC GENE SYMBOL only: this file carries no coordinate, transcript or ontology index, so a region, an Ensembl id, a RefSeq accession or an HGVS expression is refused with an error rather than answered with an empty result. Resolve a region to symbols first (Ensembl_get_region_features with feature_types='gene').\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene\": {\"type\": \"string\", \"description\": \"Gene symbol to search (e.g., BRCA1, TP53, CFTR). HGNC symbol only (e.g. BRCA1). A genomic range, Ensembl id, RefSeq accession or HGVS expression is refused with an error naming what to convert it with -- it is not answered with an empty list, which would be indistinguishable from an uncurated gene.\", \"required\": true}}, \"required\": [\"gene\"]}}, {\"name\": \"DGIdb_get_gene_info\", \"description\": \"Get detailed gene information from DGIdb including aliases, categories, and interaction counts. Gene symbols DGIdb does not recognize are omitted from the results and named in metadata.unmatched_genes.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"genes\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}, \"description\": \"List of gene symbols. Aliases: gene_name, gene.\", \"required\": false}, \"gene_name\": {\"type\": \"string\", \"description\": \"Alias for genes. Single gene symbol (e.g., 'EGFR').\", \"required\": false}, \"gene\": {\"type\": \"string\", \"description\": \"Alias for genes. Single gene symbol (e.g., 'EGFR').\", \"required\": false}}, \"required\": []}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759198895,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "limit": 5,
+    "query": "NCBI Gene summary by gene ID aliases synonyms official symbol"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"NCBIGene_get_summary\", \"description\": \"Get a detailed gene summary from NCBI Gene by Entrez Gene ID using the E-utilities ESummary API. Returns gene name, symbol, description, function summary, chromosomal location, map position, aliases, genomic coordinates, exon count, and MIM (OMIM) IDs. The most authoritative source for human gene information. Use NCBIGene_search first to find Gene IDs. Example: Gene ID 7157 returns TP53 on chromosome 17p13.1 with a detailed functional summary.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"id\": {\"type\": \"string\", \"description\": \"NCBI Gene ID (Entrez Gene ID). Can be a single ID or comma-separated list. Examples: '7157' (TP53), '672' (BRCA1), '1956' (EGFR), '3845' (KRAS). Get IDs from NCBIGene_search.\", \"required\": true}}, \"required\": [\"id\"]}}, {\"name\": \"ThaleMine_get_gene\", \"description\": \"Get the TAIR/Araport-curated Arabidopsis gene record from ThaleMine (the InterMine at the BAR). Resolves a locus id OR symbol OR synonym (LOOKUP) to symbol, full name, TAIR curator summary of gene function, short/computational descriptions, aliases and chromosome location. Example: gene='AG' (or 'AT4G18960') returns AGAMOUS with the curator summary 'Floral homeotic gene encoding a MADS domain transcription factor...'. Distinct from BAR_get_gene_info, which returns position/strand/aliases only and no TAIR curator summary.\", \"parameter\": {\"type\": \"object\", \"required\": [\"gene\"], \"properties\": {\"gene\": {\"type\": \"string\", \"description\": \"Arabidopsis locus id, gene symbol or synonym, e.g. 'AT4G18960', 'AG' or 'AGAMOUS'.\", \"required\": true}, \"organism\": {\"type\": [\"string\", \"null\"], \"description\": \"Organism short name scoping the LOOKUP, e.g. 'A. thaliana' (default).\", \"required\": false}}}}, {\"name\": \"Harmonizome_get_gene\", \"description\": \"Get comprehensive gene information from Harmonizome (Ma'ayan Lab), which integrates data from 100+ genomics datasets covering gene expression, protein interactions, pathways, diseases, drug targets, and more. Returns gene symbol, name, NCBI Entrez ID, description, synonyms, and linked protein identifiers. Useful as a quick gene summary with curated descriptions from RefSeq. Example: TP53 returns description about tumor suppressor protein, NCBI ID 7157, synonyms [TRP53, LFS1, P53, BMFS5, BCC7], and linked UniProt protein P53_HUMAN.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_symbol\": {\"type\": \"string\", \"description\": \"Official gene symbol (case-insensitive). Examples: 'TP53', 'BRCA1', 'EGFR', 'KRAS', 'CDK2'.\", \"required\": true}}, \"required\": [\"gene_symbol\"]}}, {\"name\": \"NCBIDatasets_get_gene_by_symbol\", \"description\": \"Look up gene information by gene symbol and organism. Searches NCBI Gene database using official gene symbols. Specify the species with `taxon` (or its synonyms `organism`/`species`) as a common name (human, mouse, rat) or taxonomy ID. IMPORTANT -- the species defaults to HUMAN when none is given, so a gene symbol shared across species returns the human gene unless you say otherwise; `metadata.query_taxon_defaulted` is true whenever that default was applied, and `metadata.query_taxon` echoes the species actually used. Every returned row also carries its own `tax_id`/`taxname`, which is the authoritative check. Returns gene ID, description, chromosomal location, and database cross-references.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Gene symbol. Examples: 'TP53', 'BRCA1', 'INS', 'EGFR'.\", \"required\": true}, \"taxon\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Organism as common name or taxonomy ID. Examples: 'human', 'mouse', 'rat', '9606', '10090'. Default: 'human' (reported as metadata.query_taxon_defaulted). Synonyms `organism` and `species` are accepted.\", \"required\": false}, \"organism\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Synonym for `taxon`. Used when `taxon` is not supplied.\", \"required\": false}, \"species\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Synonym for `taxon`. Used when neither `taxon` nor `organism` is supplied.\", \"required\": false}}, \"required\": [\"symbol\"]}}, {\"name\": \"NCBIDatasets_get_gene\", \"description\": \"Get comprehensive gene information from the National Center for Biotechnology Information (NCBI) by Gene ID. Returns gene symbol, description, chromosomal location, genomic coordinates, cross-references to UniProt/Ensembl/OMIM, synonyms, and annotation details. Covers all organisms in the NCBI Gene database. No API key is required; optionally set NCBI_API_KEY for a higher request-rate limit. Example: gene_id 7157 returns TP53 (tumor protein p53) on chromosome 17.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_id\": {\"type\": \"string\", \"pattern\": \"^[1-9][0-9]*$\", \"description\": \"NCBI Gene ID (numeric). Examples: '7157' (TP53), '672' (BRCA1), '3630' (INS), '22059' (mouse Trp53).\", \"required\": true}}, \"required\": [\"gene_id\"]}}]"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759202486,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "symbol": "PARK2"
+    },
+    "tool_name": "HGNC_fetch_gene_by_symbol"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "HGNC_fetch_gene_by_symbol",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=4fc4c04b99e89ec8c56e7118a60ab360190135f1e45993f0d933b56fc6649abb]",
+   "_releaseSanitization": {
+    "originalSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 35,
+   "step": 4,
+   "time": 1797759205659,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "symbol": "PARK2",
+     "taxon": "human"
+    },
+    "tool_name": "NCBIDatasets_get_gene_by_symbol"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=d2bf06cfe3de1f0f9c210deae5ba76b716fb9c4e097a6ed356cdf75c7a080cea]",
+   "_releaseSanitization": {
+    "originalSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 37,
+   "step": 4,
+   "time": 1797759208774,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "symbol": "PRKN"
+    },
+    "tool_name": "HGNC_fetch_gene_by_symbol"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "HGNC_fetch_gene_by_symbol",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=3b55b62c6cc555ff310ed37ae7380ca41662d0a55ad97ef8b414afbabd79d700]",
+   "_releaseSanitization": {
+    "originalSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759215609,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "id": "5071"
+    },
+    "tool_name": "NCBIGene_get_summary"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIGene_get_summary",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=89ed9a7955879427b0e66a267239fbe5b477dda2beedc2afb607a905d548d4d0]",
+   "_releaseSanitization": {
+    "originalSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "69e70745e187aec6cbf4ed201ffbbc53714e0bfe45581df6eb3f54bbd2f02523"
+}

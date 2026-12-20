@@ -1,0 +1,57 @@
+{
+ "metrics": {
+  "id": "B02",
+  "session": "session-07f56cb2-324b-4451-9da7-27602e092759",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 25,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 2349,
+  "seconds": 23.711,
+  "inputTokens": 46733,
+  "outputTokens": 793,
+  "totalTokens": 187814,
+  "cacheReadTokens": 140288
+ },
+ "anchor_sequences": {
+  "31097677": [
+   45
+  ],
+  "33339609": [
+   45
+  ],
+  "ENSG00000198947": [
+   45,
+   47
+  ]
+ },
+ "reason": "Ensembl 人 DMD 负链，X 上两端点相减加一为 2241933 bp。",
+ "execution": [
+  {
+   "seq": 45,
+   "actual": "ensembl_lookup_gene",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "NCBIDatasets_get_gene_by_symbol",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

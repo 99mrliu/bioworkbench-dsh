@@ -1,0 +1,187 @@
+{
+ "session": "session-0d688b24-b05d-4667-8e6d-9e5b4c1d1fec",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21476,
+   "outputTokens": 32,
+   "totalTokens": 36868,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9372,
+   "outputTokens": 55,
+   "totalTokens": 44243,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 2041,
+   "outputTokens": 53,
+   "totalTokens": 45102,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 2831,
+   "outputTokens": 59,
+   "totalTokens": 45898,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 2006,
+   "outputTokens": 155,
+   "totalTokens": 46193,
+   "cacheReadTokens": 44032
+  },
+  {
+   "inputTokens": 8697,
+   "outputTokens": 370,
+   "totalTokens": 53099,
+   "cacheReadTokens": 44032
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759471959,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759474120,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "Reactome get event details by stable identifier including name species and direct child events",
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"PlantReactome_get_pathway\", \"description\": \"Get detailed information about a specific Plant Reactome pathway by stable ID. Returns pathway name, species, sub-events (reactions), compartments, GO annotations, and cross-references. Example: 'R-OSA-1119312' returns the Photorespiration pathway in Oryza sativa.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pathway_id\": {\"type\": \"string\", \"description\": \"Plant Reactome stable identifier. Format: R-{species_code}-{number}. Examples: 'R-OSA-1119312' (Photorespiration in rice), 'R-OSA-1119519' (Calvin cycle in rice).\", \"required\": true}}, \"required\": [\"pathway_id\"]}}, {\"name\": \"ReactomeContent_get_enhanced_pathway\", \"description\": \"Get enhanced pathway details from Reactome including the complete curated description and complete direct literature-reference list, GO biological process terms, and direct sub-events. Reports summary character and literature counts; it does not silently cut summaries at 2,000 characters or references at 20.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"identifier\": {\"type\": \"string\", \"description\": \"Reactome pathway stable identifier. Examples: 'R-HSA-109581' (Apoptosis), 'R-HSA-6804757' (Regulation of TP53 Degradation), 'R-HSA-69278' (Cell Cycle), 'R-HSA-168256' (Immune System).\", \"required\": true}}, \"required\": [\"identifier\"]}}, {\"name\": \"Reactome_get_pathway\", \"description\": \"Get detailed information about a specific pathway by its Stable ID. Returns comprehensive pathway data including metadata, compartments, literature references, orthologous events, and related pathways. Uses the unified query endpoint that works for all entity types.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"stId\": {\"type\": \"string\", \"description\": \"Pathway Stable ID (e.g., 'R-HSA-73817'). To find pathway IDs, use Reactome_list_top_pathways to get top-level pathways, or Reactome_map_uniprot_to_pathways if you have a UniProt protein ID.\", \"required\": true}}, \"required\": [\"stId\"]}}, {\"name\": \"Reactome_get_reaction\", \"description\": \"Get detailed information about a specific reaction/event by its Stable ID. Returns comprehensive reaction data including inputs, outputs, regulation, literature references, and participants. Uses the unified query endpoint. Use Reactome_get_pathway_reactions to get valid reaction IDs first.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"stId\": {\"type\": \"string\", \"description\": \"Reaction Stable ID (e.g., 'R-HSA-111289'). To find reaction IDs, use Reactome_get_pathway_reactions with a pathway ID to get all reactions in that pathway.\", \"required\": true}}, \"required\": [\"stId\"]}}, {\"name\": \"Reactome_get_pathway_reactions\", \"description\": \"Query all reactions and subpathways contained under a Pathway using Pathway Stable ID. Returns list of events (reactions and subpathways) contained in the pathway, including their metadata and relationships.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"stId\": {\"type\": \"string\", \"description\": \"Pathway Stable ID (e.g., 'R-HSA-73817'). To find pathway IDs, use Reactome_list_top_pathways to get top-level pathways, or Reactome_map_uniprot_to_pathways if you have a UniProt protein ID.\", \"required\": true}}, \"required\": [\"stId\"]}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759476524,
+   "name": "mcp__tooluniverse__get_tool_info",
+   "args": {
+    "tool_names": [
+     "ReactomeContent_get_enhanced_pathway"
+    ],
+    "detail_level": "full"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=906c2969f9ded0f3699777e606f668ef54e833cb08883ae0fc2605ee08666900]",
+   "_releaseSanitization": {
+    "originalSHA256": "de160f2c6848802fd11f1c2c1bde411ea4ed451b522d58084cf39318dd157c51",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759478425,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "ReactomeContent_get_enhanced_pathway",
+    "arguments": {
+     "identifier": "R-HSA-199420"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "ReactomeContent_get_enhanced_pathway",
+   "status": "returned",
+   "result": "{\"status\": \"success\", \"data\": {\"identifier\": \"R-HSA-199420\", \"name\": \"PTEN [cytosol]\", \"species\": \"Homo sapiens\", \"schemaClass\": \"EntityWithAccessionedSequence\", \"is_disease\": false, \"summation\": null, \"summation_characters\": 0, \"go_biological_process\": null, \"sub_events\": [], \"literature_count\": 0, \"literature\": []}, \"metadata\": {\"source\": \"Reactome Content Service - Enhanced Pathway\", \"identifier\": \"R-HSA-199420\"}}"
+  },
+  {
+   "seq": 38,
+   "step": 5,
+   "time": 1797759482865,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "Reactome_get_pathway",
+    "arguments": {
+     "stId": "R-HSA-199420"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_pathway",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=b0a3cbf1a66ff82f685277ce7a2ed4037fc928097b0d81f351eb3d06962cf928]",
+   "_releaseSanitization": {
+    "originalSHA256": "de160f2c6848802fd11f1c2c1bde411ea4ed451b522d58084cf39318dd157c51",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "de160f2c6848802fd11f1c2c1bde411ea4ed451b522d58084cf39318dd157c51",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "de160f2c6848802fd11f1c2c1bde411ea4ed451b522d58084cf39318dd157c51"
+}

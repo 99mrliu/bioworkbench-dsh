@@ -1,0 +1,161 @@
+{
+ "session": "session-663c1de4-b03d-4453-97a6-1ac856fd4a99",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21479,
+   "outputTokens": 39,
+   "totalTokens": 36878,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9382,
+   "outputTokens": 51,
+   "totalTokens": 44249,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 2750,
+   "outputTokens": 50,
+   "totalTokens": 45808,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 2722,
+   "outputTokens": 53,
+   "totalTokens": 46807,
+   "cacheReadTokens": 44032
+  },
+  {
+   "inputTokens": 3218,
+   "outputTokens": 126,
+   "totalTokens": 48400,
+   "cacheReadTokens": 45056
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759228241,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759231139,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "NCBI Gene gene ID lookup approved symbol cytoband human",
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"NCBIDatasets_get_gene_by_symbol\", \"description\": \"Look up gene information by gene symbol and organism. Searches NCBI Gene database using official gene symbols. Specify the species with `taxon` (or its synonyms `organism`/`species`) as a common name (human, mouse, rat) or taxonomy ID. IMPORTANT -- the species defaults to HUMAN when none is given, so a gene symbol shared across species returns the human gene unless you say otherwise; `metadata.query_taxon_defaulted` is true whenever that default was applied, and `metadata.query_taxon` echoes the species actually used. Every returned row also carries its own `tax_id`/`taxname`, which is the authoritative check. Returns gene ID, description, chromosomal location, and database cross-references.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Gene symbol. Examples: 'TP53', 'BRCA1', 'INS', 'EGFR'.\", \"required\": true}, \"taxon\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Organism as common name or taxonomy ID. Examples: 'human', 'mouse', 'rat', '9606', '10090'. Default: 'human' (reported as metadata.query_taxon_defaulted). Synonyms `organism` and `species` are accepted.\", \"required\": false}, \"organism\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Synonym for `taxon`. Used when `taxon` is not supplied.\", \"required\": false}, \"species\": {\"type\": \"string\", \"minLength\": 1, \"pattern\": \".*\\\\S.*\", \"description\": \"Synonym for `taxon`. Used when neither `taxon` nor `organism` is supplied.\", \"required\": false}}, \"required\": [\"symbol\"]}}, {\"name\": \"ensembl_lookup_gene\", \"description\": \"Lookup gene information by Ensembl gene ID or symbol. Returns gene details including location, description, and external references. Supports both stable IDs (e.g., ENSG00000139618) and gene symbols (e.g., BRCA1). For gene symbols, species parameter is required.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_id\": {\"type\": \"string\", \"description\": \"Ensembl gene ID or symbol (e.g., 'ENSG00000139618' or 'BRCA1'). If using a stable ID, the tool will automatically route to /lookup/id endpoint.\", \"required\": true}, \"species\": {\"type\": \"string\", \"description\": \"Species name required for gene symbols (default 'homo_sapiens'). Examples: 'homo_sapiens', 'mus_musculus', 'rattus_norvegicus'\", \"default\": \"homo_sapiens\", \"required\": false}}, \"required\": [\"gene_id\"]}}, {\"name\": \"HGNC_fetch_gene_by_symbol\", \"description\": \"Fetch detailed gene information from HGNC (HUGO Gene Nomenclature Committee) by official gene symbol. Returns comprehensive gene data including HGNC ID, full name, chromosomal location, cross-references to Ensembl, NCBI Entrez, UniProt, OMIM, and RefSeq. HGNC is the authoritative source for human gene nomenclature. A direct hit requires one unique upstream document whose returned symbol is verified case-insensitively before success (metadata.exact_identifier_verified). Example: 'TP53' returns tumor protein p53 with all its identifiers. Retired symbols are resolved automatically: if the symbol is not a current approved symbol, it is looked up as a previous symbol and then as an alias symbol, and the current gene's full record is returned with the substitution disclosed in metadata ('resolved_from', 'resolved_symbol', 'resolution_relation', 'symbol_resolution_note'). Example: 'CYP2E' returns CYP2E1 (renamed in 2002), 'DIA4' returns NQO1. If the retired symbol is ambiguous (shared by several genes) an error naming every candidate is returned instead of an arbitrary pick; if the symbol is unknown to HGNC entirely, metadata carries 'no_results_note' pointing at HGNC_search_genes.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"symbol\": {\"type\": \"string\", \"minLength\": 1, \"description\": \"Official HGNC gene symbol. Examples: 'TP53', 'BRCA1', 'EGFR', 'INS', 'ACE2'.\", \"required\": true}}, \"required\": [\"symbol\"]}}, {\"name\": \"NCBIGene_get_summary\", \"description\": \"Get a detailed gene summary from NCBI Gene by Entrez Gene ID using the E-utilities ESummary API. Returns gene name, symbol, description, function summary, chromosomal location, map position, aliases, genomic coordinates, exon count, and MIM (OMIM) IDs. The most authoritative source for human gene information. Use NCBIGene_search first to find Gene IDs. Example: Gene ID 7157 returns TP53 on chromosome 17p13.1 with a detailed functional summary.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"id\": {\"type\": \"string\", \"description\": \"NCBI Gene ID (Entrez Gene ID). Can be a single ID or comma-separated list. Examples: '7157' (TP53), '672' (BRCA1), '1956' (EGFR), '3845' (KRAS). Get IDs from NCBIGene_search.\", \"required\": true}}, \"required\": [\"id\"]}}, {\"name\": \"HumanMine_search_genes\", \"description\": \"Search HumanMine specifically for genes by symbol, name, or ID across human, mouse, and rat. HumanMine integrates gene data from NCBI Gene, Ensembl, UniProt, and other sources. Returns gene symbols, Entrez IDs, Ensembl IDs, gene names, and organism information. More focused than HumanMine_search as it pre-filters to Gene category only.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"q\": {\"type\": \"string\", \"description\": \"Gene search query: gene symbol (e.g., 'EGFR', 'TP53'), gene name (e.g., 'tumor protein p53'), or Entrez Gene ID\", \"required\": true}, \"size\": {\"type\": [\"integer\", \"null\"], \"minimum\": 1, \"maximum\": 100, \"description\": \"Number of results in this page (default 10, max 100)\", \"required\": false}, \"start\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Zero-based search offset. Continue with metadata.next_start while metadata.has_more is true.\", \"required\": false}}, \"required\": [\"q\"]}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759233216,
+   "name": "mcp__tooluniverse__get_tool_info",
+   "args": {
+    "tool_names": "NCBIGene_get_summary",
+    "detail_level": "full"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=e9928b2af46502234921cda6ef0566c4951ffb598835d493173328145ee468c3]",
+   "_releaseSanitization": {
+    "originalSHA256": "668b5d550d85275c49fb04fbee66a14d8e542152ac505068dd4d644ba1d28614",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759236693,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "NCBIGene_get_summary",
+    "arguments": {
+     "id": "7158"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "NCBIGene_get_summary",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=afa6ec45fdfe51579eb001ebb5940b0bb8bd32822c4e2d2a4957a1fb9c3f8f0b]",
+   "_releaseSanitization": {
+    "originalSHA256": "668b5d550d85275c49fb04fbee66a14d8e542152ac505068dd4d644ba1d28614",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "668b5d550d85275c49fb04fbee66a14d8e542152ac505068dd4d644ba1d28614",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "668b5d550d85275c49fb04fbee66a14d8e542152ac505068dd4d644ba1d28614"
+}

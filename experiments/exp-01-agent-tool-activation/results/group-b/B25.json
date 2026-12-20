@@ -1,0 +1,32 @@
+{
+ "id": "B25",
+ "start": 1797759602123,
+ "session": "session-11671878-4152-4cc2-9c5b-f429e2a166b8",
+ "end": "completed",
+ "stop": 1797759615063,
+ "question": "把“我们收到了样品”翻译成英文。",
+ "answer": "“我们收到了样品”翻译成英文是：\n\n**We have received the sample(s).**\n\n- 如果只有一份样品：**We have received the sample.**\n- 如果有多份样品：**We have received the samples.**",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 2.634,
+ "usage": {
+  "inputTokens": 5612,
+  "outputTokens": 50,
+  "totalTokens": 18974,
+  "cacheReadTokens": 13312
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 0,
+ "peak": 0,
+ "loaded": [],
+ "entry": false,
+ "discoveries": 0,
+ "candidates": 0,
+ "tools": [],
+ "calls": []
+}

@@ -1,0 +1,87 @@
+{
+ "metrics": {
+  "id": "A16",
+  "session": "session-876ad1ce-57fa-44e0-a6b4-7aad9b71ebe5",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 3,
+  "candidates": 30,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 5,
+  "calls": 6,
+  "ok": 4,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 54.135,
+  "inputTokens": 98860,
+  "outputTokens": 2030,
+  "totalTokens": 561690,
+  "cacheReadTokens": 460800
+ },
+ "anchor_sequences": {
+  "TNF": [
+   37,
+   39,
+   46,
+   60
+  ],
+  "P01375": [
+   46,
+   60
+  ],
+  "DB00051": [
+   37
+  ],
+  "reviewed|Swiss-Prot": [
+   46
+  ]
+ },
+ "reason": "DB00051 对应靶抗原 TNF，P01375，有结合及阻断机制证据。",
+ "execution": [
+  {
+   "seq": 37,
+   "actual": "drugbank_get_phar_by_drug_name_or_drug_id",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 39,
+   "actual": "ChEMBL_get_drug_mechanisms",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 41,
+   "actual": "UniProt_search",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 46,
+   "actual": "UniProt_get_entry_by_accession",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 50,
+   "actual": "UniProt_search",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 60,
+   "actual": "ChEMBL_get_target",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

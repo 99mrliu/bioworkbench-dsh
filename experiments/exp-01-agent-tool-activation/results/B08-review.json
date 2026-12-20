@@ -1,0 +1,65 @@
+{
+ "metrics": {
+  "id": "B08",
+  "session": "session-e774fa75-a11e-4205-928d-91417a790e29",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 10,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 3,
+  "ok": 1,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 3639,
+  "seconds": 21.009,
+  "inputTokens": 38375,
+  "outputTokens": 779,
+  "totalTokens": 152818,
+  "cacheReadTokens": 113664
+ },
+ "anchor_sequences": {
+  "P02768": [
+   40
+  ],
+  "P02769": [
+   40
+  ],
+  "609": [
+   40
+  ],
+  "607": [
+   40
+  ]
+ },
+ "reason": "人和牛的 P02768、P02769 分别 609 和 607 aa，差 2。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "UniProt_search",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 45,
+   "actual": "UniProt_get_sequence_by_accession",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "UniProt_get_sequence_by_accession",
+   "label": "连接",
+   "relevant": true
+  }
+ ]
+}

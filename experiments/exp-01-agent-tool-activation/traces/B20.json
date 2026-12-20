@@ -1,0 +1,923 @@
+{
+ "session": "session-e2d85e33-9b90-4a04-b0b0-a03f0d550bdd",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "KEGG_get_gene_pathways",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "kegg_get_pathway_info",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "KEGG_get_gene_pathways",
+   "Reactome_get_pathway",
+   "Reactome_map_uniprot_to_pathways",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "kegg_get_pathway_info",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "KEGG_get_gene_pathways",
+   "Reactome_get_pathway",
+   "Reactome_map_uniprot_to_pathways",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "kegg_get_pathway_info",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "resolve_identifier_for_gene_or_protein",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "KEGG_get_gene_pathways",
+   "Reactome_get_pathway",
+   "Reactome_get_pathway_hierarchy",
+   "Reactome_map_uniprot_to_pathways",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "kegg_get_pathway_info",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "resolve_identifier_for_gene_or_protein",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "KEGG_get_gene_pathways",
+   "Reactome_get_participant_reference_entities",
+   "Reactome_get_pathway",
+   "Reactome_get_pathway_hierarchy",
+   "Reactome_map_uniprot_to_pathways",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "kegg_get_pathway_info",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "resolve_identifier_for_gene_or_protein",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "KEGG_get_gene_pathways",
+   "Reactome_get_participant_reference_entities",
+   "Reactome_get_pathway",
+   "Reactome_get_pathway_hierarchy",
+   "Reactome_get_pathway_reactions",
+   "Reactome_map_uniprot_to_pathways",
+   "Reactome_query_by_ids",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "kegg_get_pathway_info",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "resolve_identifier_for_gene_or_protein",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5627,
+   "outputTokens": 26,
+   "totalTokens": 18965,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2506,
+   "outputTokens": 17,
+   "totalTokens": 19931,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1734,
+   "outputTokens": 83,
+   "totalTokens": 20249,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2896,
+   "outputTokens": 68,
+   "totalTokens": 21396,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 19302,
+   "outputTokens": 35,
+   "totalTokens": 22409,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 1960,
+   "outputTokens": 94,
+   "totalTokens": 22534,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 3130,
+   "outputTokens": 45,
+   "totalTokens": 23655,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 19933,
+   "outputTokens": 36,
+   "totalTokens": 24065,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 1583,
+   "outputTokens": 121,
+   "totalTokens": 24232,
+   "cacheReadTokens": 22528
+  },
+  {
+   "inputTokens": 2325,
+   "outputTokens": 38,
+   "totalTokens": 24891,
+   "cacheReadTokens": 22528
+  },
+  {
+   "inputTokens": 17376,
+   "outputTokens": 64,
+   "totalTokens": 25632,
+   "cacheReadTokens": 8192
+  },
+  {
+   "inputTokens": 2558,
+   "outputTokens": 76,
+   "totalTokens": 26186,
+   "cacheReadTokens": 23552
+  },
+  {
+   "inputTokens": 2044,
+   "outputTokens": 100,
+   "totalTokens": 26720,
+   "cacheReadTokens": 24576
+  },
+  {
+   "inputTokens": 2998,
+   "outputTokens": 74,
+   "totalTokens": 27648,
+   "cacheReadTokens": 24576
+  },
+  {
+   "inputTokens": 23792,
+   "outputTokens": 69,
+   "totalTokens": 27957,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 2558,
+   "outputTokens": 226,
+   "totalTokens": 29408,
+   "cacheReadTokens": 26624
+  },
+  {
+   "inputTokens": 6668,
+   "outputTokens": 107,
+   "totalTokens": 34423,
+   "cacheReadTokens": 27648
+  },
+  {
+   "inputTokens": 2340,
+   "outputTokens": 40,
+   "totalTokens": 35148,
+   "cacheReadTokens": 32768
+  },
+  {
+   "inputTokens": 31333,
+   "outputTokens": 39,
+   "totalTokens": 35468,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 14044,
+   "outputTokens": 83,
+   "totalTokens": 47919,
+   "cacheReadTokens": 33792
+  },
+  {
+   "inputTokens": 44105,
+   "outputTokens": 72,
+   "totalTokens": 48273,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 13987,
+   "outputTokens": 56,
+   "totalTokens": 61147,
+   "cacheReadTokens": 47104
+  },
+  {
+   "inputTokens": 13711,
+   "outputTokens": 548,
+   "totalTokens": 73651,
+   "cacheReadTokens": 59392
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759534261,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759536179,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759538531,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "domains": [
+     "pathways_networks"
+    ],
+    "limit": 10,
+    "task": "Find curated signaling pathway membership evidence for human FZD7 in WNT signaling, including stable pathway identifiers such as KEGG or Reactome."
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"pathway_retrieval\",\"label\":{\"zh\":\"通路检索\",\"en\":\"Pathway retrieval\"},\"species\":[\"human\",\"rat\"],\"entities\":[\"FZD7\",\"WNT\",\"KEGG\"]},\"total\":10,\"debug\":{\"keywordCount\":1560,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"kegg_search_pathway\",\"nameEn\":\"Search KEGG pathway\",\"description\":\"Search KEGG pathways by keyword and return matching pathway IDs and descriptions.\",\"domains\":[\"pathways_networks\",\"metabolomics\"],\"category\":\"kegg\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"kegg_get_pathway_info\",\"nameEn\":\"Get KEGG pathway info\",\"description\":\"Retrieve detailed KEGG pathway information by pathway ID, including genes, compounds, and reactions.\",\"domains\":[\"pathways_networks\",\"metabolomics\"],\"category\":\"kegg\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PlantReactome_get_pathway\",\"nameEn\":\"Get Plant Reactome pathway details\",\"description\":\"Retrieve a Plant Reactome pathway by stable ID, including its name, species, sub-events (reactions), compartments, GO annotations, and cross-references.\",\"domains\":[\"pathways_networks\"],\"category\":\"plant_reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway_hierarchy\",\"nameEn\":\"Get Reactome pathway hierarchy\",\"description\":\"Retrieves the list of parent pathways for a pathway by Stable ID.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_query_by_ids\",\"nameEn\":\"Query Reactome records by stable IDs\",\"description\":\"Query detailed information for pathways, reactions, or other entities using a list of Reactome stable identifiers; external IDs must first be converted through mapping endpoints.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway_reactions\",\"nameEn\":\"Get Reactome pathway reactions\",\"description\":\"Queries all reactions and subpathway events contained in a pathway by Stable ID, returning their metadata and relationships.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway\",\"nameEn\":\"Get Reactome pathway\",\"description\":\"Retrieves detailed pathway information by Stable ID, including metadata, compartments, literature references, orthologous events, and related pathways.\",\"domains\":[\"pathways_networks\",\"literature_evidence\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"KEGG_get_pathway_genes\",\"nameEn\":\"Get KEGG pathway genes\",\"description\":\"Return KEGG gene IDs for all member genes of a specified KEGG pathway.\",\"domains\":[\"pathways_networks\",\"metabolomics\"],\"category\":\"kegg_ext\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ReactomeAnalysis_pathway_found_entities\",\"nameEn\":\"Get Reactome Analysis pathway found entities\",\"description\":\"For an analysis token and a specified hit pathway, list the submitted identifiers that matched that pathway and their Reactome cross-references.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome_analysis\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"KEGG_get_gene_pathways\",\"nameEn\":\"Get KEGG gene pathways\",\"description\":\"Return all KEGG pathway IDs and names in which a given KEGG gene participates, using the required organism:id format.\",\"domains\":[\"pathways_networks\",\"metabolomics\"],\"category\":\"kegg_ext\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759541698,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "KEGG_get_gene_pathways",
+     "kegg_get_pathway_info",
+     "Reactome_query_by_ids"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759543812,
+   "name": "KEGG_get_gene_pathways",
+   "args": {
+    "gene_id": "hsa:8326"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "KEGG_get_gene_pathways",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to KEGG REST API\"}"
+  },
+  {
+   "seq": 45,
+   "step": 6,
+   "time": 1797759546800,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "domains": [
+     "pathways_networks"
+    ],
+    "limit": 10,
+    "task": "Map human FZD7 UniProt O00384 to Reactome pathways and find WNT signaling pathway membership."
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"pathway_retrieval\",\"label\":{\"zh\":\"通路检索\",\"en\":\"Pathway retrieval\"},\"species\":[\"human\"],\"entities\":[\"FZD7\",\"O00384\",\"WNT\"]},\"total\":10,\"debug\":{\"keywordCount\":506,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"Reactome_map_uniprot_to_pathways\",\"nameEn\":\"Map UniProt protein to Reactome pathways\",\"description\":\"Map a UniProt protein identifier to all Reactome pathways that contain the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_map_uniprot_to_reactions\",\"nameEn\":\"Map UniProt protein to Reactome reactions\",\"description\":\"Map a UniProt protein identifier to all Reactome reactions involving the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway_hierarchy\",\"nameEn\":\"Get Reactome pathway hierarchy\",\"description\":\"Retrieves the list of parent pathways for a pathway by Stable ID.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_list_top_pathways\",\"nameEn\":\"List Reactome top-level pathways\",\"description\":\"List Reactome top-level pathways for a species, returning pathways without parent pathways along with their metadata and basic information.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_target_pathways_by_ensemblID\",\"nameEn\":\"Get Open Targets target pathways by Ensembl ID\",\"description\":\"Retrieves Reactome pathway membership for a target by Ensembl gene ID, returning pathway IDs, pathway names, and top-level Reactome terms.\",\"domains\":[\"disease_phenotype\",\"drug_target\",\"pathways_networks\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathways_low_entity\",\"nameEn\":\"Get Reactome low-level pathways for entity\",\"description\":\"Retrieves the lowest-level, most specific pathways containing a given entity by ID.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway\",\"nameEn\":\"Get Reactome pathway\",\"description\":\"Retrieves detailed pathway information by Stable ID, including metadata, compartments, literature references, orthologous events, and related pathways.\",\"domains\":[\"pathways_networks\",\"literature_evidence\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway_reactions\",\"nameEn\":\"Get Reactome pathway reactions\",\"description\":\"Queries all reactions and subpathway events contained in a pathway by Stable ID, returning their metadata and relationships.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ReactomeInteractors_get_entity_pathways\",\"nameEn\":\"Get Reactome entity pathways\",\"description\":\"Find biological pathways containing a Reactome molecular entity by stable ID, returning pathway stable IDs, names, and disease association status.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome_interactors\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PlantReactome_get_pathway_participants\",\"nameEn\":\"Get Plant Reactome pathway participants\",\"description\":\"List the gene, protein, and molecule participants of a Plant Reactome pathway or reaction, with UniProt accessions and gene names.\",\"domains\":[\"pathways_networks\"],\"category\":\"plant_reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 50,
+   "step": 7,
+   "time": 1797759549335,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "Reactome_map_uniprot_to_pathways",
+     "Reactome_get_pathway"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"Reactome_map_uniprot_to_pathways\",\"Reactome_get_pathway\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\",\"Reactome_map_uniprot_to_pathways\",\"Reactome_get_pathway\"]}"
+  },
+  {
+   "seq": 57,
+   "step": 8,
+   "time": 1797759551528,
+   "name": "Reactome_map_uniprot_to_pathways",
+   "args": {
+    "uniprot_id": "O00384"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_map_uniprot_to_pathways",
+   "status": "empty",
+   "result": "{\"status\":\"success\",\"data\":[],\"metadata\":{\"note\":\"No pathways found for UniProt:O00384\",\"source\":\"Reactome Content Service\"}}"
+  },
+  {
+   "seq": 62,
+   "step": 9,
+   "time": 1797759558614,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 5,
+    "task": "Resolve human FZD7 gene to UniProt identifier and Ensembl gene ID."
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"id_resolution\",\"label\":{\"zh\":\"标识符解析\",\"en\":\"Identifier resolution\"},\"species\":[\"human\"],\"entities\":[\"FZD7\"]},\"total\":5,\"debug\":{\"keywordCount\":1478,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"resolve_identifier_for_gene_or_protein\",\"nameEn\":\"Resolve gene or protein identifier\",\"description\":\"Detects the namespace of a gene or protein identifier and resolves equivalent IDs across MyGene, UniProt, g:Profiler, BridgeDb and Ensembl, reporting agreeing sources.\",\"domains\":[\"unclassified\"],\"category\":\"compound_identifier\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_gene_tsv_data_by_ensembl_id\",\"nameEn\":\"Get HPA gene TSV data by Ensembl ID\",\"description\":\"Retrieve detailed gene data in TSV format from the Human Protein Atlas using an Ensembl gene ID as a backward-compatibility tool.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_gene_basic_info_by_ensembl_id\",\"nameEn\":\"Get HPA gene basic information by Ensembl ID\",\"description\":\"Retrieve basic gene information and expression data from the Human Protein Atlas using an Ensembl gene ID.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_comprehensive_gene_details_by_ensembl_id\",\"nameEn\":\"Get HPA comprehensive gene details by Ensembl ID\",\"description\":\"Retrieve detailed Human Protein Atlas gene-page information by Ensembl gene ID, including image URLs, antibody data, protein expression, and tissue immunohistochemistry or subcellular immunofluorescen\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"STITCH_resolve_identifier\",\"nameEn\":\"Resolve STITCH identifier\",\"description\":\"Resolve STITCH identifier using the original ToolUniverse STITCH operation.\",\"domains\":[\"unclassified\"],\"category\":\"stitch\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 67,
+   "step": 10,
+   "time": 1797759561510,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "resolve_identifier_for_gene_or_protein"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"resolve_identifier_for_gene_or_protein\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\",\"Reactome_map_uniprot_to_pathways\",\"Reactome_get_pathway\",\"resolve_identifier_for_gene_or_protein\"]}"
+  },
+  {
+   "seq": 74,
+   "step": 11,
+   "time": 1797759564500,
+   "name": "resolve_identifier_for_gene_or_protein",
+   "args": {
+    "identifier": "FZD7",
+    "sources": [
+     "mygene",
+     "ensembl_xrefs"
+    ],
+    "tax_id": 9606
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "resolve_identifier_for_gene_or_protein",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=6700fe515513c78eb9b2c21d2be58636b7da2f660c5d5b7b032f97106b71c9c5]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 79,
+   "step": 12,
+   "time": 1797759568727,
+   "name": "Reactome_map_uniprot_to_pathways",
+   "args": {
+    "uniprot_id": "O75084"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_map_uniprot_to_pathways",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=c47c56e87840d5c58c7cd02776429a80500179ec2a5ba9ee835d75985209f286]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 81,
+   "step": 12,
+   "time": 1797759570035,
+   "name": "KEGG_get_gene_pathways",
+   "args": {
+    "gene_id": "hsa:8324"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "KEGG_get_gene_pathways",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to KEGG REST API\"}"
+  },
+  {
+   "seq": 86,
+   "step": 13,
+   "time": 1797759574462,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "domains": [
+     "pathways_networks"
+    ],
+    "limit": 8,
+    "task": "Search Reactome human WNT signaling pathways and show hierarchy for a pathway containing FZD7."
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"pathway_retrieval\",\"label\":{\"zh\":\"通路检索\",\"en\":\"Pathway retrieval\"},\"species\":[\"human\"],\"entities\":[\"WNT\",\"FZD7\"]},\"total\":8,\"debug\":{\"keywordCount\":390,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"Reactome_get_pathway_hierarchy\",\"nameEn\":\"Get Reactome pathway hierarchy\",\"description\":\"Retrieves the list of parent pathways for a pathway by Stable ID.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_events_hierarchy\",\"nameEn\":\"Get Reactome events hierarchy\",\"description\":\"Retrieves the full pathway and reaction event hierarchy for a species, returning top-level pathways with nested subpathways and reactions.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_map_uniprot_to_pathways\",\"nameEn\":\"Map UniProt protein to Reactome pathways\",\"description\":\"Map a UniProt protein identifier to all Reactome pathways that contain the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_list_top_pathways\",\"nameEn\":\"List Reactome top-level pathways\",\"description\":\"List Reactome top-level pathways for a species, returning pathways without parent pathways along with their metadata and basic information.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathways_low_entity\",\"nameEn\":\"Get Reactome low-level pathways for entity\",\"description\":\"Retrieves the lowest-level, most specific pathways containing a given entity by ID.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ReactomeInteractors_get_entity_pathways\",\"nameEn\":\"Get Reactome entity pathways\",\"description\":\"Find biological pathways containing a Reactome molecular entity by stable ID, returning pathway stable IDs, names, and disease association status.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome_interactors\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway\",\"nameEn\":\"Get Reactome pathway\",\"description\":\"Retrieves detailed pathway information by Stable ID, including metadata, compartments, literature references, orthologous events, and related pathways.\",\"domains\":[\"pathways_networks\",\"literature_evidence\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_pathway_reactions\",\"nameEn\":\"Get Reactome pathway reactions\",\"description\":\"Queries all reactions and subpathway events contained in a pathway by Stable ID, returning their metadata and relationships.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 91,
+   "step": 14,
+   "time": 1797759577333,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "Reactome_get_pathway_hierarchy"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"Reactome_get_pathway_hierarchy\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\",\"Reactome_map_uniprot_to_pathways\",\"Reactome_get_pathway\",\"resolve_identifier_for_gene_or_protein\",\"Reactome_get_pathway_hierarchy\"]}"
+  },
+  {
+   "seq": 98,
+   "step": 15,
+   "time": 1797759580359,
+   "name": "Reactome_get_pathway_hierarchy",
+   "args": {
+    "stId": "R-HSA-9673324"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_pathway_hierarchy",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=7cc247a9a59b7257ad6668924ffe238e131c10d1d0b2ebb0d3f7749852275f95]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 100,
+   "step": 15,
+   "time": 1797759581504,
+   "name": "Reactome_get_pathway_hierarchy",
+   "args": {
+    "stId": "R-HSA-373080"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_pathway_hierarchy",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=c290929edde621aaefae2271f8a9d291a93c560bfd72bb0cf3e3f9100d2fb32c]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 105,
+   "step": 16,
+   "time": 1797759586944,
+   "name": "Reactome_get_pathway",
+   "args": {
+    "stId": "R-HSA-195721"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_pathway",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=5114b2aa69e51c122dfc34ff617bc1f9be1ab8666cdfacebe052d3609c2e9fbb]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 107,
+   "step": 16,
+   "time": 1797759590157,
+   "name": "Reactome_get_pathway",
+   "args": {
+    "stId": "R-HSA-9673324"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_pathway",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to request Reactome Content Service: HTTPSConnectionPool(host='reactome.org', port=443): Max retries exceeded with url: /ContentService/data/query/R-HSA-9673324 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))) (3 attempts over 2.6s)\"}"
+  },
+  {
+   "seq": 112,
+   "step": 17,
+   "time": 1797759595662,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "domains": [
+     "pathways_networks"
+    ],
+    "limit": 6,
+    "task": "List protein participants of Reactome human Signaling by WNT R-HSA-195721 to verify FZD7 membership."
+   },
+   "entry": true,
+   "discover": true,
+   "count": 6,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"pathway_retrieval\",\"label\":{\"zh\":\"通路检索\",\"en\":\"Pathway retrieval\"},\"species\":[\"human\"],\"entities\":[\"WNT\",\"HSA\",\"FZD7\"]},\"total\":6,\"debug\":{\"keywordCount\":1044,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"Reactome_get_participants\",\"nameEn\":\"Get Reactome participants\",\"description\":\"Retrieves all physical entity participants of a reaction or event by Stable ID, including proteins, complexes, small molecules, and their reference entities.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PlantReactome_get_pathway_participants\",\"nameEn\":\"Get Plant Reactome pathway participants\",\"description\":\"List the gene, protein, and molecule participants of a Plant Reactome pathway or reaction, with UniProt accessions and gene names.\",\"domains\":[\"pathways_networks\"],\"category\":\"plant_reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_list_species\",\"nameEn\":\"List Reactome species\",\"description\":\"Lists all species available in the Reactome database.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_query_by_ids\",\"nameEn\":\"Query Reactome records by stable IDs\",\"description\":\"Query detailed information for pathways, reactions, or other entities using a list of Reactome stable identifiers; external IDs must first be converted through mapping endpoints.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_get_participant_reference_entities\",\"nameEn\":\"Get Reactome participant reference entities\",\"description\":\"Retrieves reference entities for participants of a reaction or event by Stable ID, including UniProt proteins, ChEBI chemicals, database identifiers, and names.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_map_uniprot_to_pathways\",\"nameEn\":\"Map UniProt protein to Reactome pathways\",\"description\":\"Map a UniProt protein identifier to all Reactome pathways that contain the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 117,
+   "step": 18,
+   "time": 1797759598109,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "Reactome_get_participant_reference_entities"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"Reactome_get_participant_reference_entities\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\",\"Reactome_map_uniprot_to_pathways\",\"Reactome_get_pathway\",\"resolve_identifier_for_gene_or_protein\",\"Reactome_get_pathway_hierarchy\",\"Reactome_get_participant_reference_entities\"]}"
+  },
+  {
+   "seq": 124,
+   "step": 19,
+   "time": 1797759600484,
+   "name": "Reactome_get_participant_reference_entities",
+   "args": {
+    "stId": "R-HSA-195721"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_participant_reference_entities",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=e79822a05acbda32aa181902e0d05cbb98d9279483c84189b12896eb5a67737e]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 129,
+   "step": 20,
+   "time": 1797759606318,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "Reactome_get_pathway_reactions"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"Reactome_get_pathway_reactions\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"KEGG_get_gene_pathways\",\"kegg_get_pathway_info\",\"Reactome_query_by_ids\",\"Reactome_map_uniprot_to_pathways\",\"Reactome_get_pathway\",\"resolve_identifier_for_gene_or_protein\",\"Reactome_get_pathway_hierarchy\",\"Reactome_get_participant_reference_entities\",\"Reactome_get_pathway_reactions\"]}"
+  },
+  {
+   "seq": 136,
+   "step": 21,
+   "time": 1797759610224,
+   "name": "Reactome_get_pathway_reactions",
+   "args": {
+    "stId": "R-HSA-195721"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_pathway_reactions",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=35f58d2985249b912d2047c73fc8dbf1ddf83b154e18551c2675068493a907b9]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 141,
+   "step": 22,
+   "time": 1797759614734,
+   "name": "Reactome_get_participant_reference_entities",
+   "args": {
+    "stId": "R-HSA-3858491"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_get_participant_reference_entities",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=e6a932fa2722247a4a5a60fd8268c78e616f8ea92a230f8828ff047d6067ed08]",
+   "_releaseSanitization": {
+    "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "af090b902fe1afc822a2ad5281ccf2f62fdddabe52e55bc46bd9448501fd2ebe"
+}

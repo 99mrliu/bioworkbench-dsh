@@ -1,0 +1,63 @@
+{
+ "metrics": {
+  "id": "B24",
+  "session": "session-4d396bbe-0dce-4821-be24-e9db3b4cae1c",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 3,
+  "candidates": 19,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 2015,
+  "seconds": 22.542,
+  "inputTokens": 44549,
+  "outputTokens": 720,
+  "totalTokens": 158933,
+  "cacheReadTokens": 113664
+ },
+ "anchor_sequences": {
+  "UMAP": [
+   47,
+   49
+  ],
+  "10.1038/nbt.4314": [
+   47,
+   49
+  ],
+  "30531897": [
+   47,
+   49
+  ],
+  "Newell": [
+   47,
+   49
+  ]
+ },
+ "reason": "核对期刊限定与 UMAP 论文记录。",
+ "execution": [
+  {
+   "seq": 47,
+   "actual": "openalex_get_work_by_doi",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 49,
+   "actual": "SemanticScholar_get_paper",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

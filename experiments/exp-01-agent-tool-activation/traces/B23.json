@@ -1,0 +1,519 @@
+{
+ "session": "session-a6cb7f8b-b81d-4578-96d2-8246554dda59",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBData_get_entry",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_citation_info_by_pdb_id",
+   "get_goal",
+   "get_protein_metadata_by_pdb_id",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "pdbe_get_entry_publications",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBData_get_entry",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_citation_info_by_pdb_id",
+   "get_goal",
+   "get_polymer_entity_annotations",
+   "get_protein_metadata_by_pdb_id",
+   "get_uniprot_accession_by_entity_id",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "pdbe_get_entry_publications",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBData_get_entry",
+   "UniProt_get_recommended_name_by_accession",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_citation_info_by_pdb_id",
+   "get_goal",
+   "get_polymer_entity_annotations",
+   "get_protein_metadata_by_pdb_id",
+   "get_uniprot_accession_by_entity_id",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "pdbe_get_entry_publications",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 6650,
+   "outputTokens": 26,
+   "totalTokens": 18964,
+   "cacheReadTokens": 12288
+  },
+  {
+   "inputTokens": 2505,
+   "outputTokens": 17,
+   "totalTokens": 19930,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1733,
+   "outputTokens": 57,
+   "totalTokens": 20222,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2945,
+   "outputTokens": 65,
+   "totalTokens": 21442,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 18066,
+   "outputTokens": 121,
+   "totalTokens": 22283,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 3146,
+   "outputTokens": 165,
+   "totalTokens": 23791,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 1848,
+   "outputTokens": 66,
+   "totalTokens": 24442,
+   "cacheReadTokens": 22528
+  },
+  {
+   "inputTokens": 17597,
+   "outputTokens": 68,
+   "totalTokens": 24833,
+   "cacheReadTokens": 7168
+  },
+  {
+   "inputTokens": 1743,
+   "outputTokens": 65,
+   "totalTokens": 25360,
+   "cacheReadTokens": 23552
+  },
+  {
+   "inputTokens": 2354,
+   "outputTokens": 40,
+   "totalTokens": 25946,
+   "cacheReadTokens": 23552
+  },
+  {
+   "inputTokens": 22068,
+   "outputTokens": 36,
+   "totalTokens": 26200,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 1646,
+   "outputTokens": 275,
+   "totalTokens": 26497,
+   "cacheReadTokens": 24576
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759570303,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759573162,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759575568,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Find PDB entry 1AKE primary citation PMID, publication title, and protein name",
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[],\"entities\":[\"1AKE\",\"PDB\",\"PMID\"]},\"total\":10,\"debug\":{\"keywordCount\":1432,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"get_structure_title_by_pdb_id\",\"nameEn\":\"Get structure title by PDB ID\",\"description\":\"Returns the title of the structure entry for a given PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_citation_info_by_pdb_id\",\"nameEn\":\"Get citation info by PDB ID\",\"description\":\"Retrieves citation information such as authors, journal, and year for a given PDB structure ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"BMRB_get_entry_citation\",\"nameEn\":\"Get BMRB entry citation\",\"description\":\"Return citation information for a BMRB NMR entry in BibTeX format, including authors, title, journal, DOI, and year.\",\"domains\":[\"proteomics\",\"metabolomics\",\"literature_evidence\"],\"category\":\"bmrb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"pdbe_get_entry_related_publications\",\"nameEn\":\"Get PDBe entry related publications\",\"description\":\"Retrieves publications related to a PDB entry that appear without citation, including PubMed IDs, titles, journals, authors and citation counts, complementing entry publications.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"pdbe_api\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_protein_metadata_by_pdb_id\",\"nameEn\":\"Get RCSB PDB protein metadata by PDB ID\",\"description\":\"Retrieves basic protein structure metadata for a PDB ID, including structure title, experimental method, resolution, and initial release date.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubMed_lookup_article_by_citation\",\"nameEn\":\"Look up PubMed article by citation\",\"description\":\"Resolve citation details such as journal, year, volume, first page, and first-author surname with initials to a PubMed PMID using NCBI ECitMatch, returning found, ambiguous, or not_found status.\",\"domains\":[\"literature_evidence\"],\"category\":\"pubmed_utils\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBGraphQL_get_structure_summary\",\"nameEn\":\"Get RCSB PDB structure summary\",\"description\":\"Retrieve comprehensive structure summaries for one or more PDB entries via the RCSB PDB Data API (GraphQL), including title, resolution, molecular weight, experimental method, deposition and release d\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_graphql\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBData_get_entry\",\"nameEn\":\"Get RCSB PDB entry\",\"description\":\"Retrieve comprehensive structure metadata for a PDB entry from the RCSB Data API, including experimental method, resolution, deposition and release dates, polymer and nonpolymer entity counts, molecul\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_data\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_protein_classification_by_pdb_id\",\"nameEn\":\"Get RCSB PDB protein classification by PDB ID\",\"description\":\"Returns the classification of a protein structure, such as transferase or oxidoreductase, for a given PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"pdbe_get_entry_publications\",\"nameEn\":\"Get PDBe entry publications\",\"description\":\"Retrieves publication information associated with a PDB entry, including authors, journal, DOI and citation details.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"pdbe_api\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759578662,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "get_citation_info_by_pdb_id",
+     "get_protein_metadata_by_pdb_id",
+     "RCSBData_get_entry",
+     "pdbe_get_entry_publications"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"get_citation_info_by_pdb_id\",\"get_protein_metadata_by_pdb_id\",\"RCSBData_get_entry\",\"pdbe_get_entry_publications\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"get_citation_info_by_pdb_id\",\"get_protein_metadata_by_pdb_id\",\"RCSBData_get_entry\",\"pdbe_get_entry_publications\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759582154,
+   "name": "get_citation_info_by_pdb_id",
+   "args": {
+    "pdb_id": "1AKE"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_citation_info_by_pdb_id",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Unexpected error: \",\"error_details\":{\"type\":\"ToolServerError\",\"message\":\"Unexpected error: \",\"retriable\":true,\"next_steps\":[\"Retry the request\",\"Check service status\",\"Report issue if persistent\"],\"details\":{}}}"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759598588,
+   "name": "get_protein_metadata_by_pdb_id",
+   "args": {
+    "pdb_id": "1AKE"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_protein_metadata_by_pdb_id",
+   "status": "returned",
+   "result": "{\"data\":{\"entries\":[{\"rcsb_id\":\"1AKE\",\"struct\":{\"title\":\"STRUCTURE OF THE COMPLEX BETWEEN ADENYLATE KINASE FROM ESCHERICHIA COLI AND THE INHIBITOR AP5A REFINED AT 1.9 ANGSTROMS RESOLUTION: A MODEL FOR A CATALYTIC TRANSITION STATE\"},\"exptl\":[{\"method\":\"X-RAY DIFFRACTION\"}],\"rcsb_entry_info\":{\"resolution_combined\":[2]},\"rcsb_accession_info\":{\"initial_release_date\":\"1994-01-31T00:00:00Z\"}}]}}"
+  },
+  {
+   "seq": 44,
+   "step": 5,
+   "time": 1797759599335,
+   "name": "pdbe_get_entry_publications",
+   "args": {
+    "pdb_id": "1AKE"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "pdbe_get_entry_publications",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=7289b36cbcf5e0939a068212602b97518732bbaf1cf67c7748ebb945e43bfa13]",
+   "_releaseSanitization": {
+    "originalSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 46,
+   "step": 5,
+   "time": 1797759600719,
+   "name": "RCSBData_get_entry",
+   "args": {
+    "pdb_id": "1AKE"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBData_get_entry",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=8bb15f82226d428d03041c13ed34e623f863c9499c53ca0a91d3b629b26548e0]",
+   "_releaseSanitization": {
+    "originalSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 51,
+   "step": 6,
+   "time": 1797759605487,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Get PDB 1AKE polymer entity protein name UniProt accession gene name",
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[],\"entities\":[\"1AKE\",\"PDB\"]},\"total\":5,\"debug\":{\"keywordCount\":1698,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"get_uniprot_accession_by_entity_id\",\"nameEn\":\"Get UniProt accession by entity ID\",\"description\":\"Returns UniProt accession numbers associated with a specific polymer entity.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_ids_by_pdb_id\",\"nameEn\":\"Get RCSB PDB polymer entity IDs by PDB ID\",\"description\":\"Lists the polymer entity IDs for a given PDB ID, enabling follow-up queries on individual polymer entities.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_type_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer entity type by entity ID\",\"description\":\"Returns the polymer entity type, such as protein or DNA, for a given polymer entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_annotations\",\"nameEn\":\"Get polymer entity annotations\",\"description\":\"Retrieve functional annotations for a polymer entity by entity ID, including Pfam domains, GO terms, and associated UniProt accession IDs.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_molecular_weight_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer molecular weight by entity ID\",\"description\":\"Retrieves the molecular weight of a polymer entity from its entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 56,
+   "step": 7,
+   "time": 1797759609323,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "get_polymer_entity_annotations",
+     "get_uniprot_accession_by_entity_id"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"get_polymer_entity_annotations\",\"get_uniprot_accession_by_entity_id\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"get_citation_info_by_pdb_id\",\"get_protein_metadata_by_pdb_id\",\"RCSBData_get_entry\",\"pdbe_get_entry_publications\",\"get_polymer_entity_annotations\",\"get_uniprot_accession_by_entity_id\"]}"
+  },
+  {
+   "seq": 63,
+   "step": 8,
+   "time": 1797759612268,
+   "name": "get_polymer_entity_annotations",
+   "args": {
+    "entity_id": "1AKE_1"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_polymer_entity_annotations",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=808ebe0b621c26dc3745dd78719cb3544f749998500464ccb01dee206242de2b]",
+   "_releaseSanitization": {
+    "originalSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 65,
+   "step": 8,
+   "time": 1797759613158,
+   "name": "get_uniprot_accession_by_entity_id",
+   "args": {
+    "entity_id": "1AKE_1"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_uniprot_accession_by_entity_id",
+   "status": "returned",
+   "result": "{\"data\":{\"polymer_entities\":[{\"rcsb_id\":\"1AKE_1\",\"rcsb_polymer_entity_container_identifiers\":{\"uniprot_ids\":[\"P69441\"]}}]}}"
+  },
+  {
+   "seq": 70,
+   "step": 9,
+   "time": 1797759616605,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve UniProt P69441 entry protein name gene organism",
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"general\",\"label\":{\"zh\":\"通用\",\"en\":\"General\"},\"species\":[],\"entities\":[\"P69441\"]},\"total\":5,\"debug\":{\"keywordCount\":2062,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"UniProt_get_entry_by_accession\",\"nameEn\":\"Get UniProt protein entry by accession\",\"description\":\"Get UniProt protein entry by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_organism_by_accession\",\"nameEn\":\"Get UniProt organism by accession\",\"description\":\"Get UniProt organism by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_uniparc_entry\",\"nameEn\":\"Get UniProt uniparc entry\",\"description\":\"Get UniProt uniparc entry using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_function_by_accession\",\"nameEn\":\"Get UniProt protein function annotation by accession\",\"description\":\"Get UniProt protein function annotation by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_recommended_name_by_accession\",\"nameEn\":\"Get UniProt recommended name by accession\",\"description\":\"Get UniProt recommended name by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 75,
+   "step": 10,
+   "time": 1797759618907,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "UniProt_get_recommended_name_by_accession"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"UniProt_get_recommended_name_by_accession\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"get_citation_info_by_pdb_id\",\"get_protein_metadata_by_pdb_id\",\"RCSBData_get_entry\",\"pdbe_get_entry_publications\",\"get_polymer_entity_annotations\",\"get_uniprot_accession_by_entity_id\",\"UniProt_get_recommended_name_by_accession\"]}"
+  },
+  {
+   "seq": 82,
+   "step": 11,
+   "time": 1797759621488,
+   "name": "UniProt_get_recommended_name_by_accession",
+   "args": {
+    "accession": "P69441"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_recommended_name_by_accession",
+   "status": "returned",
+   "result": "{\"result\":\"Adenylate kinase\"}"
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "1663aa7560f61c9f5cdcd8e707b0624bfa54d2cd261b0ba412c2e30236c38622"
+}

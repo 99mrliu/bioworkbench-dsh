@@ -1,0 +1,264 @@
+{
+ "session": "session-683cce7a-e887-4d0d-b484-773a0c202310",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21473,
+   "outputTokens": 53,
+   "totalTokens": 36886,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9390,
+   "outputTokens": 133,
+   "totalTokens": 44339,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 4092,
+   "outputTokens": 168,
+   "totalTokens": 47268,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 4394,
+   "outputTokens": 102,
+   "totalTokens": 49552,
+   "cacheReadTokens": 45056
+  },
+  {
+   "inputTokens": 2930,
+   "outputTokens": 57,
+   "totalTokens": 51115,
+   "cacheReadTokens": 48128
+  },
+  {
+   "inputTokens": 2224,
+   "outputTokens": 215,
+   "totalTokens": 51591,
+   "cacheReadTokens": 49152
+  },
+  {
+   "inputTokens": 9981,
+   "outputTokens": 237,
+   "totalTokens": 60394,
+   "cacheReadTokens": 50176
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759414467,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759417843,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "sitagliptin drug database ID direct target gene mechanism of action ChEMBL DrugBank DPP4 inhibitor",
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"ChEMBL_get_drug_mechanisms\", \"description\": \"Get mechanisms of action for a drug by ChEMBL drug ID or drug name. Accepts drug_chembl_id (e.g., 'CHEMBL1201581') or drug_name (e.g., 'trastuzumab') — drug_name triggers automatic ChEMBL ID lookup.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results (default: 20, max: 1000)\", \"default\": 20, \"maximum\": 1000, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Offset for pagination (default: 0)\", \"default\": 0, \"required\": false}, \"drug_chembl_id\": {\"type\": \"string\", \"description\": \"ChEMBL drug/molecule ID (e.g., \\\"CHEMBL1201580\\\" for adalimumab, \\\"CHEMBL4535757\\\" for sotorasib).\", \"required\": false}, \"drug_name\": {\"type\": \"string\", \"description\": \"Drug name for automatic ChEMBL ID lookup (e.g., \\\"trastuzumab\\\", \\\"lapatinib\\\", \\\"aspirin\\\"). Case-insensitive. Triggers internal ChEMBL molecule search — use drug_chembl_id if you already know the ID.\", \"required\": false}, \"molecule_chembl_id\": {\"type\": \"string\", \"description\": \"Alias for drug_chembl_id. ChEMBL molecule ID (e.g., \\\"CHEMBL25\\\" for aspirin).\", \"required\": false}, \"chembl_id\": {\"type\": \"string\", \"description\": \"Alias for drug_chembl_id. ChEMBL ID (e.g., \\\"CHEMBL3301622\\\").\", \"required\": false}}, \"required\": []}}, {\"name\": \"drugbank_get_phar_by_drug_name_or_drug_id\", \"description\": \"Get drug pharmacodynamics, mechanism of action, and pharmacokinetics by drug name or Drugbank ID.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Drug name or Drugbank ID to search for\", \"minLength\": 1, \"required\": true}, \"case_sensitive\": {\"type\": \"boolean\", \"description\": \"Select True to perform a case-sensitive search\", \"default\": false, \"required\": false}, \"exact_match\": {\"type\": \"boolean\", \"description\": \"Select True to require an exact match\", \"default\": false, \"required\": false}, \"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results to return\", \"default\": 10, \"minimum\": 1, \"maximum\": 100, \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"ChEMBL_search_mechanisms\", \"description\": \"Search mechanisms of action by drug or mechanism type. To find mechanisms for a target, use ChEMBL_search_activities with target_chembl_id to find drugs acting on it, then pass each drug_chembl_id here (the /mechanism.json endpoint does not support filtering by target). To find drug IDs, use ChEMBL_search_drugs or ChEMBL_search_molecules.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"drug_chembl_id\": {\"type\": \"string\", \"description\": \"Filter by drug ChEMBL ID\", \"required\": false}, \"target_chembl_id\": {\"type\": \"string\", \"description\": \"NOT SUPPORTED: the /mechanism.json endpoint ignores target-based filters, so passing this always returns an error. Use ChEMBL_search_activities with target_chembl_id to find drugs for a target, then query this tool by drug_chembl_id instead.\", \"required\": false}, \"mechanism_of_action__contains\": {\"type\": \"string\", \"description\": \"Filter by mechanism description (contains)\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results (default: 20, max: 1000)\", \"default\": 20, \"maximum\": 1000, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Offset for pagination (default: 0)\", \"default\": 0, \"required\": false}}, \"required\": []}}, {\"name\": \"OpenTargets_get_known_drugs_by_drug_chemblId\", \"description\": \"Get a drug's known clinical information for the specified ChEMBL ID: its approved/investigational indications (diseases, each with the maximum clinical phase reached), its mechanisms of action (with the molecular targets acted on), and any drug safety warnings.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"chemblId\": {\"type\": \"string\", \"description\": \"The ChEMBL ID of the drug.\", \"required\": true}}, \"required\": [\"chemblId\"]}}, {\"name\": \"drugbank_get_drug_desc_pharmacology_by_moa\", \"description\": \"Get drug name, ID, description, pharmacodynamics, mechanism of action, and pharmacokinetics by drug mechanism of action.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Query string to search for in mechanism of action descriptions\", \"minLength\": 1, \"required\": true}, \"case_sensitive\": {\"type\": \"boolean\", \"description\": \"Select True to perform a case-sensitive search\", \"default\": false, \"required\": false}, \"exact_match\": {\"type\": \"boolean\", \"description\": \"Select True to require an exact match\", \"default\": false, \"required\": false}, \"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results to return\", \"default\": 10, \"minimum\": 1, \"maximum\": 100, \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"DrugCentral_get_targets\", \"description\": \"Get drug target information from DrugCentral for a specific drug by its InChIKey or ChEMBL ID. Returns bioactivity data including target protein names, target classes (Enzyme, Kinase, Transporter, GPCR, etc.), organisms, action types (INHIBITOR, AGONIST, etc.), potency measurements, mechanism of action (MoA) flags, UniProt protein IDs, and gene symbols. IMPORTANT - POTENCY UNITS: DrugCentral reports potency on the p-scale, i.e. 'activity_value' is the -log10 of the molar potency (the pChEMBL convention), NOT a concentration in nM or uM. So an entry reading activity_type 'IC50' with activity_value '4.01' means pIC50 = 4.01, i.e. an IC50 of 10^-4.01 M = ~96800 nM (96.8 uM) - weak, not sub-micromolar. Higher activity_value means more potent. For convenience each target also carries 'activity_type_reported' (the p-scale name, e.g. 'pIC50'), 'activity_value_scale' (a plain-language note on the scale), and 'activity_value_nM' (the same potency converted to nanomolar, or null when upstream reports no numeric value). DrugCentral data accessed via MyChem.info. Example: 'XZWYZXLIPXDOLR-UHFFFAOYSA-N' returns metformin targets (AMPK, Complex I, OCT1/2/3, DPP4).\", \"parameter\": {\"type\": \"object\", \"properties\": {\"chem_id\": {\"type\": \"string\", \"description\": \"Drug identifier. InChIKey recommended (e.g., 'XZWYZXLIPXDOLR-UHFFFAOYSA-N' for metformin, 'KTUFNOKKBVMGRW-UHFFFAOYSA-N' for imatinib). Also accepts ChEMBL ID (e.g., 'CHEMBL1431').\", \"required\": true}}, \"required\": [\"chem_id\"]}}, {\"name\": \"OpenTargets_get_asso_drug_by_targ_ense\", \"description\": \"Get known drugs and information (e.g. id, name, MoA) associated with a specific target ensemblID, including clinical trial phase and mechanism of action of the drugs.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"ensemblId\": {\"type\": \"string\", \"description\": \"The Ensembl ID of the target.\", \"required\": true}}, \"required\": [\"ensemblId\"]}}, {\"name\": \"gather_drug_profile\", \"description\": \"Gather a drug's identity, structure, mechanism of action, approved indications and safety from ChEMBL, PubChem, OpenTargets and RxNorm in a single call. Accepts a drug name ('aspirin', 'Tylenol') or a ChEMBL id ('CHEMBL25'), resolves it once to a ChEMBL id, PubChem CID and RxCUI, then returns the sections together. Cross-checks the two structure sources on InChIKey to catch a name that resolved to two different molecules, and ChEMBL's boxed-warning flag against OpenTargets' warning rows. Use when you want a rounded picture of a drug; use ChEMBL_get_molecule, OpenTargets_get_drug_indications_by_chemblId or FDA_get_warnings_by_drug_name directly when you already have the identifier and want one authority.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"drug\": {\"type\": \"string\", \"description\": \"Drug name or ChEMBL id, e.g. 'aspirin', 'metformin', 'Tylenol', 'CHEMBL25'.\", \"required\": true}, \"sections\": {\"type\": [\"array\", \"null\"], \"items\": {\"type\": \"string\", \"enum\": [\"identity\", \"structure\", \"mechanism\", \"indications\", \"safety\"]}, \"description\": \"Limit which sections are assembled. Omit for all five; an empty list is an error. Only the upstream calls a requested section needs are made: 'mechanism' alone costs four calls against nine for the full profile. 'indications' costs two, one for the approved uses and one for the count of everything investigated. The three identifier lookups always run, because query.chembl_id, query.pubchem_cid and query.rxcui are always returned.\", \"required\": false}}, \"required\": [\"drug\"]}}, {\"name\": \"DGIdb_get_drug_gene_interactions\", \"description\": \"Get drug-gene interactions for a list of genes from DGIdb. Each interaction returns the targeting drug (name, concept ID, approval status), its interaction types with directionality (INHIBITORY/ACTIVATING), DGIdb's interactionScore (the relevance/confidence value it ranks interactions by), interaction attributes (mechanism of action, direct vs indirect, endogenous drug), supporting publication PMIDs, and evidence sources. Gene symbols DGIdb does not recognize are omitted from the results and named in metadata.unmatched_genes, so a missing gene is distinguishable from a gene with no interactions.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"genes\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}, \"description\": \"List of gene symbols (e.g., ['EGFR', 'BRAF']). Also accepts a single gene as string. Aliases: gene_name, gene.\", \"required\": false}, \"gene_name\": {\"type\": \"string\", \"description\": \"Alias for genes. Single gene symbol (e.g., 'EGFR').\", \"required\": false}, \"gene\": {\"type\": \"string\", \"description\": \"Alias for genes. Single gene symbol (e.g., 'EGFR').\", \"required\": false}, \"interaction_sources\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}, \"description\": \"Optional filter by data sources (e.g., ['DrugBank', 'ChEMBL']).\", \"required\": false}, \"interaction_types\": {\"type\": [\"array\", \"string\"], \"items\": {\"type\": \"string\"}, \"description\": \"Optional filter by interaction types (e.g., ['inhibitor', 'antagonist']).\", \"required\": false}}, \"required\": []}}, {\"name\": \"OpenTargets_get_asso_targ_by_drug_chem\", \"description\": \"Retrieve the list of targets linked to a specific drug chemblId based on its mechanism of action.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"chemblId\": {\"type\": \"string\", \"description\": \"The ChEMBL ID of the drug.\", \"required\": true}}, \"required\": [\"chemblId\"]}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759420438,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "ChEMBL_get_drug_mechanisms",
+    "arguments": {
+     "drug_name": "sitagliptin",
+     "limit": 20
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_drug_mechanisms",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=7f05d70d45a58a4f395a28ac5ff1aac1c800de4db040eb82a99adae7a1bf1594]",
+   "_releaseSanitization": {
+    "originalSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 30,
+   "step": 3,
+   "time": 1797759424460,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "drugbank_get_phar_by_drug_name_or_drug_id",
+    "arguments": {
+     "query": "sitagliptin",
+     "exact_match": true,
+     "limit": 5
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "drugbank_get_phar_by_drug_name_or_drug_id",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=dc3bf9b7a7be4ee56d569cabcef3e84fdaa2e22668236b3295e6a92fb53bb072]",
+   "_releaseSanitization": {
+    "originalSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 35,
+   "step": 4,
+   "time": 1797759443855,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "limit": 5,
+    "query": "ChEMBL get target by target chembl ID gene symbol DPP4 CHEMBL284"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"ChEMBL_get_target_assays\", \"description\": \"Get all assays associated with a target by ChEMBL target ID. To find a target ID, use ChEMBL_search_targets with a target name or gene symbol.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"target_chembl_id__exact\": {\"type\": \"string\", \"description\": \"ChEMBL target ID (e.g., 'CHEMBL2074'). To find a target ID, use ChEMBL_search_targets with a target name or gene symbol.\", \"required\": true}, \"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results (default: 20, max: 1000)\", \"default\": 20, \"maximum\": 1000, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Offset for pagination (default: 0)\", \"default\": 0, \"required\": false}, \"fields\": {\"type\": \"array\", \"items\": {\"type\": \"string\"}, \"description\": \"Optional list of assay fields to include in each returned assay object (projection). Mapped to ChEMBL's `only` query parameter (comma-separated).\", \"required\": false}}, \"required\": [\"target_chembl_id__exact\"]}}, {\"name\": \"ChEMBL_get_target\", \"description\": \"Get detailed information about a target (protein, gene, etc.) by its ChEMBL target ID. To find a target ID, use ChEMBL_search_targets with a target name or gene symbol.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"target_chembl_id\": {\"type\": \"string\", \"description\": \"ChEMBL target ID (e.g., 'CHEMBL2074'). To find a target ID, use ChEMBL_search_targets with a target name or gene symbol.\", \"required\": true}, \"format\": {\"type\": \"string\", \"description\": \"Response format (json, xml or yaml; default json)\", \"enum\": [\"json\", \"xml\", \"yaml\"], \"default\": \"json\", \"required\": false}}, \"required\": [\"target_chembl_id\"]}}, {\"name\": \"ChEMBL_get_target_activities\", \"description\": \"Get all activity data for a target by ChEMBL target ID. Returns bioactivity measurements (IC50, Ki, etc.) for molecules tested against this target. Note: activity values may be in different units (nM or uM) depending on the assay — check the 'standard_units' field in each result. To find a target ID, use ChEMBL_search_targets with a target name or gene symbol.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"target_chembl_id__exact\": {\"type\": \"string\", \"description\": \"ChEMBL target ID (e.g., 'CHEMBL2074'). To find a target ID, use ChEMBL_search_targets with a target name or gene symbol.\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results (default: 20, max: 1000)\", \"default\": 20, \"maximum\": 1000, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Offset for pagination (default: 0)\", \"default\": 0, \"required\": false}, \"target_chembl_id\": {\"type\": \"string\", \"description\": \"Alias for target_chembl_id__exact. ChEMBL target ID (e.g., CHEMBL213).\", \"required\": false}}, \"oneOf\": [{\"required\": [\"target_chembl_id__exact\"]}, {\"required\": [\"target_chembl_id\"]}]}}, {\"name\": \"ChEMBL_get_molecule_targets\", \"description\": \"Get all unique targets associated with a molecule by ChEMBL ID. Returns targets that have activity data for the specified molecule (deduplicated from activity records).\", \"parameter\": {\"type\": \"object\", \"properties\": {\"molecule_chembl_id__exact\": {\"type\": \"string\", \"description\": \"ChEMBL molecule ID (e.g., 'CHEMBL25' for aspirin). To find a molecule ID, use ChEMBL_search_molecules. Alias: molecule_chembl_id.\", \"required\": false}, \"molecule_chembl_id\": {\"type\": \"string\", \"description\": \"Alias for molecule_chembl_id__exact. ChEMBL molecule ID.\", \"required\": false}, \"chembl_id\": {\"type\": \"string\", \"description\": \"Alias for molecule_chembl_id__exact. Accepts the same name ChEMBL_get_molecule uses, so an ID can be carried straight from that call into this one.\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"default\": 500, \"maximum\": 1000, \"description\": \"Maximum number of activity records to fetch for target deduplication (default 500).\", \"required\": false}}, \"required\": []}}, {\"name\": \"ChEMBL_search_targets\", \"description\": \"Search targets by name, organism, target type, or other criteria. Use this tool to find target ChEMBL IDs needed for other tools.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"target_chembl_id\": {\"type\": \"string\", \"description\": \"Filter by target ChEMBL ID\", \"required\": false}, \"pref_name__contains\": {\"type\": \"string\", \"description\": \"Filter by target name (contains)\", \"required\": false}, \"organism\": {\"type\": \"string\", \"description\": \"Filter by organism (e.g., 'Homo sapiens')\", \"required\": false}, \"target_type\": {\"type\": \"string\", \"description\": \"Filter by target type (e.g., 'SINGLE PROTEIN', 'PROTEIN COMPLEX')\", \"required\": false}, \"fields\": {\"type\": \"array\", \"uniqueItems\": true, \"items\": {\"type\": \"string\", \"enum\": [\"target_chembl_id\", \"pref_name\", \"organism\", \"target_type\", \"target_components\"]}, \"description\": \"Optional list of ChEMBL target fields to include in each returned target object (projection). ToolUniverse maps this to ChEMBL's `only` query parameter (comma-separated). Supported fields: target_chembl_id, pref_name, organism, target_type, target_components.\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"description\": \"Maximum number of results (default: 20, max: 1000)\", \"default\": 20, \"maximum\": 1000, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Offset for pagination (default: 0)\", \"default\": 0, \"required\": false}}, \"required\": []}}]"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759446788,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "target_chembl_id": "CHEMBL284"
+    },
+    "tool_name": "ChEMBL_get_target"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_target",
+   "status": "error",
+   "result": "[release-removed: third-party response payload omitted; sha256=c1e0b3c263368974bd571f936a63cb7969754777d504120a5498ebd4ab377a2f]",
+   "_releaseSanitization": {
+    "originalSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 45,
+   "step": 6,
+   "time": 1797759453256,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "chem_id": "CHEMBL1422"
+    },
+    "tool_name": "DrugCentral_get_targets"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "DrugCentral_get_targets",
+   "status": "error",
+   "result": "{\"status\": \"error\", \"error\": \"Failed to connect to MyChem.info API\"}"
+  },
+  {
+   "seq": 47,
+   "step": 6,
+   "time": 1797759453761,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "target_chembl_id": "CHEMBL284",
+     "organism": "Homo sapiens",
+     "fields": [
+      "target_chembl_id",
+      "pref_name",
+      "organism",
+      "target_type",
+      "target_components"
+     ]
+    },
+    "tool_name": "ChEMBL_search_targets"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_search_targets",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=35d8fd918cfd518536000029f31c64a8a8dd294c2263b076cc4ce8ea20233c02]",
+   "_releaseSanitization": {
+    "originalSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "0e86af1949bb650d18bc05ae44e2878eb2a487ac3d34c3e7c8da77b503f8b404"
+}

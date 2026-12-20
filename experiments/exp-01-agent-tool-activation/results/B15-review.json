@@ -1,0 +1,68 @@
+{
+ "metrics": {
+  "id": "B15",
+  "session": "session-7cf78da4-9e12-4f8e-95aa-fa432d675542",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": false,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 5,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 4,
+  "ok": 0,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 1575,
+  "seconds": 23.569,
+  "inputTokens": 36405,
+  "outputTokens": 700,
+  "totalTokens": 168177,
+  "cacheReadTokens": 131072
+ },
+ "anchor_sequences": {
+  "702": [
+   54
+  ],
+  "8254": [
+   54
+  ],
+  "C2H6O": [
+   54
+  ]
+ },
+ "reason": "702 与 8254 都为 C2H6O，连接方式不同。B 由通用工具补证。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "PubChem_get_CID_by_SMILES",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "PubChem_get_CID_by_SMILES",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 47,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 49,
+   "actual": "PubChem_get_compound_properties_by_CID",
+   "label": "连接",
+   "relevant": true
+  }
+ ]
+}

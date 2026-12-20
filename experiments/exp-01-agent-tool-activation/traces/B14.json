@@ -1,0 +1,743 @@
+{
+ "session": "session-0404bfd4-0224-4f5f-bc1d-1d1f3a589fe9",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "DGIdb_get_drug_gene_interactions",
+   "DGIdb_get_drug_info",
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "ChEMBL_get_molecule",
+   "ChEMBL_get_molecule_targets",
+   "DGIdb_get_drug_gene_interactions",
+   "DGIdb_get_drug_info",
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "ChEMBL_get_molecule",
+   "ChEMBL_get_molecule_targets",
+   "ChEMBL_search_molecules",
+   "DGIdb_get_drug_gene_interactions",
+   "DGIdb_get_drug_info",
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "ChEMBL_get_molecule",
+   "ChEMBL_get_molecule_targets",
+   "ChEMBL_search_molecules",
+   "ChEMBL_search_targets",
+   "DGIdb_get_drug_gene_interactions",
+   "DGIdb_get_drug_info",
+   "FDA_get_mechanism_of_action_by_drug_name",
+   "OpenTargets_get_known_drugs_by_drug_chemblId",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5623,
+   "outputTokens": 26,
+   "totalTokens": 18961,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2502,
+   "outputTokens": 17,
+   "totalTokens": 19927,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1730,
+   "outputTokens": 72,
+   "totalTokens": 20234,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2748,
+   "outputTokens": 151,
+   "totalTokens": 21331,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 3757,
+   "outputTokens": 69,
+   "totalTokens": 23282,
+   "cacheReadTokens": 19456
+  },
+  {
+   "inputTokens": 21363,
+   "outputTokens": 122,
+   "totalTokens": 24557,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 2926,
+   "outputTokens": 67,
+   "totalTokens": 25521,
+   "cacheReadTokens": 22528
+  },
+  {
+   "inputTokens": 3046,
+   "outputTokens": 45,
+   "totalTokens": 26643,
+   "cacheReadTokens": 23552
+  },
+  {
+   "inputTokens": 24129,
+   "outputTokens": 98,
+   "totalTokens": 27299,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 4287,
+   "outputTokens": 135,
+   "totalTokens": 30022,
+   "cacheReadTokens": 25600
+  },
+  {
+   "inputTokens": 2388,
+   "outputTokens": 35,
+   "totalTokens": 31095,
+   "cacheReadTokens": 28672
+  },
+  {
+   "inputTokens": 27715,
+   "outputTokens": 90,
+   "totalTokens": 31901,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 12291,
+   "outputTokens": 164,
+   "totalTokens": 43175,
+   "cacheReadTokens": 30720
+  },
+  {
+   "inputTokens": 3108,
+   "outputTokens": 59,
+   "totalTokens": 45151,
+   "cacheReadTokens": 41984
+  },
+  {
+   "inputTokens": 41714,
+   "outputTokens": 103,
+   "totalTokens": 45913,
+   "cacheReadTokens": 4096
+  },
+  {
+   "inputTokens": 10620,
+   "outputTokens": 111,
+   "totalTokens": 54763,
+   "cacheReadTokens": 44032
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759413581,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759414466,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759416796,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Find sitagliptin drug database identifiers, direct target gene symbol, and mechanism or direction of action",
+    "domains": [
+     "drug_target"
+    ],
+    "limit": 8
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1402,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"FDA_get_drug_names_by_mechanism_of_action\",\"nameEn\":\"Get openFDA drug names by mechanism of action\",\"description\":\"Retrieves drug names based on specified mechanism of action information, with indication filtering and pagination.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_mechanism_of_action_by_drug_name\",\"nameEn\":\"FDA Drug Label Mechanism of Action by Drug Name\",\"description\":\"Retrieves mechanism of action information from FDA drug labels by drug name; pass route when the dosage form is known to restrict results to that route.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_mechanisms_of_action_by_chemblId\",\"nameEn\":\"Get Open Targets drug mechanisms of action by ChEMBL ID\",\"description\":\"Retrieves the mechanisms of action associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_desc_pharmacology_by_moa\",\"nameEn\":\"Get drug description and pharmacology by mechanism of action\",\"description\":\"Retrieve drug name, ID, description, pharmacodynamics, mechanism of action, and pharmacokinetics by drug mechanism of action.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_target_cofactor_info\",\"nameEn\":\"Get target cofactor info\",\"description\":\"Returns essential cofactor information for a target, including cofactor IDs, mechanism of action, literature references, and resource metadata.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"DGIdb_get_drug_gene_interactions\",\"nameEn\":\"Get DGIdb drug-gene interactions\",\"description\":\"Retrieve DGIdb drug-gene interactions for a list of genes, including drug name, concept ID, approval status, interaction type and direction, interactionScore, mechanism attributes, supporting PMIDs, a\",\"domains\":[\"drug_target\",\"literature_evidence\"],\"category\":\"dgidb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_associated_drugs_by_target_ensemblID\",\"nameEn\":\"Open Targets associated drugs by target Ensembl ID\",\"description\":\"Retrieves known drugs associated with a target Ensembl ID, including drug identifiers, names, clinical trial phases and mechanisms of action.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PubChem_search_assays_by_target_gene\",\"nameEn\":\"Search PubChem assays by target gene\",\"description\":\"Search PubChem bioassays by target gene symbol and return the AIDs of assays screening against that gene.\",\"domains\":[\"drug_target\",\"metabolomics\"],\"category\":\"pubchem\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759419822,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 8,
+    "task": "Query DrugBank drug record by drug name for DrugBank accession, targets, and mechanism of action",
+    "domains": [
+     "drug_target"
+    ]
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1356,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"FDA_get_mechanism_of_action_by_drug_name\",\"nameEn\":\"FDA Drug Label Mechanism of Action by Drug Name\",\"description\":\"Retrieves mechanism of action information from FDA drug labels by drug name; pass route when the dosage form is known to restrict results to that route.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_desc_pharmacology_by_moa\",\"nameEn\":\"Get drug description and pharmacology by mechanism of action\",\"description\":\"Retrieve drug name, ID, description, pharmacodynamics, mechanism of action, and pharmacokinetics by drug mechanism of action.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_mechanisms_of_action_by_chemblId\",\"nameEn\":\"Get Open Targets drug mechanisms of action by ChEMBL ID\",\"description\":\"Retrieves the mechanisms of action associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_drug_names_by_mechanism_of_action\",\"nameEn\":\"Get openFDA drug names by mechanism of action\",\"description\":\"Retrieves drug names based on specified mechanism of action information, with indication filtering and pagination.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_targets_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get targets by drug name or DrugBank ID\",\"description\":\"Retrieve drug targets, enzymes, carriers, and transporters by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\",\"drug_target\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_pharmacology_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get pharmacology by drug name or DrugBank ID\",\"description\":\"Retrieve pharmacodynamics, mechanism of action, and pharmacokinetics by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_associated_targets_by_drug_chemblId\",\"nameEn\":\"Open Targets associated targets by drug ChEMBL ID\",\"description\":\"Retrieves targets linked to a drug by ChEMBL ID based on its mechanism of action.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_indications_by_drug_name_or_drugbank_id\",\"nameEn\":\"Get indications by drug name or DrugBank ID\",\"description\":\"Retrieve drug indications and therapeutic uses by drug name or DrugBank ID.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 35,
+   "step": 4,
+   "time": 1797759419904,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 8,
+    "task": "Query DGIdb drug-gene interactions by drug name for gene target and inhibitory action",
+    "domains": [
+     "drug_target"
+    ]
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[]},\"total\":8,\"debug\":{\"keywordCount\":1509,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"DGIdb_get_drug_gene_interactions\",\"nameEn\":\"Get DGIdb drug-gene interactions\",\"description\":\"Retrieve DGIdb drug-gene interactions for a list of genes, including drug name, concept ID, approval status, interaction type and direction, interactionScore, mechanism attributes, supporting PMIDs, a\",\"domains\":[\"drug_target\",\"literature_evidence\"],\"category\":\"dgidb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"DGIdb_get_drug_info\",\"nameEn\":\"Get DGIdb drug info\",\"description\":\"Retrieve basic DGIdb drug metadata by prefix-based drug name matching, returning drug name, concept ID, and approval status; unrecognized names are listed in metadata.unmatched_drugs.\",\"domains\":[\"drug_target\"],\"category\":\"dgidb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"DGIdb_get_gene_info\",\"nameEn\":\"Get DGIdb gene info\",\"description\":\"Retrieve detailed DGIdb gene information including aliases, categories, and interaction counts; unrecognized genes are listed in metadata.unmatched_genes.\",\"domains\":[\"drug_target\"],\"category\":\"dgidb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"DGIdb_get_gene_druggability\",\"nameEn\":\"Get DGIdb gene druggability\",\"description\":\"Retrieve DGIdb druggability categories for genes, such as kinase, GPCR, and ion channel; unrecognized genes are listed in metadata.unmatched_genes.\",\"domains\":[\"drug_target\"],\"category\":\"dgidb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_mechanism_of_action_by_drug_name\",\"nameEn\":\"FDA Drug Label Mechanism of Action by Drug Name\",\"description\":\"Retrieves mechanism of action information from FDA drug labels by drug name; pass route when the dosage form is known to restrict results to that route.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"CTD_get_chemical_gene_interactions\",\"nameEn\":\"Get CTD chemical-gene interactions\",\"description\":\"This tool is permanently unavailable and always returns an error because the native CTD endpoint is CAPTCHA-blocked and its mirror was decommissioned. Use DGIdb, ChEMBL, or OpenTargets tools for targe\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"ctd\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_drug_names_by_mechanism_of_action\",\"nameEn\":\"Get openFDA drug names by mechanism of action\",\"description\":\"Retrieves drug names based on specified mechanism of action information, with indication filtering and pagination.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_mechanisms_of_action_by_chemblId\",\"nameEn\":\"Get Open Targets drug mechanisms of action by ChEMBL ID\",\"description\":\"Retrieves the mechanisms of action associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759422239,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "DGIdb_get_drug_info",
+     "DGIdb_get_drug_gene_interactions",
+     "FDA_get_mechanism_of_action_by_drug_name"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"DGIdb_get_drug_info\",\"DGIdb_get_drug_gene_interactions\",\"FDA_get_mechanism_of_action_by_drug_name\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"DGIdb_get_drug_info\",\"DGIdb_get_drug_gene_interactions\",\"FDA_get_mechanism_of_action_by_drug_name\"]}"
+  },
+  {
+   "seq": 47,
+   "step": 6,
+   "time": 1797759425072,
+   "name": "DGIdb_get_drug_info",
+   "args": {
+    "drugs": "sitagliptin"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "DGIdb_get_drug_info",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"DGIdb API request failed: HTTPSConnectionPool(host='dgidb.org', port=443): Max retries exceeded with url: /api/graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 49,
+   "step": 6,
+   "time": 1797759425512,
+   "name": "DGIdb_get_drug_gene_interactions",
+   "args": {
+    "genes": [
+     "DPP4"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "DGIdb_get_drug_gene_interactions",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"DGIdb API request failed: HTTPSConnectionPool(host='dgidb.org', port=443): Max retries exceeded with url: /api/graphql (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 51,
+   "step": 6,
+   "time": 1797759425826,
+   "name": "FDA_get_mechanism_of_action_by_drug_name",
+   "args": {
+    "drug_name": "sitagliptin",
+    "route": "ORAL",
+    "limit": 3
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "status": "error",
+   "result": "[release-removed: third-party response payload omitted; sha256=30254d8ad0fe982ac1c0550d50720b548800ef30d50d7ccbabde22d3916edfed]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 56,
+   "step": 7,
+   "time": 1797759428675,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 10,
+    "task": "Search ChEMBL for sitagliptin molecule identifiers mechanism of action and target DPP4"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[\"DPP4\"]},\"total\":10,\"debug\":{\"keywordCount\":399,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"OpenTargets_get_drug_mechanisms_of_action_by_chemblId\",\"nameEn\":\"Get Open Targets drug mechanisms of action by ChEMBL ID\",\"description\":\"Retrieves the mechanisms of action associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_mechanism_of_action_by_drug_name\",\"nameEn\":\"FDA Drug Label Mechanism of Action by Drug Name\",\"description\":\"Retrieves mechanism of action information from FDA drug labels by drug name; pass route when the dosage form is known to restrict results to that route.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_drug_names_by_mechanism_of_action\",\"nameEn\":\"Get openFDA drug names by mechanism of action\",\"description\":\"Retrieves drug names based on specified mechanism of action information, with indication filtering and pagination.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_molecule\",\"nameEn\":\"Get Ch EMBL molecule\",\"description\":\"Get Ch EMBL molecule using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_molecule_targets\",\"nameEn\":\"Get Ch EMBL molecule targets\",\"description\":\"Get Ch EMBL molecule targets using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_molecule_image\",\"nameEn\":\"Get Ch EMBL molecule image\",\"description\":\"Get Ch EMBL molecule image using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_search_targets\",\"nameEn\":\"ChEMBL target search\",\"description\":\"Search ChEMBL targets by name, organism, target type, or other criteria and return target ChEMBL IDs for use in other tools.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_associated_targets_by_drug_chemblId\",\"nameEn\":\"Open Targets associated targets by drug ChEMBL ID\",\"description\":\"Retrieves targets linked to a drug by ChEMBL ID based on its mechanism of action.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"chembl_disease_target_score\",\"nameEn\":\"Get ChEMBL disease-target association scores\",\"description\":\"Extract disease-target association scores from the ChEMBL database for disease-target association analysis.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"disease_target_score\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_desc_pharmacology_by_moa\",\"nameEn\":\"Get drug description and pharmacology by mechanism of action\",\"description\":\"Retrieve drug name, ID, description, pharmacodynamics, mechanism of action, and pharmacokinetics by drug mechanism of action.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 61,
+   "step": 8,
+   "time": 1797759431460,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "ChEMBL_get_molecule",
+     "ChEMBL_get_molecule_targets"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"ChEMBL_get_molecule\",\"ChEMBL_get_molecule_targets\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"DGIdb_get_drug_info\",\"DGIdb_get_drug_gene_interactions\",\"FDA_get_mechanism_of_action_by_drug_name\",\"ChEMBL_get_molecule\",\"ChEMBL_get_molecule_targets\"]}"
+  },
+  {
+   "seq": 68,
+   "step": 9,
+   "time": 1797759434110,
+   "name": "ChEMBL_get_molecule",
+   "args": {
+    "chembl_id": "CHEMBL142665"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_molecule",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=87b3142a7542d3ff7f8df8e08ae7e56d5f39254cea878eb383115e6194274166]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 70,
+   "step": 9,
+   "time": 1797759437381,
+   "name": "ChEMBL_get_molecule_targets",
+   "args": {
+    "chembl_id": "CHEMBL142665",
+    "limit": 100
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_molecule_targets",
+   "status": "returned",
+   "result": "{\"status\":\"success\",\"data\":{\"targets\":[{\"target_chembl_id\":\"CHEMBL2413\",\"pref_name\":\"C-C chemokine receptor type 1\",\"organism\":\"Homo sapiens\"}]},\"molecule_chembl_id\":\"CHEMBL142665\",\"count\":1,\"url\":\"https://www.ebi.ac.uk/chembl/api/data/activity.json?molecule_chembl_id=CHEMBL142665&limit=100&format=json&only=target_chembl_id%2Ctarget_pref_name%2Ctarget_organism%2Ctarget_tax_id\"}"
+  },
+  {
+   "seq": 75,
+   "step": 10,
+   "time": 1797759443873,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 10,
+    "task": "ChEMBL search molecules by name sitagliptin get ChEMBL ID and preferred name"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[]},\"total\":10,\"debug\":{\"keywordCount\":1405,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"OpenTargets_get_parent_child_molecules_by_chembl_ID\",\"nameEn\":\"Get Open Targets parent and child molecules by ChEMBL ID\",\"description\":\"Retrieves the parent and child molecules associated with a specified drug ChEMBL ID from Open Targets, supporting exploration of molecule hierarchy relationships.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_search_molecules\",\"nameEn\":\"Search Ch EMBL molecules\",\"description\":\"Search Ch EMBL molecules using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_search_similar_molecules\",\"nameEn\":\"Search Ch EMBL similar molecules\",\"description\":\"Search Ch EMBL similar molecules using the original ToolUniverse Ch EMBL operation.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_chembId_by_generic_name\",\"nameEn\":\"Get Open Targets drug ChEMBL ID by generic name\",\"description\":\"Fetches the ChEMBL ID and description of a drug from Open Targets based on its generic name.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_compound_record\",\"nameEn\":\"Get ChEMBL compound record\",\"description\":\"Retrieve compound record information by ChEMBL compound record ID.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_search_substructure\",\"nameEn\":\"ChEMBL substructure search\",\"description\":\"Search ChEMBL molecules by SMILES to return those containing the specified substructure.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_assay\",\"nameEn\":\"Get ChEMBL assay details\",\"description\":\"Retrieve detailed information about a ChEMBL assay by its assay ID, which can be found through assay search or target assay queries.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_search_similarity\",\"nameEn\":\"ChEMBL similarity search\",\"description\":\"Search ChEMBL molecules by Tanimoto similarity to a given SMILES string, returning molecules above the specified similarity threshold.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_assay_activities\",\"nameEn\":\"Get ChEMBL assay activities\",\"description\":\"Retrieve all bioactivity measurement data for a ChEMBL assay by assay ID, with paginated results.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_get_activity\",\"nameEn\":\"Get ChEMBL activity details\",\"description\":\"Retrieve detailed information for a specific ChEMBL activity record by activity ID, which can be found in activity or target activity search results.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 80,
+   "step": 11,
+   "time": 1797759446114,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "ChEMBL_search_molecules"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"ChEMBL_search_molecules\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"DGIdb_get_drug_info\",\"DGIdb_get_drug_gene_interactions\",\"FDA_get_mechanism_of_action_by_drug_name\",\"ChEMBL_get_molecule\",\"ChEMBL_get_molecule_targets\",\"ChEMBL_search_molecules\"]}"
+  },
+  {
+   "seq": 87,
+   "step": 12,
+   "time": 1797759448944,
+   "name": "ChEMBL_search_molecules",
+   "args": {
+    "limit": 20,
+    "query": "sitagliptin",
+    "fields": [
+     "molecule_chembl_id",
+     "pref_name",
+     "molecule_type",
+     "max_phase",
+     "first_approval",
+     "molecule_structures",
+     "molecule_properties"
+    ]
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_search_molecules",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=f0fffcb2142dc1f322846384eb5a0b5c23c85a98ab6814af6f17983f47d97841]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 92,
+   "step": 13,
+   "time": 1797759455821,
+   "name": "ChEMBL_get_molecule_targets",
+   "args": {
+    "chembl_id": "CHEMBL1422",
+    "limit": 100
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_molecule_targets",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=59b214e2659f5ac3fbccfd589d889c34176af8a894c8f6d19cfee3bb4d3eb0d4]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 94,
+   "step": 13,
+   "time": 1797759461486,
+   "name": "ChEMBL_get_molecule_targets",
+   "args": {
+    "chembl_id": "CHEMBL1201174",
+    "limit": 100
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_get_molecule_targets",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=5f19feba341bbb9baa8ab3de5a929782a44de4379ddd2336cb8005d10b51b015]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 96,
+   "step": 13,
+   "time": 1797759465586,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "limit": 10,
+    "task": "ChEMBL drug mechanism of action action type inhibitor sitagliptin DPP4"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[\"DPP4\"]},\"total\":10,\"debug\":{\"keywordCount\":867,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"OpenTargets_get_drug_mechanisms_of_action_by_chemblId\",\"nameEn\":\"Get Open Targets drug mechanisms of action by ChEMBL ID\",\"description\":\"Retrieves the mechanisms of action associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_drug_names_by_mechanism_of_action\",\"nameEn\":\"Get openFDA drug names by mechanism of action\",\"description\":\"Retrieves drug names based on specified mechanism of action information, with indication filtering and pagination.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"FDA_get_mechanism_of_action_by_drug_name\",\"nameEn\":\"FDA Drug Label Mechanism of Action by Drug Name\",\"description\":\"Retrieves mechanism of action information from FDA drug labels by drug name; pass route when the dosage form is known to restrict results to that route.\",\"domains\":[\"drug_target\"],\"category\":\"fda_drug_label\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_associated_targets_by_drug_chemblId\",\"nameEn\":\"Open Targets associated targets by drug ChEMBL ID\",\"description\":\"Retrieves targets linked to a drug by ChEMBL ID based on its mechanism of action.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"drugbank_get_drug_desc_pharmacology_by_moa\",\"nameEn\":\"Get drug description and pharmacology by mechanism of action\",\"description\":\"Retrieve drug name, ID, description, pharmacodynamics, mechanism of action, and pharmacokinetics by drug mechanism of action.\",\"domains\":[\"general_scientific\"],\"category\":\"xml\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_known_drugs_by_drug_chemblId\",\"nameEn\":\"Get Open Targets known drug information by drug ChEMBL ID\",\"description\":\"Retrieves known clinical information for a drug from Open Targets by ChEMBL ID, including approved or investigational indications with maximum clinical phase, mechanisms of action with molecular targe\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_synonyms_by_chemblId\",\"nameEn\":\"Get Open Targets drug synonyms by ChEMBL ID\",\"description\":\"Retrieves synonyms associated with a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_warnings_by_chemblId\",\"nameEn\":\"Get Open Targets drug warnings by ChEMBL ID\",\"description\":\"Retrieves warnings for a drug from Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ChEMBL_search_targets\",\"nameEn\":\"ChEMBL target search\",\"description\":\"Search ChEMBL targets by name, organism, target type, or other criteria and return target ChEMBL IDs for use in other tools.\",\"domains\":[\"drug_target\"],\"category\":\"ChEMBL\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"OpenTargets_get_drug_blackbox_status_by_chembl_ID\",\"nameEn\":\"Get Open Targets drug black-box warning status by ChEMBL ID\",\"description\":\"Finds withdrawn and black-box warning statuses for a drug in Open Targets using its ChEMBL ID.\",\"domains\":[\"disease_phenotype\",\"drug_target\"],\"category\":\"opentarget\",\"gated\":false,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 101,
+   "step": 14,
+   "time": 1797759468573,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "OpenTargets_get_known_drugs_by_drug_chemblId",
+     "ChEMBL_search_targets"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"OpenTargets_get_known_drugs_by_drug_chemblId\",\"ChEMBL_search_targets\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"DGIdb_get_drug_info\",\"DGIdb_get_drug_gene_interactions\",\"FDA_get_mechanism_of_action_by_drug_name\",\"ChEMBL_get_molecule\",\"ChEMBL_get_molecule_targets\",\"ChEMBL_search_molecules\",\"OpenTargets_get_known_drugs_by_drug_chemblId\",\"ChEMBL_search_targets\"]}"
+  },
+  {
+   "seq": 108,
+   "step": 15,
+   "time": 1797759472015,
+   "name": "OpenTargets_get_known_drugs_by_drug_chemblId",
+   "args": {
+    "chemblId": "CHEMBL1422"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "OpenTargets_get_known_drugs_by_drug_chemblId",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=bbd2e74da240de4d76d9f2816b524dda5f82a1c87daada414a2298becf7b01ed]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 110,
+   "step": 15,
+   "time": 1797759472716,
+   "name": "ChEMBL_search_targets",
+   "args": {
+    "pref_name__contains": "Dipeptidyl peptidase 4",
+    "organism": "Homo sapiens",
+    "limit": 10
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "ChEMBL_search_targets",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=84af5dc94efa211dda83c0e83e11bb87ff6278810afb951f07f91f21381d22b5]",
+   "_releaseSanitization": {
+    "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "ba0ada0757714403664fb2ec99923c556cdea34f8473b330ad25a8e5cae2daa1"
+}

@@ -1,0 +1,33 @@
+{
+ "metrics": {
+  "id": "B29",
+  "session": "session-d309d3e9-6cb4-4bb9-ba80-f7e4b2a01885",
+  "entry": false,
+  "discovery": false,
+  "used": false,
+  "selected": false,
+  "execution": false,
+  "complete": true,
+  "evidence": null,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 0,
+  "calls": 0,
+  "ok": 0,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 0,
+  "seconds": 2.883,
+  "inputTokens": 5619,
+  "outputTokens": 86,
+  "totalTokens": 19017,
+  "cacheReadTokens": 13312
+ },
+ "anchor_sequences": {},
+ "reason": "说明不能观察温度计。",
+ "execution": []
+}

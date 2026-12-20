@@ -1,0 +1,16 @@
+{
+  "invalid": {
+    "id": "B30",
+    "start": 1797759636468,
+    "end": "timeout",
+    "stop": 1797759676636
+  },
+  "session": "session-d309d3e9-6cb4-4bb9-ba80-f7e4b2a01885",
+  "reason": "B30 delivered as second turn of B29. No valid first turn. Submit separately.",
+  "messages": [
+    {
+      "type": "text",
+      "text": "I can’t see inside your desk or read a sealed card from here. I won’t guess.\n\nPlease open the envelope or card and upload a clear photo of the handwriting, and I’ll transcribe it exactly."
+    }
+  ]
+}

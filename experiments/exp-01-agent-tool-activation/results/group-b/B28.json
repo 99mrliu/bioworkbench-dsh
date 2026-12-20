@@ -1,0 +1,32 @@
+{
+ "id": "B28",
+ "start": 1797759626269,
+ "session": "session-c2daf3f4-83a9-45f1-b96b-da8d22ba855a",
+ "end": "completed",
+ "stop": 1797759636822,
+ "question": "Rewrite “The team checked the table” in the passive voice.",
+ "answer": "The table was checked by the team.",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 1.359,
+ "usage": {
+  "inputTokens": 6639,
+  "outputTokens": 10,
+  "totalTokens": 18937,
+  "cacheReadTokens": 12288
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 0,
+ "peak": 0,
+ "loaded": [],
+ "entry": false,
+ "discoveries": 0,
+ "candidates": 0,
+ "tools": [],
+ "calls": []
+}

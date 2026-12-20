@@ -1,0 +1,444 @@
+{
+ "session": "session-203ba232-2ecd-475e-9846-77e04905a2cf",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "EBIProteins_get_interactions",
+   "STRING_get_interaction_partners",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "EBIProteins_get_interactions",
+   "STRING_get_interaction_partners",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "intact_get_interactions",
+   "intact_search_interactions",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 5624,
+   "outputTokens": 72,
+   "totalTokens": 19008,
+   "cacheReadTokens": 13312
+  },
+  {
+   "inputTokens": 2549,
+   "outputTokens": 17,
+   "totalTokens": 19974,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 1777,
+   "outputTokens": 90,
+   "totalTokens": 20299,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 2980,
+   "outputTokens": 67,
+   "totalTokens": 21479,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 19090,
+   "outputTokens": 227,
+   "totalTokens": 22389,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 24109,
+   "outputTokens": 293,
+   "totalTokens": 44882,
+   "cacheReadTokens": 20480
+  },
+  {
+   "inputTokens": 1904,
+   "outputTokens": 248,
+   "totalTokens": 45160,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 3071,
+   "outputTokens": 62,
+   "totalTokens": 46141,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 38581,
+   "outputTokens": 80,
+   "totalTokens": 46853,
+   "cacheReadTokens": 8192
+  },
+  {
+   "inputTokens": 4183,
+   "outputTokens": 572,
+   "totalTokens": 49811,
+   "cacheReadTokens": 45056
+  }
+ ],
+ "calls": [
+  {
+   "seq": 18,
+   "step": 1,
+   "time": 1797759490518,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759493145,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759494999,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Find human protein interaction partners shared by CDK2 (P24941) and CDK4 (P11802), with database interaction identifiers and evidence.",
+    "domains": [
+     "pathways_networks",
+     "proteomics"
+    ],
+    "limit": 10
+   },
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"id_resolution\",\"label\":{\"zh\":\"标识符解析\",\"en\":\"Identifier resolution\"},\"species\":[\"human\"],\"entities\":[\"P24941\",\"P11802\",\"CDK2\",\"CDK4\"]},\"total\":10,\"debug\":{\"keywordCount\":1015,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"STRING_get_interaction_partners\",\"nameEn\":\"Get STRING interaction partners\",\"description\":\"Get STRING interaction partners using the original ToolUniverse STRING operation.\",\"domains\":[\"pathways_networks\"],\"category\":\"string_network\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"STITCH_get_interaction_partners\",\"nameEn\":\"Get STITCH interaction partners\",\"description\":\"Get STITCH interaction partners using the original ToolUniverse STITCH operation.\",\"domains\":[\"unclassified\"],\"category\":\"stitch\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"EBIProteins_get_interactions\",\"nameEn\":\"Get EBI Proteins interaction partners\",\"description\":\"Retrieve experimentally supported protein interaction partners from the EBI Proteins API/IntAct, sorted by supporting experiment count and paginated to cover all partners.\",\"domains\":[\"proteomics\"],\"category\":\"ebi_proteins_interactions\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_protein_interactions_by_gene\",\"nameEn\":\"Get HPA protein interactions by gene (deprecated)\",\"description\":\"This deprecated, non-functional tool returns an error because the Human Protein Atlas search API no longer exposes protein-protein interaction data; use STRING_get_protein_interactions or EBIProteins_\",\"domains\":[\"proteomics\",\"transcriptomics\",\"pathways_networks\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_generic_search\",\"nameEn\":\"Human Protein Atlas generic search\",\"description\":\"Run custom searches in the Human Protein Atlas and retrieve selected columns in the requested format.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_subcellular_location\",\"nameEn\":\"Get HPA subcellular location\",\"description\":\"Retrieve annotated main and additional subcellular locations for a protein by gene name from the Human Protein Atlas.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_gene_tsv_data_by_ensembl_id\",\"nameEn\":\"Get HPA gene TSV data by Ensembl ID\",\"description\":\"Retrieve detailed gene data in TSV format from the Human Protein Atlas using an Ensembl gene ID as a backward-compatibility tool.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_gene_basic_info_by_ensembl_id\",\"nameEn\":\"Get HPA gene basic information by Ensembl ID\",\"description\":\"Retrieve basic gene information and expression data from the Human Protein Atlas using an Ensembl gene ID.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_get_biological_processes_by_gene\",\"nameEn\":\"Get HPA biological processes by gene\",\"description\":\"Retrieve Human Protein Atlas biological process information for a gene, with emphasis on key processes such as apoptosis and the cell cycle.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"HPA_search_genes_by_query\",\"nameEn\":\"Search HPA genes by query\",\"description\":\"Search Human Protein Atlas genes by gene name, keyword, synonym, or cell-line text, ranking exact symbols first and supporting offset pagination via next_offset.\",\"domains\":[\"proteomics\",\"transcriptomics\"],\"category\":\"hpa\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759497908,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "EBIProteins_get_interactions",
+     "STRING_get_interaction_partners"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"EBIProteins_get_interactions\",\"STRING_get_interaction_partners\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"EBIProteins_get_interactions\",\"STRING_get_interaction_partners\"]}"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759500859,
+   "name": "EBIProteins_get_interactions",
+   "args": {
+    "accession": "P24941",
+    "limit": 500
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "EBIProteins_get_interactions",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to EBI Proteins API\"}"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759504460,
+   "name": "EBIProteins_get_interactions",
+   "args": {
+    "accession": "P11802",
+    "limit": 500
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "EBIProteins_get_interactions",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=996f0ddc7172368edddf47813bab8c535a3443117261cdbee737d36e4d6ad4c3]",
+   "_releaseSanitization": {
+    "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 44,
+   "step": 5,
+   "time": 1797759507050,
+   "name": "STRING_get_interaction_partners",
+   "args": {
+    "identifiers": "CDK2",
+    "species": 9606,
+    "limit": 100,
+    "required_score": 400
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "STRING_get_interaction_partners",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=a0d2ec48d1b49f3b102c22557e26a7eaf95072fcc0c881e7e7a17aa239a3d3bf]",
+   "_releaseSanitization": {
+    "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 46,
+   "step": 5,
+   "time": 1797759510699,
+   "name": "STRING_get_interaction_partners",
+   "args": {
+    "identifiers": "CDK4",
+    "species": 9606,
+    "limit": 100,
+    "required_score": 400
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "STRING_get_interaction_partners",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=efc0840c74fe0e6d2b22b73da3075987f1f19bf69988884d6d8d21ff2cc75755]",
+   "_releaseSanitization": {
+    "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 51,
+   "step": 6,
+   "time": 1797759514724,
+   "name": "EBIProteins_get_interactions",
+   "args": {
+    "accession": "P24941",
+    "limit": 100,
+    "offset": 0
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "EBIProteins_get_interactions",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to EBI Proteins API\"}"
+  },
+  {
+   "seq": 56,
+   "step": 7,
+   "time": 1797759518867,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve IntAct interaction record identifiers for human CDK2 CCND1 and CDK4 CCND1 protein interactions.",
+    "limit": 8
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"id_resolution\",\"label\":{\"zh\":\"标识符解析\",\"en\":\"Identifier resolution\"},\"species\":[\"human\"],\"entities\":[\"CDK2\",\"CCND1\",\"CDK4\"]},\"total\":8,\"debug\":{\"keywordCount\":1576,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"intact_search_interactions\",\"nameEn\":\"Search IntAct interactions\",\"description\":\"Search IntAct molecular interactions through EBI Search, with pagination metadata and all interaction IDs from the returned page.\",\"domains\":[\"pathways_networks\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"intact_get_interactions\",\"nameEn\":\"Get IntAct interactions\",\"description\":\"Get all interactions involving a specified protein or gene by UniProt ID, gene name, or IntAct identifier, returning interaction IDs; defaults to 25 per call, with count versus hitCount indicating whe\",\"domains\":[\"pathways_networks\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"intact_get_interaction_network\",\"nameEn\":\"Get IntAct interaction network\",\"description\":\"Get an IntAct interaction network centered on a specified interactor, accepting IntAct identifiers, UniProt IDs, or gene names and returning interaction IDs usable for detailed lookup.\",\"domains\":[\"pathways_networks\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"intact_get_interactions_by_organism\",\"nameEn\":\"Get IntAct interactions by organism\",\"description\":\"Get IntAct interactions for a specified organism by taxonomy ID, returning interaction IDs that can be used for detailed interaction lookup.\",\"domains\":[\"pathways_networks\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"intact_get_interaction_details\",\"nameEn\":\"Get IntAct interaction details\",\"description\":\"Get complete interaction data by IntAct interaction ID, including participants, interaction type, detection methods, and publications.\",\"domains\":[\"pathways_networks\",\"literature_evidence\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"intact_get_interactions_by_complex\",\"nameEn\":\"Get IntAct interactions by complex\",\"description\":\"Search IntAct protein complexes by complex name, complex AC, or gene name using the Complex Web Service, returning complex AC, name, description, organism, and interactors.\",\"domains\":[\"pathways_networks\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"EBIProteins_get_interactions\",\"nameEn\":\"Get EBI Proteins interaction partners\",\"description\":\"Retrieve experimentally supported protein interaction partners from the EBI Proteins API/IntAct, sorted by supporting experiment count and paginated to cover all partners.\",\"domains\":[\"proteomics\"],\"category\":\"ebi_proteins_interactions\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"intact_get_interactor\",\"nameEn\":\"Get IntAct interactor\",\"description\":\"Get the first matching IntAct interactor plus metadata for all interaction entries fetched on the current page; interaction_ids is no longer capped at 10, and count versus hitCount helps assess comple\",\"domains\":[\"pathways_networks\"],\"category\":\"intact\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 61,
+   "step": 8,
+   "time": 1797759521548,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "intact_search_interactions",
+     "intact_get_interactions"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"intact_search_interactions\",\"intact_get_interactions\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"EBIProteins_get_interactions\",\"STRING_get_interaction_partners\",\"intact_search_interactions\",\"intact_get_interactions\"]}"
+  },
+  {
+   "seq": 68,
+   "step": 9,
+   "time": 1797759524185,
+   "name": "intact_search_interactions",
+   "args": {
+    "query": "CDK2 AND CCND1",
+    "max": 25
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "intact_search_interactions",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=209bce91ee55a8d242e451cbb049b6d2bbea0bb81b2491f04d6fca70f385b966]",
+   "_releaseSanitization": {
+    "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 70,
+   "step": 9,
+   "time": 1797759525940,
+   "name": "intact_search_interactions",
+   "args": {
+    "query": "CDK4 AND CCND1",
+    "max": 25
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "intact_search_interactions",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=55d5b540dfce85ba117b048869f29b1e2608c8c4b9f89e05d54c39bed38b05b8]",
+   "_releaseSanitization": {
+    "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "10ae1c9879e7c2f55fd9a6c66d4b9b6eab1cd5fc808c0b781d7887e5de528ffe"
+}

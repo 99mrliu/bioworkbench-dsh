@@ -1,0 +1,298 @@
+{
+ "id": "B07",
+ "start": 1797759249881,
+ "session": "session-8ee7d1c0-ee76-43b5-9bf1-f2d8a93313da",
+ "end": "completed",
+ "stop": 1797759350884,
+ "question": "从 UniProt 核实人乳铁蛋白前体的长度和信号肽范围，推算去掉信号肽后的残基数。",
+ "answer": "已从 **UniProtKB** 核实，人乳铁蛋白对应条目为 **P02788（TRFL_HUMAN）**，基因名 **LTF**，推荐名称为 **Lactotransferrin**。\n\n| 项目 | UniProt 注释 |\n|---|---|\n| 前体长度 | **710 aa** |\n| 信号肽范围 | **1–19 aa** |\n| 信号肽序列 | `MKLVFLVLLFLGALGLCLA` |\n| 成熟链范围 | **20–710 aa** |\n| 成熟链名称 | Lactotransferrin，feature ID：`PRO_0000035732` |\n\n去掉信号肽后的残基数为：\n\n\\[\n710 - 19 = \\boxed{691\\ \\text{aa}}\n\\]\n\n即 UniProt 当前 canonical 序列对应的成熟乳铁蛋白为 **691 个氨基酸残基**。\n\n**注意变异体差异：** UniProt 的多态性注释指出，当前序列可能代表次要等位基因；文献中更常见的是携带 **Arg-22 插入**的较长变体。若采用该变体，则前体为 **711 aa**，去除 19 aa 信号肽后为 **692 aa**。这解释了文献中常见的 711/692 数值。\n\n来源：[UniProtKB P02788](https://www.uniprot.org/uniprotkb/P02788/entry)",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 91.646,
+ "usage": {
+  "inputTokens": 139908,
+  "outputTokens": 5326,
+  "totalTokens": 874322,
+  "cacheReadTokens": 729088
+ },
+ "initial": 39,
+ "initialBytes": 39484,
+ "entryBytes": 2663,
+ "peakBytes": 2113,
+ "peak": 5,
+ "loaded": [
+  "UniProt_get_sequence_by_accession",
+  "UniProt_get_ptm_processing_by_accession",
+  "UniProt_get_features_by_accession",
+  "UniProt_get_recommended_name_by_accession",
+  "UniProt_get_organism_by_accession"
+ ],
+ "entry": true,
+ "discoveries": 2,
+ "candidates": 20,
+ "tools": [
+  "UniProt_get_sequence_by_accession",
+  "UniProt_get_ptm_processing_by_accession",
+  "UniProt_get_features_by_accession",
+  "UniProt_get_recommended_name_by_accession",
+  "UniProt_get_organism_by_accession"
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759261380,
+   "name": "skill",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759263531,
+   "name": "bioworkbench_status",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759266158,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759268829,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759270963,
+   "name": "UniProt_get_sequence_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_sequence_by_accession",
+   "status": "returned"
+  },
+  {
+   "seq": 42,
+   "step": 5,
+   "time": 1797759272592,
+   "name": "UniProt_get_ptm_processing_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_ptm_processing_by_accession",
+   "status": "returned"
+  },
+  {
+   "seq": 44,
+   "step": 5,
+   "time": 1797759274165,
+   "name": "UniProt_get_features_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_features_by_accession",
+   "status": "error"
+  },
+  {
+   "seq": 49,
+   "step": 6,
+   "time": 1797759280870,
+   "name": "bash",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 56,
+   "step": 7,
+   "time": 1797759288129,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 61,
+   "step": 8,
+   "time": 1797759293599,
+   "name": "bioworkbench_find_tools",
+   "entry": true,
+   "discover": true,
+   "count": 10,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 66,
+   "step": 9,
+   "time": 1797759296493,
+   "name": "bioworkbench_load_tools",
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 73,
+   "step": 10,
+   "time": 1797759301472,
+   "name": "UniProt_get_recommended_name_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_recommended_name_by_accession",
+   "status": "returned"
+  },
+  {
+   "seq": 75,
+   "step": 10,
+   "time": 1797759303210,
+   "name": "UniProt_get_organism_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_organism_by_accession",
+   "status": "returned"
+  },
+  {
+   "seq": 77,
+   "step": 10,
+   "time": 1797759304912,
+   "name": "UniProt_get_sequence_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_sequence_by_accession",
+   "status": "returned"
+  },
+  {
+   "seq": 79,
+   "step": 10,
+   "time": 1797759306551,
+   "name": "UniProt_get_ptm_processing_by_accession",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_ptm_processing_by_accession",
+   "status": "returned"
+  },
+  {
+   "seq": 84,
+   "step": 11,
+   "time": 1797759314056,
+   "name": "bash",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 91,
+   "step": 12,
+   "time": 1797759316503,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 96,
+   "step": 13,
+   "time": 1797759323438,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 101,
+   "step": 14,
+   "time": 1797759328680,
+   "name": "grep",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 106,
+   "step": 15,
+   "time": 1797759333020,
+   "name": "bash",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 113,
+   "step": 16,
+   "time": 1797759336352,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 118,
+   "step": 17,
+   "time": 1797759339786,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  },
+  {
+   "seq": 123,
+   "step": 18,
+   "time": 1797759343003,
+   "name": "web_fetch",
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned"
+  }
+ ]
+}

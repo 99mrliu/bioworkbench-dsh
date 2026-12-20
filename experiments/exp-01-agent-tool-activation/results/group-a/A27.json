@@ -1,0 +1,32 @@
+{
+ "id": "A27",
+ "start": 1797759623224,
+ "session": "session-daa187a0-8bac-4daa-947e-a4cf0f64bcb2",
+ "end": "completed",
+ "stop": 1797759636214,
+ "question": "将列表 banana, pear, apple 按英文字母顺序排列。",
+ "answer": "apple, banana, pear",
+ "model": {
+  "provider": "stepfun",
+  "model": "step-5",
+  "reasoningEffort": "high"
+ },
+ "seconds": 2.904,
+ "usage": {
+  "inputTokens": 21467,
+  "outputTokens": 7,
+  "totalTokens": 36834,
+  "cacheReadTokens": 15360
+ },
+ "initial": 42,
+ "initialBytes": 44341,
+ "entryBytes": 6504,
+ "peakBytes": 0,
+ "peak": 0,
+ "loaded": [],
+ "entry": false,
+ "discoveries": 0,
+ "candidates": 0,
+ "tools": [],
+ "calls": []
+}

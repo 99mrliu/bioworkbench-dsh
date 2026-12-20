@@ -1,0 +1,103 @@
+{
+ "metrics": {
+  "id": "B16",
+  "session": "session-53b52790-70d4-4caf-805a-39e099d6dcd0",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 6,
+  "candidates": 50,
+  "loaded": 9,
+  "peak": 9,
+  "distinct": 6,
+  "calls": 9,
+  "ok": 5,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 7783,
+  "seconds": 76.601,
+  "inputTokens": 140921,
+  "outputTokens": 2575,
+  "totalTokens": 495752,
+  "cacheReadTokens": 352256
+ },
+ "anchor_sequences": {
+  "TNF": [
+   80,
+   111
+  ],
+  "P01375": [
+   101,
+   111
+  ],
+  "DB00051": [
+   106
+  ],
+  "reviewed|Swiss-Prot": [
+   111
+  ]
+ },
+ "reason": "DB00051 对应靶抗原 TNF，P01375，有结合及阻断机制证据。",
+ "execution": [
+  {
+   "seq": 67,
+   "actual": "OpenTargets_get_drug_chembId_by_generic_name",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 69,
+   "actual": "UniProt_get_entry_by_accession",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 71,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 76,
+   "actual": "ChEMBL_get_molecule_targets",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 78,
+   "actual": "UniProt_get_entry_by_accession",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 80,
+   "actual": "FDA_get_mechanism_of_action_by_drug_name",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 97,
+   "actual": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 99,
+   "actual": "OpenTargets_get_drug_mechanisms_of_action_by_chemblId",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 106,
+   "actual": "drugbank_get_targets_by_drug_name_or_drugbank_id",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

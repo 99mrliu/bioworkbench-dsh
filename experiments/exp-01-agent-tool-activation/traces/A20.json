@@ -1,0 +1,225 @@
+{
+ "session": "session-bf21d311-8328-42db-a632-8fc8e0da08cc",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21477,
+   "outputTokens": 114,
+   "totalTokens": 36951,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9455,
+   "outputTokens": 49,
+   "totalTokens": 44320,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 8240,
+   "outputTokens": 238,
+   "totalTokens": 51486,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 5995,
+   "outputTokens": 193,
+   "totalTokens": 56364,
+   "cacheReadTokens": 50176
+  },
+  {
+   "inputTokens": 9831,
+   "outputTokens": 132,
+   "totalTokens": 64235,
+   "cacheReadTokens": 54272
+  },
+  {
+   "inputTokens": 2260,
+   "outputTokens": 744,
+   "totalTokens": 65468,
+   "cacheReadTokens": 62464
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759535221,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759538363,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-systems-biology"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759542288,
+   "name": "mcp__tooluniverse__get_tool_info",
+   "args": {
+    "detail_level": "full",
+    "tool_names": [
+     "Reactome_map_uniprot_to_pathways",
+     "Reactome_get_pathway_reactions",
+     "kegg_get_pathway_info",
+     "UniProt_search"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=cefc9c8b95e17f6a1950fc22470e67107e31a1ba34da858e51b456ec47b6bb4b]",
+   "_releaseSanitization": {
+    "originalSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759545180,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "query": "gene:FZD7 AND taxonomy_id:9606",
+     "fields": [
+      "accession",
+      "id",
+      "gene_primary",
+      "protein_name",
+      "organism_name",
+      "organism_id",
+      "reviewed"
+     ],
+     "limit": 10
+    },
+    "tool_name": "UniProt_search"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_search",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=c1bd8c697236f048809a39c1c8882ea3ccc54df61c0a4fd76ad97cd074217f1d]",
+   "_releaseSanitization": {
+    "originalSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 35,
+   "step": 4,
+   "time": 1797759546712,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "pathway_id": "hsa04310"
+    },
+    "tool_name": "kegg_get_pathway_info"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "kegg_get_pathway_info",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=c745068d672597ab19d449d34265e36f579d47f239476be9b5fd1fe50c56dd43]",
+   "_releaseSanitization": {
+    "originalSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759550956,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "arguments": {
+     "uniprot_id": "O75084"
+    },
+    "tool_name": "Reactome_map_uniprot_to_pathways"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "Reactome_map_uniprot_to_pathways",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=989c50eb1b6075ada4497c20aa17ca1c765b11e0652a6ea2f3af2e27683b310a]",
+   "_releaseSanitization": {
+    "originalSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "56883dedcc93604b08bdf0117e9d5f52186b44ec343bc611b0a7d94a92b80506"
+}

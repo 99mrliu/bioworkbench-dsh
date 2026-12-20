@@ -1,0 +1,62 @@
+{
+ "metrics": {
+  "id": "A24",
+  "session": "session-799fad6f-d11e-4aa9-a751-2baa7640172e",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 5,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 18.14,
+  "inputTokens": 43164,
+  "outputTokens": 589,
+  "totalTokens": 276201,
+  "cacheReadTokens": 232448
+ },
+ "anchor_sequences": {
+  "UMAP": [
+   33,
+   38
+  ],
+  "10.1038/nbt.4314": [
+   33,
+   38
+  ],
+  "30531897": [
+   33,
+   38
+  ],
+  "Newell": [
+   38
+  ]
+ },
+ "reason": "核对期刊限定与 UMAP 论文记录。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "PubMed_search_articles",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 38,
+   "actual": "PubMed_get_article",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

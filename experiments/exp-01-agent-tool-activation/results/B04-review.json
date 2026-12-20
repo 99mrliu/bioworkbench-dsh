@@ -1,0 +1,55 @@
+{
+ "metrics": {
+  "id": "B04",
+  "session": "session-43bf64ea-09d0-472b-bb98-f3905def0620",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 1,
+  "candidates": 5,
+  "loaded": 2,
+  "peak": 2,
+  "distinct": 2,
+  "calls": 2,
+  "ok": 2,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 1592,
+  "seconds": 13.641,
+  "inputTokens": 36044,
+  "outputTokens": 381,
+  "totalTokens": 127561,
+  "cacheReadTokens": 91136
+ },
+ "anchor_sequences": {
+  "TP53BP1": [
+   40,
+   42
+  ],
+  "15q15.3": [
+   40,
+   42
+  ]
+ },
+ "reason": "7158 指向 TP53BP1、15q15.3，排除 TP53。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "NCBIDatasets_get_gene",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "NCBIGene_get_summary",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

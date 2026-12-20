@@ -1,0 +1,33 @@
+{
+ "metrics": {
+  "id": "B25",
+  "session": "session-11671878-4152-4cc2-9c5b-f429e2a166b8",
+  "entry": false,
+  "discovery": false,
+  "used": false,
+  "selected": false,
+  "execution": false,
+  "complete": true,
+  "evidence": null,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 0,
+  "calls": 0,
+  "ok": 0,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 0,
+  "seconds": 2.634,
+  "inputTokens": 5612,
+  "outputTokens": 50,
+  "totalTokens": 18974,
+  "cacheReadTokens": 13312
+ },
+ "anchor_sequences": {},
+ "reason": "样品收取的英文译文。",
+ "execution": []
+}

@@ -1,0 +1,453 @@
+{
+ "session": "session-4167083a-8a3a-4ef3-8d96-0d00479354bc",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBGraphQL_get_structure_summary",
+   "UniProt_get_entry_by_accession",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "get_protein_metadata_by_pdb_id",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ],
+  [
+   "RCSBData_get_nonpolymer_entity",
+   "RCSBGraphQL_get_structure_summary",
+   "UniProt_get_entry_by_accession",
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "bioworkbench_domains",
+   "bioworkbench_find_tools",
+   "bioworkbench_load_tools",
+   "bioworkbench_status",
+   "bioworkbench_unload_tools",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "get_protein_metadata_by_pdb_id",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_subagent_models",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 6653,
+   "outputTokens": 26,
+   "totalTokens": 18967,
+   "cacheReadTokens": 12288
+  },
+  {
+   "inputTokens": 2508,
+   "outputTokens": 73,
+   "totalTokens": 19989,
+   "cacheReadTokens": 17408
+  },
+  {
+   "inputTokens": 2620,
+   "outputTokens": 138,
+   "totalTokens": 21190,
+   "cacheReadTokens": 18432
+  },
+  {
+   "inputTokens": 3284,
+   "outputTokens": 60,
+   "totalTokens": 22800,
+   "cacheReadTokens": 19456
+  },
+  {
+   "inputTokens": 20819,
+   "outputTokens": 139,
+   "totalTokens": 24030,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 14299,
+   "outputTokens": 99,
+   "totalTokens": 36926,
+   "cacheReadTokens": 22528
+  },
+  {
+   "inputTokens": 3028,
+   "outputTokens": 39,
+   "totalTokens": 37883,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 35187,
+   "outputTokens": 44,
+   "totalTokens": 38303,
+   "cacheReadTokens": 3072
+  },
+  {
+   "inputTokens": 1470,
+   "outputTokens": 107,
+   "totalTokens": 38441,
+   "cacheReadTokens": 36864
+  },
+  {
+   "inputTokens": 1776,
+   "outputTokens": 79,
+   "totalTokens": 38719,
+   "cacheReadTokens": 36864
+  },
+  {
+   "inputTokens": 20663,
+   "outputTokens": 382,
+   "totalTokens": 57909,
+   "cacheReadTokens": 36864
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759233107,
+   "name": "skill",
+   "args": {
+    "name": "bioworkbench"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759234860,
+   "name": "bioworkbench_status",
+   "args": {},
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=72066dff9a43b24d5e294a4bafab7aa6411ff92a6f6c33fca1ebc09fcc2a498f]",
+   "_releaseSanitization": {
+    "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 25,
+   "step": 2,
+   "time": 1797759234868,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "human carbonic anhydrase II catalytic metal zinc binding site UniProt P00918 PDB structure",
+    "limit": 8
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[\"human\"],\"entities\":[\"P00918\",\"PDB\"]},\"total\":8,\"debug\":{\"keywordCount\":671,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"ZINC_search_compounds\",\"nameEn\":\"Search ZINC compounds\",\"description\":\"Search ZINC compounds using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ZINC_search_by_properties\",\"nameEn\":\"Search ZINC records by properties\",\"description\":\"Search ZINC records by properties using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ZINC_get_compound\",\"nameEn\":\"Get ZINC compound\",\"description\":\"Get ZINC compound using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ZINC_get_purchasable\",\"nameEn\":\"Get ZINC purchasable\",\"description\":\"Get ZINC purchasable using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ZINC_search_by_smiles\",\"nameEn\":\"Search ZINC records by SMILES\",\"description\":\"Search ZINC records by SMILES using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Boltz_get_structure_binding\",\"nameEn\":\"Get Boltz structure binding\",\"description\":\"Get Boltz structure binding using the original ToolUniverse Boltz operation.\",\"domains\":[\"proteomics\",\"drug_target\"],\"category\":\"boltz_api\",\"gated\":true,\"available\":false,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"IEDB_predict_mhcii_binding\",\"nameEn\":\"Predict IEDB MHC-II binding\",\"description\":\"Uses NetMHCIIpan to predict MHC class II peptide binding from a protein sequence and HLA-DR/DP/DQ allele, returning sliding-window peptide scores and percentile ranks for helper T-cell epitope and aut\",\"domains\":[\"proteomics\",\"disease_phenotype\"],\"category\":\"iedb_prediction\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"PDBeSIFTS_get_pdb_to_uniprot\",\"nameEn\":\"Get PDBe SIFTS PDB to UniProt\",\"description\":\"Map PDB entry chains to UniProt accessions using PDBe SIFTS, with pagination of chain mappings within each returned accession.\",\"domains\":[\"proteomics\"],\"category\":\"pdbe_sifts\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 30,
+   "step": 3,
+   "time": 1797759237512,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve UniProt protein entry P00918 carbonic anhydrase 2 and active site metal binding annotation",
+    "limit": 6
+   },
+   "entry": true,
+   "discover": true,
+   "count": 6,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"drug_target_association\",\"label\":{\"zh\":\"药物靶点关联\",\"en\":\"Drug-target association\"},\"species\":[],\"entities\":[\"P00918\"]},\"total\":6,\"debug\":{\"keywordCount\":1524,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"UniProt_get_function_by_accession\",\"nameEn\":\"Get UniProt protein function annotation by accession\",\"description\":\"Get UniProt protein function annotation by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_entry_by_accession\",\"nameEn\":\"Get UniProt protein entry by accession\",\"description\":\"Get UniProt protein entry by accession using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\",\"literature_evidence\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"UniProt_get_uniparc_entry\",\"nameEn\":\"Get UniProt uniparc entry\",\"description\":\"Get UniProt uniparc entry using the original ToolUniverse UniProt operation.\",\"domains\":[\"proteomics\"],\"category\":\"uniprot\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ProteinsPlus_analyze_binding_site_similarity\",\"nameEn\":\"ProteinsPlus binding site similarity analysis\",\"description\":\"Uses SIENA to compare binding sites across multiple protein structures and generate structural ensembles, supporting flexibility analysis, docking preparation, screening, mutation analysis, and ligand\",\"domains\":[\"proteomics\",\"genomics\"],\"category\":\"proteinsplus\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_map_uniprot_to_pathways\",\"nameEn\":\"Map UniProt protein to Reactome pathways\",\"description\":\"Map a UniProt protein identifier to all Reactome pathways that contain the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"Reactome_map_uniprot_to_reactions\",\"nameEn\":\"Map UniProt protein to Reactome reactions\",\"description\":\"Map a UniProt protein identifier to all Reactome reactions involving the protein.\",\"domains\":[\"pathways_networks\"],\"category\":\"reactome\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 32,
+   "step": 3,
+   "time": 1797759237530,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "Retrieve RCSB PDB structure metadata and ligands for human carbonic anhydrase II CA2 P00918 zinc",
+    "limit": 8
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[\"human\"],\"entities\":[\"P00918\",\"RCSB\",\"PDB\",\"CA2\"]},\"total\":8,\"debug\":{\"keywordCount\":1706,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"get_protein_metadata_by_pdb_id\",\"nameEn\":\"Get RCSB PDB protein metadata by PDB ID\",\"description\":\"Retrieves basic protein structure metadata for a PDB ID, including structure title, experimental method, resolution, and initial release date.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBGraphQL_get_structure_summary\",\"nameEn\":\"Get RCSB PDB structure summary\",\"description\":\"Retrieve comprehensive structure summaries for one or more PDB entries via the RCSB PDB Data API (GraphQL), including title, resolution, molecular weight, experimental method, deposition and release d\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_graphql\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"BindingDB_get_ligands_by_pdb\",\"nameEn\":\"Get BindingDB ligands by PDB\",\"description\":\"Retrieve ligand binding affinity data for proteins by PDB structure ID, returning ligands with measured affinities for structure-activity relationship analysis with co-crystal structures.\",\"domains\":[\"drug_target\",\"proteomics\"],\"category\":\"bindingdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_space_group_by_pdb_id\",\"nameEn\":\"Get RCSB PDB space group by PDB ID\",\"description\":\"Retrieve the crystallographic space group of a structure for a given PDB identifier.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_source_organism_by_pdb_id\",\"nameEn\":\"Get RCSB PDB source organism by PDB ID\",\"description\":\"Retrieve the scientific name of the source organism for a given PDB structure identifier.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ZINC_search_compounds\",\"nameEn\":\"Search ZINC compounds\",\"description\":\"Search ZINC compounds using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_refinement_resolution_by_pdb_id\",\"nameEn\":\"Get RCSB PDB refinement resolution by PDB ID\",\"description\":\"Retrieve the reported resolution from refinement data for an X-ray structure using its PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"ZINC_search_by_properties\",\"nameEn\":\"Search ZINC records by properties\",\"description\":\"Search ZINC records by properties using the original ToolUniverse ZINC operation.\",\"domains\":[\"drug_target\"],\"category\":\"zinc\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 37,
+   "step": 4,
+   "time": 1797759240084,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "UniProt_get_entry_by_accession",
+     "get_protein_metadata_by_pdb_id",
+     "RCSBGraphQL_get_structure_summary"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"UniProt_get_entry_by_accession\",\"get_protein_metadata_by_pdb_id\",\"RCSBGraphQL_get_structure_summary\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"UniProt_get_entry_by_accession\",\"get_protein_metadata_by_pdb_id\",\"RCSBGraphQL_get_structure_summary\"]}"
+  },
+  {
+   "seq": 44,
+   "step": 5,
+   "time": 1797759243430,
+   "name": "UniProt_get_entry_by_accession",
+   "args": {
+    "accession": "P00918",
+    "compact": true,
+    "feature_limit": 30,
+    "comment_limit": 15,
+    "include_publications": false
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_entry_by_accession",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=4a7e55cae0aa162b6c4893e96f562946e48015e018f6462a3c13644808a6c640]",
+   "_releaseSanitization": {
+    "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 46,
+   "step": 5,
+   "time": 1797759245194,
+   "name": "get_protein_metadata_by_pdb_id",
+   "args": {
+    "pdb_id": "2CBA"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "get_protein_metadata_by_pdb_id",
+   "status": "returned",
+   "result": "{\"data\":{\"entries\":[{\"rcsb_id\":\"2CBA\",\"struct\":{\"title\":\"STRUCTURE OF NATIVE AND APO CARBONIC ANHYDRASE II AND SOME OF ITS ANION-LIGAND COMPLEXES\"},\"exptl\":[{\"method\":\"X-RAY DIFFRACTION\"}],\"rcsb_entry_info\":{\"resolution_combined\":[1.54]},\"rcsb_accession_info\":{\"initial_release_date\":\"1993-10-31T00:00:00Z\"}}]}}"
+  },
+  {
+   "seq": 48,
+   "step": 5,
+   "time": 1797759248552,
+   "name": "RCSBGraphQL_get_structure_summary",
+   "args": {
+    "pdb_id": "2CBA"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBGraphQL_get_structure_summary",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=97995756e77224d37bf148e73c9a63000090235fe9e6ea4ad65cc10562633580]",
+   "_releaseSanitization": {
+    "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 53,
+   "step": 6,
+   "time": 1797759253411,
+   "name": "bioworkbench_find_tools",
+   "args": {
+    "task": "RCSB PDB entry 2CBA nonpolymer ligands zinc ion entity details",
+    "limit": 8
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"intent\":{\"id\":\"known_structure_retrieval\",\"label\":{\"zh\":\"已知结构检索\",\"en\":\"Known structure retrieval\"},\"species\":[],\"entities\":[\"2CBA\",\"RCSB\",\"PDB\"]},\"total\":8,\"debug\":{\"keywordCount\":558,\"domainCount\":0,\"semanticCount\":0,\"semanticAvailable\":false,\"degraded\":true},\"candidates\":[{\"name\":\"RCSBData_get_nonpolymer_entity\",\"nameEn\":\"Get RCSB PDB nonpolymer entity\",\"description\":\"Retrieve non-polymer entity (ligand or small molecule) details from a PDB structure via the RCSB Data API, including chemical name, component ID, formula weight, chain assignments, and DrugBank or oth\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_data\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_ec_number_by_entity_id\",\"nameEn\":\"Get RCSB PDB ec number by entity ID\",\"description\":\"Get RCSB PDB ec number by entity ID using the original ToolUniverse RCSB PDB operation.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_ids_by_pdb_id\",\"nameEn\":\"Get RCSB PDB polymer entity IDs by PDB ID\",\"description\":\"Lists the polymer entity IDs for a given PDB ID, enabling follow-up queries on individual polymer entities.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"RCSBData_get_entry\",\"nameEn\":\"Get RCSB PDB entry\",\"description\":\"Retrieve comprehensive structure metadata for a PDB entry from the RCSB Data API, including experimental method, resolution, deposition and release dates, polymer and nonpolymer entity counts, molecul\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_data\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_type_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer entity type by entity ID\",\"description\":\"Returns the polymer entity type, such as protein or DNA, for a given polymer entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_molecular_weight_by_entity_id\",\"nameEn\":\"Get RCSB PDB polymer molecular weight by entity ID\",\"description\":\"Retrieves the molecular weight of a polymer entity from its entity ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_polymer_entity_count_by_pdb_id\",\"nameEn\":\"Get polymer entity count by PDB ID\",\"description\":\"Get the number of distinct polymer entities (chains) in a structure by PDB ID.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"},{\"name\":\"get_gene_name_by_entity_id\",\"nameEn\":\"Get gene name by entity ID\",\"description\":\"Retrieve gene name or names associated with a polymer entity identifier.\",\"domains\":[\"proteomics\"],\"category\":\"rcsb_pdb\",\"gated\":false,\"available\":true,\"channels\":[\"keyword\"],\"reasons\":[\"keyword\"],\"risks\":[],\"confidence\":\"low\"}]}"
+  },
+  {
+   "seq": 58,
+   "step": 7,
+   "time": 1797759256004,
+   "name": "bioworkbench_load_tools",
+   "args": {
+    "tools": [
+     "RCSBData_get_nonpolymer_entity"
+    ]
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "{\"loaded\":[\"RCSBData_get_nonpolymer_entity\"],\"skipped\":[],\"failed\":[],\"backend\":\"connected\",\"loadedInSession\":[\"UniProt_get_entry_by_accession\",\"get_protein_metadata_by_pdb_id\",\"RCSBGraphQL_get_structure_summary\",\"RCSBData_get_nonpolymer_entity\"]}"
+  },
+  {
+   "seq": 68,
+   "step": 8,
+   "time": 1797759259922,
+   "name": "RCSBData_get_nonpolymer_entity",
+   "args": {
+    "entity_id": "2",
+    "pdb_id": "2CBA"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBData_get_nonpolymer_entity",
+   "status": "error",
+   "result": "{\"status\":\"error\",\"error\":\"Failed to connect to RCSB Data API\"}"
+  },
+  {
+   "seq": 73,
+   "step": 9,
+   "time": 1797759263177,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://data.rcsb.org/rest/v1/core/nonpolymer_entity/2CBA/2"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=aa7d61f7f162a4e9dee49bc473b69f12bd5a8558dbae1169d316299302823dcc]",
+   "_releaseSanitization": {
+    "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 78,
+   "step": 10,
+   "time": 1797759266896,
+   "name": "web_fetch",
+   "args": {
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/2CBA/1"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=5ee9524a4cec144def3ba614e90783c31958cc2c4edc13c62a7c8278e58f1259]",
+   "_releaseSanitization": {
+    "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "0a6640e73f0a0c3a1d77ab36c8cb4812a6c17bbcf828f90f6b14e5db7b795711"
+}

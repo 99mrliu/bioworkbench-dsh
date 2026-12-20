@@ -1,0 +1,211 @@
+{
+ "session": "session-9de88ac4-d32d-4648-89f2-609c9c391873",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21477,
+   "outputTokens": 42,
+   "totalTokens": 36879,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 9383,
+   "outputTokens": 55,
+   "totalTokens": 44254,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 2572,
+   "outputTokens": 90,
+   "totalTokens": 45670,
+   "cacheReadTokens": 43008
+  },
+  {
+   "inputTokens": 4424,
+   "outputTokens": 123,
+   "totalTokens": 48579,
+   "cacheReadTokens": 44032
+  },
+  {
+   "inputTokens": 36067,
+   "outputTokens": 131,
+   "totalTokens": 83302,
+   "cacheReadTokens": 47104
+  },
+  {
+   "inputTokens": 1413,
+   "outputTokens": 244,
+   "totalTokens": 83577,
+   "cacheReadTokens": 81920
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759260092,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 23,
+   "step": 2,
+   "time": 1797759263065,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "query": "UniProt human lactotransferrin LTF precursor sequence length signal peptide",
+    "limit": 5
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"EBI_predict_membrane_topology\", \"description\": \"Predict transmembrane helices and signal peptides from a protein sequence using Phobius via EMBL-EBI. Returns the helix count, whether a signal peptide is predicted, and per-feature coordinates (TRANSMEM, SIGNAL, DOMAIN with inside/outside orientation). This is a sequence-based prediction; for experimentally derived topology of solved structures use structure resources instead. Jobs are submitted and polled, so a call takes several seconds.\", \"parameter\": {\"type\": \"object\", \"required\": [\"sequence\"], \"properties\": {\"sequence\": {\"type\": \"string\", \"description\": \"Protein sequence, FASTA or raw.\", \"required\": true}}}}, {\"name\": \"DBAASP_search_peptides\", \"description\": \"Search/filter DBAASP antimicrobial peptides by sequence (exact/substring), peptide name, target organism/species, target group, sequence length, synthesis type, source kingdom, UniProt xref, or DBAASP ID. Returns a paginated list of matching AMPs with a total count. Enables sequence->AMP lookup, 'what peptides are active against organism X', and target-organism activity surveys. Keyless DBAASP v3/v4 API (dbaasp.org); pagination is limit/offset.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"sequence\": {\"type\": \"string\", \"description\": \"Amino-acid sequence to match (single-letter code). Pair with sequence_option ('full' for exact, 'part' for substring). Example: 'GLFDIVKKVVGALGSL'.\", \"required\": false}, \"sequence_option\": {\"type\": \"string\", \"description\": \"How to match 'sequence': 'full' (exact, default) or 'part' (substring). Maps to DBAASP sequence.option.\", \"required\": false}, \"name\": {\"type\": \"string\", \"description\": \"Peptide name substring. Example: 'Magainin'.\", \"required\": false}, \"target_species\": {\"type\": \"string\", \"description\": \"Target organism / species name. Example: 'Staphylococcus aureus'. Maps to targetSpecies.value.\", \"required\": false}, \"target_group\": {\"type\": \"string\", \"description\": \"Target group (e.g. 'Gram+', 'Gram-'). Maps to targetGroup.value.\", \"required\": false}, \"sequence_length\": {\"type\": [\"integer\", \"string\"], \"description\": \"Exact peptide length filter. Maps to sequenceLength.value.\", \"required\": false}, \"synthesis_type\": {\"type\": \"string\", \"description\": \"Synthesis type, e.g. 'Ribosomal', 'Synthetic'. Maps to synthesisType.value.\", \"required\": false}, \"kingdom\": {\"type\": \"string\", \"description\": \"Source kingdom/taxonomy filter. Maps to kingdom.value.\", \"required\": false}, \"uniprot\": {\"type\": \"string\", \"description\": \"UniProt accession cross-reference. Maps to uniprot.value.\", \"required\": false}, \"dbaasp_id\": {\"type\": [\"integer\", \"string\"], \"description\": \"DBAASP numeric ID filter. Maps to id.value.\", \"required\": false}, \"limit\": {\"type\": \"integer\", \"description\": \"Max results to return (default 25).\", \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Result offset for pagination (default 0).\", \"required\": false}}, \"required\": []}}, {\"name\": \"UniProt_get_features_by_accession\", \"description\": \"Extract all sequence features (domains, active/binding sites, motifs, modified residues, signal peptides, transmembrane regions, etc.) from a UniProtKB entry. Returns each feature's type, start/end positions, and description. Use to map functional/structural regions of a protein or to see what is annotated at a residue of interest. Example: P04637 (TP53) returns binding sites, the DNA-binding domain, modified residues, and more.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"accession\": {\"type\": \"string\", \"description\": \"UniProtKB accession, e.g., 'P04637' (TP53) or 'P05067' (APP).\", \"required\": true}}, \"required\": [\"accession\"]}}, {\"name\": \"UniProt_get_ptm_processing_by_accession\", \"description\": \"Extract all UniProtKB post-translational modification and chain-processing features: modified residues, glycosylation, lipidation, disulfide bonds, cross-links, signal/transit peptides, propeptides, peptides, chains, and initiator-methionine processing.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"accession\": {\"type\": \"string\", \"description\": \"UniProtKB accession, e.g., P05067.\", \"required\": true}}, \"required\": [\"accession\"]}}, {\"name\": \"Refget_get_metadata\", \"description\": \"Retrieve metadata for a reference sequence by checksum from the GA4GH refget service at the European Nucleotide Archive (ENA). Returns the sequence length and the available identifiers (md5, and where populated trunc512 and ga4gh), plus any aliases, as a JSON object. Use this before Refget_get_sequence to learn a sequence's length so you can choose a start/end window. The checksum is the MD5 of the uppercased sequence. Example: 'c68f52674c9fb33aef52dcf399755519' returns length 16569 for the human GRCh38 mitochondrion.\", \"parameter\": {\"type\": \"object\", \"required\": [\"checksum\"], \"properties\": {\"operation\": {\"type\": \"string\", \"enum\": [\"get_metadata\"], \"description\": \"Operation type\", \"default\": \"get_metadata\", \"required\": false}, \"checksum\": {\"type\": \"string\", \"description\": \"Sequence MD5 checksum, e.g. '6aef897c3d6ff0c78aff06ac189178dd' (human GRCh38 chromosome 1).\", \"required\": true}}}}]"
+  },
+  {
+   "seq": 28,
+   "step": 3,
+   "time": 1797759265902,
+   "name": "mcp__tooluniverse__get_tool_info",
+   "args": {
+    "tool_names": [
+     "UniProt_get_features_by_accession",
+     "UniProt_get_ptm_processing_by_accession",
+     "UniProt_get_entry_by_accession"
+    ],
+    "detail_level": "full"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=dbe244fcf0ec21909d49f6d698bec32eff4343f66a31fa7f9d840d15c6205cd7]",
+   "_releaseSanitization": {
+    "originalSHA256": "91c6f2ef0d27b6d8cca886ac04d4b2f0bbbf09fc7840b882af4d04a84168f8af",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 33,
+   "step": 4,
+   "time": 1797759269155,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "UniProt_get_entry_by_accession",
+    "arguments": {
+     "accession": "P02788",
+     "compact": true,
+     "include_publications": false
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_entry_by_accession",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=07109196aa305767e5428d7bf66d9ffccc75bce109ada8c775080a3e4a32f26a]",
+   "_releaseSanitization": {
+    "originalSHA256": "91c6f2ef0d27b6d8cca886ac04d4b2f0bbbf09fc7840b882af4d04a84168f8af",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 35,
+   "step": 4,
+   "time": 1797759270814,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "UniProt_get_features_by_accession",
+    "arguments": {
+     "accession": "P02788"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_features_by_accession",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=79f328253e41da4d6743cd33da20b95f528966652d92b42be57330400a586660]",
+   "_releaseSanitization": {
+    "originalSHA256": "91c6f2ef0d27b6d8cca886ac04d4b2f0bbbf09fc7840b882af4d04a84168f8af",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 40,
+   "step": 5,
+   "time": 1797759275986,
+   "name": "bash",
+   "args": {
+    "command": "python3 -c 'precursor_length=710; signal_start=1; signal_end=19; signal_length=signal_end-signal_start+1; mature_length=precursor_length-signal_length; print(f\"signal_length={signal_length}; mature_length={mature_length}; chain_range={signal_end+1}-{precursor_length}\")'",
+    "description": "Compute mature lactoferrin residue count"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "signal_length=19; mature_length=691; chain_range=20-710\n"
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "91c6f2ef0d27b6d8cca886ac04d4b2f0bbbf09fc7840b882af4d04a84168f8af",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "91c6f2ef0d27b6d8cca886ac04d4b2f0bbbf09fc7840b882af4d04a84168f8af"
+}

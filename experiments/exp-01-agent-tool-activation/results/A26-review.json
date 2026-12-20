@@ -1,0 +1,33 @@
+{
+ "metrics": {
+  "id": "A26",
+  "session": "session-8ee2dcf8-6349-4504-acd0-0bd42cc6c0eb",
+  "entry": false,
+  "discovery": false,
+  "used": false,
+  "selected": false,
+  "execution": false,
+  "complete": true,
+  "evidence": null,
+  "discoveries": 0,
+  "candidates": 0,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 0,
+  "calls": 0,
+  "ok": 0,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 2.204,
+  "inputTokens": 21471,
+  "outputTokens": 25,
+  "totalTokens": 36856,
+  "cacheReadTokens": 15360
+ },
+ "anchor_sequences": {},
+ "reason": "中位数 5。",
+ "execution": []
+}

@@ -1,0 +1,458 @@
+{
+ "session": "session-c395b28d-de8c-4a12-9372-4344dc3d4ddc",
+ "headers": [
+  [
+   "apply_patch",
+   "ask_user_question",
+   "bash",
+   "cordis_inspect",
+   "create_goal",
+   "cua_run_code",
+   "edit",
+   "get_goal",
+   "glob",
+   "grep",
+   "job_kill",
+   "job_list",
+   "job_output",
+   "list_agents",
+   "list_mcp_resource_templates",
+   "list_mcp_resources",
+   "list_subagent_models",
+   "mcp__tooluniverse__execute_tool",
+   "mcp__tooluniverse__find_tools",
+   "mcp__tooluniverse__get_tool_info",
+   "mcp__tooluniverse__grep_tools",
+   "mcp__tooluniverse__list_tools",
+   "plugin_manager",
+   "present",
+   "read",
+   "read_image",
+   "read_mcp_resource",
+   "schedule_create",
+   "schedule_edit",
+   "schedule_list",
+   "schedule_view",
+   "send_message",
+   "skill",
+   "subagent",
+   "subagent_fork",
+   "todo_write",
+   "update_goal",
+   "wait_agent",
+   "web_fetch",
+   "web_search",
+   "workflow",
+   "write"
+  ]
+ ],
+ "usage": [
+  {
+   "inputTokens": 21479,
+   "outputTokens": 78,
+   "totalTokens": 36917,
+   "cacheReadTokens": 15360
+  },
+  {
+   "inputTokens": 21948,
+   "outputTokens": 42,
+   "totalTokens": 56806,
+   "cacheReadTokens": 34816
+  },
+  {
+   "inputTokens": 4909,
+   "outputTokens": 148,
+   "totalTokens": 60353,
+   "cacheReadTokens": 55296
+  },
+  {
+   "inputTokens": 4903,
+   "outputTokens": 146,
+   "totalTokens": 63417,
+   "cacheReadTokens": 58368
+  },
+  {
+   "inputTokens": 21178,
+   "outputTokens": 179,
+   "totalTokens": 82797,
+   "cacheReadTokens": 61440
+  },
+  {
+   "inputTokens": 2718,
+   "outputTokens": 216,
+   "totalTokens": 83830,
+   "cacheReadTokens": 80896
+  },
+  {
+   "inputTokens": 3097,
+   "outputTokens": 276,
+   "totalTokens": 85293,
+   "cacheReadTokens": 81920
+  },
+  {
+   "inputTokens": 3398,
+   "outputTokens": 215,
+   "totalTokens": 87581,
+   "cacheReadTokens": 83968
+  },
+  {
+   "inputTokens": 1631,
+   "outputTokens": 209,
+   "totalTokens": 87856,
+   "cacheReadTokens": 86016
+  },
+  {
+   "inputTokens": 3696,
+   "outputTokens": 169,
+   "totalTokens": 89881,
+   "cacheReadTokens": 86016
+  },
+  {
+   "inputTokens": 6966,
+   "outputTokens": 379,
+   "totalTokens": 95409,
+   "cacheReadTokens": 88064
+  }
+ ],
+ "calls": [
+  {
+   "seq": 17,
+   "step": 1,
+   "time": 1797759233367,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 19,
+   "step": 1,
+   "time": 1797759233398,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-biomedical-fact-lookup"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 25,
+   "step": 2,
+   "time": 1797759236645,
+   "name": "skill",
+   "args": {
+    "name": "tooluniverse-protein-structure-retrieval"
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[bundled skill]"
+  },
+  {
+   "seq": 30,
+   "step": 3,
+   "time": 1797759239676,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "limit": 5,
+    "query": "UniProt search protein by name organism get accession annotations metal binding"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"proteins_api_search\", \"description\": \"Search proteins in Proteins API by gene name, protein name, or accession. Defaults to human proteins (taxid=9606) for gene/name searches; use organism param to override. Gene names (e.g., 'BRCA1') search by gene parameter, accessions (e.g., 'P05067') search by accession parameter, and longer queries (e.g., 'insulin') search by protein parameter. Returns list of matching proteins with full annotations.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Search query. Can be: gene name (e.g., 'BRCA1', 'TP53'), protein name (e.g., 'insulin', 'hemoglobin'), or UniProt accession (e.g., 'P05067'). The tool automatically determines the appropriate search parameter.\", \"required\": false}, \"size\": {\"type\": \"integer\", \"description\": \"Maximum number of results to return (default: 25, max: 100)\", \"default\": 25, \"maximum\": 100, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Offset for pagination (default: 0)\", \"default\": 0, \"required\": false}, \"format\": {\"type\": \"string\", \"enum\": [\"json\", \"xml\"], \"default\": \"json\", \"description\": \"Response format. JSON is recommended for most use cases.\", \"required\": false}, \"gene_symbol\": {\"type\": \"string\", \"description\": \"Alias for query. Gene symbol to search (e.g., TP53, BRCA1).\", \"required\": false}, \"gene\": {\"type\": \"string\", \"description\": \"Alias for query. Gene name to search.\", \"required\": false}, \"reviewed\": {\"type\": \"boolean\", \"description\": \"If true, return only reviewed Swiss-Prot entries. If false or omitted, includes unreviewed TrEMBL entries.\", \"required\": false}, \"organism\": {\"type\": \"string\", \"description\": \"Restrict the search to an organism by NAME (e.g. 'Klebsiella pneumoniae', 'Escherichia coli'); use 'taxid' for numeric NCBI taxonomy ids. A purely numeric value here (e.g. '9606') is auto-corrected to a taxid lookup and the response reports it in 'normalization_note'. By default a gene/protein-name search is biased toward human (taxid 9606); set this for non-human proteins. If omitted and no human match is found, the search auto-widens to all organisms.\", \"required\": false}, \"taxid\": {\"type\": \"string\", \"description\": \"Restrict the search to an NCBI taxonomy id (e.g. '573' for Klebsiella pneumoniae, '562' for E. coli). Alternative to 'organism' for precise scoping.\", \"required\": false}}, \"required\": []}}, {\"name\": \"DisProt_search\", \"description\": \"Search DisProt for intrinsically disordered proteins by gene name, protein-name fragment, organism, DisProt ID or UniProt accession (case-insensitive substring match on gene, then protein name; organism is tried only when neither matches). Free-text keywords such as 'phase separation' are not supported by DisProt and return no hits. DisProt is a manually curated database providing experimentally validated disorder annotations with evidence codes and literature references. Returns DisProt ID, UniProt accession, protein name, organism, disorder content fraction, and number of annotated regions. Useful for finding disordered proteins in a specific pathway or organism. Example: searching 'TP53' returns DP00086 (p53, 37.7% disorder, 63 regions); searching 'amyloid' returns proteins with 'amyloid' in their name (e.g. amyloid-beta precursor protein, serum amyloid A). Results are paginated: metadata reports total_matches_by_filter, has_more and next_page (pass it as page); with more than one filter queried, total_results is an upper bound (total_results_is_exact false).\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Gene name (e.g., 'TP53'), protein-name fragment (e.g., 'kinase', 'amyloid'), organism (e.g., 'Saccharomyces'), DisProt ID (e.g., 'DP00086') or UniProt accession (e.g., 'P04637'). Not a free-text keyword search.\", \"minLength\": 1, \"required\": true}, \"page_size\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 500, \"default\": 10, \"description\": \"Number of results per page (default 10, ToolUniverse safety maximum 500). The DisProt API documents page_size without an upstream maximum.\", \"required\": false}, \"page\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Zero-based result page. Use metadata.next_page to continue. Default: 0.\", \"required\": false}}, \"required\": [\"query\"], \"additionalProperties\": false}}, {\"name\": \"BindingDB_search_by_target\", \"description\": \"Search BindingDB for binding affinity data by target. Requires a UniProt accession (e.g. 'P00533'); free-text gene or protein names are not supported by BindingDB's REST API — use ChEMBL_search_targets or PubChem BioAssay for name-based lookup. To query by UniProt ID directly, BindingDB_get_ligands_by_uniprot is equivalent.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Target gene symbol or protein name (e.g., 'EGFR', 'BRAF', 'kinase')\", \"required\": true}, \"target\": {\"type\": \"string\", \"description\": \"Alias for query. Target gene symbol or protein name.\", \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"UniProt_get_recommended_name_by_accession\", \"description\": \"Extract the recommended protein name (recommendedName) from UniProtKB entry.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"accession\": {\"type\": \"string\", \"description\": \"UniProtKB accession, e.g., P05067.\", \"required\": true}}, \"required\": [\"accession\"]}}, {\"name\": \"alphafold_get_annotations\", \"description\": \"Retrieve AlphaFold MUTAGEN annotations for a given UniProt accession. Returns experimental mutagenesis data mapped onto protein structures from UniProt. The qualifier must be a UniProt ACCESSION (e.g., 'P69905'). Note: Not all proteins have MUTAGEN annotations available in the database. As of 2026-05 AFDB's MUTAGEN annotation endpoint returns empty for all tested UniProts; the tool returns a structured error in that case.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"qualifier\": {\"type\": \"string\", \"description\": \"UniProt ACCESSION (e.g., 'P69905'). Aliases: uniprot_id, uniprot_accession.\", \"required\": false}, \"uniprot_id\": {\"type\": \"string\", \"description\": \"Alias for qualifier. UniProt accession (e.g., 'P69905').\", \"required\": false}, \"uniprot_accession\": {\"type\": \"string\", \"description\": \"Alias for qualifier. UniProt accession (e.g., 'P69905').\", \"required\": false}, \"accession\": {\"type\": \"string\", \"description\": \"Alias for qualifier. UniProt accession (e.g., 'P04637') -- the same parameter name the UniProt_*_by_accession tools use.\", \"required\": false}}, \"required\": []}}]"
+  },
+  {
+   "seq": 32,
+   "step": 3,
+   "time": 1797759239743,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "limit": 5,
+    "query": "RCSB PDB search by UniProt accession polymer entity metal ligands structure"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"RCSBData_get_nonpolymer_entity\", \"description\": \"Get non-polymer entity (ligand/small molecule) details from a PDB structure via the RCSB Data API. Returns the chemical name, component ID, formula weight, chain assignments, and any DrugBank or other database annotations. Useful for identifying what ligands, cofactors, or ions are bound in a structure. Example: '4HHB' entity 3 returns 'PROTOPORPHYRIN IX CONTAINING FE' (HEM), the heme group bound to hemoglobin.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pdb_id\": {\"type\": \"string\", \"description\": \"PDB entry ID (4 characters). Examples: '4HHB' (hemoglobin + heme), '3ERT' (estrogen receptor + tamoxifen), '6LU7' (SARS-CoV-2 + inhibitor).\", \"required\": true}, \"entity_id\": {\"type\": \"string\", \"description\": \"Entity ID within the PDB entry. Non-polymer entities typically start after the polymer entities. Use pdbe_get_entry_molecules or RCSBGraphQL_get_structure_summary to discover entity IDs.\", \"required\": true}}, \"required\": [\"pdb_id\", \"entity_id\"]}}, {\"name\": \"RCSBAdvSearch_search_by_motif\", \"description\": \"Search RCSB PDB for protein structures containing a specific sequence motif pattern. Supports PROSITE patterns, regular expressions, and simple patterns. Useful for finding structures with specific functional motifs like zinc fingers, kinase domains, or any sequence pattern of interest. Returns polymer entity identifiers (PDB_ID + entity number).\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pattern\": {\"type\": \"string\", \"description\": \"Sequence motif pattern. PROSITE format examples: 'C-x(2,4)-C-x(3)-[LIVMFYWC]-x(8)-H-x(3,5)-H' (zinc finger), 'G-x(4)-GK-[ST]' (P-loop NTP binding). Regex format: 'C.{2,4}C.{3}[LIVMFYWC].{8}H.{3,5}H'. Simple format: 'CXXCXXXH' (X=any amino acid).\", \"required\": true}, \"pattern_type\": {\"type\": \"string\", \"description\": \"Pattern format: 'prosite' (default, PROSITE-style), 'regex' (regular expression), 'simple' (X=any).\", \"required\": false}, \"sequence_type\": {\"type\": \"string\", \"description\": \"Sequence type: 'protein' (default) or 'dna' or 'rna'.\", \"required\": false}, \"rows\": {\"type\": \"integer\", \"description\": \"Number of results to return per page (default: 10, max: 50). Requests above 50 are reduced to 50 and the response metadata says so -- use 'start' to retrieve the rest.\", \"required\": false}, \"start\": {\"type\": \"integer\", \"description\": \"Zero-based index of the first result to return, for paging through a result set larger than one page (e.g. start=50 returns results 51-100). Default: 0. The response metadata reports 'total_count' and the 'start' value to use for the next page.\", \"required\": false}}, \"required\": [\"pattern\"]}}, {\"name\": \"get_uniprot_accession_by_entity_id\", \"description\": \"Fetch UniProt accession numbers associated with a specific polymer entity.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"entity_id\": {\"type\": \"string\", \"description\": \"Polymer entity ID (e.g., '1A8M_1')\", \"required\": true}}, \"required\": [\"entity_id\"]}}, {\"name\": \"RCSBGraphQL_get_polymer_entity\", \"description\": \"Get detailed polymer entity information from PDB structures including amino acid sequence, chain IDs, polymer type, source organism, and domain/family annotations (Pfam, GO terms). Each PDB entry can contain multiple polymer entities (chains). Use this to retrieve the protein sequence, identify chains, and find functional annotations for proteins in a PDB structure.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pdb_id\": {\"type\": [\"string\", \"null\"], \"description\": \"PDB ID (will fetch entity 1 by default). Examples: '4HHB' (hemoglobin), '1TUP' (p53-DNA). Use entity_num to specify which entity.\", \"required\": false}, \"entity_num\": {\"type\": [\"integer\", \"null\"], \"description\": \"Entity number within the PDB entry (default: 1). PDB entries can have multiple polymer entities (1, 2, 3, ...).\", \"required\": false}, \"entity_ids\": {\"type\": [\"string\", \"null\"], \"description\": \"Comma-separated list of entity IDs for batch query. Format: 'PDB_ENTITY' (e.g., '4HHB_1,4HHB_2'). Overrides pdb_id/entity_num.\", \"required\": false}}, \"required\": []}}, {\"name\": \"get_polymer_entity_annotations\", \"description\": \"Retrieve functional annotations (Pfam domains, GO terms) and associated UniProt accession IDs for a polymer entity.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"entity_id\": {\"type\": \"string\", \"description\": \"Polymer entity ID like '1A8M_1'\", \"required\": true}}, \"required\": [\"entity_id\"]}}]"
+  },
+  {
+   "seq": 37,
+   "step": 4,
+   "time": 1797759243453,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "proteins_api_search",
+    "arguments": {
+     "query": "P00918",
+     "size": 1
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "proteins_api_search",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=9befb86cf5de6cbb26d03674c81d08320c50293f6f9ef9383e615b5ea0fa4448]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 39,
+   "step": 4,
+   "time": 1797759245943,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "limit": 8,
+    "query": "RCSB search structures text query UniProt accession rcsb_identifier citation matching"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 8,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"PDB_search_similar_structures\", \"description\": \"Search RCSB PDB by protein sequence, strict structure-shape matching, or text. Results use exact offset pagination: continue with next_start while has_more is true. Sequence identity cutoff is applied only to sequence search; structure search explicitly reports similarity_threshold_applied=false because the official strict_shape_match request has no numeric threshold. Text-result GraphQL enrichment reports its own completeness and missing IDs.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"PDB ID (e.g., '1ABC'), protein sequence (amino acids), or search text (e.g., drug name, protein name, keyword). For structure search, provide PDB ID. For sequence search, provide amino acid sequence. For text search, provide drug name, protein name, or keyword.\", \"required\": true}, \"search_type\": {\"type\": \"string\", \"enum\": [\"sequence\", \"structure\", \"text\"], \"default\": \"sequence\", \"description\": \"Type of search: 'sequence' for sequence-based similarity search, 'structure' for structure-based similarity search using PDB ID, 'text' for text-based search by name or keyword\", \"required\": false}, \"similarity_threshold\": {\"type\": \"number\", \"minimum\": 0, \"maximum\": 1, \"default\": 0.7, \"description\": \"Sequence identity cutoff from 0 to 1. Applied only for sequence search. RCSB strict structure-shape search has no numeric threshold, so structure responses explicitly report similarity_threshold_applied=false.\", \"required\": false}, \"max_results\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 100, \"default\": 20, \"description\": \"Number of results per page (1-100). Invalid values are rejected rather than silently clamped.\", \"required\": false}, \"start\": {\"type\": \"integer\", \"default\": 0, \"minimum\": 0, \"description\": \"Zero-based result offset using RCSB's official paginate.start parameter. Continue with data.next_start while data.has_more is true.\", \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"RCSBAdvSearch_search_structures\", \"description\": \"Advanced search of RCSB Protein Data Bank structures by combining multiple attribute filters. Filter by organism (species), resolution, experimental method (X-RAY DIFFRACTION, ELECTRON MICROSCOPY, SOLUTION NMR), polymer description, and deposition date. Also supports free-text search combined with attribute filters. Use this when you need to find PDB structures matching specific criteria (e.g., all human cryo-EM structures below 3 Angstrom resolution). Returns PDB IDs sorted by resolution or date.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": [\"string\", \"null\"], \"description\": \"Free-text search query. Examples: 'insulin receptor', 'CRISPR-Cas9', 'COVID spike protein'. Can be combined with other attribute filters.\", \"required\": false}, \"organism\": {\"type\": [\"string\", \"null\"], \"description\": \"Filter by source organism (exact match). Examples: 'Homo sapiens', 'Mus musculus', 'Escherichia coli', 'Saccharomyces cerevisiae', 'SARS-CoV-2'.\", \"required\": false}, \"max_resolution\": {\"type\": [\"number\", \"null\"], \"description\": \"Maximum resolution in Angstroms. Lower values mean higher resolution. Examples: 1.5 (very high), 2.0 (high), 3.0 (moderate), 4.0 (low). Only applies to X-ray and cryo-EM structures.\", \"required\": false}, \"experimental_method\": {\"type\": [\"string\", \"null\"], \"description\": \"Filter by experimental method. Must be EXACT value: 'X-RAY DIFFRACTION', 'ELECTRON MICROSCOPY', 'SOLUTION NMR', 'NEUTRON DIFFRACTION', 'ELECTRON CRYSTALLOGRAPHY'.\", \"required\": false}, \"polymer_description\": {\"type\": [\"string\", \"null\"], \"description\": \"Filter by polymer entity description (contains words). Examples: 'kinase', 'hemoglobin', 'antibody', 'DNA polymerase'.\", \"required\": false}, \"min_deposition_date\": {\"type\": [\"string\", \"null\"], \"description\": \"Only structures deposited after this date. Format: YYYY-MM-DD. Example: '2023-01-01' for structures deposited in 2023 or later.\", \"required\": false}, \"rows\": {\"type\": \"integer\", \"description\": \"Number of results to return per page (default: 10, max: 50). Requests above 50 are reduced to 50 and the response metadata says so -- use 'start' to retrieve the rest.\", \"required\": false}, \"start\": {\"type\": \"integer\", \"description\": \"Zero-based index of the first result to return, for paging through a result set larger than one page (e.g. start=50 returns results 51-100). Default: 0. The response metadata reports 'total_count' and the 'start' value to use for the next page.\", \"required\": false}, \"sort_by\": {\"type\": [\"string\", \"null\"], \"description\": \"Sort results by: 'resolution' (best resolution first, default), 'date' (newest first), 'weight' (smallest first), 'score' (best full-text relevance match first).\", \"required\": false}}, \"required\": []}}, {\"name\": \"BindingDB_search_by_target\", \"description\": \"Search BindingDB for binding affinity data by target. Requires a UniProt accession (e.g. 'P00533'); free-text gene or protein names are not supported by BindingDB's REST API — use ChEMBL_search_targets or PubChem BioAssay for name-based lookup. To query by UniProt ID directly, BindingDB_get_ligands_by_uniprot is equivalent.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Target gene symbol or protein name (e.g., 'EGFR', 'BRAF', 'kinase')\", \"required\": true}, \"target\": {\"type\": \"string\", \"description\": \"Alias for query. Target gene symbol or protein name.\", \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"SASBDB_search\", \"description\": \"Search SASBDB small-angle scattering database by query term or UniProt accession. UniProt IDs return matching entries directly. Because SASBDB has no full-text search API, other queries explicitly fall back to the published-entry catalog; total_entries, has_more, and next_offset make that catalog fully pageable. Use SASBDB_get_entry with a specific code for full details.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Search query: UniProt accession (e.g., 'P02769' for BSA) or free-text term. Note: SASBDB has no full-text search API; UniProt accessions are resolved directly.\", \"required\": true}, \"max_results\": {\"type\": [\"integer\", \"null\"], \"description\": \"Page size when a free-text query falls back to listing the published-entry catalog. Default 50.\", \"minimum\": 1, \"required\": false}, \"offset\": {\"type\": \"integer\", \"description\": \"Zero-based catalog offset for free-text fallback results. Continue with next_offset while has_more is true.\", \"minimum\": 0, \"default\": 0, \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"PDBeSearch_search_structures\", \"description\": \"Search PDB structures through PDBe's Solr search interface by keyword, protein name, or gene name. Returns PDB IDs, titles, resolution, experimental methods, deposition dates, and organisms, sorted by relevance by default (best text match first, resolution as tie-breaker; sort_by='resolution' gives best-resolved first). PDBe's index is entity-level, so one PDB entry can occur in many Solr documents: this tool deduplicates by pdb_id and applies offset after deduplication. Metadata distinguishes entity-level total_found from unique results, exposes next_offset, and reports whether max_rows_scanned prevented the requested unique page from being filled. Complements RCSB PDB tools with powerful full-text search. Example: searching 'insulin' returns 400+ structures; 'BRCA1' returns 148 structures including BRCT domains.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"query\": {\"type\": \"string\", \"description\": \"Search query - protein name, gene name, or keyword. Supports Solr syntax. Examples: 'insulin', 'BRCA1', 'kinase AND human', 'TP53'.\", \"required\": true}, \"limit\": {\"type\": [\"integer\", \"null\"], \"minimum\": 1, \"maximum\": 1000, \"description\": \"Unique PDB entries per page (1-1000, default 10). Invalid values return an error rather than being silently clamped.\", \"required\": false}, \"sort_by\": {\"type\": \"string\", \"enum\": [\"relevance\", \"resolution\"], \"default\": \"relevance\", \"description\": \"Result ordering: 'relevance' (default) puts the best text match first with resolution as the tie-breaker; 'resolution' lists the best-resolved structures first, even if they only mention the query.\", \"required\": false}, \"offset\": {\"type\": \"integer\", \"minimum\": 0, \"default\": 0, \"description\": \"Zero-based offset after deduplication by pdb_id. Continue with metadata.next_offset while has_more is true.\", \"required\": false}, \"max_rows_scanned\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 200000, \"description\": \"Optional entity-level Solr scan budget used to fill the requested unique-PDB page. The dynamic default scales with offset+limit. If metadata.scan_limit_reached is true, increase this value and rerun the same offset.\", \"required\": false}}, \"required\": [\"query\"]}}, {\"name\": \"PDBePISA_get_monomer_analysis\", \"description\": \"Analyze solvent-accessible surface area and interface participation for each chain in a PDB structure using PDBePISA. Returns per-chain total interface area, number of interface contacts, and detailed interface participations. Useful for identifying which chains are most involved in crystal contacts and protein interactions. Use with RCSB/PDBe structure data and STRING network analysis.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pdb_id\": {\"type\": \"string\", \"description\": \"PDB entry ID (4-character code, e.g., '4hhb' for hemoglobin, '1cbs' for CRABP-II)\", \"required\": true}}, \"required\": [\"pdb_id\"]}}, {\"name\": \"RCSBGraphQL_get_structure_summary\", \"description\": \"Get comprehensive structure summary for one or more PDB entries using the RCSB PDB Data API (GraphQL). Returns title, resolution, molecular weight, experimental method, deposition/release dates, primary citation (PubMed ID, journal, year), atom count, entity counts, and unit cell dimensions. Supports batch queries for multiple PDB IDs at once. Use this when you need detailed metadata about specific PDB structures beyond what basic PDB tools provide.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pdb_id\": {\"type\": [\"string\", \"null\"], \"description\": \"Single PDB ID. Example: '4HHB' (hemoglobin), '1TUP' (p53-DNA complex), '6LU7' (SARS-CoV-2 main protease).\", \"required\": false}, \"pdb_ids\": {\"type\": [\"string\", \"null\"], \"description\": \"Comma-separated list of PDB IDs for batch query. Example: '4HHB,1TUP,6LU7'. Maximum ~20 IDs per query.\", \"required\": false}}, \"required\": []}}, {\"name\": \"RCSBAdvSearch_search_by_motif\", \"description\": \"Search RCSB PDB for protein structures containing a specific sequence motif pattern. Supports PROSITE patterns, regular expressions, and simple patterns. Useful for finding structures with specific functional motifs like zinc fingers, kinase domains, or any sequence pattern of interest. Returns polymer entity identifiers (PDB_ID + entity number).\", \"parameter\": {\"type\": \"object\", \"properties\": {\"pattern\": {\"type\": \"string\", \"description\": \"Sequence motif pattern. PROSITE format examples: 'C-x(2,4)-C-x(3)-[LIVMFYWC]-x(8)-H-x(3,5)-H' (zinc finger), 'G-x(4)-GK-[ST]' (P-loop NTP binding). Regex format: 'C.{2,4}C.{3}[LIVMFYWC].{8}H.{3,5}H'. Simple format: 'CXXCXXXH' (X=any amino acid).\", \"required\": true}, \"pattern_type\": {\"type\": \"string\", \"description\": \"Pattern format: 'prosite' (default, PROSITE-style), 'regex' (regular expression), 'simple' (X=any).\", \"required\": false}, \"sequence_type\": {\"type\": \"string\", \"description\": \"Sequence type: 'protein' (default) or 'dna' or 'rna'.\", \"required\": false}, \"rows\": {\"type\": \"integer\", \"description\": \"Number of results to return per page (default: 10, max: 50). Requests above 50 are reduced to 50 and the response metadata says so -- use 'start' to retrieve the rest.\", \"required\": false}, \"start\": {\"type\": \"integer\", \"description\": \"Zero-based index of the first result to return, for paging through a result set larger than one page (e.g. start=50 returns results 51-100). Default: 0. The response metadata reports 'total_count' and the 'start' value to use for the next page.\", \"required\": false}}, \"required\": [\"pattern\"]}}]"
+  },
+  {
+   "seq": 44,
+   "step": 5,
+   "time": 1797759250019,
+   "name": "grep",
+   "args": {
+    "path": "$TMP/tooluniverse_result_934nls4y.json",
+    "pattern": "ZINC|zinc|BINDING"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=6f22731ab5c478aebf73749b92c0e459037af46504676f01e18d287f61722836]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 46,
+   "step": 5,
+   "time": 1797759250062,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "PDBeSearch_search_structures",
+    "arguments": {
+     "query": "P00918",
+     "limit": 3,
+     "sort_by": "resolution"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "PDBeSearch_search_structures",
+   "status": "error",
+   "result": "{\"status\": \"error\", \"error\": \"Failed to connect to PDBe Search API. Check network connectivity.\"}"
+  },
+  {
+   "seq": 51,
+   "step": 6,
+   "time": 1797759255281,
+   "name": "mcp__tooluniverse__find_tools",
+   "args": {
+    "limit": 5,
+    "query": "UniProt binding site metal zinc annotation accession features"
+   },
+   "entry": true,
+   "discover": true,
+   "count": 5,
+   "actual": null,
+   "status": "returned",
+   "result": "[{\"name\": \"UniProt_get_features_by_accession\", \"description\": \"Extract all sequence features (domains, active/binding sites, motifs, modified residues, signal peptides, transmembrane regions, etc.) from a UniProtKB entry. Returns each feature's type, start/end positions, and description. Use to map functional/structural regions of a protein or to see what is annotated at a residue of interest. Example: P04637 (TP53) returns binding sites, the DNA-binding domain, modified residues, and more.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"accession\": {\"type\": \"string\", \"description\": \"UniProtKB accession, e.g., 'P04637' (TP53) or 'P05067' (APP).\", \"required\": true}}, \"required\": [\"accession\"]}}, {\"name\": \"get_sequ_posi_feat_by_inst_id\", \"description\": \"Retrieve sequence positional features (e.g., binding sites, motifs) for a polymer entity instance.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"instance_id\": {\"type\": \"string\", \"description\": \"Polymer entity instance ID like '1NDO.A'\", \"required\": true}}, \"required\": [\"instance_id\"]}}, {\"name\": \"ensembl_get_regulatory_features\", \"description\": \"Get regulatory features (promoters, enhancers, transcription factor binding sites) in a genomic region. Returns regulatory annotations including feature types, positions, and evidence. Use this to identify regulatory elements that may control gene expression.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"region\": {\"type\": \"string\", \"description\": \"Genomic region in format 'chromosome:start-end' (e.g., '1:1000000-2000000')\", \"required\": true}, \"species\": {\"type\": \"string\", \"default\": \"human\", \"description\": \"Species name (default 'human')\", \"required\": false}, \"feature\": {\"type\": \"string\", \"description\": \"Feature type (must be 'regulatory' for this tool)\", \"required\": true}}, \"required\": [\"region\", \"feature\"]}}, {\"name\": \"ScanProsite_scan_protein\", \"description\": \"Scan a protein against the PROSITE database of protein motifs, domains, and families. Given a UniProt accession (e.g., P04637 for TP53, P01308 for insulin), identifies all PROSITE pattern matches in the protein sequence. Returns matched PROSITE signature accessions and IDs with start/end positions. PROSITE is part of the ExPASy/SIB suite and contains 1,800+ patterns and profiles for protein functional sites and domains. Essential for identifying conserved motifs like zinc fingers, kinase activation loops, or receptor binding sites. Note: only patterns (PS00xxx) are scanned; profile matches require the ScanProsite web interface.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"seq\": {\"type\": \"string\", \"description\": \"UniProt accession to scan for PROSITE motifs. Examples: 'P04637' (TP53, returns PS00348 p53 signature), 'P01308' (insulin, returns PS00262 insulin family), 'Q9UHC1' (MLH3, returns PS00058 DNA mismatch repair). Can also accept a raw amino acid sequence.\", \"required\": true}}, \"required\": [\"seq\"]}}, {\"name\": \"PomBase_get_gene\", \"description\": \"Get detailed gene information from PomBase for fission yeast (S. pombe) by systematic ID. Returns genomic location (chromosome, coordinates, strand), gene-name synonyms with their type, gene feature type and SO term, product, taxonomic distribution, deletion viability, the complete InterPro match and transmembrane-domain lists with explicit counts, and UniProt-derived protein functional sites (active sites, ligand-binding sites with their ligand, and chains). S. pombe is a key model organism for cell cycle, chromosome biology, and RNA processing research. Example: SPAC1093.06c (dhc1) returns all 29 annotated domain matches.\", \"parameter\": {\"type\": \"object\", \"properties\": {\"gene_id\": {\"type\": \"string\", \"description\": \"PomBase systematic gene identifier. Examples: 'SPBC11B10.09' (cdc2), 'SPAC2F7.03c' (pom1), 'SPAC1002.17c' (ase1).\", \"required\": true}}, \"required\": [\"gene_id\"]}}]"
+  },
+  {
+   "seq": 53,
+   "step": 6,
+   "time": 1797759255301,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "RCSBAdvSearch_search_structures",
+    "arguments": {
+     "query": "P00918",
+     "organism": "Homo sapiens",
+     "max_resolution": 2,
+     "rows": 5
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBAdvSearch_search_structures",
+   "status": "returned",
+   "result": "{\"status\": \"success\", \"data\": [{\"pdb_id\": \"3K34\", \"score\": 0.9403750779881199}, {\"pdb_id\": \"3KS3\", \"score\": 0.9603334769471519}, {\"pdb_id\": \"5Y2S\", \"score\": 0.9403750779881199}, {\"pdb_id\": \"6B00\", \"score\": 0.9507558819101563}, {\"pdb_id\": \"6KLZ\", \"score\": 0.9507558819101563}], \"metadata\": {\"source\": \"RCSB PDB Advanced Search\", \"total_count\": 1118, \"returned\": 5, \"start\": 0, \"rows\": 5, \"max_rows_per_page\": 50, \"note\": \"Showing results 1-5 of 1118. Re-run with start=5 for the next page.\"}}"
+  },
+  {
+   "seq": 58,
+   "step": 7,
+   "time": 1797759260379,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "UniProt_get_features_by_accession",
+    "arguments": {
+     "accession": "P00918"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "UniProt_get_features_by_accession",
+   "status": "error",
+   "result": "{\"status\": \"error\", \"error\": \"Request to UniProt API failed: HTTPSConnectionPool(host='rest.uniprot.org', port=443): Max retries exceeded with url: /uniprotkb/P00918.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))\"}"
+  },
+  {
+   "seq": 60,
+   "step": 7,
+   "time": 1797759260656,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "RCSBGraphQL_get_structure_summary",
+    "arguments": {
+     "pdb_id": "3K34"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBGraphQL_get_structure_summary",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=14d54bd60d8a2468ba5c12666baac3a609f7755195757209b22e6eff50e9541a]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 62,
+   "step": 7,
+   "time": 1797759261423,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "RCSBGraphQL_get_polymer_entity",
+    "arguments": {
+     "pdb_id": "3K34",
+     "entity_num": 1
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "RCSBGraphQL_get_polymer_entity",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=9994114cac8ac53422c485869baae7c41bec540de1005cd8c58fee4f2247c213]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 64,
+   "step": 7,
+   "time": 1797759262134,
+   "name": "mcp__tooluniverse__execute_tool",
+   "args": {
+    "tool_name": "PDBe_get_structure_ligands",
+    "arguments": {
+     "pdb_id": "3K34"
+    }
+   },
+   "entry": true,
+   "discover": false,
+   "count": 0,
+   "actual": "PDBe_get_structure_ligands",
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=404af6a05ee904ff25aa6162f247460c0fd1c6e3fd7c8a4c4a53dc8984d3f28d]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 69,
+   "step": 8,
+   "time": 1797759267732,
+   "name": "bash",
+   "args": {
+    "command": "python3 - <<'PY'\nimport json\np='$TMP/tooluniverse_result_934nls4y.json'\nwith open(p) as f: d=json.load(f)['data'][0]\nprint('top-level keys:', list(d))\nfeatures=d.get('features', [])\nfor x in features:\n    if x.get('type') in ('Binding site','Active site','Metal binding'):\n        print(json.dumps(x, ensure_ascii=False))\nPY",
+    "description": "Extract UniProt metal and binding annotations"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "top-level keys: ['accession', 'id', 'proteinExistence', 'info', 'organism', 'secondaryAccession', 'protein', 'gene', 'comments', 'features', 'dbReferences', 'keywords', 'references', 'sequence']\n"
+  },
+  {
+   "seq": 76,
+   "step": 9,
+   "time": 1797759272266,
+   "name": "bash",
+   "args": {
+    "command": "python3 - <<'PY'\nimport json, collections\np='$TMP/tooluniverse_result_934nls4y.json'\nwith open(p) as f: d=json.load(f)['data'][0]\nprint('features:', len(d.get('features',[])), collections.Counter(x.get('type') for x in d.get('features',[])))\nfor x in d.get('comments',[]):\n    if x.get('type') in ('COFACTOR','ACTIVE SITE','BINDING SITE'):\n        print(json.dumps(x, ensure_ascii=False))\nPY",
+    "description": "Summarize UniProt catalytic cofactor annotations"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=fc985d5d87793eea4f99fb5c9892e30c09432513e1827bc2e08845b2f79b2af2]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  },
+  {
+   "seq": 83,
+   "step": 10,
+   "time": 1797759276992,
+   "name": "bash",
+   "args": {
+    "command": "python3 - <<'PY'\nimport json\np='$TMP/tooluniverse_result_934nls4y.json'\nwith open(p) as f: d=json.load(f)['data'][0]\nfor x in d['features']:\n    if x.get('type') in ('BINDING','ACT_SITE'):\n        print(json.dumps(x, ensure_ascii=False))\nPY",
+    "description": "Print UniProt zinc-coordinating residue annotations"
+   },
+   "entry": false,
+   "discover": false,
+   "count": 0,
+   "actual": null,
+   "status": "returned",
+   "result": "[release-removed: third-party response payload omitted; sha256=8f7c4c62dc5308bdafbf0d6214246b77e1433b2df9f67778c65420ced88e365e]",
+   "_releaseSanitization": {
+    "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+    "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+   }
+  }
+ ],
+ "_releaseSanitization": {
+  "originalSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5",
+  "policy": "Long third-party raw response payloads removed; derived results and payload hashes retained."
+ },
+ "originalTraceSHA256": "77c8d24d16319d5d01c37acd196992cc5cf913f80ebba586e040ca88c8fee6e5"
+}

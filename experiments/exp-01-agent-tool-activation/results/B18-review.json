@@ -1,0 +1,93 @@
+{
+ "metrics": {
+  "id": "B18",
+  "session": "session-203ba232-2ecd-475e-9846-77e04905a2cf",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 18,
+  "loaded": 4,
+  "peak": 4,
+  "distinct": 3,
+  "calls": 7,
+  "ok": 5,
+  "irrelevant": 0,
+  "initial": 39,
+  "initialBytes": 39484,
+  "entryBytes": 2663,
+  "peakBytes": 4322,
+  "seconds": 43.994,
+  "inputTokens": 103868,
+  "outputTokens": 1728,
+  "totalTokens": 335996,
+  "cacheReadTokens": 230400
+ },
+ "anchor_sequences": {
+  "CDK2": [
+   44,
+   46,
+   68
+  ],
+  "CDK4": [
+   44,
+   46,
+   70
+  ],
+  "EBI-375077-EBI-375096|EBI-375001-EBI-375096": [
+   68
+  ],
+  "EBI-375077-EBI-295644|EBI-295644-EBI-375001": [
+   70
+  ]
+ },
+ "reason": "两条 IntAct 边均可追溯。A 取 CDKN1A，B 取 CCND1，允许不同共有伙伴。",
+ "execution": [
+  {
+   "seq": 40,
+   "actual": "EBIProteins_get_interactions",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 42,
+   "actual": "EBIProteins_get_interactions",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 44,
+   "actual": "STRING_get_interaction_partners",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 46,
+   "actual": "STRING_get_interaction_partners",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 51,
+   "actual": "EBIProteins_get_interactions",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 68,
+   "actual": "intact_search_interactions",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 70,
+   "actual": "intact_search_interactions",
+   "label": "有数据",
+   "relevant": true
+  }
+ ]
+}

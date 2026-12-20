@@ -1,0 +1,116 @@
+{
+ "metrics": {
+  "id": "A11",
+  "session": "session-a6a704e0-802d-4b1c-8985-04f751d674c1",
+  "entry": true,
+  "discovery": true,
+  "used": true,
+  "selected": true,
+  "execution": true,
+  "complete": true,
+  "evidence": true,
+  "discoveries": 2,
+  "candidates": 20,
+  "loaded": 0,
+  "peak": 0,
+  "distinct": 3,
+  "calls": 10,
+  "ok": 7,
+  "irrelevant": 0,
+  "initial": 42,
+  "initialBytes": 44341,
+  "entryBytes": 6504,
+  "peakBytes": 0,
+  "seconds": 59.542,
+  "inputTokens": 90754,
+  "outputTokens": 3172,
+  "totalTokens": 560870,
+  "cacheReadTokens": 466944
+ },
+ "anchor_sequences": {
+  "GSE2034": [
+   44,
+   48,
+   55,
+   72,
+   83
+  ],
+  "GSE7390": [
+   39,
+   45,
+   50,
+   57,
+   72,
+   84
+  ],
+  "GPL96": [
+   72,
+   82,
+   83,
+   84
+  ]
+ },
+ "reason": "GSE2034 和 GSE7390 均对应 GPL96。",
+ "execution": [
+  {
+   "seq": 33,
+   "actual": "GEO_get_dataset_details",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 35,
+   "actual": "GEO_get_dataset_details",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 37,
+   "actual": "geo_get_dataset_info",
+   "label": "连接",
+   "relevant": true
+  },
+  {
+   "seq": 39,
+   "actual": "geo_get_dataset_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 48,
+   "actual": "geo_search_datasets",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 50,
+   "actual": "geo_search_datasets",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 55,
+   "actual": "geo_get_dataset_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 57,
+   "actual": "geo_get_dataset_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 59,
+   "actual": "geo_get_dataset_info",
+   "label": "有数据",
+   "relevant": true
+  },
+  {
+   "seq": 61,
+   "actual": "GEO_get_dataset_details",
+   "label": "连接",
+   "relevant": true
+  }
+ ]
+}
