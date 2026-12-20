@@ -25,7 +25,7 @@ const configs = [
   { label: 'C 纯BM25（无领域无重排）', channels: { keyword: true, domain: false, semantic: false }, rerank: false },
   { label: 'BM25+领域（无重排）', channels: { keyword: true, domain: true, semantic: false }, rerank: false },
   { label: 'BM25+确定性重排（无领域）', channels: { keyword: true, domain: false, semantic: false }, rerank: true },
-  { label: 'BM25+领域+确定性重排（当前默认）', channels: { keyword: true, domain: true, semantic: false }, rerank: true },
+  { label: 'BM25+领域+确定性重排（引擎全通道回退，非发布调用）', channels: { keyword: true, domain: true, semantic: false }, rerank: true },
 ]
 const out = []
 for (const cfg of configs) {

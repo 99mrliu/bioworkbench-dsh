@@ -1,7 +1,6 @@
 // Phase F / Gate 3: 跨 ≥3 领域真实 ToolUniverse 执行案例。用上游 test_examples 作参数，记录真实结果。
-const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-const { Client } = await import(`${SDK}/index.js`)
-const { StdioClientTransport } = await import(`${SDK}/stdio.js`)
+const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js')
 const fs = await import('node:fs')
 const root = new URL('../', import.meta.url).pathname
 const outDir = root + 'artifacts/cases/'

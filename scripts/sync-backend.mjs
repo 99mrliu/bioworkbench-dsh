@@ -1,7 +1,6 @@
 // Phase C: 从运行中的 ToolUniverse 后端同步真实工具清单，与源码目录比对，标记可用性。
-const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-const { Client } = await import(`${SDK}/index.js`)
-const { StdioClientTransport } = await import(`${SDK}/stdio.js`)
+const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js')
 const fs = await import('node:fs')
 const outDir = new URL('../artifacts/', import.meta.url).pathname
 const dataDir = new URL('../data/', import.meta.url).pathname

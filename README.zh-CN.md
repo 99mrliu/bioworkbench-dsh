@@ -1,8 +1,18 @@
 # BioWorkbench
 
-[English](README.md) · [v0.3.0 发布页](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0) · [许可证](LICENSE)
+[English](README.md) · [v0.3.0-hotfix.1 发布页](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0-hotfix.1) · [许可证](LICENSE)
 
 **BioWorkbench 是基于 ToolUniverse 与 DeepSeek Harness 构建的领域感知型生物医学科研插件。** 它通过渐进式工具发现与动态加载，让科研人员和 Agent 更便捷地使用科研数据库与科学工具，并对真实执行过程进行验证和追踪。
+
+## 使用与复现教程
+
+- [从零快速开始](docs/quickstart.md)
+- [模型、后端与插件配置](docs/configuration.md)
+- [工作台与 Agent 使用教程](docs/user-guide.md)
+- [真实科研案例与示例提示词](docs/examples.md)
+- [复现静态 Benchmark 与 EXP-01](docs/reproduce-experiments.md)
+- [常见错误与排查](docs/troubleshooting.md)
+- [外部用户可用性与可复现性审计记录（2026-12-20）](docs/external-user-audit.md)
 
 项目不是重新实现 ToolUniverse，而是在其上增加轻量确定性检索、双语展示元数据、会话级动态加载、真实执行记录和可视化研究工作台。
 
@@ -63,7 +73,7 @@ UI 与 Agent 共用统一发现引擎。UI 支持中英文检索；Agent 先把�
 
 ### 使用正式发布包
 
-从 [v0.3.0 发布页](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0) 下载 `bioworkbench-dsh-0.3.0.tgz`，然后执行：
+从 [v0.3.0-hotfix.1 发布页](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0-hotfix.1) 下载 `bioworkbench-dsh-0.3.0.tgz`，然后执行：
 
 ```bash
 # 可使用 PATH 中的 DSH CLI，也可显式指定桌面 CLI 路径

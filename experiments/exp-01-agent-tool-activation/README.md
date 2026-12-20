@@ -13,3 +13,21 @@
 在原 Mac 确认 DSH 默认工作区仍为本次会话目录、Chrome、Node 24、项目 puppeteer-core、uvx、ToolUniverse 源码和已有 bw-v4-native、bw-v4 两个 Step-5 High profile 可用。需本地已有 STEPFUN_API_KEY。其他工作区请设置 SESSION_ROOT 指向对应的 DSH 会话父目录。A 只挂 Compact MCP，B 安装 0.3.0，无原生 MCP。3107 和 3108 空闲后执行 `./reproduce.sh`。运行会消耗模型额度。脚本使用临时私有目录，不覆盖冻结结果。页面语言为中文，版本不同可能需要调整控件定位。A 使用插件目录里的官方 Skill，通过 native.mjs 适配 DSH 注册；B 在设置页测试并连接本地后端。复跑时请检查每题首轮及是否存在串话，按冻结规则重新评审。repair.mjs 仅用于此次已确认的 B29/B30 串话，不是通用重试逻辑。不要提交本机临时启动日志或未裁切整屏截图。
 
 只归档工具返回中 DSH 实际保留的文本，来源截断或临时文件不保证可恢复。省去 Skill 正文、模型思考及鉴权信息。仓库仅提供本机复现实验层，不含凭据、上游环境和模型服务。
+
+## 外部用户在新 profile 中复跑
+
+完整准备步骤见 [复现实验教程](../../docs/reproduce-experiments.md)。脚本支持以下环境变量覆盖，不再要求开发者的固定目录或 profile：
+
+```bash
+export DSH="/path/to/dsh"
+export TU="/path/to/ToolUniverse"       # 固定上游修订，包含 plugin/skills
+export PROFILE_A=exp01-native
+export PROFILE_B=exp01-bioworkbench
+export PORT_A=3107
+export PORT_B=3108
+export CHROME_PATH="/path/to/chrome"
+export SESSION_ROOT="$HOME/.dsh/sessions"
+./reproduce.sh
+```
+
+A/B profile 必须按教程分别配置原生 ToolUniverse Compact 与 BioWorkbench，并使用相同的 Step-5 High 模型。模型凭据由使用者自行配置，不包含在仓库中。历史实验各运行一次；重跑结果用于新评估，不应覆盖冻结归档或直接套用历史 verdict。

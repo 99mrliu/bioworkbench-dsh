@@ -1,7 +1,8 @@
 import puppeteer from 'puppeteer-core'
 import fs from 'node:fs'
 const p=process.argv[2],url=fs.readFileSync(p+'.log','utf8').match(/http:\/\/127[^\s]+token=[\w-]+/)[0]
-const b=await puppeteer.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'})
+const chrome=process.env.CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const b=await puppeteer.launch({executablePath:chrome})
 const page=await b.newPage()
 await page.goto(url);const sleep=ms=>new Promise(r=>setTimeout(r,ms))
 await sleep(4200)

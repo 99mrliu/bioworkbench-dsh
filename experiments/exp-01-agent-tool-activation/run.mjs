@@ -7,29 +7,28 @@ function decodeZstdJsonl(path) {
   for (let k = 0; k < offs.length; k++) { const s = offs[k], e = k + 1 < offs.length ? offs[k + 1] : buf.length; try { lines.push(...zstdDecompressSync(buf.subarray(s, e)).toString('utf8').split('\n').filter(Boolean)) } catch {} }
   return lines
 }
-import {readdirSync,statSync} from 'node:fs'
-import {join} from 'node:path'
-const root=process.env.SESSION_ROOT || process.env.HOME+'/.dsh/sessions/--Users-'+process.env.USER+'-Desktop-example-workspace--'
+import {listSessionFiles} from './logs.mjs'
 import fs from 'node:fs'
 import puppeteer from 'puppeteer-core'
 const temp=process.env.RUN_DIR, smoke=process.argv.includes('--smoke')
 const tasks=smoke?[{task_id:'smoke',question:'查一下人类白蛋白的 UniProt 登录号和序列长度，附记录来源。'}]:readFileSync('tasks.jsonl','utf8').trim().split('\n').map(JSON.parse)
 const sleep=n=>new Promise(r=>setTimeout(r,n))
-const b=await puppeteer.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'})
+const chrome=process.env.CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+const b=await puppeteer.launch({executablePath:chrome})
 function find(t,start,group){
-for(const dir of readdirSync(root)){
-const p=join(root,dir,'session.v4.jsonl.zstd')
-if(!(statSync(p,{throwIfNoEntry:false})?.mtimeMs>=start))continue
+for(const f of listSessionFiles()){
+const p=f.path
+if(!(f.mtime>=start))continue
 const es=decodeZstdJsonl(p).map(JSON.parse)
 if(es.find(e=>e.type==='user/message')?.data.content[0].text!==t.question||es.find(e=>e.type==='turn/start')?.time<start)continue
 const h=es.find(e=>e.type==='request/header')?.data.header
 if(!h||!h.tools.some(x=>x.name.startsWith(group==='A'?'mcp__tooluniverse':'bioworkbench')))continue
-return {dir,es}}
+return {dir:f.dir,es}}
 }
 async function run(t,g){
 const id=g+t.task_id,f=temp+'/'+id+'.json'
 if(fs.existsSync(f))return
-const port=g==='A'?3107:3108,url=readFileSync(temp+'/'+port+'.log','utf8').match(/http:\/\/127[^\s]+token=[\w-]+/)[0]
+const port=g==='A'?process.env.PORT_A||3107:process.env.PORT_B||3108,url=readFileSync(temp+'/'+port+'.log','utf8').match(/http:\/\/127[^\s]+token=[\w-]+/)[0]
 for(let attempt=0;attempt<3;attempt++){
 const ctx=await b.createBrowserContext(),page=await ctx.newPage(),start=Date.now()
 let sent=false

@@ -1,8 +1,7 @@
 // Phase A: 经 stdio 连接本地 ToolUniverse MCP（uvx tooluniverse，Compact Mode）。
 // A3 连接 + A5 取工具定义 + A6 真实科研查询（UniProt TP53 P04637）。
-const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-const { Client } = await import(`${SDK}/index.js`)
-const { StdioClientTransport } = await import(`${SDK}/stdio.js`)
+const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js')
 const fs = await import('node:fs')
 
 const outDir = new URL('../artifacts/', import.meta.url).pathname

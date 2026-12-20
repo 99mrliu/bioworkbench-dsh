@@ -1,8 +1,7 @@
 // Phase A 探针：连接 ToolUniverse MCP，验证连通性并抓取工具目录快照。
 // 用法: node scripts/probe-mcp.mjs [url]
-const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-const { Client } = await import(`${SDK}/index.js`)
-const { StreamableHTTPClientTransport } = await import(`${SDK}/streamableHttp.js`)
+const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+const { StreamableHTTPClientTransport } = await import('@modelcontextprotocol/sdk/client/streamableHttp.js')
 const fs = await import('node:fs')
 
 const url = process.argv[2] || 'https://aiscientist.tools/mcp'

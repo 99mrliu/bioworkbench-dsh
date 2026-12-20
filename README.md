@@ -1,8 +1,18 @@
 # BioWorkbench
 
-[中文文档](README.zh-CN.md) · [Release v0.3.0](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0) · [License](LICENSE)
+[中文文档](README.zh-CN.md) · [Release v0.3.0-hotfix.1](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0-hotfix.1) · [License](LICENSE)
 
 **A domain-aware biomedical research plugin for DeepSeek Harness, powered by ToolUniverse.** BioWorkbench helps researchers and AI Agents discover, understand, call and verify thousands of heterogeneous scientific tools through progressive loading and an interactive workbench.
+
+## User guides
+
+- [Quick start from zero](docs/quickstart.md)
+- [Model, backend and plugin configuration](docs/configuration.md)
+- [Workbench and Agent user guide](docs/user-guide.md)
+- [Real research examples and prompts](docs/examples.md)
+- [Reproduce static benchmarks and EXP-01](docs/reproduce-experiments.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [External-user audit record (2026-12-20)](docs/external-user-audit.md)
 
 It does not reimplement ToolUniverse. Instead, it adds lightweight deterministic discovery, bilingual display metadata, session-scoped dynamic loading, real execution records and a usable research interface.
 
@@ -63,7 +73,7 @@ The first `uvx tooluniverse` launch downloads backend packages into uv's isolate
 
 ### From the release package
 
-Download `bioworkbench-dsh-0.3.0.tgz` from [v0.3.0](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0), then run:
+Download `bioworkbench-dsh-0.3.0.tgz` from [v0.3.0-hotfix.1](https://github.com/99mrliu/bioworkbench-dsh/releases/tag/v0.3.0-hotfix.1), then run:
 
 ```bash
 # Use the DSH CLI from your PATH, or set DSH to the desktop CLI location.

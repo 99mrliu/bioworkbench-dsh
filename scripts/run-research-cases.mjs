@@ -4,9 +4,8 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { Catalog } from '../lib/registry/catalog.js'
 import { SearchEngineV2 } from '../lib/registry/search-v2.js'
 
-const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-const { Client } = await import(`${SDK}/index.js`)
-const { StdioClientTransport } = await import(`${SDK}/stdio.js`)
+const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js')
 const root = new URL('../', import.meta.url).pathname
 const catalog = new Catalog(JSON.parse(readFileSync(root + 'data/catalog-index.json', 'utf8')))
 const engine = new SearchEngineV2(catalog)

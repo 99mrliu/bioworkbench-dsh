@@ -9,8 +9,8 @@ import { inspectEvents, safeError } from './case-session.mjs'
 const root = new URL('../', import.meta.url).pathname
 const outDir = root + 'artifacts/v4-cases/raw/'
 mkdirSync(outDir, { recursive: true })
-const logPath = process.env.DSH_LOG || '<EXP01_WORKDIR>/work/3108.log'
-const url = process.env.DSH_URL || readFileSync(logPath, 'utf8').match(/http:\/\/127[^\s]+token=[\w-]+/)?.[0]
+const logPath = process.env.DSH_LOG
+const url = process.env.DSH_URL || (logPath ? readFileSync(logPath, 'utf8').match(/http:\/\/127[^\s]+token=[\w-]+/)?.[0] : null)
 if (!url) throw new Error('DSH_URL or a readable DSH_LOG with a session URL is required')
 const only = (process.argv.find(a => a.startsWith('--only='))?.split('=')[1] ?? '').split(',').filter(Boolean)
 const timeoutSec = Number(process.argv.find(a => a.startsWith('--timeout-sec='))?.split('=')[1] ?? 900)

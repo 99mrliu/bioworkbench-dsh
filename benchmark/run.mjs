@@ -62,9 +62,8 @@ let bResults = null
 let bNote = 'skipped (--no-backend)'
 if (!noBackend) {
   try {
-    const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-    const { Client } = await import(`${SDK}/index.js`)
-    const { StdioClientTransport } = await import(`${SDK}/stdio.js`)
+    const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+    const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js')
     const client = new Client({ name: 'bw-bench', version: '0.1.0' })
     const transport = new StdioClientTransport({ command: 'uvx', args: ['tooluniverse'], env: { ...process.env, PYTHONIOENCODING: 'utf-8' }, stderr: 'pipe' })
     await client.connect(transport)

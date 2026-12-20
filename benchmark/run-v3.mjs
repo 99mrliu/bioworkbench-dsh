@@ -1,13 +1,13 @@
 // Benchmark 3.0：500 任务、七模式消融对照。开发集/冻结集分层；真实工具ID分级相关；中英分组；零召回/误推荐/延迟/构建/内存。
 // 用法: node benchmark/run-v3.mjs [--no-backend] [--only-frozen]
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { performance } from 'node:perf_hooks'
 import { Catalog, enrichIndex } from '../lib/registry/catalog.js'
 import { SearchEngineV2 } from '../lib/registry/search-v2.js'
 import { DiscoveryEngine } from '../lib/registry/discovery-engine.js'
 
 const root = new URL('../', import.meta.url).pathname
-const outDir = root + 'benchmark/results/'
+const outDir = (process.env.BENCH_OUT_DIR || root + 'benchmark/results/').replace(/\/?$/, '/')
 mkdirSync(outDir, { recursive: true })
 const index = JSON.parse(readFileSync(root + 'data/catalog-index.json', 'utf8'))
 let metadata = null
@@ -16,14 +16,19 @@ const catalog = new Catalog(enrichIndex(index, metadata))
 const tasks = readFileSync(root + 'benchmark/v3/tasks.jsonl', 'utf8').trim().split('\n').map(l => JSON.parse(l))
 const noBackend = process.argv.includes('--no-backend')
 
-// 语义检索器（本地 e5-small）
+// 语义检索器（本地 e5-small）；只有可选索引已构建时才启用
 let retriever = null
 let semanticBuild = null
-try {
-  const { SemanticRetriever, DEFAULT_SEMANTIC_INDEX_PATH } = await import('../lib/registry/semantic.js')
-  retriever = new SemanticRetriever()
-  semanticBuild = { indexPath: DEFAULT_SEMANTIC_INDEX_PATH, note: 'e5-small q8，3179×384，持久化索引（构建/内存见 artifacts/embedding-eval.json）' }
-} catch (e) { console.error('semantic unavailable', e.message) }
+const semanticIndexReady = existsSync(root + 'data/embeddings/index.json') && existsSync(root + 'data/embeddings/index.bin')
+if (semanticIndexReady) {
+  try {
+    const { SemanticRetriever, DEFAULT_SEMANTIC_INDEX_PATH } = await import('../lib/registry/semantic.js')
+    retriever = new SemanticRetriever()
+    semanticBuild = { indexPath: DEFAULT_SEMANTIC_INDEX_PATH, note: 'e5-small q8，3179×384，持久化索引（构建/内存见 artifacts/embedding-eval.json）' }
+  } catch (e) { console.error('semantic unavailable', e.message) }
+} else {
+  console.error('semantic index not built; D/E/F/G modes will be skipped')
+}
 
 function metricsFor(ranked, task) {
   const names = ranked.map(r => typeof r === 'string' ? r : (r.name ?? r.tool?.name)).filter(Boolean).map(n => n.toLowerCase())
@@ -75,9 +80,8 @@ const results = []
 // A: ToolUniverse 原生 find_tools（真实 MCP）
 if (!noBackend) {
   try {
-    const SDK = '<DSH_HOME>/profiles/node_modules/@modelcontextprotocol/sdk/dist/esm/client'
-    const { Client } = await import(`${SDK}/index.js`)
-    const { StdioClientTransport } = await import(`${SDK}/stdio.js`)
+    const { Client } = await import('@modelcontextprotocol/sdk/client/index.js')
+    const { StdioClientTransport } = await import('@modelcontextprotocol/sdk/client/stdio.js')
     const client = new Client({ name: 'bw-v3', version: '0.1.0' })
     const transport = new StdioClientTransport({ command: 'uvx', args: ['tooluniverse'], env: { ...process.env, PYTHONIOENCODING: 'utf-8' }, stderr: 'pipe' })
     await client.connect(transport)
@@ -99,21 +103,23 @@ results.push(await runMode('B-v0.2', async (task) => engineV2.search(task.task, 
 const engC = new DiscoveryEngine(catalog, null)
 results.push(await runMode('C-metadata-bm25', async (task) => (await engC.discover(task.task, { limit: 10, channels: { keyword: true, domain: false, semantic: false }, rerank: false })).candidates.map(c => c.tool.name), list))
 
-// D: 纯向量
+// D: 纯向量及依赖语义阶段的 E/F/G 模式；缺可选索引时不运行、不冒充完整模式
 if (retriever) {
   results.push(await runMode('D-pure-vector', async (task) => (await retriever.search(task.task, { limit: 10 })).map(h => h.name), list))
+
+  // E: BM25 + 向量（无领域/重排）
+  const engE = new DiscoveryEngine(catalog, { available: () => true, search: async (q, l) => retriever.search(q, { limit: l }).then(h => h.map(x => ({ name: x.name, score: x.score }))) })
+  results.push(await runMode('E-bm25-vector', async (task) => (await engE.discover(task.task, { limit: 10, channels: { keyword: true, domain: false, semantic: true }, rerank: false })).candidates.map(c => c.tool.name), list))
+
+  // F: 混合 + 重排（关键词+领域+语义 + 重排）
+  const engF = new DiscoveryEngine(catalog, { available: () => true, search: async (q, l) => retriever.search(q, { limit: l }).then(h => h.map(x => ({ name: x.name, score: x.score }))) })
+  results.push(await runMode('F-hybrid-reranker', async (task) => (await engF.discover(task.task, { limit: 10, channels: { keyword: true, domain: true, semantic: true }, rerank: true })).candidates.map(c => c.tool.name), list))
+
+  // G: 完整领域感知（F + 可用性过滤）
+  results.push(await runMode('G-domain-aware', async (task) => (await engF.discover(task.task, { limit: 10, channels: { keyword: true, domain: true, semantic: true }, rerank: true, includeUnavailable: false })).candidates.map(c => c.tool.name), list))
+} else {
+  console.error('semantic index unavailable: skipped D/E/F/G; build the optional index or use published results')
 }
-
-// E: BM25 + 向量（无领域/重排）
-const engE = new DiscoveryEngine(catalog, retriever ? { available: () => true, search: async (q, l) => retriever.search(q, { limit: l }).then(h => h.map(x => ({ name: x.name, score: x.score }))) } : null)
-results.push(await runMode('E-bm25-vector', async (task) => (await engE.discover(task.task, { limit: 10, channels: { keyword: true, domain: false, semantic: true }, rerank: false })).candidates.map(c => c.tool.name), list))
-
-// F: 混合 + 重排（关键词+领域+语义 + 重排）
-const engF = new DiscoveryEngine(catalog, retriever ? { available: () => true, search: async (q, l) => retriever.search(q, { limit: l }).then(h => h.map(x => ({ name: x.name, score: x.score }))) } : null)
-results.push(await runMode('F-hybrid-reranker', async (task) => (await engF.discover(task.task, { limit: 10, channels: { keyword: true, domain: true, semantic: true }, rerank: true })).candidates.map(c => c.tool.name), list))
-
-// G: 完整领域感知（F + 可用性过滤）
-results.push(await runMode('G-domain-aware', async (task) => (await engF.discover(task.task, { limit: 10, channels: { keyword: true, domain: true, semantic: true }, rerank: true, includeUnavailable: false })).candidates.map(c => c.tool.name), list))
 
 const report = {
   generatedAt: new Date().toISOString(),

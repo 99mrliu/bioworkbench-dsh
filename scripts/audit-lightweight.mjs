@@ -12,7 +12,7 @@ const catalog = new Catalog(enrichIndex(index0, metadata))
 const tasks = readFileSync(root + 'benchmark/v3/tasks.jsonl', 'utf8').trim().split('\n').map(l => JSON.parse(l))
 const v3 = JSON.parse(readFileSync(root + 'benchmark/results/v3-summary.json', 'utf8'))
 
-// 发布默认纯轻量：DiscoveryEngine 无语义 provider，全通道 + 确定性重排
+// 发布纯轻量排序：仅字段加权 BM25（无领域/语义改序，无重排）
 const eng = new DiscoveryEngine(catalog, null)
 
 function relOf(task) { const rel = task.relevance ?? Object.fromEntries((task.relevant_tools ?? []).map(t => [t, 2])); return Object.fromEntries(Object.entries(rel).map(([k, v]) => [k.toLowerCase(), v])) }
@@ -30,7 +30,7 @@ const mem0 = process.memoryUsage().rss
 for (const t of tasks) {
   const t0 = performance.now()
   let names = []
-  try { const r = await eng.discover(t.task, { limit: 10 }); names = r.candidates.map(c => c.tool.name.toLowerCase()) } catch { names = [] }
+  try { const r = await eng.discover(t.task, { limit: 10, channels: { keyword: true, domain: false, semantic: false }, rerank: false }); names = r.candidates.map(c => c.tool.name.toLowerCase()) } catch { names = [] }
   rows.push({ split: t.split, lang: t.lang, lat: performance.now() - t0, ...metricsFor(names, t) })
 }
 const memPeak = process.memoryUsage().rss
@@ -56,5 +56,5 @@ console.log('frozen:', JSON.stringify(nativeA.frozen))
 console.log('\n=== frozen 对照（R10_all / MRR / nDCG）===')
 console.log(`原生 A : R10=${nativeA.frozen.recall10} MRR=${nativeA.frozen.mrr} nDCG=${nativeA.frozen.ndcg} P50=${nativeA.frozen.latencyP50}ms`)
 console.log(`纯轻量 : R10=${out.lightweight_frozen.R10_all} MRR=${out.lightweight_frozen.MRR} nDCG=${out.lightweight_frozen.nDCG} P50=${out.lightweight_frozen.P50ms}ms`)
-writeFileSync(root + 'artifacts/lightweight-audit.json', JSON.stringify({ note: 'frozen 集本轮曾用于调参，非完全独立测试集；纯轻量=BM25+领域+意图+实体+融合+确定性重排，无向量无模型。原生A引用v3-summary（同目录同口径）。', ...out, nativeA_frozen: nativeA.frozen }, null, 2))
+writeFileSync(root + 'artifacts/lightweight-audit.json', JSON.stringify({ note: 'frozen 集本轮曾用于调参，非完全独立测试集；纯轻量=字段加权 BM25，不启用领域/语义改序或重排，无向量无模型。原生A引用v3-summary（同目录同口径）。', ...out, nativeA_frozen: nativeA.frozen }, null, 2))
 console.log('\nDONE -> artifacts/lightweight-audit.json')
