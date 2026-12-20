@@ -1,6 +1,7 @@
 // 复现"加入会话"无反馈问题：能力生态页点加入会话，捕获通知可见性/加载响应/注册结果/控制台错误。
 import puppeteer from 'puppeteer-core'
 import { writeFileSync } from 'node:fs'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const url = process.argv[2]
 const sleep = (ms) => new Promise(r => setTimeout(r, ms))
@@ -76,7 +77,7 @@ try {
   report.loadedTools = loaded.tools?.map(t => t.originalName)
   log('loaded in session: ' + JSON.stringify(report.loadedTools))
 
-  await page.screenshot({ path: new URL('../artifacts/repro-add-session.png', import.meta.url).pathname })
+  await captureRightWorkbench(page, new URL('../artifacts/repro-add-session.png', import.meta.url).pathname)
   log('DONE')
 } catch (e) { report.error = String(e).slice(0, 300); console.error(e) } finally {
   writeFileSync(new URL('../artifacts/repro-add-session.json', import.meta.url).pathname, JSON.stringify(report, null, 2))

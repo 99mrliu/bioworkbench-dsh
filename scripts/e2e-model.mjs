@@ -2,6 +2,7 @@
 // 用法: node scripts/e2e-model.mjs "<web-url-with-token>"
 import puppeteer from 'puppeteer-core'
 import { writeFileSync } from 'node:fs'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const url = process.argv[2]
@@ -38,7 +39,7 @@ try {
   log('typed task')
   const sent = await clickByText('发送消息') || await clickByText('Send')
   log('clicked send: ' + sent)
-  await page.screenshot({ path: outDir + 'e2e-01-sent.png' })
+  await captureRightWorkbench(page, outDir + 'e2e-01-sent.png')
 
   // poll for completion: protein name appears or tool evidence
   let finalText = ''
@@ -57,13 +58,13 @@ try {
   report.usedUniProtTool = finalText.includes('UniProt_get_entry_by_accession')
   report.hasProteinName = /Cellular tumor antigen p53|Tumor protein p53|P53_HUMAN/i.test(finalText)
   log(`find_tools=${report.usedFindTools} load_tools=${report.usedLoadTools} uniprot=${report.usedUniProtTool} proteinName=${report.hasProteinName}`)
-  await page.screenshot({ path: outDir + 'e2e-02-result.png', fullPage: true })
+  await captureRightWorkbench(page, outDir + 'e2e-02-result.png')
   writeFileSync(outDir + 'e2e-conversation.txt', finalText)
   log('DONE completed=' + done)
 } catch (err) {
   report.errors.push(String(err).slice(0, 300))
   console.error('E2E ERROR:', err)
-  await page.screenshot({ path: outDir + 'e2e-error.png' }).catch(() => {})
+  await captureRightWorkbench(page, outDir + 'e2e-error.png').catch(() => {})
 } finally {
   writeFileSync(outDir + 'e2e-report.json', JSON.stringify(report, null, 2))
   await browser.close()

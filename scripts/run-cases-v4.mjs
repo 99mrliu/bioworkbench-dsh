@@ -5,6 +5,7 @@ import { zstdDecompressSync } from 'node:zlib'
 import { homedir } from 'node:os'
 import { join } from 'node:path'
 import { inspectEvents, safeError } from './case-session.mjs'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 
 const root = new URL('../', import.meta.url).pathname
 const outDir = root + 'artifacts/v4-cases/raw/'
@@ -103,7 +104,7 @@ async function worker() {
       report.status = report.end === 'completed' && report.models.join() === 'stepfun/step-5' && report.reasoningHigh && report.answer.trim() && report.discoveryUsed && report.dynamicLoadUsed && report.successfulScientificCalls > 0 && report.unknownScientificCalls === 0 ? 'ok' : 'incomplete'
       writeFileSync(outDir + item.case_id + '.md', report.answer)
       writeFileSync(outDir + item.case_id + '.evidence.json', JSON.stringify({ case_id: item.case_id, sessionPath: report.sessionPath, generatedAt: report.observedAt, toolVersion: 'ToolUniverse v4.2.10 / BioWorkbench v0.3.0', trace: report.trace }, null, 2))
-      await page.screenshot({ path: outDir + item.case_id + '.png', fullPage: true })
+      await captureRightWorkbench(page, outDir + item.case_id + '.png')
       console.log(item.case_id, report.status, 'calls=' + report.scientificToolCalls, 'tools=' + report.executedTools.join('|'))
     } catch (error) {
       report.status = 'driver-error'

@@ -1,0 +1,2 @@
+This legacy E2E transcript was removed during the 2026-12-20 privacy cleanup because it contained host-app workspace and conversation sidebar metadata.
+Technical E2E assertions remain in artifacts/e2e-report.json; no personal workspace or conversation text is retained here.

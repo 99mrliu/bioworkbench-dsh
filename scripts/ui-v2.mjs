@@ -2,6 +2,7 @@
 // Usage: node scripts/ui-v2.mjs [token-url] [--probe]
 import puppeteer from 'puppeteer-core'
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 
 const ROOT = new URL('../', import.meta.url).pathname
 const OUT = `${ROOT}artifacts/screenshots/v02/`
@@ -32,7 +33,7 @@ const setInput = async (selector, value) => page.evaluate((sel, next) => {
   input.dispatchEvent(new Event('input', { bubbles: true }))
   return true
 }, selector, value)
-const shot = async name => { await page.screenshot({ path: `${OUT}${name}.png`, fullPage: false }); report.screenshots.push(`${name}.png`); log(`screenshot ${name}.png`) }
+const shot = async name => { await captureRightWorkbench(page, `${OUT}${name}.png`); report.screenshots.push(`${name}.png`); log(`screenshot ${name}.png`) }
 const scrollTo = async (selector, last = false) => { await page.evaluate((sel, useLast) => { const items = [...document.querySelectorAll(sel)]; const element = useLast ? items.at(-1) : items[0]; element?.scrollIntoView({ block: 'center', behavior: 'instant' }) }, selector, last); await sleep(250) }
 const nav = async view => {
   const found = await page.evaluate(key => { const button = document.querySelector(`.bw [data-bw-nav="${key}"]`); if (!button) return false; button.click(); return true }, view)

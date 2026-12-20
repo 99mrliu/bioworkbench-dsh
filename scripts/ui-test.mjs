@@ -2,6 +2,7 @@
 // 用法: node scripts/ui-test.mjs "<web-url-with-token>"
 import puppeteer from 'puppeteer-core'
 import { mkdirSync, writeFileSync } from 'node:fs'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const url = process.argv[2]
@@ -23,7 +24,7 @@ const clickByText = (text, tag = 'button') => page.evaluate((t, tg) => {
   return false
 }, text, tag)
 const sleep = (ms) => new Promise(r => setTimeout(r, ms))
-const shot = async (name) => { await page.screenshot({ path: outDir + name }); log('screenshot ' + name) }
+const shot = async (name) => { await captureRightWorkbench(page, outDir + name); log('screenshot ' + name) }
 const bodyText = () => page.evaluate(() => document.body.innerText)
 
 try {

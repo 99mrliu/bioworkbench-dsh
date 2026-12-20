@@ -4,6 +4,8 @@
 
 Verified the frontend in the real DeepSeek Harness Desktop web server (`bioworkbench-test`, `127.0.0.1:3099`) with the real ToolUniverse SMCP backend (4.2.10). No host, adapter, registry, router, or runtime source was changed.
 
+> Privacy update (2026-12-20): legacy full-window screenshots that included the host app's left workspace/conversation sidebar were removed from the current tree and from Git history. Screenshot helpers now capture only the right-hand BioWorkbench panel. Only sanitized right-panel crops are retained in the repository; the 65/67 full-window matrix counts below describe the historical verification run, not files still published here.
+
 The browser driver is `scripts/ui-v2.mjs`. It opens the token URL, dismisses the preview dialog when present, opens BioWorkbench, enters the central workbench through the real sidebar action, performs real workflows, and captures the UI with headless Chrome. The latest machine-readable evidence is `artifacts/screenshots/v02/ui-v2-report.json`.
 
 Final coverage:

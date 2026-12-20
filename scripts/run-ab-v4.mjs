@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'n
 import { zstdDecompressSync } from 'node:zlib'
 import { homedir } from 'node:os'
 import { join } from 'node:path'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const group = process.argv[2]
@@ -148,7 +149,7 @@ for (const task of tasks) {
     else if (!report.usedAnyTool) report.status = 'no-tool-called'
     else report.status = 'no-evidence'
     report.responseChars = text.length
-    await page.screenshot({ path: outDir + task.task_id + '.png', fullPage: true })
+    await captureRightWorkbench(page, outDir + task.task_id + '.png')
     writeFileSync(outDir + task.task_id + '.txt', text)
     console.log(`${task.task_id} [${report.status}] discovery=${report.discoveryUsed} exec=${report.toolResultOk ?? 0} relHit=${report.relevantToolHit} evid=${report.evidenceInAnswer} anchor=${report.anchorHit}`)
   } catch (e) {

@@ -2,6 +2,7 @@
 // 用法: node scripts/verify-v02.mjs "<web-url-with-token>"
 import puppeteer from 'puppeteer-core'
 import { writeFileSync, mkdirSync } from 'node:fs'
+import { captureRightWorkbench } from './capture-workbench.mjs'
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const url = process.argv[2]
 const outDir = new URL('../artifacts/screenshots/verify/', import.meta.url).pathname
@@ -27,7 +28,7 @@ try {
   const txt0 = await bodyText()
   report.workbenchOpened = /BioWorkbench|工作台|Dashboard/i.test(txt0)
   report.hasRealStats = /3179|3,179|2818|2,818/.test(txt0)
-  await page.screenshot({ path: outDir + 'verify-dashboard.png' })
+  await captureRightWorkbench(page, outDir + 'verify-dashboard.png')
 
   for (const view of ['dashboard', 'capabilities', 'graph', 'toolbox', 'playground', 'studio', 'evidence', 'benchmark', 'settings']) {
     const clicked = await page.evaluate((key) => { const b = document.querySelector(`.bw [data-bw-nav="${key}"]`); if (!b) return false; b.click(); return true }, view)
@@ -35,7 +36,7 @@ try {
     const txt = await bodyText()
     const of = await overflow()
     report.views.push({ view, clicked, contentLen: txt.length, overflow: of })
-    await page.screenshot({ path: outDir + `verify-${view}.png` })
+    await captureRightWorkbench(page, outDir + `verify-${view}.png`)
   }
   report.zeroOverflow = report.views.every(v => !v.overflow)
   report.allViewsClicked = report.views.every(v => v.clicked)

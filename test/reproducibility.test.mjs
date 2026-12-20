@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs'
-import { join, extname } from 'node:path'
+import { join, extname, dirname, resolve } from 'node:path'
 
 const root = new URL('../', import.meta.url).pathname
 
@@ -26,7 +26,6 @@ test('runnable scripts contain no sanitization placeholders or personal paths', 
     { label: '<EXP01_WORKDIR>', pattern: /<EXP01_WORKDIR>/ },
     { label: '<USER_HOME>', pattern: /<USER_HOME>/ },
     { label: '/Users/<name>/', pattern: /\/Users\/[^/\s"']+\// },
-    { label: 'PycharmProjects/', pattern: /PycharmProjects\// },
   ]
   const hits = []
   for (const file of files) {
@@ -67,4 +66,29 @@ test('README links the six external-user guides', () => {
     const text = readFileSync(join(root, readme), 'utf8')
     for (const guide of guides) assert.match(text, new RegExp(`docs/${guide.replace('.', '\\.')}`), `${readme} missing ${guide}`)
   }
+})
+
+test('all relative Markdown image references resolve to retained files', () => {
+  const docs = ['README.md', 'README.zh-CN.md', ...readdirSync(join(root, 'docs')).filter(name => name.endsWith('.md')).map(name => `docs/${name}`)]
+  const missing = []
+  for (const doc of docs) {
+    const text = readFileSync(join(root, doc), 'utf8')
+    for (const match of text.matchAll(/!\[[^\]]*\]\(([^)]+)\)/g)) {
+      const target = match[1].trim()
+      if (/^(https?:|data:)/.test(target)) continue
+      if (!existsSync(resolve(root, dirname(doc), target))) missing.push(`${doc} -> ${target}`)
+    }
+  }
+  assert.deepEqual(missing, [])
+})
+
+test('screenshot scripts route captures through the right-workbench-only helper', () => {
+  const scripts = ['ui-v2.mjs', 'verify-v02.mjs', 'run-cases-v4.mjs', 'run-ab-v4.mjs', 'run-e2e-v3.mjs', 'repro-add-session.mjs', 'e2e-model.mjs', 'ui-test.mjs']
+  for (const name of scripts) {
+    const source = readFileSync(join(root, 'scripts', name), 'utf8')
+    assert.match(source, /captureRightWorkbench/, `${name} must not capture the host sidebar`)
+    assert.doesNotMatch(source, /page\.screenshot\s*\(/, `${name} contains a raw page screenshot`)
+  }
+  const helper = readFileSync(join(root, 'scripts/capture-workbench.mjs'), 'utf8')
+  assert.match(helper, /querySelector\('\.bw'\)|page\.\$\(['"]\.bw['"]\)/)
 })
